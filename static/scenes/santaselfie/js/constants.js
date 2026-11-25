@@ -43,5 +43,8 @@ app.Constants = {
 
   NEAR_SANTA_DIM: 230,
 
+  // Decorations are shown this much smaller than their images, on the beard and on the cursor.
+  DECORATION_SCALE: 0.8,
+
   INTERACTION_URL_DELAY: 250,
 };

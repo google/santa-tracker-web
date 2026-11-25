@@ -44,10 +44,23 @@ $layout-compact: "(max-width: 799.98px), (max-height: 565.98px), (min-width: 800
     .Tools--scrollable {
       background-color: #B444BB  !important;
       background-image: none !important;
+      // the same shadow on the wall as the tray image of the wide layout has
+      box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.15) !important;
       width: 320px !important;
       max-width: calc(100vw - 60px) !important; // tray plus tabs must fit narrow phones
       height: auto !important;
       padding: 5px !important;
+    }
+
+    // The tray is a slightly different purple in this layout, and what touches it follows.
+    .Tools-tab,
+    .ColorPicker {
+      border-color: #B444BB !important;
+    }
+
+    .Tools-tab.is-active {
+      background: #B444BB !important;
+      border-color: #ffd166 !important;
     }
   }
 }

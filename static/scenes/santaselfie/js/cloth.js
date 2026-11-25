@@ -49,6 +49,7 @@ app.Cloth = function(game, canvas) {
   // The number of the latest wave stroke. Each press of the mouse is a stroke of its own.
   this.waveStroke = 0;
   this.nearBeard = false;
+  this.isPlacingDecor = false;
 };
 
 
@@ -116,12 +117,17 @@ app.Cloth.prototype.mouseChanged = function(mouse, mouseCoords) {
        tools.selectedTool.decoration || tools.clipper.isSelected)) {
     var scale = mouse.scaleFactor;
     var anyNearBeard = false;
+    var closestDecorPoint = null;
+    var closestDecorDist = Infinity;
 
     var i = this.points.length;
     while (i--) {
       if (!this.points[i].draw) {
         continue;
       }
+
+      var currentDist = app.utils.distance(
+          this.points[i].x * scale - this.mouse.x, this.points[i].y * scale - this.mouse.y);
 
       var differenceX = this.points[i].options.x * scale - this.mouse.x;
       var differenceY = this.points[i].options.y * scale - this.mouse.y;
@@ -142,17 +148,30 @@ app.Cloth.prototype.mouseChanged = function(mouse, mouseCoords) {
           this.points[i].spray = null;
           this.points[i].pattern = null;
           this.points[i].decoration = null;
+          this.points[i].decorOffsetX = 0;
+          this.points[i].decorOffsetY = 0;
           hasChanged = true;
-        }
-
-        if (tools.selectedTool.decoration && this.canPlaceDecoration) {
-          this.points[i].decoration = tools.selectedTool.decoration;
-          window.santaApp.fire('sound-trigger', 'selfie_item');
-          this.canPlaceDecoration = false;
-          hasChanged = true;
-          break;
         }
       }
+
+      if (tools.selectedTool.decoration) {
+        if (currentDist < 70 * scale) {
+          this.isPlacingDecor = true;
+          if (this.canPlaceDecoration && currentDist < closestDecorDist) {
+            closestDecorDist = currentDist;
+            closestDecorPoint = this.points[i];
+          }
+        }
+      }
+    }
+
+    if (closestDecorPoint && this.canPlaceDecoration) {
+      closestDecorPoint.decoration = tools.selectedTool.decoration;
+      closestDecorPoint.decorOffsetX = (this.mouse.x / scale) - closestDecorPoint.x;
+      closestDecorPoint.decorOffsetY = (this.mouse.y / scale) - closestDecorPoint.y;
+      window.santaApp.fire('sound-trigger', 'selfie_item');
+      this.canPlaceDecoration = false;
+      hasChanged = true;
     }
 
     // A stroke that only just started has no path yet, so it sprays where the mouse is now.
@@ -165,6 +184,10 @@ app.Cloth.prototype.mouseChanged = function(mouse, mouseCoords) {
     if (!anyNearBeard) {
       this.nearBeard = false;
     }
+  }
+
+  if (!mouseCoords.down) {
+    this.isPlacingDecor = false;
   }
 
   if (tools.selectedTool && tools.selectedTool.spray && mouseCoords.down && mouseCoords.x > app.Constants.NEAR_SANTA_DIM) {

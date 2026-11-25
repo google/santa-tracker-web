@@ -26,18 +26,18 @@
     bottom: 0;
     display: flex;
     flex-direction: column;
+    // The tabs start at the tray's edge and no earlier: they come out from behind the tray.
     left: 100%;
-    margin-left: -4px;
     position: absolute;
     z-index: 10;
   }
 
   .Tools-tab {
-    background: #6a1b9a;
+    // A darker shade of the tray's own purple, for whatever stands beside the tray.
+    background: #7d2e8a;
     border: 3px solid #b757c5;
     border-left: none;
     border-radius: 0 16px 16px 0;
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.35);
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -45,16 +45,54 @@
     height: 48px;
     margin-top: 6px;
     outline: none;
-    padding: 0;
+    // The icon sits at the optical centre of the tab: the middle of its area, which is 1px
+    // left of the middle of its width because the corners on the right are rounded off.
+    padding: 0 0 0 1px;
     position: relative;
-    width: 46px;
+    // The tray leaves 50px beside it. The active tab is 46px, which keeps it off the screen's
+    // edge on a narrow phone.
+    width: 42px;
     transition: all 0.2s ease;
 
     &.is-active {
       background: #b757c5;
       border-color: #ffd166;
-      box-shadow: 6px 4px 14px rgba(0, 0, 0, 0.5);
-      width: 50px;
+      // The active tab is wider, and all of that goes to the right of the icon: the icons
+      // of all tabs stay in one line, and don't move when a tab is picked.
+      padding-right: 4px;
+      width: 46px;
+    }
+
+    // Shadows are flat and hard-edged, with no blur: black at 15%.
+    // There are three layers: the tray in front, the tab behind it, and the wall at the back.
+    // The tray's shadow on the wall is 8px. The tab is halfway between the two, so the tray's
+    // shadow on the tab is 4px, and so is the tab's shadow on the wall.
+
+    // The tray's shadow, falling on the tab where the tab comes out from behind it.
+    &::before {
+      background: rgba(0, 0, 0, 0.15);
+      bottom: -3px;
+      content: '';
+      left: 0;
+      pointer-events: none;
+      position: absolute;
+      top: -3px;
+      width: 4px;
+    }
+
+    // The tab's shadow on the wall. It's drawn only beyond the tray's shadow, which covers
+    // the first 8px beside the tray: a spot in both shadows is no darker than in one.
+    &::after {
+      background: rgba(0, 0, 0, 0.15);
+      border-radius: 0 16px 16px 0;
+      bottom: -7px;
+      content: '';
+      left: 8px;
+      pointer-events: none;
+      position: absolute;
+      right: -7px;
+      top: 1px;
+      z-index: -1;
     }
   }
 
@@ -95,53 +133,50 @@
     }
 
     &--decor {
-      align-content: stretch;
+      align-content: flex-start;
       box-sizing: border-box;
-      justify-content: space-between;
+      justify-content: flex-start;
       overflow: hidden;
-      padding-top: 36px;
-      padding-bottom: 24px;
+      padding-top: 40px;
+      padding-bottom: 40px;
       padding-left: 8px;
-      padding-right: 4px;
+      // The tray is drawn 8px narrower than this box, which also holds its shadow.
+      padding-right: 16px;
       position: relative;
-
-      .Decor-viewport {
-        box-sizing: border-box;
-        flex: 1;
-        height: 100%;
-        overflow: hidden;
-        position: relative;
-      }
-
-      .Decor-page {
-        align-content: flex-start;
-        box-sizing: border-box;
-        display: none;
-        flex-wrap: wrap;
-        height: 100%;
-        position: relative;
-        width: 100%;
-
-        &.is-active {
-          display: flex;
-        }
-      }
 
       .Tool-container {
         align-items: center;
         display: flex;
-        flex: 0 0 50%;
-        height: 96px;
+        flex: 0 0 calc(100% / 3);
+        height: 100px;
         justify-content: center;
         left: 0;
         margin: 0;
-        width: 50%;
+        width: calc(100% / 3);
       }
 
       .Tool-decoration {
         left: 0;
         top: 0;
 
+        // A hard-edged (no blur) darker shadow lifts each decor off the purple tray while it
+        // sits in the wardrobe.
+        &:not(.Tool--selected) {
+          filter: drop-shadow(2px 2px 0 rgba(74, 20, 110, 0.55));
+        }
+
+        &--candycane {
+          background-size: 24px 44px;
+        }
+        &--gingerbread {
+          background-size: 46px 48px;
+        }
+        &--star {
+          background-size: 44px 44px;
+        }
+        &--teddybear {
+          background-size: 44px 48px;
+        }
         &--snowman {
           background-size: 34px 48px;
         }
@@ -154,9 +189,39 @@
         &--holly {
           background-size: 42px 46px;
         }
+        &--lightbulb {
+          background-size: 30px 46px;
+        }
+        &--snowflake {
+          background-size: 44px 44px;
+        }
+        &--gift {
+          background-size: 43px 46px;
+        }
+        &--bell {
+          background-size: 42px 46px;
+        }
+        &--tree {
+          background-size: 40px 48px;
+        }
+        &--wreath {
+          background-size: 46px 46px;
+        }
       }
 
       .Tool-shadow {
+        &--candycane {
+          background-size: 23px 43px;
+        }
+        &--gingerbread {
+          background-size: 45px 47px;
+        }
+        &--star {
+          background-size: 43px 43px;
+        }
+        &--teddybear {
+          background-size: 43px 47px;
+        }
         &--snowman {
           background-size: 33px 47px;
         }
@@ -168,6 +233,24 @@
         }
         &--holly {
           background-size: 41px 45px;
+        }
+        &--lightbulb {
+          background-size: 29px 45px;
+        }
+        &--snowflake {
+          background-size: 43px 43px;
+        }
+        &--gift {
+          background-size: 42px 45px;
+        }
+        &--bell {
+          background-size: 41px 45px;
+        }
+        &--tree {
+          background-size: 39px 47px;
+        }
+        &--wreath {
+          background-size: 45px 45px;
         }
       }
     }
@@ -312,6 +395,46 @@
     background-image: url(img/tools/decorations/holly.svg);
   }
 
+  .Tool-decoration--candycane {
+    background-image: url(img/tools/decorations/candycane.svg);
+  }
+
+  .Tool-decoration--gingerbread {
+    background-image: url(img/tools/decorations/gingerbread.svg);
+  }
+
+  .Tool-decoration--star {
+    background-image: url(img/tools/decorations/star.svg);
+  }
+
+  .Tool-decoration--teddybear {
+    background-image: url(img/tools/decorations/teddybear.svg);
+  }
+
+  .Tool-decoration--lightbulb {
+    background-image: url(img/tools/decorations/lightbulb.svg);
+  }
+
+  .Tool-decoration--snowflake {
+    background-image: url(img/tools/decorations/snowflake.svg);
+  }
+
+  .Tool-decoration--gift {
+    background-image: url(img/tools/decorations/gift.svg);
+  }
+
+  .Tool-decoration--bell {
+    background-image: url(img/tools/decorations/bell.svg);
+  }
+
+  .Tool-decoration--tree {
+    background-image: url(img/tools/decorations/tree.svg);
+  }
+
+  .Tool-decoration--wreath {
+    background-image: url(img/tools/decorations/wreath.svg);
+  }
+
   .Tool-ornament {
     background-image: url(img/tray_ornament_lg.svg);
   }
@@ -369,6 +492,41 @@
     }
   }
 
+  .Tool-decoration {
+    &.Tool--selected {
+      height: 100em;
+      width: 100em;
+    }
+  }
+
+  .Tool-decoration--candycane {
+    &.Tool--selected {
+      height: 138em;
+      width: 68em;
+    }
+  }
+
+  .Tool-decoration--gingerbread {
+    &.Tool--selected {
+      height: 100em;
+      width: 100em;
+    }
+  }
+
+  .Tool-decoration--star {
+    &.Tool--selected {
+      height: 110em;
+      width: 110em;
+    }
+  }
+
+  .Tool-decoration--teddybear {
+    &.Tool--selected {
+      height: 114em;
+      width: 95em;
+    }
+  }
+
   .Tool-decoration--snowman {
     &.Tool--selected {
       height: 138em;
@@ -378,7 +536,7 @@
 
   .Tool-decoration--bauble {
     &.Tool--selected {
-      height: 128em;
+      height: 100em;
       width: 75em;
     }
   }
@@ -394,6 +552,48 @@
     &.Tool--selected {
       height: 138em;
       width: 120em;
+    }
+  }
+
+  .Tool-decoration--lightbulb {
+    &.Tool--selected {
+      height: 114em;
+      width: 73em;
+    }
+  }
+
+  .Tool-decoration--snowflake {
+    &.Tool--selected {
+      height: 111em;
+      width: 100em;
+    }
+  }
+
+  .Tool-decoration--gift {
+    &.Tool--selected {
+      height: 110em;
+      width: 104em;
+    }
+  }
+
+  .Tool-decoration--bell {
+    &.Tool--selected {
+      height: 110em;
+      width: 100em;
+    }
+  }
+
+  .Tool-decoration--tree {
+    &.Tool--selected {
+      height: 115em;
+      width: 94em;
+    }
+  }
+
+  .Tool-decoration--wreath {
+    &.Tool--selected {
+      height: 125em;
+      width: 103em;
     }
   }
 
@@ -435,6 +635,9 @@
 
     .Tools-tabs {
       bottom: auto;
+      // The tray is drawn 8px narrower than its box, which also holds its shadow. Bring the
+      // tabs in by that much, so they start at the tray's edge.
+      margin-left: -8px;
       top: 50px;
     }
 
@@ -444,7 +647,9 @@
       margin-top: 0;
       width: 52px;
 
+      // Here the active tab is wider by enough that its icon moves to its own centre.
       &.is-active {
+        padding-right: 0;
         width: 60px;
       }
     }
@@ -617,6 +822,46 @@
     .Tool-shadow--holly {
       background-image: url(img/tools/shadows/holly.svg);
     }
+
+    .Tool-shadow--candycane {
+      background-image: url(img/tools/shadows/candycane.svg);
+    }
+
+    .Tool-shadow--gingerbread {
+      background-image: url(img/tools/shadows/gingerbread.svg);
+    }
+
+    .Tool-shadow--star {
+      background-image: url(img/tools/shadows/star.svg);
+    }
+
+    .Tool-shadow--teddybear {
+      background-image: url(img/tools/shadows/teddybear.svg);
+    }
+
+    .Tool-shadow--lightbulb {
+      background-image: url(img/tools/shadows/lightbulb.svg);
+    }
+
+    .Tool-shadow--snowflake {
+      background-image: url(img/tools/shadows/snowflake.svg);
+    }
+
+    .Tool-shadow--gift {
+      background-image: url(img/tools/shadows/gift.svg);
+    }
+
+    .Tool-shadow--bell {
+      background-image: url(img/tools/shadows/bell.svg);
+    }
+
+    .Tool-shadow--tree {
+      background-image: url(img/tools/shadows/tree.svg);
+    }
+
+    .Tool-shadow--wreath {
+      background-image: url(img/tools/shadows/wreath.svg);
+    }
   }
 }
 
@@ -631,7 +876,7 @@
 }
 
 // Compact layout: a low tray that leaves Santa free. The tools tab has the tools on one line and
-// the six spray bottles on the next; the decors tab has its decors on one line.
+// the six spray bottles on the next; the decors tab has two lines of seven decors.
 @media #{$layout-compact} {
   ##{$name} {
     // Line break between the tools (order 0) and the bottles.
@@ -652,17 +897,6 @@
       // As tall as the two lines of the tools tab, however few decors there are.
       min-height: 96px;
       padding: 0;
-
-      .Decor-viewport {
-        align-content: flex-start;
-        display: flex;
-        flex-wrap: wrap;
-      }
-
-      // the decors flow straight into the grid
-      .Decor-page {
-        display: contents !important;
-      }
 
       .Tool-container {
         flex: 0 0 calc(100% / 7);
