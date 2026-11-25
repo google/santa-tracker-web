@@ -711,24 +711,18 @@ app.Cloth.prototype.addHair_ = function() {
 };
 
 /**
- * @return {number} how many colour states a point can have: none, or one of the colours.
- * @private
- */
-app.Cloth.prototype.numSprayStates_ = function() {
-  return 1 + this.game_.tools.sprays.length;
-};
-
-
-/**
- * Serialize the current state of the beard.
+ * Serialize the current state of the beard. Custom colours are numbered as they are in
+ * app.Tools.customColors, which has to be saved along with the beard.
  * @return {string} encoded
  */
 app.Cloth.prototype.save = function() {
-  var sprays = this.game_.tools.sprays;
-  var patterns = this.game_.tools.patterns;
-  var decorations = this.game_.tools.decorations;
+  var tools = this.game_.tools;
+  // Only the custom colours on the beard are saved, so that the states stay small.
+  var sprays = tools.sprays.concat(tools.usedCustomSprays());
+  var patterns = tools.patterns;
+  var decorations = tools.decorations;
   var numDecor = decorations.length + 1;
-  var numSpray = this.numSprayStates_();
+  var numSpray = sprays.length + 1;
 
   // Colours come first so that a plain or just coloured point, by far the most common, gets a
   // small state that encodes as a single letter.
@@ -759,13 +753,16 @@ app.Cloth.prototype.save = function() {
 /**
  * Replace the current beard with a saved state.
  * @param {string} encoded string representing beard state.
+ * @param {number} numCustom how many custom colours it was saved with. They must have been
+ *     loaded already, see app.Tools.setCustomColors.
  */
-app.Cloth.prototype.restore = function(encoded) {
-  var sprays = this.game_.tools.sprays;
+app.Cloth.prototype.restore = function(encoded, numCustom) {
+  var sprays = this.game_.tools.allSprays();
   var patterns = this.game_.tools.patterns;
   var decorations = this.game_.tools.decorations;
   var numDecor = decorations.length + 1;
-  var numSpray = this.numSprayStates_();
+  // How a state splits into colour, decoration and pattern depends on the number of colours.
+  var numSpray = this.game_.tools.sprays.length + numCustom + 1;
 
   var beardPoints = this.drawInitialCloth();
   var data = app.encoding.decode(encoded, beardPoints.length);

@@ -19,16 +19,15 @@ goog.provide('app.encoding');
 
 /**
  * Run length encoding of beard point states, using only letters and digits so the result stays
- * short in a URL. Each run is written as its length followed by the state: one uppercase letter
- * for a state below 26, otherwise a lowercase letter followed by a second letter.
+ * short in a URL. Each run is written as its length followed by the state. The state is written
+ * in base 26, as lowercase letters with the last one in uppercase, which is how the end of a
+ * state is told from the next one: one letter for a state below 26, and as many as it takes
+ * for any other.
  */
 app.encoding = {
 
   /** @const {string} */
-  LETTERS: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',
-
-  /** @const {number} Number of states that can be written. */
-  MAX_STATES: 26 + 26 * 52,
+  LETTERS: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
 
   /**
    * @param {!Array<number>} states one state per beard point
@@ -57,13 +56,15 @@ app.encoding = {
    */
   decode: function(encoded, maxStates) {
     var letters = app.encoding.LETTERS;
-    var runMatcher = /([0-9]+)([A-Z]|[a-z][A-Za-z])/g;
+    // No beard needs more than a few letters per state. More could not be read as a number.
+    var runMatcher = /([0-9]+)([a-z]{0,5}[A-Z])/g;
     var states = [];
     var run;
 
     while (states.length < maxStates && (run = runMatcher.exec(encoded))) {
-      var state = run[2].length === 1 ? letters.indexOf(run[2]) :
-          26 + (letters.indexOf(run[2][0]) - 26) * 52 + letters.indexOf(run[2][1]);
+      var state = run[2].toUpperCase().split('').reduce(function(value, letter) {
+        return value * 26 + letters.indexOf(letter);
+      }, 0);
 
       for (var counter = Number(run[1]); counter > 0 && states.length < maxStates; counter--) {
         states.push(state);
@@ -80,14 +81,11 @@ app.encoding = {
    */
   stateToLetters_: function(state) {
     var letters = app.encoding.LETTERS;
+    var written = letters[state % 26];
 
-    if (state >= app.encoding.MAX_STATES) {
-      console.error('[SantaSelfie] Beard point state ' + state + ' is too large to encode');
-      return letters[0];
+    for (var rest = Math.floor(state / 26); rest > 0; rest = Math.floor(rest / 26)) {
+      written = letters[rest % 26].toLowerCase() + written;
     }
-    if (state < 26) {
-      return letters[state];
-    }
-    return letters[26 + Math.floor((state - 26) / 52)] + letters[(state - 26) % 52];
+    return written;
   }
 };
