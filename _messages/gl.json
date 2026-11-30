@@ -588,7 +588,7 @@
 		"message": "República Checa"
 	},
 	"da_language_name": {
-		"message": "Danés"
+		"message": "Dinamarqués"
 	},
 	"days": {
 		"message": "Días"
@@ -664,6 +664,87 @@
 	},
 	"elf_choose_body": {
 		"message": "Escolle un corpo para o teu elfo"
+	},
+	"elfexpress_cat_books": {
+		"message": "Libros"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluche"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Deportes"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Lambonadas"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehículos"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfo azul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfo verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfo laranxa"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfo violeta"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfo vermello"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfo amarelo"
+	},
+	"elfexpress_phew": {
+		"message": "Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Escolle o teu elfo"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Omitir titorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Zorra {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Mi madriña, que tormenta está caendo!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Último zorra. Está nevando moito aí fóra."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "A zorra marchou. {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Parabéns! Axudaches a envolver todos os agasallos!"
+	},
+	"elfexpress_start": {
+		"message": "Comezar quenda"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Colle os xoguetes e toca o tubo correspondente para envialos a envolver.\nPodes levar dous xoguetes á vez!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Toca a pantalla para continuar"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Ás veces non chegarás a tempo ou meterás un xoguete no tubo que non é. Os xoguetes que non collas irán a reciclaxe."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Coidado coas bólas de neve! Farán que vaias máis amodo."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Grazas por axudar ais elfos a envolver os agasallos!"
+	},
+	"elfexpress_win_big": {
+		"message": "BO NADAL"
+	},
+	"elfexpress_win_small": {
+		"message": "Todos os agasallos están listos para entregar!"
 	},
 	"elves": {
 		"message": "Elfos"
@@ -1452,7 +1533,7 @@
 		"message": "Captura de pantalla"
 	},
 	"press-device-text": {
-		"message": "O espírito do Nadal está por todas partes, mesmo en todos os teus dispositivos!"
+		"message": "O espírito do Nadal está por todas as partes, mesmo en todos os teus dispositivos!"
 	},
 	"press-device-title": {
 		"message": "Sigue a Papá Noel no teu dispositivo"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingüíns á busca de agasallos"
 	},
+	"scene_elfexpress": {
+		"message": "Expreso dos elfos"
+	},
 	"scene_elfmaker": {
 		"message": "Crea un elfo"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elfo propulsado"
+	},
+	"scene_jollyobby": {
+		"message": "Obstáculos de Nadal"
 	},
 	"scene_latlong": {
 		"message": "Entrega de agasallos"
@@ -1941,7 +2028,7 @@
 		"message": "Google Maps: Localización de Papá Noel"
 	},
 	"sidebar_trends": {
-		"message": "Tendencias de Google: Buscas relacionadas co Nadal"
+		"message": "Google Trends: Buscas relacionadas coas festas"
 	},
 	"sk_country_name": {
 		"message": "Eslovaquia"
@@ -3102,7 +3189,7 @@
 		"message": "zorra"
 	},
 	"speedsketch_item~smiley face": {
-		"message": "cara sorrinte"
+		"message": "cara riseira"
 	},
 	"speedsketch_item~snail": {
 		"message": "caracol"

@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Valige päkapikule keha"
 	},
+	"elfexpress_cat_books": {
+		"message": "Raamatud"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pehmed"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Maiused"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Sõidukid"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Sinises kostüümis päkapikk"
+	},
+	"elfexpress_elf_green": {
+		"message": "Rohelises kostüümis päkapikk"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Oranžis kostüümis päkapikk"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Lillas kostüümis päkapikk"
+	},
+	"elfexpress_elf_red": {
+		"message": "Punases kostüümis päkapikk"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Kollases kostüümis päkapikk"
+	},
+	"elfexpress_phew": {
+		"message": "Oeh!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Valige oma päkapikk"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Jäta õpetus vahele"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Saan {current}/{total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Vau, milline torm väljas on!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Viimane saan. Väljas sajab kõvasti lund."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Saan on teel. Täidetud {done}, saane kokku {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Õnnitleme! Aitasite kõik kingitused ära pakkida!"
+	},
+	"elfexpress_start": {
+		"message": "Alusta tööd"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Püüdke mänguasjad kinni ja puudutage vastavat renni, et saata need pakkimisele.\nSaate korraga kanda kahte mänguasja!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Jätkamiseks puudutage ükskõik kus."
+	},
+	"elfexpress_tut_miss": {
+		"message": "Mõnikord ei jõua te õigeks ajaks kohale või panete mänguasja valesse renni. Need mänguasjad lähevad ümbertöötlemisse."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Hoiduge lumepallide eest! Need aeglustavad teid."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Täname, et aitate päkapikkudel kingitusi pakkida!"
+	},
+	"elfexpress_win_big": {
+		"message": "HÄID PÜHI!"
+	},
+	"elfexpress_win_small": {
+		"message": "Kõik kingitused on valmis!"
+	},
 	"elves": {
 		"message": "Päkapikud"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingviinijooks"
 	},
+	"scene_elfexpress": {
+		"message": "Kingituste pakkimine"
+	},
 	"scene_elfmaker": {
 		"message": "Päkapikudisainija"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Päkapiku rakettranits"
+	},
+	"scene_jollyobby": {
+		"message": "Lõbus takistusrada"
 	},
 	"scene_latlong": {
 		"message": "Kingid kohale"

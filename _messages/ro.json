@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Alege un tip de elf"
 	},
+	"elfexpress_cat_books": {
+		"message": "Cărți"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pluș"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Recompense"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehicule"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf în albastru"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf în verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf în portocaliu"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf în mov"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf în roșu"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf în galben"
+	},
+	"elfexpress_phew": {
+		"message": "Gata!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Alegeți-vă elful"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Omiteți tutorialul"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sania {current} din {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Uau, ce furtună e afară!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Ultima sanie. Ninge puternic afară."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sania a plecat. {done} din {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Felicitări! Ați ajutat la împachetarea tuturor cadourilor!"
+	},
+	"elfexpress_start": {
+		"message": "Începeți tura"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Prindeți jucăriile, apoi atingeți jgheabul potrivit pentru a le trimite la împachetat.\nPuteți transporta două jucării simultan!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Atingeți oriunde pentru a continua"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Uneori nu veți reuși la timp sau veți pune o jucărie pe jgheabul greșit. Jucăriile ratate merg la reciclare."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Aveți grijă la bulgării de zăpadă! Vă încetinesc."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Vă mulțumim că ajutați elfii să împacheteze cadouri!"
+	},
+	"elfexpress_win_big": {
+		"message": "SĂRBĂTORI FERICITE"
+	},
+	"elfexpress_win_small": {
+		"message": "Toate cadourile sunt gata de trimis!"
+	},
 	"elves": {
 		"message": "Elfi"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Goana pinguinului"
 	},
+	"scene_elfexpress": {
+		"message": "Expresul elfilor"
+	},
 	"scene_elfmaker": {
 		"message": "Creator de elfi"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Jolly Obby"
 	},
 	"scene_latlong": {
 		"message": "Livrează cadouri"

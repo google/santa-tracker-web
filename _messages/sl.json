@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Izberite telo palčka"
 	},
+	"elfexpress_cat_books": {
+		"message": "Knjige"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plišeki"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Šport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Priboljški"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vozila"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Škrat v modrem"
+	},
+	"elfexpress_elf_green": {
+		"message": "Škrat v zelenem"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Škrat v oranžnem"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Škrat v vijoličnem"
+	},
+	"elfexpress_elf_red": {
+		"message": "Škrat v rdečem"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Škrat v rumenem"
+	},
+	"elfexpress_phew": {
+		"message": "Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Izberite škrata"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Preskoči vadnico"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sani {current} od {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Kakšno neurje divja zunaj!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Zadnje sani. Zunaj močno sneži."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sani so odpeljale. {done} od {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Čestitamo! Pomagali ste zaviti vsa darila."
+	},
+	"elfexpress_start": {
+		"message": "Začni izmeno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Ujemite igrače, nato se dotaknite ustreznega jaška, da jih pošljete v zavijanje.\nNaenkrat lahko nosite dve igrači."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Za nadaljevanje se dotaknite kjer koli"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Včasih vam ne bo uspelo pravočasno ali pa boste igračo dali v napačen jašek. Napačno oddane igrače gredo v obrat za recikliranje."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Pazite se snežnih kep! Upočasnijo vas."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Hvala, ker ste škratom pomagali zaviti darila."
+	},
+	"elfexpress_win_big": {
+		"message": "VESELE PRAZNIKE"
+	},
+	"elfexpress_win_small": {
+		"message": "Vsa darila so pripravljena za dostavo."
+	},
 	"elves": {
 		"message": "Škratje"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvinova odprava"
 	},
+	"scene_elfexpress": {
+		"message": "Škratji ekspres"
+	},
 	"scene_elfmaker": {
 		"message": "Ustvarjanje palčka"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Palčkov raketni nahrbtnik"
+	},
+	"scene_jollyobby": {
+		"message": "Veseli poligon z ovirami"
 	},
 	"scene_latlong": {
 		"message": "Dostava daril"

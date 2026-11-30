@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Figurtyp wählen"
 	},
+	"elfexpress_cat_books": {
+		"message": "Bücher"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plüschtiere"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Leckereien"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Fahrzeuge"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Wichtel in Blau"
+	},
+	"elfexpress_elf_green": {
+		"message": "Wichtel in Grün"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Wichtel in Orange"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Wichtel in Lila"
+	},
+	"elfexpress_elf_red": {
+		"message": "Wichtel in Rot"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Wichtel in Gelb"
+	},
+	"elfexpress_phew": {
+		"message": "Geschafft!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Wähle deinen Wichtel aus"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Anleitung überspringen"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Schlitten {current} von {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wow, was für ein Sturm da draußen!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Letzter Schlitten. Es schneit ganz schön da draußen."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Schlitten zur Abfahrt bereit. {done} von {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Glückwunsch! Du hast geholfen, alle Geschenke zu verpacken."
+	},
+	"elfexpress_start": {
+		"message": "Schicht beginnen"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Schnapp dir die Spielzeuge und tippe auf die passende Rutsche, um sie einpacken zu lassen.\nDu kannst zwei Spielzeuge gleichzeitig tragen."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tippe irgendwo, um fortzufahren"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Manchmal schaffst du es nicht rechtzeitig oder du ordnest ein Spielzeug falsch zu. Verpasste Spielzeuge werden recycelt."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Achte auf Schneebälle! Sie machen dich langsamer."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Danke, dass du den Wichteln beim Einpacken der Geschenke hilfst."
+	},
+	"elfexpress_win_big": {
+		"message": "FROHES FEST"
+	},
+	"elfexpress_win_small": {
+		"message": "Alle Geschenke sind bereit!"
+	},
 	"elves": {
 		"message": "Wichtel"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pinguin gib Acht"
 	},
+	"scene_elfexpress": {
+		"message": "Wichtel-Express"
+	},
 	"scene_elfmaker": {
 		"message": "Wichtelkiste"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Wichtel-Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Weihnachtsparcours"
 	},
 	"scene_latlong": {
 		"message": "Geschenkepost"

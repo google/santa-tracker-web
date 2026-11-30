@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "選擇小精靈的體型"
 	},
+	"elfexpress_cat_books": {
+		"message": "圖書"
+	},
+	"elfexpress_cat_plush": {
+		"message": "毛公仔"
+	},
+	"elfexpress_cat_sports": {
+		"message": "運動"
+	},
+	"elfexpress_cat_treats": {
+		"message": "零食"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "汽車"
+	},
+	"elfexpress_elf_blue": {
+		"message": "著藍色衫嘅小精靈"
+	},
+	"elfexpress_elf_green": {
+		"message": "著綠色衫嘅小精靈"
+	},
+	"elfexpress_elf_orange": {
+		"message": "著橙色衫嘅小精靈"
+	},
+	"elfexpress_elf_purple": {
+		"message": "著紫色衫嘅小精靈"
+	},
+	"elfexpress_elf_red": {
+		"message": "著紅色衫嘅小精靈"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "著黃色衫嘅小精靈"
+	},
+	"elfexpress_phew": {
+		"message": "呼！"
+	},
+	"elfexpress_pick_elf": {
+		"message": "選擇你的小精靈"
+	},
+	"elfexpress_skip_tut": {
+		"message": "略過教學"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "第 {current} 輛雪橇，一共 {total} 輛"
+	},
+	"elfexpress_sr_gust": {
+		"message": "嘩，出面好大風！"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "最後一架雪橇。出面落緊大雪。"
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "雪橇走咗。已經裝滿 {done} 架，一共有 {total} 架。"
+	},
+	"elfexpress_sr_win": {
+		"message": "恭喜！你已經幫手包好所有禮物！"
+	},
+	"elfexpress_start": {
+		"message": "開始輪班"
+	},
+	"elfexpress_tut_catch": {
+		"message": "接住玩具，然後輕按對應的滑槽，將玩具送去包裝。\n你可同時攜帶兩件玩具！"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "輕按任意位置即可繼續"
+	},
+	"elfexpress_tut_miss": {
+		"message": "有時你可能來不及分類，或者將玩具放錯滑槽。錯過的玩具會掉進回收箱。"
+	},
+	"elfexpress_tut_snowball": {
+		"message": "小心雪球！它們會拖慢你的速度。"
+	},
+	"elfexpress_tut_welcome": {
+		"message": "多謝你協助小精靈包裝禮物！"
+	},
+	"elfexpress_win_big": {
+		"message": "佳節愉快"
+	},
+	"elfexpress_win_small": {
+		"message": "所有禮物已準備就緒！"
+	},
 	"elves": {
 		"message": "小精靈"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "企鵝衝衝衝"
 	},
+	"scene_elfexpress": {
+		"message": "小精靈快遞"
+	},
 	"scene_elfmaker": {
 		"message": "小精靈製造器"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "小精靈飛行背包"
+	},
+	"scene_jollyobby": {
+		"message": "歡樂障礙賽"
 	},
 	"scene_latlong": {
 		"message": "禮物大放送"

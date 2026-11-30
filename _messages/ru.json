@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Выберите, как будет выглядеть ваш эльф"
 	},
+	"elfexpress_cat_books": {
+		"message": "Книги"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Плюш"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Спорт"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Лакомства"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Транспорт"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Эльф в синем"
+	},
+	"elfexpress_elf_green": {
+		"message": "Эльф в зеленом"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Эльф в оранжевом"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Эльф в фиолетовом"
+	},
+	"elfexpress_elf_red": {
+		"message": "Эльф в красном"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Эльф в желтом"
+	},
+	"elfexpress_phew": {
+		"message": "Фух!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Выберите своего эльфа"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Пропустить руководство"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Сани {current} из {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Ого, какая буря!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Финальные сани. На улице сильный снегопад."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Сани уехали. {done} из {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Поздравляем! Вы помогли упаковать все подарки!"
+	},
+	"elfexpress_start": {
+		"message": "Начать смену"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Ловите игрушки и отправляйте их на упаковку, нажимая на подходящий желоб.\nОдновременно можно брать две игрушки."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Коснитесь экрана, чтобы продолжить"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Иногда можно не успеть или положить игрушку не в тот желоб. Такие игрушки отправляются на переработку."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Остерегайтесь снежков! Они замедляют движение."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Спасибо, что помогаете эльфам паковать подарки!"
+	},
+	"elfexpress_win_big": {
+		"message": "С ПРАЗДНИКАМИ!"
+	},
+	"elfexpress_win_small": {
+		"message": "Все подарки готовы к отправке!"
+	},
 	"elves": {
 		"message": "Эльфы"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Быстрый пингвин"
 	},
+	"scene_elfexpress": {
+		"message": "Эльфийская почта"
+	},
 	"scene_elfmaker": {
 		"message": "Создаем эльфа"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Летающий эльф"
+	},
+	"scene_jollyobby": {
+		"message": "Веселый паркур"
 	},
 	"scene_latlong": {
 		"message": "Доставка подарков"

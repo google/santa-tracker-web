@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Choisis un corps pour le lutin"
 	},
+	"elfexpress_cat_books": {
+		"message": "Livres"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluche"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sports"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Gâteries"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Véhicules"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Lutin en bleu"
+	},
+	"elfexpress_elf_green": {
+		"message": "Lutin en vert"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Lutin en orange"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Lutin en mauve"
+	},
+	"elfexpress_elf_red": {
+		"message": "Lutin en rouge"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Lutin en jaune"
+	},
+	"elfexpress_phew": {
+		"message": "Ouf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Choisissez votre lutin"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Ignorer le tutoriel"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Traîneau {current} sur {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wow, quelle tempête dehors!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Dernier traîneau. Il neige beaucoup dehors."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Le traîneau s'en va. {done} sur {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Félicitations! Vous avez aidé à emballer tous les cadeaux!"
+	},
+	"elfexpress_start": {
+		"message": "Commencer le quart"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Attrapez les jouets, puis touchez la glissière correspondante pour les envoyer à l'emballage.\nVous pouvez transporter deux jouets à la fois!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Touchez n'importe où pour continuer"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Parfois, vous n'aurez pas assez de temps ou vous mettrez un jouet dans la mauvaise glissière. Les jouets manqués vont au recyclage."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Attention aux boules de neige! Elles vous ralentissent."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Merci d'aider les lutins à emballer les cadeaux!"
+	},
+	"elfexpress_win_big": {
+		"message": "JOYEUSES FÊTES"
+	},
+	"elfexpress_win_small": {
+		"message": "Tous les cadeaux sont prêts à être envoyés!"
+	},
 	"elves": {
 		"message": "Lutins"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "La ruée du pingouin"
 	},
+	"scene_elfexpress": {
+		"message": "Lutin Express"
+	},
 	"scene_elfmaker": {
 		"message": "Créateur de lutin"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Le lutin réacté"
+	},
+	"scene_jollyobby": {
+		"message": "Parcours d'obstacles"
 	},
 	"scene_latlong": {
 		"message": "La distribution des cadeaux"

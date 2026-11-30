@@ -60,7 +60,7 @@
 		"message": "Bélgica"
 	},
 	"bf_country_name": {
-		"message": "Burkina Fasso"
+		"message": "Burkina Faso"
 	},
 	"bg_country_name": {
 		"message": "Bulgária"
@@ -664,6 +664,87 @@
 	},
 	"elf_choose_body": {
 		"message": "Escolha o corpo do duende"
+	},
+	"elfexpress_cat_books": {
+		"message": "Livros"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pelúcias"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Esportes"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Doces"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Veículos"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Duende de azul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Duende de verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Duende de laranja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Duende de roxo"
+	},
+	"elfexpress_elf_red": {
+		"message": "Duende de vermelho"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Duende de amarelo"
+	},
+	"elfexpress_phew": {
+		"message": "Ufa!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Escolha seu duende"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Pular o tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Trenó {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Nossa, o tempo está feio lá fora!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Último trenó. Está nevando muito lá fora."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Lá vai o trenó! {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Parabéns! Você ajudou a embrulhar todos os presentes."
+	},
+	"elfexpress_start": {
+		"message": "Começar o turno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Pegue os brinquedos e toque no tubo certo para que eles sejam embrulhados.\nVocê pode carregar dois brinquedos por vez."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Toque em qualquer lugar para continuar"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Às vezes não dá tempo, ou você pode colocar o brinquedo no tubo errado. Os brinquedos que você perder vão para a reciclagem."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Cuidado com as bolas de neve! Elas atrasam você."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Valeu por ajudar os duendes a embrulhar os presentes!"
+	},
+	"elfexpress_win_big": {
+		"message": "BOAS FESTAS"
+	},
+	"elfexpress_win_small": {
+		"message": "Tudo pronto para a entrega dos presentes!"
 	},
 	"elves": {
 		"message": "Elfos"
@@ -1299,7 +1380,7 @@
 		"message": "Poços"
 	},
 	"nonprofit-wheelmap-description": {
-		"message": "Pode ser difícil para os cadeirantes descobrir quais lugares são acessíveis: cinemas, restaurantes e aonde mais eles queiram ir. O Wheelmap mostra quais locais são acessíveis para cadeiras de rodas, assim os cadeirantes gastam menos tempo planejando rotas e mais tempo explorando o mundo."
+		"message": "Pode ser difícil para as pessoas em cadeira de rodas descobrirem quais lugares são acessíveis: cinemas, restaurantes e aonde mais eles queiram ir. O Wheelmap mostra quais locais têm esse acesso, assim elas gastam menos tempo planejando rotas e mais tempo explorando o mundo."
 	},
 	"nonprofit-wheelmap-type": {
 		"message": "Mobilidade"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Corrida do pinguim"
 	},
+	"scene_elfexpress": {
+		"message": "Expresso dos Duendes"
+	},
 	"scene_elfmaker": {
 		"message": "Criador de duendes"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Duende impulsionado"
+	},
+	"scene_jollyobby": {
+		"message": "Obby de Natal"
 	},
 	"scene_latlong": {
 		"message": "Entrega de presentes"
@@ -6732,7 +6819,7 @@
 		"message": "Burundi"
 	},
 	"trivia_medium_059_answer1": {
-		"message": "Djibuti"
+		"message": "Djibouti"
 	},
 	"trivia_medium_059_answer2": {
 		"message": "Tunísia"

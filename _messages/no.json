@@ -9,7 +9,7 @@
 		"message": "De vennlige alvene har også invitert deg til å utforske nissens landsby mens nissen gjør seg klar for reisen sin. Du er velkommen til å se nærmere på landsbyen hans. Kanskje du finner noen morsomme aktiviteter og møter noen interessante alver?"
 	},
 	"about-santa": {
-		"message": "Info"
+		"message": "Om"
 	},
 	"about_title": {
 		"message": "Velkommen til «Følg julenissen» i Google Maps!"
@@ -664,6 +664,87 @@
 	},
 	"elf_choose_body": {
 		"message": "Velg en alvekropp"
+	},
+	"elfexpress_cat_books": {
+		"message": "Bøker"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Kosedyr"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Godteri"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Kjøretøy"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Nisse i blått"
+	},
+	"elfexpress_elf_green": {
+		"message": "Nisse i grønt"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Nisse i oransje"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Nisse i lilla"
+	},
+	"elfexpress_elf_red": {
+		"message": "Nisse i rødt"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Nisse i gult"
+	},
+	"elfexpress_phew": {
+		"message": "Puh."
+	},
+	"elfexpress_pick_elf": {
+		"message": "Velg nisse"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Hopp over veiledningen"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Slede {current} av {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Oi, for en storm!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Siste slede. Det snør kraftig der ute."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sleden drar. {done} av {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Gratulerer! Du har pakket inn alle gavene!"
+	},
+	"elfexpress_start": {
+		"message": "Start skiftet"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Få tak i lekene, og trykk på den matchende sjakten for å sende dem til innpakning.\nDu kan bære to leker om gangen."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Trykk hvor som helst for å fortsette"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Noen ganger rekker du det ikke i tide, eller du legger en leke i feil sjakt. Leker som ikke ender i sleden, resirkuleres."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Se opp for snøballer! De gjør deg tregere."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Takk for at du hjelper nissene med å pakke inn gaver!"
+	},
+	"elfexpress_win_big": {
+		"message": "GOD JUL"
+	},
+	"elfexpress_win_small": {
+		"message": "Alle gavene er klare til å sendes!"
 	},
 	"elves": {
 		"message": "Alver"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pakkepingvin"
 	},
+	"scene_elfexpress": {
+		"message": "Nisseekspressen"
+	},
 	"scene_elfmaker": {
 		"message": "Lag en alv"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Alvejetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Julehinderløype"
 	},
 	"scene_latlong": {
 		"message": "Gavebud"

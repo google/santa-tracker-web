@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Pumili ng katawan ng elf"
 	},
+	"elfexpress_cat_books": {
+		"message": "Mga Aklat"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plush"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sports"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Mga Treat"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Mga Sasakyan"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf na naka-asul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf na nakaberde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf na naka-orange"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf na naka-purple"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf na nakapula"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf na nakadilaw"
+	},
+	"elfexpress_phew": {
+		"message": "Hay!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Piliin ang iyong elf"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Laktawan ang tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sleigh {current} sa {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wow, napakalakas ng bagyo sa labas!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Huling sleigh. Malakas ang pag-ulan ng niyebe doon."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Umalis na ang sleigh. {done} sa {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Binabati kita! Nakatulong kang balutin ang lahat ng regalo!"
+	},
+	"elfexpress_start": {
+		"message": "Simulan ang shift"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Saluhin ang mga laruan at i-tap ang katugmang chute para ipadala ang mga ito para mabalot.\nPuwede kang magdala ng dalawang laruan nang sabay!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Mag-tap kahit saan para magpatuloy"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Kung minsan, hindi ka aabot sa oras, o mailalagay mo ang laruan sa maling chute. Mapupunta sa recycler ang mga napalampas na laruan."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Mag-ingat sa mga snowball! Papabagalin ka ng mga ito."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Salamat sa pagtulong sa mga elf na magbalot ng mga regalo!"
+	},
+	"elfexpress_win_big": {
+		"message": "MALIGAYANG KAPASKUHAN"
+	},
+	"elfexpress_win_small": {
+		"message": "Handa nang ibigay ang lahat ng regalo!"
+	},
 	"elves": {
 		"message": "Mga Elf"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Penguin Dash"
 	},
+	"scene_elfexpress": {
+		"message": "Elf Express"
+	},
 	"scene_elfmaker": {
 		"message": "Elf Maker"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Jolly Obby"
 	},
 	"scene_latlong": {
 		"message": "Present Delivery"
