@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "ഒരു കുട്ടിച്ചാത്തന്റെ ശരീരം തിരഞ്ഞെടുക്കുക"
 	},
+	"elfexpress_cat_books": {
+		"message": "പുസ്‌തകങ്ങൾ"
+	},
+	"elfexpress_cat_plush": {
+		"message": "പ്ലഷ്"
+	},
+	"elfexpress_cat_sports": {
+		"message": "സ്പോർട്‌സ്"
+	},
+	"elfexpress_cat_treats": {
+		"message": "ട്രീറ്റുകൾ"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "വാഹനങ്ങൾ"
+	},
+	"elfexpress_elf_blue": {
+		"message": "നീല വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_elf_green": {
+		"message": "പച്ച വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_elf_orange": {
+		"message": "ഓറഞ്ച് വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_elf_purple": {
+		"message": "പർപ്പിൾ വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_elf_red": {
+		"message": "ചുവപ്പ് വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "മഞ്ഞ വസ്ത്രം ധരിച്ച എൽഫ്"
+	},
+	"elfexpress_phew": {
+		"message": "ഹാവൂ!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "നിങ്ങളുടെ എൽഫിനെ തിരഞ്ഞെടുക്കുക"
+	},
+	"elfexpress_skip_tut": {
+		"message": "ട്യൂട്ടോറിയൽ ഒഴിവാക്കുക"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{total}-ൽ {current}-ാമത്തെ സ്ലെഡ്‌ജ്"
+	},
+	"elfexpress_sr_gust": {
+		"message": "അയ്യോ, എന്തൊരു കൊടുങ്കാറ്റാണ് പുറത്ത്!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "അവസാന സ്ലെഡ്‌ജ്. അവിടെ കനത്ത മഞ്ഞുവീഴ്ചയുണ്ട്."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "സ്ലെഡ്‌ജ് പുറപ്പെട്ടു. {total}-ൽ {done}-ാമത്തേത്."
+	},
+	"elfexpress_sr_win": {
+		"message": "അഭിനന്ദനങ്ങൾ! എല്ലാ സമ്മാനങ്ങളും പൊതിയാൻ നിങ്ങൾ സഹായിച്ചു!"
+	},
+	"elfexpress_start": {
+		"message": "ഷിഫ്റ്റ് ആരംഭിക്കുക"
+	},
+	"elfexpress_tut_catch": {
+		"message": "കളിപ്പാട്ടങ്ങൾ പിടിക്കുക, തുടർന്ന് അവ പൊതിയാൻ അയയ്ക്കുന്നതിനായി പൊരുത്തപ്പെടുന്ന ഷൂട്ടിൽ ടാപ്പ് ചെയ്യുക.\nനിങ്ങൾക്ക് ഒരേ സമയം രണ്ട് കളിപ്പാട്ടങ്ങൾ കൊണ്ടുപോകാം!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "തുടരാൻ, എവിടെയെങ്കിലും ടാപ്പ് ചെയ്യുക"
+	},
+	"elfexpress_tut_miss": {
+		"message": "ചിലപ്പോൾ നിങ്ങൾക്ക് കൃത്യസമയത്ത് അത് ചെയ്യാനാകില്ല, അല്ലെങ്കിൽ നിങ്ങൾ തെറ്റായ ഷൂട്ടിൽ കളിപ്പാട്ടം ഇടും. വിട്ടുപോയ കളിപ്പാട്ടങ്ങൾ റീസൈക്ലറിലേക്ക് പോകുന്നു."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "സ്നോബോളുകൾ ശ്രദ്ധിക്കുക! അവ നിങ്ങളുടെ വേഗത കുറയ്ക്കും."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "സമ്മാനങ്ങൾ പൊതിയാൻ എൽഫുകളെ സഹായിച്ചതിന് നന്ദി!"
+	},
+	"elfexpress_win_big": {
+		"message": "സന്തോഷപ്രദമായ അവധിദിനങ്ങൾ"
+	},
+	"elfexpress_win_small": {
+		"message": "എല്ലാ സമ്മാനങ്ങളും തയ്യാറാണ്!"
+	},
 	"elves": {
 		"message": "എൽവ്സ്"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "പെൻഗ്വിൻ ഡാഷ്"
 	},
+	"scene_elfexpress": {
+		"message": "എൽഫ് എക്‌സ്പ്രസ്"
+	},
 	"scene_elfmaker": {
 		"message": "കുട്ടിച്ചാത്തൻ സൃഷ്‌ടാവ്"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "എൽഫ് ജെറ്റ്‌പാക്ക്"
+	},
+	"scene_jollyobby": {
+		"message": "ജോളി ഒബി"
 	},
 	"scene_latlong": {
 		"message": "പ്രസന്റ് ഡെലിവറി"
@@ -7161,7 +7248,7 @@
 		"message": "കാനഡയിലെ ഏത് പ്രവിശ്യയിലെ ഏറ്റവും വലിയ തടാകമാണ് നിപ്പിഗോൺ തടാകം?"
 	},
 	"trivia_medium_095_answer0": {
-		"message": "ഒൺടാരിയോ"
+		"message": "ഒന്റാറിയോ"
 	},
 	"trivia_medium_095_answer1": {
 		"message": "ആൽബെർട്ട"

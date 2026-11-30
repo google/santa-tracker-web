@@ -291,7 +291,7 @@
 		"message": "Οδός Όρτσαρντ"
 	},
 	"citylights-panorama-14-location": {
-		"message": "Σιγκαπούρη, Σιγκαπούρη"
+		"message": "Σινγκαπούρη, Σινγκαπούρη"
 	},
 	"citylights-panorama-15-description": {
 		"message": "Lane of Light"
@@ -664,6 +664,87 @@
 	},
 	"elf_choose_body": {
 		"message": "Επιλέξτε σώμα ξωτικού"
+	},
+	"elfexpress_cat_books": {
+		"message": "Βιβλία"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Λούτρινα"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Αθλητικά"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Λιχουδιές"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Οχήματα"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Ξωτικό με μπλε ρούχα"
+	},
+	"elfexpress_elf_green": {
+		"message": "Ξωτικό με πράσινα ρούχα"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Ξωτικό με πορτοκαλί ρούχα"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Ξωτικό με μοβ ρούχα"
+	},
+	"elfexpress_elf_red": {
+		"message": "Ξωτικό με κόκκινα ρούχα"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Ξωτικό με κίτρινα ρούχα"
+	},
+	"elfexpress_phew": {
+		"message": "Ουφ!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Επιλέξτε το ξωτικό σας"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Παράβλεψη οδηγού"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Έλκηθρο {current} από {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Πω πω, τι αέρας!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Τελευταίο έλκηθρο. Έξω χιονίζει πολύ."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Το έλκηθρο αναχώρησε. {done} από {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Συγχαρητήρια! Βοηθήσατε να τυλιχτούν όλα τα δώρα!"
+	},
+	"elfexpress_start": {
+		"message": "Έναρξη βάρδιας"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Πιάστε τα παιχνίδια και πατήστε τον αντίστοιχο σωλήνα για να τα στείλετε για τύλιγμα.\nΜπορείτε να μεταφέρετε δύο παιχνίδια ταυτόχρονα!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Πατήστε οπουδήποτε για συνέχεια"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Κάποιες φορές μπορεί να μην προλάβετε ή να βάλετε ένα παιχνίδι σε λάθος σωλήνα. Σε αυτές τις περιπτώσεις τα παιχνίδια πάνε για ανακύκλωση."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Προσοχή στις χιονόμπαλες! Σας καθυστερούν."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Ευχαριστούμε που βοηθάτε τα ξωτικά να τυλίξουν τα δώρα!"
+	},
+	"elfexpress_win_big": {
+		"message": "ΚΑΛΕΣ ΓΙΟΡΤΕΣ"
+	},
+	"elfexpress_win_small": {
+		"message": "Όλα τα δώρα είναι έτοιμα για παράδοση!"
 	},
 	"elves": {
 		"message": "Ξωτικά"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Τρεχάλα με πιγκουίνους"
 	},
+	"scene_elfexpress": {
+		"message": "Ξωτικά εν δράσει"
+	},
 	"scene_elfmaker": {
 		"message": "Σχεδίαση ξωτικού"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Γιορτινά εμπόδια"
 	},
 	"scene_latlong": {
 		"message": "Παράδοση δώρων"
@@ -3627,7 +3714,7 @@
 		"message": "Οχάιο"
 	},
 	"trivia_beginner_002_answer2": {
-		"message": "Αρκάνσας"
+		"message": "Άρκανσο"
 	},
 	"trivia_beginner_003": {
 		"message": "Ποια πολιτεία των ΗΠΑ βρίσκεται στις Μεγάλες Πεδιάδες;"
@@ -4845,7 +4932,7 @@
 		"message": "Ποια από αυτές τις χώρες είναι η πιο πυκνοκατοικημένη;"
 	},
 	"trivia_hard_007_answer0": {
-		"message": "Σιγκαπούρη"
+		"message": "Σινγκαπούρη"
 	},
 	"trivia_hard_007_answer1": {
 		"message": "Λάος"

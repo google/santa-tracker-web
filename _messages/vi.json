@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Chọn vóc dáng cho chú lùn"
 	},
+	"elfexpress_cat_books": {
+		"message": "Sách"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Thú bông"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Thể thao"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Quà bánh"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Xe cộ"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Yêu tinh mặc đồ xanh dương"
+	},
+	"elfexpress_elf_green": {
+		"message": "Yêu tinh mặc đồ xanh lá"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Yêu tinh mặc đồ cam"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Yêu tinh mặc đồ tím"
+	},
+	"elfexpress_elf_red": {
+		"message": "Yêu tinh mặc đồ đỏ"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Yêu tinh mặc đồ vàng"
+	},
+	"elfexpress_phew": {
+		"message": "Phù!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Chọn yêu tinh của bạn"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Bỏ qua hướng dẫn"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Xe trượt tuyết {current}/{total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Chà, ngoài kia bão to quá!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Xe trượt tuyết cuối cùng. Ngoài trời tuyết đang rơi dày."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Xe trượt tuyết khởi hành. {done} trên {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Xin chúc mừng! Bạn đã giúp gói xong tất cả quà tặng!"
+	},
+	"elfexpress_start": {
+		"message": "Bắt đầu ca làm việc"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Hứng lấy đồ chơi rồi nhấn vào máng trượt phù hợp để đưa đi đóng gói.\nBạn có thể mang hai món đồ chơi cùng lúc!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Nhấn vào bất kỳ đâu để tiếp tục"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Đôi khi, bạn sẽ không kịp thời gian hoặc đặt đồ chơi vào nhầm máng. Những món đồ chơi bị bỏ sót sẽ được đưa đi tái chế."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Hãy cẩn thận những quả cầu tuyết! Chúng sẽ khiến bạn chậm lại."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Cảm ơn bạn đã giúp các yêu tinh gói quà!"
+	},
+	"elfexpress_win_big": {
+		"message": "CHÚC BẠN KỲ NGHỈ LỄ VUI VẺ"
+	},
+	"elfexpress_win_small": {
+		"message": "Tất cả quà tặng đã sẵn sàng để gửi đi!"
+	},
 	"elves": {
 		"message": "Chú lùn"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Chim cánh cụt tấn công"
 	},
+	"scene_elfexpress": {
+		"message": "Yêu tinh tốc hành"
+	},
 	"scene_elfmaker": {
 		"message": "Tạo chú lùn của bạn"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Động cơ phản lực của chú lùn"
+	},
+	"scene_jollyobby": {
+		"message": "Chướng ngại vật vui nhộn"
 	},
 	"scene_latlong": {
 		"message": "Giao quà"

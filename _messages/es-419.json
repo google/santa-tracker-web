@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Elige un cuerpo de duende"
 	},
+	"elfexpress_cat_books": {
+		"message": "Libros"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluches"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Deportes"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Golosinas"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehículos"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfo de color azul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfo de color verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfo de color naranja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfo de color púrpura"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfo de color rojo"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfo de color amarillo"
+	},
+	"elfexpress_phew": {
+		"message": "¡Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Elige tu elfo"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Omitir tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Trineo {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Vaya, ¡qué tormenta hay afuera!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Último trineo. Está nevando mucho afuera."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Se va el trineo. {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "¡Felicitaciones! Ayudaste a envolver todos los regalos."
+	},
+	"elfexpress_start": {
+		"message": "Iniciar el turno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Atrapa los juguetes y, luego, presiona el conducto correspondiente para enviarlos a envolver.\nPuedes llevar dos juguetes a la vez."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Presiona cualquier lugar para continuar."
+	},
+	"elfexpress_tut_miss": {
+		"message": "A veces, no llegarás a tiempo o pondrás un juguete en el conducto equivocado. Los juguetes que no se clasifican van al reciclador."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "¡Cuidado con las bolas de nieve! Te hacen retrasan."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "¡Gracias por ayudar a los elfos a envolver regalos!"
+	},
+	"elfexpress_win_big": {
+		"message": "FELICES FIESTAS"
+	},
+	"elfexpress_win_small": {
+		"message": "¡Todos los regalos están listos para enviarse!"
+	},
 	"elves": {
 		"message": "Duendes"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingüinos de alta velocidad"
 	},
+	"scene_elfexpress": {
+		"message": "Elfo exprés"
+	},
 	"scene_elfmaker": {
 		"message": "Crea tu duende"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Duende propulsado"
+	},
+	"scene_jollyobby": {
+		"message": "Obby alegre"
 	},
 	"scene_latlong": {
 		"message": "Entrega de regalos"

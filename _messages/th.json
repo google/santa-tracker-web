@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "เลือกร่างเอลฟ์"
 	},
+	"elfexpress_cat_books": {
+		"message": "หนังสือ"
+	},
+	"elfexpress_cat_plush": {
+		"message": "ตุ๊กตา"
+	},
+	"elfexpress_cat_sports": {
+		"message": "กีฬา"
+	},
+	"elfexpress_cat_treats": {
+		"message": "ขนม"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "ยานพาหนะ"
+	},
+	"elfexpress_elf_blue": {
+		"message": "เอลฟ์ในชุดสีน้ำเงิน"
+	},
+	"elfexpress_elf_green": {
+		"message": "เอลฟ์ในชุดสีเขียว"
+	},
+	"elfexpress_elf_orange": {
+		"message": "เอลฟ์ในชุดสีส้ม"
+	},
+	"elfexpress_elf_purple": {
+		"message": "เอลฟ์ในชุดสีม่วง"
+	},
+	"elfexpress_elf_red": {
+		"message": "เอลฟ์ในชุดสีแดง"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "เอลฟ์ในชุดสีเหลือง"
+	},
+	"elfexpress_phew": {
+		"message": "ในที่สุด"
+	},
+	"elfexpress_pick_elf": {
+		"message": "เลือกเอลฟ์ของคุณ"
+	},
+	"elfexpress_skip_tut": {
+		"message": "ข้ามบทแนะนำ"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "เลื่อนหิมะที่ {current} จาก {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "ว้าว ข้างนอกมีพายุด้วย"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "เลื่อนหิมะสุดท้าย ข้างนอกหิมะตกหนักมาก"
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "เลื่อนหิมะออกไปแล้ว {done} จาก {total}"
+	},
+	"elfexpress_sr_win": {
+		"message": "ยินดีด้วย คุณช่วยห่อของขวัญทั้งหมดแล้ว"
+	},
+	"elfexpress_start": {
+		"message": "เริ่มกะ"
+	},
+	"elfexpress_tut_catch": {
+		"message": "จับของเล่น แล้วแตะรางที่ตรงกันเพื่อส่งไปห่อ\nคุณถือของเล่นได้ครั้งละ 2 ชิ้น"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "แตะที่ใดก็ได้เพื่อดำเนินการต่อ"
+	},
+	"elfexpress_tut_miss": {
+		"message": "บางครั้งคุณอาจทำไม่ทันเวลาหรือใส่ของเล่นผิดช่อง ของเล่นที่ใส่พลาดจะไปที่เครื่องรีไซเคิล"
+	},
+	"elfexpress_tut_snowball": {
+		"message": "ระวังลูกบอลหิมะ! เพราะจะทำให้คุณช้าลง"
+	},
+	"elfexpress_tut_welcome": {
+		"message": "ขอบคุณที่ช่วยเอลฟ์ห่อของขวัญ"
+	},
+	"elfexpress_win_big": {
+		"message": "สุขสันต์วันหยุด"
+	},
+	"elfexpress_win_small": {
+		"message": "ของขวัญทั้งหมดพร้อมส่งแล้ว"
+	},
 	"elves": {
 		"message": "เอลฟ์"
 	},
@@ -915,7 +996,7 @@
 		"message": "ความสนุกช่วงวันหยุดสำหรับทั้งครอบครัว"
 	},
 	"familylink": {
-		"message": "เพิ่มบัญชี Google ของบุตรหลานที่จัดการผ่าน Family Link"
+		"message": "เพิ่มบัญชี Google ของเด็กที่จัดการผ่าน Family Link"
 	},
 	"featured": {
 		"message": "แนะนำ"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "เพนกวินแดช"
 	},
+	"scene_elfexpress": {
+		"message": "เอลฟ์ส่งด่วน"
+	},
 	"scene_elfmaker": {
 		"message": "เครื่องผลิตเอลฟ์"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Jolly Obby"
 	},
 	"scene_latlong": {
 		"message": "ส่งของขวัญ"

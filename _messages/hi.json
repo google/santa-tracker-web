@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "कोई छोटा जादूगर चुनें"
 	},
+	"elfexpress_cat_books": {
+		"message": "किताबें"
+	},
+	"elfexpress_cat_plush": {
+		"message": "सॉफ़्ट टॉय"
+	},
+	"elfexpress_cat_sports": {
+		"message": "खेल-कूद"
+	},
+	"elfexpress_cat_treats": {
+		"message": "कैंडी"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "वाहन"
+	},
+	"elfexpress_elf_blue": {
+		"message": "नीले कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_elf_green": {
+		"message": "हरे कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_elf_orange": {
+		"message": "नारंगी कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_elf_purple": {
+		"message": "बैंगनी कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_elf_red": {
+		"message": "लाल कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "पीले कपड़े पहने हुए एल्फ़"
+	},
+	"elfexpress_phew": {
+		"message": "वाह!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "अपना एल्फ़ चुनें"
+	},
+	"elfexpress_skip_tut": {
+		"message": "ट्यूटोरियल स्किप करें"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{total} में से {current} स्ले गाड़ी"
+	},
+	"elfexpress_sr_gust": {
+		"message": "अरे! बाहर बहुत तेज़ तूफ़ान आ रहा है."
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "यह आखिरी स्ले गाड़ी है. बाहर भारी बर्फ़बारी हो रही है."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "स्ले गाड़ी रवाना हुई. {total} में से {done}."
+	},
+	"elfexpress_sr_win": {
+		"message": "बधाई हो! आपने सभी उपहारों को पैक करने में मदद की है!"
+	},
+	"elfexpress_start": {
+		"message": "शिफ़्ट शुरू करें"
+	},
+	"elfexpress_tut_catch": {
+		"message": "खिलौनों को पकड़ें. इसके बाद, इन्हें पैक करने के लिए, मैच होने वाले खाने पर टैप करें.\nएक बार में दो खिलौने ले जाए जा सकते हैं!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "जारी रखने के लिए कहीं भी टैप करें"
+	},
+	"elfexpress_tut_miss": {
+		"message": "कभी-कभी खिलौने को समय पर सही खाने में नहीं डाला जा सकेगा या वह गलत खाने में चला जाएगा. जो खिलौने छूट जाते हैं, वे रीसाइकल होने के लिए चले जाते हैं."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "बर्फ़ के गोलों से बचकर रहें! इनसे आपकी रफ़्तार कम हो जाएगी."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "उपहारों को पैक करने में एल्फ़ की मदद करने के लिए धन्यवाद!"
+	},
+	"elfexpress_win_big": {
+		"message": "छुट्टियां मुबारक"
+	},
+	"elfexpress_win_small": {
+		"message": "सभी उपहार डिलीवर होने के लिए तैयार हैं!"
+	},
 	"elves": {
 		"message": "छोटे जादूगर"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "पेंगुइन डैश"
 	},
+	"scene_elfexpress": {
+		"message": "एल्फ़ एक्सप्रेस"
+	},
 	"scene_elfmaker": {
 		"message": "छोटा जादूगर बनाने का टूल"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "हवा में उड़ते हुए उपहार इकट्ठा करने वाला छोटा जादूगर"
+	},
+	"scene_jollyobby": {
+		"message": "जॉली ऑबी"
 	},
 	"scene_latlong": {
 		"message": "उपहार भेजने की जगहें"

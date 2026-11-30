@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Veldu líkamsgerð álfs"
 	},
+	"elfexpress_cat_books": {
+		"message": "Bækur"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Tuskudýr"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Íþróttir"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Nammi"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Ökutæki"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Álfur í bláu"
+	},
+	"elfexpress_elf_green": {
+		"message": "Álfur í grænu"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Álfur í appelsínugulu"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Álfur í fjólubláu"
+	},
+	"elfexpress_elf_red": {
+		"message": "Álfur í rauðu"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Álfur í gulu"
+	},
+	"elfexpress_phew": {
+		"message": "Úff!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Velja álf"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Sleppa leiðsögn"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sleði {current} af {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Vá, þvílíkur stormur!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Síðasti sleðinn. Það virkilega kyngir niður snjónum."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sleðinn fer. {done} af {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Til hamingju! Þú hjálpaðir til við að pakka inn öllum gjöfunum!"
+	},
+	"elfexpress_start": {
+		"message": "Byrja vaktina"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Gríptu leikföngin og settu rétta rennu til að senda þau í pökkun.\nÞú getur borið tvö leikföng í einu!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Ýttu hvar sem er til að halda áfram"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Stundum nærðu ekki að flokka leikfang í tæka tíð eða setur það í ranga rennu. Leikföng sem þú missir af fara í endurvinnsluna."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Varastu snjóboltana! Þeir hægja á þér."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Takk fyrir að hjálpa álfunum að pakka inn gjöfunum!"
+	},
+	"elfexpress_win_big": {
+		"message": "GLEÐILEGA HÁTÍÐ"
+	},
+	"elfexpress_win_small": {
+		"message": "Allar gjafirnar eru tilbúnar!"
+	},
 	"elves": {
 		"message": "Álfar"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Mörgæsasprettur"
 	},
+	"scene_elfexpress": {
+		"message": "Álfalínan"
+	},
 	"scene_elfmaker": {
 		"message": "Álfasmiður"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Álfur í þotugræju"
+	},
+	"scene_jollyobby": {
+		"message": "Flosi fjörugi"
 	},
 	"scene_latlong": {
 		"message": "Gjafaafhending"

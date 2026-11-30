@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Виберіть тип тіла ельфа"
 	},
+	"elfexpress_cat_books": {
+		"message": "Книги"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Плюш"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Спорт"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Ласощі"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Транспорт"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Ельф у синьому"
+	},
+	"elfexpress_elf_green": {
+		"message": "Ельф у зеленому"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Ельф у помаранчевому"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Ельф у фіолетовому"
+	},
+	"elfexpress_elf_red": {
+		"message": "Ельф у червоному"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Ельф у жовтому"
+	},
+	"elfexpress_phew": {
+		"message": "Фух!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Виберіть ельфа"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Пропустити навчання"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Сани {current} з {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Ого, яка буря надворі!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Останні сани. Надворі сильний снігопад."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Сани поїхали. {done} з {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Вітаємо! Ви допомогли запакувати всі подарунки!"
+	},
+	"elfexpress_start": {
+		"message": "Почати зміну"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Ловіть іграшки й відправляйте їх на пакування, натискаючи відповідний жолоб.\nОдночасно можна брати дві іграшки."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Торкніться будь-де, щоб продовжити"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Іноді можна не встигнути або покласти іграшку не в той жолоб. Такі іграшки відправляються на переробку."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Остерігайтеся сніжок! Вони сповільнюють рух."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Дякуємо, що допомагаєте ельфам пакувати подарунки!"
+	},
+	"elfexpress_win_big": {
+		"message": "ВЕСЕЛИХ СВЯТ"
+	},
+	"elfexpress_win_small": {
+		"message": "Усі подарунки готові до відправлення!"
+	},
 	"elves": {
 		"message": "Помічники"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Біг пінгвіна"
 	},
+	"scene_elfexpress": {
+		"message": "Ельфійська пошта"
+	},
 	"scene_elfmaker": {
 		"message": "Конструктор ельфів"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Реактивні ельфи"
+	},
+	"scene_jollyobby": {
+		"message": "Весела смуга перешкод"
 	},
 	"scene_latlong": {
 		"message": "Доставка подарунків"

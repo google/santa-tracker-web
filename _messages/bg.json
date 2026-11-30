@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Изберете тяло на джудже"
 	},
+	"elfexpress_cat_books": {
+		"message": "Книги"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Плюшени"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Спортни"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Лакомства"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Прев. ср-ва"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Елф в синьо"
+	},
+	"elfexpress_elf_green": {
+		"message": "Елф в зелено"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Елф в оранжево"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Елф в лилаво"
+	},
+	"elfexpress_elf_red": {
+		"message": "Елф в червено"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Елф в жълто"
+	},
+	"elfexpress_phew": {
+		"message": "Слава богу!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Изберете елф"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Пропускане на урока"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Шейна {current} от {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Леле, каква буря има навън!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Последна шейна. Навън вали обилен сняг."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Шейната потегли. {done} от {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Поздравления! Помогнахте за опаковането на всички подаръци!"
+	},
+	"elfexpress_start": {
+		"message": "Започване на смяната"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Хващайте играчките, след което докосвайте съответния улей, за да ги изпратите за опаковане.\nМожете да носите две играчки наведнъж!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Докоснете някъде, за да продължите"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Понякога няма да успеете навреме или ще поставите играчка в грешния улей. Пропуснатите играчки отиват в контейнера за рециклиране."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Внимавайте за снежни топки! Те ви забавят."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Благодарим ви, че помагате на елфите да опаковат подаръци!"
+	},
+	"elfexpress_win_big": {
+		"message": "ВЕСЕЛИ ПРАЗНИЦИ"
+	},
+	"elfexpress_win_small": {
+		"message": "Всички подаръци са готови за изпращане!"
+	},
 	"elves": {
 		"message": "Джуджета"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Бързият пингвин"
 	},
+	"scene_elfexpress": {
+		"message": "Елф Експрес"
+	},
 	"scene_elfmaker": {
 		"message": "Създаване на джудже"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Реактивно джудже"
+	},
+	"scene_jollyobby": {
+		"message": "Весели препятствия"
 	},
 	"scene_latlong": {
 		"message": "Разнасяне на подаръци"

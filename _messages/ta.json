@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "எல்ஃப் உடலைத் தேர்ந்தெடுக்கவும்"
 	},
+	"elfexpress_cat_books": {
+		"message": "புத்தகங்கள்"
+	},
+	"elfexpress_cat_plush": {
+		"message": "பிளஷ்"
+	},
+	"elfexpress_cat_sports": {
+		"message": "விளையாட்டு"
+	},
+	"elfexpress_cat_treats": {
+		"message": "ட்ரீட்கள்"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "வாகனங்கள்"
+	},
+	"elfexpress_elf_blue": {
+		"message": "நீல நிற எல்ஃப்"
+	},
+	"elfexpress_elf_green": {
+		"message": "பச்சை நிற எல்ஃப்"
+	},
+	"elfexpress_elf_orange": {
+		"message": "ஆரஞ்சு நிற எல்ஃப்"
+	},
+	"elfexpress_elf_purple": {
+		"message": "ஊதா நிற எல்ஃப்"
+	},
+	"elfexpress_elf_red": {
+		"message": "சிவப்பு நிற எல்ஃப்"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "மஞ்சள் நிற எல்ஃப்"
+	},
+	"elfexpress_phew": {
+		"message": "அப்பாடா!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "உங்கள் எல்ஃபைத் தேர்வுசெய்யுங்கள்"
+	},
+	"elfexpress_skip_tut": {
+		"message": "பயிற்சியைத் தவிர்"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{current}/{total} பனிச்சறுக்கு வண்டி"
+	},
+	"elfexpress_sr_gust": {
+		"message": "அட, என்ன ஒரு புயல்!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "கடைசி பனிச்சறுக்கு வண்டி. அங்கே கடும் பனிப்பொழிவு உள்ளது."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "பனிச்சறுக்கு வண்டி கிளம்பிவிட்டது. {done}/{total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "வாழ்த்துகள்! எல்லாப் பரிசுகளையும் பேக் செய்ய உதவியுள்ளீர்கள்!"
+	},
+	"elfexpress_start": {
+		"message": "ஷிஃப்ட்டைத் தொடங்கு"
+	},
+	"elfexpress_tut_catch": {
+		"message": "பொம்மைகளைப் பிடித்து, அவற்றைப் பேக் செய்ய அனுப்ப, பொருந்தும் பாதையைத் தட்டுங்கள்.\nஒரே நேரத்தில் இரண்டு பொம்மைகளை எடுத்துச் செல்லலாம்!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "தொடர்வதற்கு எங்கு வேண்டுமானாலும் தட்டலாம்"
+	},
+	"elfexpress_tut_miss": {
+		"message": "சில நேரங்களில் உங்களால் சரியான நேரத்தில் பொம்மைகளைச் சேர்க்க முடியாமல் போகலாம் அல்லது தவறான பாதையில் பொம்மையைப் போட்டுவிடலாம். தவறவிட்ட பொம்மைகள் மறுசுழற்சித் தொட்டிக்குச் செல்லும்."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "பனிப்பந்துகள் குறித்து கவனமாக இருங்கள்! அவை உங்கள் வேகத்தைக் குறைக்கும்."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "பரிசுகளைப் பேக் செய்ய எல்ஃப்களுக்கு உதவியதற்கு நன்றி!"
+	},
+	"elfexpress_win_big": {
+		"message": "மகிழ்ச்சியான விடுமுறைகள்"
+	},
+	"elfexpress_win_small": {
+		"message": "எல்லாப் பரிசுகளும் தயாராக உள்ளன!"
+	},
 	"elves": {
 		"message": "எல்வ்ஸ்"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "பென்குயின் டேஷ்"
 	},
+	"scene_elfexpress": {
+		"message": "எல்ஃப் எக்ஸ்பிரஸ்"
+	},
 	"scene_elfmaker": {
 		"message": "எல்ஃப் மேக்கர்"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "எல்ஃப் ஜெட்பேக்"
+	},
+	"scene_jollyobby": {
+		"message": "ஜாலி ஆபி"
 	},
 	"scene_latlong": {
 		"message": "பரிசு வழங்குதல்"
