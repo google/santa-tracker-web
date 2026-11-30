@@ -28,6 +28,7 @@ import {
 import {
   cv, fit, toGame, reduceMotion, viewX0, viewY0, viewX1, viewY1, renderScene,
 } from './renderer.js';
+import { snowmanHeight, snowmanToySpots, SNOW_SHAKE_TIME, snowState, snowLandTime } from './snowman.js';
 
 api.preload.sounds('pd_load_sounds', 'qd_load_sounds');
 
@@ -1361,6 +1362,7 @@ function startWave(waveIdx) {
   S.gifts = [];
   S.snowballSchedule = [];
   S.beltLastWasSnowball = [false, false, false, false, false];
+  S.snowHit = null;  // a new sleigh always starts as the elf
   S.snowballHitT = 0;
   S.snowballShedAcc = 0;
   S.spawnTimer = S.waveQueue.length ? effEventDelay(S.waveQueue[0]) : 0.04;
@@ -1444,12 +1446,13 @@ function pickupSnowball(sb) {
     S.cmd = S.queue || null;
     S.queue = null;
   }
+  const wasSnowman = S.snowballHitT > 0;
   S.snowballHitT = TUNE.snowballSlowTime || 2.5;
   S.snowballShedAcc = 0;
   S.actionBuf = 0;
   S.actionHeld = false;
-  puff(e.x, carryY(e.floor, elfChoice), '#FFFFFF', 14);
-  puff(e.x, carryY(e.floor, elfChoice), '#BAE6FD', 8);
+  // The snowball rolls off the belt onto the elf, wherever it is, and becomes the snowman (drawn by the renderer)
+  S.snowHit = { t0: S.uiT || 0, x: sb.x, y: sb.y - 6.5, again: wasSnowman, land: snowLandTime(Math.abs(e.x - sb.x)) };
   api.play('pd_item_miss');
   syncTunePanel();
   return true;
@@ -1851,6 +1854,17 @@ function updateGifts(dt) {
         const side = idx === 1 ? -e.facing : e.facing;
         g.x = e.x + side * 18;
         g.y = e.y - elfCarryOff(elfChoice) + Math.sin(e.bob) * 2;
+        const sn = snowState(S, reduceMotion);
+        if (sn && sn.amount > 0) {
+          // As a snowman: held out in its stick hands so the face, hat and scarf stay visible; the toys
+          // glide there from the elf's hands while the snow forms, and back when it falls off
+          const moving = e.bob !== 0 || e.climbing;
+          const hop = moving ? -Math.abs(Math.sin(e.bob)) * 2 : 0;
+          const spots = snowmanToySpots(snowmanHeight(elfChoice), moving, e.facing, e.bag.length);
+          const spot = spots[Math.min(idx, spots.length - 1)] || { x: 0, y: -elfCarryOff(elfChoice) };
+          g.x += (e.x + spot.x - g.x) * sn.amount;
+          g.y += (e.y + hop + spot.y - g.y) * sn.amount;
+        }
         break;
       }
       case 'landed': {
@@ -2310,7 +2324,11 @@ function updateElf(dt) {
         if (S.snowballShedAcc >= 16) {
           S.snowballShedAcc -= 16;
           puff(e.x + (Math.random() - 0.5) * 24, e.y - 38 + (Math.random() - 0.5) * 20, '#FFFFFF', 2);
-          puff(e.x + (Math.random() - 0.5) * 22, e.y - 38 + (Math.random() - 0.5) * 18, '#BAE6FD', 1);
+        }
+        if (prevHit >= SNOW_SHAKE_TIME && S.snowballHitT < SNOW_SHAKE_TIME) {
+          // The snow starts to fall off: a few clumps drop from the snowman
+          puff(e.x - 10, e.y - 40, '#FFFFFF', 4);
+          puff(e.x + 10, e.y - 60, '#FFFFFF', 4);
         }
         if (S.snowballHitT === 0 || Math.floor(prevHit * 10) !== Math.floor(S.snowballHitT * 10)) {
           syncTunePanel();

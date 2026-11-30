@@ -26,8 +26,9 @@ import {
   feetY, beltY, chuteY, carryY, STARS_BG, HILLS_BG,
   PXS, CWS, CHS, GYS, PXC, SPR_SLEIGH, SPR_DEER_A, SPR_DEER_B,
   CITY_FAR, CITY, MOON_X, MOON_Y, MOON_R, takeoffPath, TUT, SNOWBALL_TUT_BOX, tutHole,
-  msgSleighCounter,
+  msgSleighCounter, SNOWMAN_ART, SNOWMAN_ARM_ART, ELF_HAT_ART, SNOWBALL_PLAIN_ART,
 } from './constants.js';
+import { snowmanHeight, snowmanArms, SNOWMAN_BOX, SNOWMAN_ARM_BOX, snowState, snowRollEnd } from './snowman.js';
 
 export const cv = document.getElementById('game');
 cv.setAttribute('aria-label', _msg`scene_elfexpress`);
@@ -46,6 +47,22 @@ export const ELF_IMG = ELVES.map(d => {
   s.src = d.side.src;
   return { front: f, side: s };
 });
+
+// Snowman the elf turns into while slowed by a snowball, with the hat band and scarf in that elf's color
+export const SNOWMAN_IMG = SNOWMAN_ART.map(a => {
+  const f = new Image();
+  f.src = a.front;
+  const s = new Image();
+  s.src = a.side;
+  return { front: f, side: s };
+});
+// Each elf's own hat (worn by its snowman) and the plain white snowball (as it lands and becomes snow)
+const loadImg = (src) => { const im = new Image(); im.src = src; return im; };
+export const HAT_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.src), side: loadImg(a.side.src) }));
+export const HAT_TRIM_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.trim), side: loadImg(a.side.trim) }));
+export const SNOWBALL_PLAIN_IMG = loadImg(SNOWBALL_PLAIN_ART);
+export const SNOWMAN_ARM_IMG = new Image();
+SNOWMAN_ARM_IMG.src = SNOWMAN_ARM_ART;
 
 export const PRESENT_IMG = PRESENTS.map(src => {
   const im = new Image();
@@ -557,10 +574,363 @@ function drawGift(g2, g) {
   g2.restore();
 }
 
+// While slowed by a snowball the elf becomes a snowman: front view standing still, side view walking.
+// Stick arms hold the carried toys out beside or in front of the middle snowball (toys are drawn after this).
+// Drawn at the snowman's feet (0, 0); flip is -1 when it faces left in the side view.
+function drawSnowmanLocal(g2, pics, elfChoice, moving, facing, toys, flip, armAlpha = 1) {
+  const im = moving ? pics.side : pics.front;
+  if (!im.complete || !im.naturalWidth) return false;
+  const h = snowmanHeight(elfChoice);
+  const w = h * SNOWMAN_BOX.w / SNOWMAN_BOX.h;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, -w / 2, -h, w, h);
+  g2.restore();
+  // Stick arms: one arm picture, turned to each arm's direction and stretched along its length only
+  if (armAlpha > 0.01 && SNOWMAN_ARM_IMG.complete && SNOWMAN_ARM_IMG.naturalWidth) {
+    const u = h / SNOWMAN_BOX.h;  // game px per snowman art unit
+    const A = SNOWMAN_ARM_BOX;
+    g2.save();
+    g2.globalAlpha *= armAlpha;
+    for (const a of snowmanArms(h, moving, facing, toys)) {
+      const dx = a.hx - a.sx, dy = a.hy - a.sy;
+      g2.save();
+      g2.translate(a.sx, a.sy);
+      g2.rotate(Math.atan2(dy, dx));
+      g2.scale(Math.hypot(dx, dy) / A.len, u);
+      g2.drawImage(SNOWMAN_ARM_IMG, A.x, A.y, A.w, A.h);
+      g2.restore();
+    }
+    g2.restore();
+  }
+  return true;
+}
+
+const smoothStep = (v) => { v = Math.max(0, Math.min(1, v)); return v * v * (3 - 2 * v); };
+const lerpN = (a, b, u) => a + (b - a) * u;
+const elfHop = (e, moving) => (e.climbing ? -Math.abs(Math.sin(e.bob)) * 2 : (moving ? -Math.abs(Math.sin(e.bob)) * 3 : 0));
+
+// The elf's art box at its feet (0, 0)
+function elfArt(elfChoice, moving) {
+  const d = ELVES[elfChoice] || ELVES[0];
+  const v = moving ? d.side : d.front;
+  const k = ELF_SCALE;
+  return { k, w: v.w * k, h: v.h * k, pad: (v.pad || 0) * k };
+}
+
+// Where the elf's own hat sits on the elf, and on the snowman's head (a little bigger), at the feet (0, 0)
+function hatAtElf(elfChoice, moving) {
+  const A = elfArt(elfChoice, moving);
+  const b = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'].box;
+  return { x: -A.w / 2 + b[0] * A.k, y: -A.h + A.pad + b[1] * A.k, w: b[2] * A.k, h: b[3] * A.k };
+}
+function hatAtSnowman(elfChoice, moving) {
+  // Every snowman wears its hat the same way: the white trim is as wide as the snowman's head and sits on top
+  // of it (its bottom a little below the top of the head); the cone stands up out of it
+  const A = elfArt(elfChoice, moving);
+  const art = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'];
+  const b = art.box, t = art.trimBox;
+  const u = snowmanHeight(elfChoice) / SNOWMAN_BOX.h;
+  const headW = 24.4 * u, headH = 23.4 * u, headTop = -(SNOWMAN_BOX.h - 19.3) * u;
+  const front = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0]).front.trimBox;
+  const s = (headW * 0.95) / (front[2] * ELF_SCALE);  // hat scale, the same for the front and side views
+  const trimCx = 0, trimBottom = headTop + headH * 0.3;
+  const w = b[2] * A.k * s, h = b[3] * A.k * s;
+  return { x: trimCx - (t[0] + t[2] / 2) * A.k * s, y: trimBottom - (t[1] + t[3]) * A.k * s, w, h };
+}
+// The hat's white trim on its own, drawn over the snowman's head, with a soft light grey underside (the same
+// grey as the snowballs' shading) so the white trim shows against the white snow
+const TRIM_SHADE = {};
+function drawHatTrimLocal(g2, elfChoice, moving, box, flip, shade) {
+  const view = moving ? 'side' : 'front';
+  const im = (HAT_TRIM_IMG[elfChoice] || HAT_TRIM_IMG[0])[view];
+  if (!im.complete || !im.naturalWidth) return;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  if (shade > 0.01) {
+    const key = elfChoice + view;
+    let c = TRIM_SHADE[key];
+    if (!c) {
+      c = TRIM_SHADE[key] = document.createElement('canvas');
+      c.width = im.naturalWidth * 2; c.height = im.naturalHeight * 2;
+      const x = c.getContext('2d');
+      x.drawImage(im, 0, 0, c.width, c.height);
+      x.globalCompositeOperation = 'source-in';
+      x.fillStyle = '#D6DCE4';
+      x.fillRect(0, 0, c.width, c.height);
+    }
+    g2.save();
+    g2.globalAlpha *= shade;
+    g2.drawImage(c, box.x, box.y + box.h * 0.06, box.w, box.h);
+    g2.restore();
+  }
+  g2.drawImage(im, box.x, box.y, box.w, box.h);
+  g2.restore();
+}
+function drawHatLocal(g2, elfChoice, moving, box, flip) {
+  const im = (HAT_IMG[elfChoice] || HAT_IMG[0])[moving ? 'side' : 'front'];
+  if (!im.complete || !im.naturalWidth) return;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, box.x, box.y, box.w, box.h);
+  g2.restore();
+}
+
+// The elf without its hat (the hat is drawn on its own so it can stay on top while the snow forms)
+const HATLESS = {};
+function hatlessElf(elfChoice, moving) {
+  const key = elfChoice + (moving ? 's' : 'f');
+  if (HATLESS[key]) return HATLESS[key];
+  const view = moving ? 'side' : 'front';
+  const im = (ELF_IMG[elfChoice] || ELF_IMG[0])[view];
+  const hat = (HAT_IMG[elfChoice] || HAT_IMG[0])[view];
+  if (!im.complete || !im.naturalWidth || !hat.complete || !hat.naturalWidth) return null;
+  const d = ELVES[elfChoice] || ELVES[0];
+  const v = d[view];
+  const sc = 4 * ELF_SCALE;  // canvas px per elf art unit
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(v.w * sc);
+  c.height = Math.ceil(v.h * sc);
+  const x = c.getContext('2d');
+  x.drawImage(im, 0, 0, c.width, c.height);
+  x.globalCompositeOperation = 'destination-out';
+  const b = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[view].box;
+  for (const [ox, oy] of [[0, 0], [-0.8, 0], [0.8, 0], [0, -0.8], [0, 0.8]]) {
+    x.drawImage(hat, b[0] * sc + ox, b[1] * sc + oy, b[2] * sc, b[3] * sc);
+  }
+  HATLESS[key] = c;
+  return c;
+}
+// The elf's own art (with its hat), at its feet (0, 0)
+function drawElfArtLocal(g2, elfChoice, moving, flip) {
+  const im = (ELF_IMG[elfChoice] || ELF_IMG[0])[moving ? 'side' : 'front'];
+  if (!im.complete || !im.naturalWidth) return;
+  const A = elfArt(elfChoice, moving);
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, -A.w / 2, -A.h + A.pad, A.w, A.h);
+  g2.restore();
+}
+function drawElfLocal(g2, elfChoice, moving, flip) {
+  const c = hatlessElf(elfChoice, moving);
+  if (!c) return;
+  const A = elfArt(elfChoice, moving);
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(c, -A.w / 2, -A.h + A.pad, A.w, A.h);
+  g2.restore();
+}
+
+// Soft wavy edge of the snow as it climbs up the elf
+function snowLinePath(g2, y, phase, below) {
+  g2.beginPath();
+  const pts = [];
+  for (let x = -70; x <= 70; x += 4) pts.push([x, y + 2.6 * Math.sin(x * 0.42 + phase) + 1.6 * Math.sin(x * 0.17 - phase * 0.7)]);
+  if (below) {
+    g2.moveTo(-70, 12);
+    for (const [px, py] of pts) g2.lineTo(px, py);
+    g2.lineTo(70, 12);
+  } else {
+    g2.moveTo(-70, -240);
+    g2.lineTo(70, -240);
+    for (let i = pts.length - 1; i >= 0; i--) g2.lineTo(pts[i][0], pts[i][1]);
+  }
+  g2.closePath();
+}
+
+// The snowball that rolls off the belt onto the elf, wherever the elf is on the belt side of the floor: it is
+// aimed at the elf every frame (so it lands where the elf is, even while walking). Right under the belt edge
+// it is a short drop; further away it rolls off in a low arc, turning as it goes and picking up a little snow.
+// When it lands it squashes into the snow at the feet.
+function drawLandingBall(g2, S, e, elfChoice, hop) {
+  const hit = S.snowHit;
+  const im = PROPS.snowball && PROPS.snowball.img;
+  if (!hit || !im || !im.complete || !im.naturalWidth || reduceMotion) return;
+  const bt = (S.uiT || 0) - hit.t0;
+  const T = hit.land || 0.17;
+  const r0 = TUNE.snowballRadius || 31.5;
+  const endT = T + 0.1;
+  if (bt < 0 || bt >= endT) return;
+  const r1 = r0 * 1.08;
+  const lx = e.x;
+  const ly = hit.again ? e.y + hop - snowmanHeight(elfChoice) * 0.45 : e.y + hop - r1;
+  const far = Math.min(1, Math.abs(lx - hit.x) / 80);  // 0 right under the belt edge, 1 from 80 px away
+  const spinAt = (x, u) => (x - hit.x) / r1 + u * 1.2 * (1 - far);
+  g2.save();
+  if (bt < T) {
+    const u = bt / T;
+    // Sideways: eases out for a short drop, steady (like a ball thrown off the edge) when it has far to go
+    const ux = far * u + (1 - far) * (1 - (1 - u) * (1 - u));
+    const x = hit.x + (lx - hit.x) * ux;
+    // Down: speeds up as it falls, with a little lift off the belt edge when it has far to go
+    const lift = 12 * far;
+    const y = hit.y + (ly - hit.y) * u * u - lift * 4 * u * (1 - u);
+    const r = r0 + (r1 - r0) * u;
+    g2.translate(x, y);
+    g2.rotate(spinAt(x, u));
+    g2.drawImage(im, -r, -r, r * 2, r * 2);
+  } else {
+    // Landed: it turns plain white as it joins the snow (no see-through ball), then melts into it
+    const v = (bt - T) / (endT - T);
+    const spin = spinAt(lx, 1);
+    const white = SNOWBALL_PLAIN_IMG.complete && SNOWBALL_PLAIN_IMG.naturalWidth ? SNOWBALL_PLAIN_IMG : null;
+    const toWhite = smoothStep(v / 0.45);
+    const fade = 1 - smoothStep((v - 0.35) / 0.5);
+    const drawBall = (rr) => {
+      g2.globalAlpha = fade;
+      g2.drawImage(im, -rr, -rr, rr * 2, rr * 2);
+      if (white) {
+        g2.globalAlpha = fade * toWhite;
+        g2.drawImage(white, -rr, -rr, rr * 2, rr * 2);
+      }
+    };
+    if (hit.again) {
+      g2.translate(lx, ly);
+      g2.rotate(spin);
+      drawBall(r1 * (1 - 0.08 * v));
+    } else {
+      const ground = ly + r1;
+      const sy = 1 - 0.75 * v * v, sx = 1 + 0.12 * v;
+      g2.translate(lx, ground);
+      g2.scale(sx, sy);
+      g2.translate(0, -r1);
+      g2.rotate(spin);
+      drawBall(r1);
+    }
+  }
+  g2.restore();
+}
+
+// The snowball rolls onto the elf and the snow wraps it from the feet up into the snowman, which wears the
+// elf's own hat; at the end of the slowdown the snow falls off. All of it happens
+// inside the slowdown while the player keeps moving, and the snow moves with the elf.
+function drawSnowmanAnim(g2, S, e, elfChoice, moving, sn) {
+  const pics = SNOWMAN_IMG[elfChoice] || SNOWMAN_IMG[0];
+  const sh = snowmanHeight(elfChoice);
+  const u = sh / SNOWMAN_BOX.h;
+  const flip = moving && e.facing < 0 ? -1 : 1;
+  const toys = (e.bag || []).length;
+  const snowHop = moving ? -Math.abs(Math.sin(e.bob)) * 2 : 0;
+  const hop = lerpN(elfHop(e, moving), snowHop, sn.amount);
+  const hatE = hatAtElf(elfChoice, moving), hatS = hatAtSnowman(elfChoice, moving);
+  const hatBox = (p) => ({ x: lerpN(hatE.x, hatS.x, p), y: lerpN(hatE.y, hatS.y, p), w: lerpN(hatE.w, hatS.w, p), h: lerpN(hatE.h, hatS.h, p) });
+  g2.save();
+  g2.translate(e.x, e.y + hop);
+  if (sn.phase === 'roll') {
+    const t = sn.t;
+    const phase = t * 9;
+    let hatP;
+    // Snow height: it fills up under the landing ball (hidden by it), so as the ball squashes the snow is
+    // already there, then keeps climbing smoothly to the top of the head
+    // (all timed from when the snowball actually lands, which is a little later when the elf is further away)
+    const land = (S.snowHit && S.snowHit.land) || 0.17;
+    const end = snowRollEnd(S.snowHit);
+    const ballTop = 2 * (TUNE.snowballRadius || 31.5) * 1.08;
+    const hFill = smoothStep((t - (land - 0.01)) / 0.06) * Math.min(ballTop * 0.92, sh * 0.62);
+    const hRise = lerpN(sh * 0.62, sh + 8, smoothStep((t - (land + 0.05)) / (end - land - 0.05)));
+    const p = t < land - 0.01 ? 0 : 1;
+    const y = 4 - (t < land + 0.05 ? hFill : Math.max(hFill, hRise));
+    // Until the snow reaches the hat's trim this is the elf exactly as drawn (its own art, hat and all); then
+    // the hat comes off the elf art and goes on the snowman: it is drawn before the snow, so the snowman's
+    // head covers the bottom of the hat the way the elf's face does, and it settles onto the head
+    const hatSwapY = hatE.y + hatE.h * 0.45;
+    const top = -(sh + 8);
+    const onSnowman = y <= hatSwapY;
+    hatP = onSnowman ? smoothStep((hatSwapY - y) / (hatSwapY - top)) : 0;
+    g2.save(); snowLinePath(g2, y, phase, false); g2.clip();
+    if (onSnowman) drawElfLocal(g2, elfChoice, moving, flip); else drawElfArtLocal(g2, elfChoice, moving, flip);
+    g2.restore();
+    // The rising snow pushes the hat up: it rides on top of the snow until it reaches its place on the head
+    let hb = null;
+    if (onSnowman) {
+      const art = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'];
+      const tb = (art.trimBox[1] + art.trimBox[3]) / art.box[3];  // trim bottom, as a fraction of the hat height
+      const rideOff = hatE.y + tb * hatE.h - hatSwapY;
+      hb = hatBox(hatP);
+      hb.y = Math.max(hatS.y, Math.min(hb.y, y + rideOff - tb * hb.h));
+      drawHatLocal(g2, elfChoice, moving, hb, flip);
+    }
+    if (p > 0) {
+      g2.save(); snowLinePath(g2, y, phase, true); g2.clip();
+      drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 0);
+      g2.restore();
+    }
+    if (onSnowman) drawHatTrimLocal(g2, elfChoice, moving, hb, flip, hatP);
+    // Stick arms come out as the snow finishes forming
+    const armA = smoothStep((t - (end - 0.13)) / 0.13);
+    if (armA > 0) {
+      g2.save(); g2.globalAlpha = armA;
+      drawSnowmanArmsOnly(g2, elfChoice, moving, e.facing, toys);
+      g2.restore();
+    }
+  } else if (sn.phase === 'snow') {
+    drawHatLocal(g2, elfChoice, moving, hatS, flip);
+    drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 1);
+    drawHatTrimLocal(g2, elfChoice, moving, hatS, flip, 1);
+  } else {
+    // The snow falls off: it slides down into a heap that melts away
+    const q = sn.q;
+    // The hat goes back onto the elf first; once the snow has slid below the hat's trim it is the elf's own art
+    // The hat rides back down on the sliding snow onto the elf's head
+    const slide = sh * 0.95 * q * q;
+    const hatP = 1 - Math.min(1, slide / Math.max(2, hatE.y - hatS.y));
+    const bodyTop = -sh + slide;
+    const elfArtBack = hatP <= 0 && bodyTop > hatE.y + hatE.h * 0.45;
+    if (elfArtBack) {
+      drawElfArtLocal(g2, elfChoice, moving, flip);
+    } else {
+      drawElfLocal(g2, elfChoice, moving, flip);
+      drawHatLocal(g2, elfChoice, moving, hatBox(hatP), flip);
+    }
+    g2.save();
+    g2.beginPath(); g2.rect(-90, -260, 180, 262); g2.clip();
+    const s = q * q;
+    g2.globalAlpha = 1 - smoothStep((q - 0.6) / 0.4);
+    g2.translate(0, sh * 0.95 * s);
+    g2.scale(1 + 0.25 * q, 1);
+    drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 0);
+    g2.restore();
+    if (!elfArtBack) drawHatTrimLocal(g2, elfChoice, moving, hatBox(hatP), flip, hatP);
+    const armA = 1 - smoothStep(q / 0.4);
+    if (armA > 0) {
+      g2.save(); g2.globalAlpha = armA;
+      drawSnowmanArmsOnly(g2, elfChoice, moving, e.facing, toys);
+      g2.restore();
+    }
+  }
+  g2.restore();
+  drawLandingBall(g2, S, e, elfChoice, hop);
+}
+function drawSnowmanArmsOnly(g2, elfChoice, moving, facing, toys) {
+  if (!SNOWMAN_ARM_IMG.complete || !SNOWMAN_ARM_IMG.naturalWidth) return;
+  const h = snowmanHeight(elfChoice);
+  const u = h / SNOWMAN_BOX.h;
+  const A = SNOWMAN_ARM_BOX;
+  for (const a of snowmanArms(h, moving, facing, toys)) {
+    const dx = a.hx - a.sx, dy = a.hy - a.sy;
+    g2.save();
+    g2.translate(a.sx, a.sy);
+    g2.rotate(Math.atan2(dy, dx));
+    g2.scale(Math.hypot(dx, dy) / A.len, u);
+    g2.drawImage(SNOWMAN_ARM_IMG, A.x, A.y, A.w, A.h);
+    g2.restore();
+  }
+}
+
+// Draws the elf, or while slowed by a snowball, the snowball rolling onto it and the snowman
 function drawElf(g2, S, e, elfChoice) {
+  const moving = e.bob !== 0 || e.climbing;
+  const sn = snowState(S, reduceMotion);
+  if (!sn || !hatlessElf(elfChoice, moving)) {
+    drawElfBody(g2, S, e, elfChoice, moving);
+    return;
+  }
+  drawSnowmanAnim(g2, S, e, elfChoice, moving, sn);
+}
+
+function drawElfBody(g2, S, e, elfChoice, moving) {
   const d = ELVES[elfChoice] || ELVES[0];
   const pics = ELF_IMG[elfChoice] || ELF_IMG[0];
-  const moving = e.bob !== 0 || e.climbing;
   const im = moving ? pics.side : pics.front;
   if (!im.complete || !im.naturalWidth) return;
   const v = moving ? d.side : d.front;
@@ -581,44 +951,6 @@ function drawElf(g2, S, e, elfChoice) {
   if (moving && e.facing < 0) g2.scale(-1, 1);
   g2.drawImage(im, -w / 2, -h + footPad, w, h);
   g2.restore();
-
-  // Snow-covered elf when catching a snowball: big snowball with head, arms, and legs sticking out
-  if (S && S.snowballHitT > 0) {
-    const dur = TUNE.snowballSlowTime || 2.5;
-    const frac = Math.min(1, Math.max(0, S.snowballHitT / dur));
-    const snowR = 14 + 7.5 * (0.45 + 0.55 * frac);
-    const cySnow = e.y + hop - h * 0.41;
-    const sbImg = PROPS.snowball && PROPS.snowball.img;
-    g2.save();
-    g2.translate(e.x, cySnow);
-
-    // Arms & mittens sticking out on both sides of the snowball
-    g2.strokeStyle = '#16A34A';
-    g2.lineWidth = 5.5;
-    g2.lineCap = 'round';
-    g2.beginPath();
-    g2.moveTo(-snowR + 3, -2);
-    g2.lineTo(-snowR - 8, 3);
-    g2.moveTo(snowR - 3, -2);
-    g2.lineTo(snowR + 8, 3);
-    g2.stroke();
-    g2.fillStyle = '#DC2626';
-    g2.beginPath();
-    g2.arc(-snowR - 8, 3, 4.2, 0, Math.PI * 2);
-    g2.arc(snowR + 8, 3, 4.2, 0, Math.PI * 2);
-    g2.fill();
-
-    // Big snowball covering torso (head above and legs below remain visible)
-    if (sbImg && sbImg.complete && sbImg.naturalWidth) {
-      g2.drawImage(sbImg, -snowR, -snowR, snowR * 2, snowR * 2);
-    } else {
-      g2.fillStyle = '#FFFFFF';
-      g2.beginPath();
-      g2.arc(0, 0, snowR, 0, Math.PI * 2);
-      g2.fill();
-    }
-    g2.restore();
-  }
 
   // Small frosty breath puff on each breath out during the break
   if (resting) {
