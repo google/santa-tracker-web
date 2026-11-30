@@ -360,6 +360,46 @@ export const ELF_LABELS = [
   _msg`elfexpress_elf_yellow`,
 ];
 
+// Snowman the elf turns into while slowed by a snowball: front and side art for each elf (same order as
+// ELVES), with the hat band and scarf in that elf's color, plus one stick arm the game places for each arm
+export const SNOWMAN_ART = ['orange', 'purple', 'red', 'green', 'blue', 'yellow'].map(c => ({
+  front: `img/snowman-front-${c}.svg`,
+  side: `img/snowman-side-${c}.svg`,
+}));
+export const SNOWMAN_ARM_ART = 'img/snowman-arm.svg';
+
+// The snowman wears the elf's own hat, taken whole from its elf art (src), with its white trim on its own as
+// well (trim) so it can go over the snowman's head. box is where the hat sits in that elf's art (x, y, w, h in
+// elf art units from the art's top-left corner); trimBox is where the trim sits inside the hat.
+export const ELF_HAT_ART = [
+  {
+    front: { src: 'img/elf-hat-front-orange.svg', trim: 'img/elf-hat-trim-front-orange.svg', box: [79.7, 13.74, 108.44, 97.76], trimBox: [1.0, 41.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-orange.svg', trim: 'img/elf-hat-trim-side-orange.svg', box: [13.86, 13.52, 90.58, 80.88], trimBox: [9.14, 11.69, 80.44, 68.18] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-purple.svg', trim: 'img/elf-hat-trim-front-purple.svg', box: [64.32, 13.53, 108.44, 97.76], trimBox: [1.0, 41.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-purple.svg', trim: 'img/elf-hat-trim-side-purple.svg', box: [8.86, 13.6, 90.63, 83.08], trimBox: [1.0, 26.53, 88.63, 55.56] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-red.svg', trim: 'img/elf-hat-trim-front-red.svg', box: [63.32, 14.17, 108.44, 107.76], trimBox: [1.0, 51.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-red.svg', trim: 'img/elf-hat-trim-side-red.svg', box: [14.07, 14.73, 88.18, 82.66], trimBox: [1.0, 21.74, 86.18, 59.92] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-green.svg', trim: 'img/elf-hat-trim-front-green.svg', box: [79.17, 13.49, 108.43, 97.76], trimBox: [1.0, 41.85, 106.43, 54.91] },
+    side: { src: 'img/elf-hat-side-green.svg', trim: 'img/elf-hat-trim-side-green.svg', box: [14.67, 14.65, 87.82, 82.57], trimBox: [1.0, 21.05, 85.82, 60.52] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-blue.svg', trim: 'img/elf-hat-trim-front-blue.svg', box: [81.22, 13.24, 108.44, 107.76], trimBox: [1.0, 51.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-blue.svg', trim: 'img/elf-hat-trim-side-blue.svg', box: [14.18, 13.51, 92.78, 78.69], trimBox: [19.25, 1.0, 72.53, 76.69] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-yellow.svg', trim: 'img/elf-hat-trim-front-yellow.svg', box: [80.83, 13.22, 108.44, 102.77], trimBox: [1.0, 46.85, 106.44, 54.92] },
+    side: { src: 'img/elf-hat-side-yellow.svg', trim: 'img/elf-hat-trim-side-yellow.svg', box: [14.64, 14.16, 92.13, 78.95], trimBox: [15.32, 4.47, 75.81, 73.47] },
+  },
+];
+// The snowball turns plain white as it lands on the elf and becomes snow
+export const SNOWBALL_PLAIN_ART = 'img/snowball-plain.svg';
+
 export const msgSleighAway = (done, total) => _msg`elfexpress_sr_sleigh_away`.replace('{done}', done).replace('{total}', total);
 export const msgSleighCounter = (current, total) => _msg`elfexpress_sleigh_counter`.replace('{current}', current).replace('{total}', total);
 
