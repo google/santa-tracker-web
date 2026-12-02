@@ -22,20 +22,30 @@ const entities = new Entities();
 const emptyFunc = () => {};
 const fallback = require('../en_src_messages.json');
 
+function loadLocaleMessages(lang) {
+  const base = require(`../_messages/${lang}.json`);
+  try {
+    const postcards = require(`../_messages_postcards/${lang}.json`);
+    return Object.assign({}, base, postcards);
+  } catch (e) {
+    return base;
+  }
+}
+
 /**
  * @param {string} lang
  * @param {function(string): ?string} callback
  * @return {function(?string): string}
  */
 function lookup(lang, callback=emptyFunc) {
-  const data = require(`../_messages/${lang}.json`);
+  const data = loadLocaleMessages(lang);
 
   // Support e.g. "fr" for "fr-CA", or "es" for "es-419".
   let similarLangData = null;
   const similarLang = lang.split('-')[0];
   if (similarLang !== lang) {
     try {
-      similarLangData = require(`../_messages/${similarLang}.json`)
+      similarLangData = loadLocaleMessages(similarLang);
     } catch (e) {
       similarLangData = null;
     }
