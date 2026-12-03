@@ -746,7 +746,7 @@ function verifyOneHandMisses(q, teeter, startFloor = 0, startX = DROP_CX, timeMu
   return misses;
 }
 
-const BELT_CAP_BY_WAVE = [4, 5, 5, 6, 6, 7, 7, 8];
+const BELT_CAP_BY_WAVE = [4, 5, 5, 6, 6, 5, 5, 5];
 const BUILD_UP_DUR = 8.0;
 const BREATHER_DUR = 2.0;
 
