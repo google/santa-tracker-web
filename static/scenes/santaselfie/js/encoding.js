@@ -18,29 +18,30 @@ goog.provide('app.encoding');
 
 
 /**
- * Provides run length encoding functions
+ * Run length encoding of beard point states, using only letters and digits so the result stays
+ * short in a URL. Each run is written as its length followed by the state. The state is written
+ * in base 26, as lowercase letters with the last one in uppercase, which is how the end of a
+ * state is told from the next one: one letter for a state below 26, and as many as it takes
+ * for any other.
  */
 app.encoding = {
 
+  /** @const {string} */
+  LETTERS: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+
   /**
-   * @param {string} data
+   * @param {!Array<number>} states one state per beard point
    * @return {string}
    */
-  encode: function(data) {
-    var current = data[0];
+  encode: function(states) {
     var encoded = '';
     var counter = 1;
 
-    for (var i = 0; i < data.length; i++) {
-      var next = data[i + 1];
-
-      if (current === next) {
+    for (var i = 0; i < states.length; i++) {
+      if (states[i] === states[i + 1]) {
         counter++;
       } else {
-        encoded += counter;
-        encoded += current;
-
-        current = data[i + 1];
+        encoded += counter + app.encoding.stateToLetters_(states[i]);
         counter = 1;
       }
     }
@@ -50,26 +51,41 @@ app.encoding = {
 
   /**
    * @param {string} encoded
-   * @return {string}
+   * @param {number} maxStates stop after this many states, however long the runs claim to be
+   * @return {!Array<number>}
    */
-  decode: function(encoded) {
-    var runLengthMatcher = new RegExp('([0-9]+)', 'g');
-    var charMatcher = new RegExp('([A-Za-z])', 'g');
+  decode: function(encoded, maxStates) {
+    var letters = app.encoding.LETTERS;
+    // No beard needs more than a few letters per state. More could not be read as a number.
+    var runMatcher = /([0-9]+)([a-z]{0,5}[A-Z])/g;
+    var states = [];
+    var run;
 
-    var runLengths = encoded.match(runLengthMatcher);
-    var chars = encoded.match(charMatcher);
+    while (states.length < maxStates && (run = runMatcher.exec(encoded))) {
+      var state = run[2].toUpperCase().split('').reduce(function(value, letter) {
+        return value * 26 + letters.indexOf(letter);
+      }, 0);
 
-    var decoded = '';
-
-    for (var i = 0; i < chars.length; i++) {
-      var current = chars[i];
-      var counter = runLengths[i];
-
-      while (counter--) {
-        decoded += current;
+      for (var counter = Number(run[1]); counter > 0 && states.length < maxStates; counter--) {
+        states.push(state);
       }
     }
 
-    return decoded;
+    return states;
+  },
+
+  /**
+   * @param {number} state
+   * @return {string}
+   * @private
+   */
+  stateToLetters_: function(state) {
+    var letters = app.encoding.LETTERS;
+    var written = letters[state % 26];
+
+    for (var rest = Math.floor(state / 26); rest > 0; rest = Math.floor(rest / 26)) {
+      written = letters[rest % 26].toLowerCase() + written;
+    }
+    return written;
   }
 };
