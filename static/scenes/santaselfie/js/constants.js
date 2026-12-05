@@ -43,7 +43,8 @@ app.Constants = {
 
   NEAR_SANTA_DIM: 230,
 
-  // Serialization constants
-  ENCODER: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'.split(''),
+  // The colour the custom spray starts with.
+  DEFAULT_CUSTOM_COLOR: 'a0522d',
+
   INTERACTION_URL_DELAY: 250,
 };
