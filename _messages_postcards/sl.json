@@ -135,7 +135,7 @@
 		"message": "Šviganje čez zasneženo obalo Jersey Shore v Asbury Parku! Starinske okrogle svetilke so osvetljevale leseno promenado, ki vodi do arkad dvorane Convention Hall z bakreno streho nad Atlantskim oceanom."
 	},
 	"postcard_note_new_york": {
-		"message": "Vesele praznike iz New Yorka! Kip svobode je dvignil svojo žarečo baklo nad pristaniščem, medtem ko je stavba Empire State Building v rdečih in zelenih barvah sijala nad bleščečo veduto Manhattna."
+		"message": "Vesele praznike iz New Yorka! Kip svobode je dvignil svojo žarečo baklo nad pristaniščem, medtem ko je Empire State Building v rdečih in zelenih barvah sijal nad bleščečo veduto Manhattna."
 	},
 	"postcard_note_newport": {
 		"message": "Valovi so butali ob zasneženo obalno pot Cliff Walk v Newportu na Rhode Islandu! Visoko na obalni pečini so se veličastni apnenčasti loki dvorca The Breakers svetili v topli zlati svetlobi."
@@ -166,5 +166,287 @@
 	},
 	"postcard_note_seattle": {
 		"message": "Seattle, ki nikoli ne spi in se blešči! Svetleči krožnik stolpa Space Needle, beli loki znanstvenega središča Science Center ter zeleno-beli trajetk so obsijali zaliv Elliott Bay."
+	},
+	"postcard_note_bikini": {
+		"message": "Snežne zamete bomo zamenjali za tople turkizne lagune! Zvezdna svetloba se je nežno lesketala na mirnem koralnem obroču in plažah s palmami pod sanmi."
+	},
+	"postcard_note_majuro": {
+		"message": "Yokwe iz Majura! Sledite traku luči vzdolž ozkega koralnega atola med mirno laguno in širnim Tihim oceanom."
+	},
+	"postcard_note_atafu": {
+		"message": "Mālō ni z majhnega atola Atafu! Ta koralni obroč s kokosovimi palmami obdaja najmirnejšo laguno v Tokelavu – severni jeleni so v enem hitrem krogu obleteli celotno vas."
+	},
+	"postcard_note_auckland": {
+		"message": "Kia ora iz Tāmaki Makaurauja! S sanmi smo se zapeljali mimo rdeče-zeleno osvetljenega stolpa Sky Tower, mestnega obzorja in živahnega pristanišča Waitematā z jahtami, zasidranimi po celotnem zalivu."
+	},
+	"postcard_note_vladivostok": {
+		"message": "Svež morski zrak v Vladivostoku! Na robu zasneženega rta je sijal majhen bel svetilnik Tokarevski, v daljavi pa so se nad prelivom svetlikali stebri mostu Ruski."
+	},
+	"postcard_note_chichi-jima_island": {
+		"message": "Konbanwa s subtropskega otoka Čičidžima! Jelenček Komet je opazil kita grbavca, ki sta skakala iz vode v zalivu Futami pod lesenim razglediščem na vrhu hriba."
+	},
+	"postcard_note_melbourne": {
+		"message": "Drvenje ob reki Yarra v Melbournu! Zeleni tramvaj, ki je del kulturne dediščine, je ropotal čez most Princes Bridge od postaje Flinders Street proti žarečemu stolpu umetniškega središča Arts Centre."
+	},
+	"postcard_note_ambon": {
+		"message": "Selamat malam z otoka začimb Ambon! Svetlo rdeči stolpi mostu Merah Putih so se svetili nad zalivom Ambon, tik nad lesenimi kanuji s plovci."
+	},
+	"postcard_note_fuji": {
+		"message": "Kako osupljiva zimska noč nad goro Fudži! Njen zasneženi vrh se jasno zrcali v mirni gladini jezera Kavagučiko, tik ob toplih obalnih gostiščih."
+	},
+	"postcard_note_yokohama": {
+		"message": "Let nad obalo Minato Mirai v Jokohami! Velikansko panoramsko kolo, skladišče Red Brick Warehouse in hotel v obliki jadra so obsijali zimski zaliv."
+	},
+	"postcard_note_pyongyang": {
+		"message": "Jasna, mrzla noč, ko smo leteli nad Pjongjangom! Ob zamrznjeni reki Taedong so v zimskem snegu tiho stale ukrivljene strehe zgodovinskih vrat Taedong in svetilke mostu Okrju."
+	},
+	"postcard_note_yakutsk": {
+		"message": "Brrr – še severni jeleni so v Jakutsku občutili sibirskih minus štirideset stopinj! Pobeljena drevesa, leseni stolpi starega mestnega jedra in močno osvetljen televizijski stolp so se iskrili nad zasneženimi ulicami."
+	},
+	"postcard_note_irkutsk": {
+		"message": "Kako prijetna zimska noč v Irkutsku! Čipkasta bela lesena polkna na zgodovinskih brunaricah v 130. četrti so toplo žarela ob zasneženi uličici, obsijani z laternami."
+	},
+	"postcard_note_chongqing": {
+		"message": "Kakšno bleščeče gorsko mesto je Čongčing! Stopničaste lesene hiše na kolih v jami Hongja, vgrajene naravnost v strmo pečino ob reki Džjaling, so ob rdečem mostu Čjansimen močno zažarele, ko smo odleteli mimo."
+	},
+	"postcard_note_shanghai": {
+		"message": "Jadramo visoko nad reko Huangpu v Šanghaju! Zgodovinska kamnita pročelja Bunda in futuristični stolpi Pudonga so se bleščali na vodni gladini."
+	},
+	"postcard_note_changsha": {
+		"message": "Letimo nad reko Šiang v mestu Čangša v sveži zimski noči! Pod prazničnim ognjemetom in goro Juelu žarita zlato osvetljeni paviljon Du Fu in paviljon Vandžjang na Oranžnem otoku."
+	},
+	"postcard_note_kowloon": {
+		"message": "Sing Daan Faai Lok iz Kowloona! Tradicionalna džunka z rdečimi jadri je drsela po pristanišču Victoria Harbour mimo zgodovinskega opečnatega stolpa z uro na obali."
+	},
+	"postcard_note_taipei": {
+		"message": "Lep pozdrav iz Tajpeja! Ko smo se dvigali nad bujne drevesne praproti na gori Elephant Mountain, smo občudovali vseh osem svetlečih bambusovih nadstropij nebotičnika Taipei 101, ki se dviga nad mestom."
+	},
+	"postcard_note_denpasar": {
+		"message": "Selamat Hari Natal z Balija! Tople kamnite laterne so obsijale izklesana razpolovljena vrata Candi Bentar, skozi katera se je pod zvezdnim otoškim nebom odpiral pogled na spokojni vrh gore Agung."
+	},
+	"postcard_note_broome": {
+		"message": "Kako čaroben prizor nad zalivom Roebuck Bay v Broomu! Stopnišče do Lune se je kot zlata lestev lesketalo na gladini ob rdečih pečinah in ladjah za nabiranje biserov."
+	},
+	"postcard_note_the_settlement": {
+		"message": "Seveda smo morali obiskati Božični otok! Živo rdeče rakovice so mrgolele po poti, obsijani z laternami, visoko nad zalivom Flying Fish Cove."
+	},
+	"postcard_note_ho_chi_minh_city": {
+		"message": "Chuc Mung Giang Sinh iz mesta Hošiminh! Nizko smo leteli ob vetrovnem nabrežju reke Saigon in občudovali umetelni Bitexco Financial Tower ter njegovo slavno pristajališče za helikopterje, ki se sveti nad nočnim obzorjem."
+	},
+	"postcard_note_lhasa": {
+		"message": "Visoko v zvezdnati Himalaji nad Laso! Poševne belo-rdeče stene palače Potala so se dvigale nad zasneženim trgom Potala in oddaljenimi gorskimi vrhovi."
+	},
+	"postcard_note_bishkek": {
+		"message": "Salam iz Biškeka! Leteli smo nad zasneženim trgom Ala-Too, kjer sta osvetljeni spomenik Manas in muzej iz belega marmorja pod visokimi vrhovi kirgiškega gorovja Ala-Too."
+	},
+	"postcard_note_dushanbe": {
+		"message": "Salom iz Dušanbeja! Leteli smo mimo veličastne rotunde s stebri in široke rebraste turkizne kupole palače Navruz, ki se blešči ob obalnih paviljonih in zasneženih hribih Hissar."
+	},
+	"postcard_note_mount_everest": {
+		"message": "Namaste s strehe sveta! Celo jelenček Prancer se je moral potruditi, da je preletel zasneženi Mount Everest visoko nad majhnimi rumenimi ekspedicijskimi šotori v baznem taboru."
+	},
+	"postcard_note_chiang_mai": {
+		"message": "Sawasdee iz Čjang Maja! Leteči papirnati lampijoni so lebdeli proti severnim hribom, medtem ko so lotosovi šopki s svečkami plavali mimo rdečih opečnatih vrat Tha Phae."
+	},
+	"postcard_note_karachi": {
+		"message": "Adaab iz Karačija! V četrti Clifton, sredi s palmami obdanih potk in spokojnih zelenic, so tople vrtne lučke osvetljevale rožnate in rumene kamnite kupole palače Mohatta."
+	},
+	"postcard_note_islamabad": {
+		"message": "Adaab iz Islamabada! Pod zelenim hribovjem Margalla, nad mirno gladino jezera Rawal, so se dvigali granitni cvetni listi Pakistanskega spomenika."
+	},
+	"postcard_note_zarafshan": {
+		"message": "Salom iz Zarafshana! V puščavi Kizilkum, ob zlatih peščenih sipinah in mirni oazi, obsijani s svetilkami, je stal s turkiznimi ploščicami obložen portal na Svilni poti."
+	},
+	"postcard_note_abu_dhabi": {
+		"message": "Marhaba iz Abu Dabija! Med drsenjem nad zalivom West Corniche smo opazili zlate kupole palače Emirates Palace, ki so se bleščale ob veličastnih modrih stolpnicah Etihad Towers."
+	},
+	"postcard_note_saint-denis": {
+		"message": "Commen i le iz Saint-Denisa! Pod strmimi vulkanskimi klifi območja La Montagne ob Indijskem oceanu, so na rivieri Barachois, obdani s palmami, toplo žarele pastelne verande kreolskih hiš."
+	},
+	"postcard_note_prince_edward_islands": {
+		"message": "Pozdrav s podantarktičnih otokov princa Edvarda! Pod zasneženo goro Pic du Mascarin so svetlo oranžne hiške raziskovalcev, povezane z lesenimi mostiči, nudile toplo in prijetno zavetje."
+	},
+	"postcard_note_taolagnaro": {
+		"message": "Salama iz Taolagnara! Pahljačasti listi popotnikovih palm in beli svetilnik na rtu so obkrožali lesene piroge pod zelenim vrhom Pic Saint Louis."
+	},
+	"postcard_note_antananarivo": {
+		"message": "Manahoana iz Antananariva! Kamnita palača Rova s štirimi stolpiči je visoko na grebenu bedela nad opečnatimi hišami, v valovih posejanimi po pobočju, in drevesi jakarande ob jezeru Anosy."
+	},
+	"postcard_note_nairobi": {
+		"message": "Jambo iz Nairobija! Na savanskih travah Narodnega parka Nairobi sta se pod akacijami ustavili dve žirafi, tik za njima pa sta se dvigala stolpnica KICC s terakotnim pročeljem in mestna silhueta."
+	},
+	"postcard_note_rovaniemi": {
+		"message": "Ljubo doma – v arktičnem krogu! Nad zasneženim laponskim gozdom je zeleno žarel severni sij, medtem ko nas je jelenček Dasher vodil mimo zašiljenih lesenih streh, toplih brunaric in stebrov uličnih svetilk na trgu Božičkove vasi v Rovaniemiju."
+	},
+	"postcard_note_helsinki": {
+		"message": "Helsinško Južno pristanišče se je kar iskrilo od božičnega vzdušja! Ob osvetljenem panoramskem kolesu SkyWheel in rumenem finskem ledolomilcu, zasidranem v ledenem zalivu, so žarele stojnice tržnice Kauppatori in praznična smreka."
+	},
+	"postcard_note_tartu": {
+		"message": "Kakšna prijetna zimska noč na zasneženem trgu Raekoja plats v Tartuju! Nad prazničnimi lesenimi paviljoni tržnice v starem mestnem jedru in osvetljeno božično smreko je toplo žarela lososovo rožnata mestna hiša z urnim stolpom."
+	},
+	"postcard_note_riga": {
+		"message": "Pozdravi iz Rige ob Ziemassvētku! Mestni trg je bil videti kot praznična slikanica, s stopničastimi terakotnimi zatrepi Hiše Bratovščine črnoglavcev, osvetljenimi ob praznični smreki v snegu."
+	},
+	"postcard_note_kaunas": {
+		"message": "Rdeč opečnat okrogel stolp gradu Kaunas in s snegom posuti zatrepi starega mestnega jedra na sotočju rek Nemunas in Neris so žareli kot žerjavica v litovski zimski noči."
+	},
+	"postcard_note_gomel": {
+		"message": "Visoko nad zamrznjeno reko Sož sta zlata neoklasicistična palača Rumjancev-Paskevič in njen urni stolp osvetljevala zasnežene terase parka in obokan most v Gomelu."
+	},
+	"postcard_note_odessa": {
+		"message": "Zimski pozdravi iz Odese! Tiho smo drseli nad Trgom Teatralnaja, medtem ko je svež sneg prekrival ukrivljene oboke in zeleno bakreno kupolo operne hiše."
+	},
+	"postcard_note_beirut": {
+		"message": "Zimska čarobnost nedaleč od Bejruta! Preleteli smo zasnežene vrhove Libanona in zajadrali nad Baalbek, kjer se je šest mogočnih rimskih stebrov in Bakhov tempelj dvigalo visoko nad strnjene, s snegom pobeljene strehe."
+	},
+	"postcard_note_damascus": {
+		"message": "Marhaba iz Damaska! Z dvorišča v tradicionalnem slogu ablaq s črtastimi kamni in osmerokotnim vodnjakom se je širil vonj po pomarančah, po gori Qasioun v ozadju pa je bilo posejanih na tisoče toplih hišnih luči."
+	},
+	"postcard_note_jerusalem": {
+		"message": "Pogled čez dolino, od mlina na veter Montefiore iz belega kamna in hišk z rdečimi strehami v soseski Mishkenot Sha'ananim, je razkril starodavna, zlatorumena apnenčasta obzidja in oglate stolpe citadele, ki so sijali v noči."
+	},
+	"postcard_note_alexandria": {
+		"message": "Kakšen pogled na vzhodno pristanišče Aleksandrije! Žareči nagnjeni disk Aleksandrijske knjižnice in zlata Qaitbayeva citadela sta sijala čez zaliv, posejan z zibajočimi se lesenimi ribiškimi čolni."
+	},
+	"postcard_note_lagos": {
+		"message": "Ẹ kú ọdún iz Lagosa! Zrak je bil poln praznične energije, ko so naše sani drsele čez zlate kable mostu Lekki-Ikoyi, ki povezuje Ikoyi in Lekki, proti svetlemu obzorju otoka Victoria."
+	},
+	"postcard_note_abuja": {
+		"message": "Ogromna granitna kupola skale Aso se je bočila pod zvezdami, medtem ko smo leteli nad elegantnimi belimi mestnimi vrati Abuje v obliki črke H in svetlečimi fontanami parka Millennium Park."
+	},
+	"postcard_note_tirana": {
+		"message": "Gezuar Krishtlindjet iz Tirane! Po stopničastem pročelju Tiranske piramide so se vzpenjale praznične luči, zraven bulvarjev, obsijanih z lučkami, in zasnežene gore Dajti."
+	},
+	"postcard_note_belgrade": {
+		"message": "Snežni pozdravi iz Beograda! Leteli smo mimo osvetljenega baročnega urnega stolpa in opečnatega obzidja trdnjave Kalemegdan, ki bdi nad Savo, v daljavi pa je žarel vitki steber mostu Ada."
+	},
+	"postcard_note_salzburg": {
+		"message": "Tiha noč, zasnežena noč v Salzburgu! Visoko nad pastelnimi pročelji ob reki Salzach so se pobeljene stene trdnjave Hohensalzburg bleščale na ozadju alpskih vršacev."
+	},
+	"postcard_note_stockholm": {
+		"message": "Drsenje nad ledenimi vodami Stockholma! Zlate Tri krone na vrhu rdečega opečnatega stolpa stockholmske mestne hiše so sijale čez kamniti most proti prijaznim streham starega mestnega jedra Gamla Stan."
+	},
+	"postcard_note_luxembourg": {
+		"message": "Kakšna pravljična dolina v Luksemburgu! Visoko na zasneženi pečini, nad hišami s skrilastimi strehami v soseski Grund ob reki Alzette, so se svetili kamniti oboki utrdbe Casemates du Bock."
+	},
+	"postcard_note_monte_carlo": {
+		"message": "Jadranje nad bleščečo sredozemsko obalo Monte Carla! Kupole igralnice iz obdobja belle époque so se bleščale na terasastem pobočju nad pristaniščem Port Hercule, polnim sijočih jaht."
+	},
+	"postcard_note_essaouira": {
+		"message": "Essaouira je nocoj res upravičila vzdevek Vetrovno mesto – zaradi sunkov atlantskega vetra je bil pristanek še kako razburljiv! Pod našimi sanmi je ob vrstah svetlo modrih lesenih ribiških čolnov zlato žarela utrdba Sqala du Port."
+	},
+	"postcard_note_koudougou": {
+		"message": "Topla sahelska noč v Koudougouju! Domačije z zemeljskimi dvorišči, okrašene z geometrijskimi burkinafaškimi vzorci, in starodavni baobabi s širokimi debli so žareli zraven rdeče glinenih avenij, obsijanih z laternami."
+	},
+	"postcard_note_accra": {
+		"message": "Afehyia Pa iz Akre! Na trgu Black Star Square je pod zlatimi žarometi sijal beli Slavolok neodvisnosti, obdan z avenijami s palmami in poslikanimi ribiškimi kanuji."
+	},
+	"postcard_note_dakar": {
+		"message": "Kako topla atlantska noč v Dakarju! Pastelno oker in terakotne hiše vzdolž upognjenega zaliva pristanišča na otoku Gorée so žarele ob pisanih lesenih senegalskih pirogah na mirnem morju."
+	},
+	"postcard_note_lisbon": {
+		"message": "Boa noite iz Lizbone! Izklesani apnenčasti balkoni in stražni stolpiči Belemskega stolpa so zlato žareli na bregu reke Tagus, v ozadju pa se je svetil most 25 de Abril."
+	},
+	"postcard_note_bilbao": {
+		"message": "Eguberri on iz Bilbaa! Ob reki Nervión smo švignili mimo drznega rdečega portala mostu La Salve in bleščečih titanovih jader Guggenheimovega muzeja."
+	},
+	"postcard_note_swansea": {
+		"message": "Nadolig Llawen iz Walesa! Na rtu zaliva Swansea Bay sta pobeljen osmerokotni svetilnik Mumbles in viktorijanski pomol usmerjala naše sani po vijugasti promenadi."
+	},
+	"postcard_note_liverpool": {
+		"message": "Liverpoolsko nabrežje ob reki Mersey je kar žarelo! Opečnate kolonade pristanišča Royal Albert Dock in veličastna kamnita pročelja stavb na obrežju Pier Head so se toplo zrcalili v vodi pristanišča."
+	},
+	"postcard_note_edinburgh": {
+		"message": "Ledeno mrzla škotska noč v Edinburgu! Visoko na vulkanski skali Castle Rock so osvetljeni kamniti zidovi Edinburškega gradu bdeli nad pravljično okrašenimi drevesi v parku Princes Street Gardens."
+	},
+	"postcard_note_dublin": {
+		"message": "Vesel božič iz Dublina! Tri starinske svetilke so krasile bel litoželezni lok mostu Ha'penny Bridge, ki je povezoval ulice stare soseske Temple Bar čez reko Liffey."
+	},
+	"postcard_note_grytviken": {
+		"message": "Na podantarktičnem otoku Južna Georgia sta polarna postaja z rdečo streho v Grytviknu in raziskovalna ladja v zalivu King Edward Cove toplo sijali pod nazobčanimi vrhovi, ovitimi v ledenike."
+	},
+	"postcard_note_punta_arenas": {
+		"message": "Na robu Patagonije, v mestu Punta Arenas! Pisane hiše s pločevinastimi strehami na pobočju in obrabljeni leseni piloti starega pomola Loreto so žareli ob zvezdnati Magellanovi ožini."
+	},
+	"postcard_note_buenos_aires": {
+		"message": "Buenas noches iz Buenos Airesa! Ob opečnatih dokih v predelu Puerto Madero se je nad mirno gladino pristanišča elegantno dvigal slok bel steber mostu Puente de la Mujer."
+	},
+	"postcard_note_cordoba": {
+		"message": "Park Sarmiento v Córdobi je nocoj svetlo sijal! Svetilnik Faro del Bicentenario se je kot velikansko lesketajoče se božično drevo dvigal nad drevesi jakarande, belim obokanim mostom in mirno laguno."
+	},
+	"postcard_note_bogota": {
+		"message": "Visoko v Andih nad Bogoto! Jadrali smo nad slikovitimi balkoni soseske La Candelaria in utripajočimi lučkami, medtem ko se je žičnica vzpenjala proti osvetljenemu svetišču na vrhu hriba Monserrate."
+	},
+	"postcard_note_coco_solo": {
+		"message": "Opazovanje ladij, ki plujejo skozi Panamski prekop pri kraju Coco Solo! Zlate luči so v nizih osvetljevale ogromne komore zapornic, v ozadju pa se je nad kanalom elegantno raztezal most Puente Atlántico."
+	},
+	"postcard_note_charleston": {
+		"message": "Prijeten večer v Charlestonu v nižini Lowcountry! Pastelne jurijanske meščanske hiše v soseski Rainbow Row so toplo sijale za palmami in starinskimi uličnimi svetilkami ob stari tlakovani ulici."
+	},
+	"postcard_note_ottawa": {
+		"message": "Vesel božič iz prestolnice Kanade! Stolp miru in zelene bakrene strehe predela Parliament Hill so se svetili visoko nad zamrznjeno reko Ottawa. Čas za ocvrto pecivo beaver tail, preden odletimo naprej!"
+	},
+	"postcard_note_toronto": {
+		"message": "Vesele praznike iz Toronta! Preko temnih voda Ontarijskega jezera sta naše sani v zimsko noč pospremila mogočni stolp CN Tower in žareča modra kupola stadiona Rogers Centre."
+	},
+	"postcard_note_sault_ste_marie": {
+		"message": "Kjer se Gornje jezero sreča z Huronskim jezerom v mestecu Sault Ste. Marie! Staro poslopje kanala iz rdečega peščenjaka in obsijani jekleni loki mostu International Bridge so se bleščali nad ledeno reko."
+	},
+	"postcard_note_nashville": {
+		"message": "Harmonična noč nad parkom Centennial v Nashvillu! Zlato obsijani klasični stebri Partenona so se zrcalili v mirni gladini jezera Watauga, zraven pa so v soju prazničnih lučk žarela drevesa parka."
+	},
+	"postcard_note_new_orleans": {
+		"message": "Iz Francoske četrti v New Orleansu sta se širila džez in praznično veselje! Balkoni z ograjami iz kovanega železa, okrašeni s praprotjo, in plinske svetilke so žareli, ko je mimo peljal starinski tramvaj."
+	},
+	"postcard_note_chicago": {
+		"message": "Vesele praznike iz vetrovnega mesta! Celo jelenček Rudolf je opazil svoj odsev v poliranih srebrnih krivuljah skulpture Cloud Gate, v zasneženem parku Millennium Park pod svetlim obzorjem Chicaga."
+	},
+	"postcard_note_monterrey": {
+		"message": "Feliz Navidad iz Monterreya! Tople svetilke na sprehajališču so spremljale vijugasti kanal Paseo Santa Lucia mimo starega opečnatega plavža v parku Fundidora pod goro Cerro de la Silla."
+	},
+	"postcard_note_guadalajara": {
+		"message": "Iz Guadalajare so se dvigale tople melodije mariačijev! Okrasti oboki kompleksa Hospicio Cabañas in pretanjeno okrašen paviljon iz kovanega železa na trgu so sijali, obdani z vrstami modre agave."
+	},
+	"postcard_note_mexico_city": {
+		"message": "Feliz Navidad iz Ciudada de Mexico! Marmorna palača Palacio de Bellas Artes je s svojo kupolo, prekrito s ploščicami v ognjičevih in smaragdnih odtenkih, žarela ob božičnih zvezdah in z laternami obsijanem parku Alameda Central."
+	},
+	"postcard_note_cabo_san_lucas": {
+		"message": "Buenas noches tam, kjer se srečata Tihi ocean in Kalifornijski zaliv! V mestu Cabo San Lucas se je zlati peščeni lok plaže Lover's Beach vil vse do skalne formacije El Arco in kaktusov cardón na pečinah."
+	},
+	"postcard_note_el_paso": {
+		"message": "Poglejte zvezdo na gori, ki sije nad El Pasom! Pod razgibanim grebenom gorovja Franklin so topli papirnati lampijoni krasili puščavske zidove iz sušenih opek."
+	},
+	"postcard_note_colorado_springs": {
+		"message": "Jasna noč v Skalnem gorovju nad Colorado Springsom! S snegom posuti stebri iz rdečega peščenjaka v parku Garden of the Gods so žareli pred veličastnim očakom Pikes Peak."
+	},
+	"postcard_note_boulder": {
+		"message": "Svež gorski zrak nad Boulderjem v Koloradu! Praznične lučke so krasile leseno verando stare restavracije Chautauqua Dining Hall, ki stoji tik pod zasneženimi skalnimi ploščami Flatirons."
+	},
+	"postcard_note_phoenix": {
+		"message": "V Phoenixu v Arizoni nas je pozdravil topel puščavski vetrič! Zlate papirnate svetilke in visoki kaktusi saguaro so žareli vzdolž vrtnih potk ob rdečih skalah parka Papago."
+	},
+	"postcard_note_tucson": {
+		"message": "Opazovanje zvezd nad puščavo Sonora v Tucsonu! Ogromni razvejani kaktusi saguaro so strumno stali na skalnatih pobočjih pod žarečimi belimi kupolami teleskopov na grebenu."
+	},
+	"postcard_note_los_angeles": {
+		"message": "Jadranje nad Hollywoodskimi griči v Los Angelesu! Še Rudolfov rdeči nosek je prispeval k nočnemu sijaju nad slovitim belim napisom Hollywood, visokimi palmami in tisočerimi lučmi velemesta."
+	},
+	"postcard_note_las_vegas": {
+		"message": "Kakšna bleščeča predstava v Las Vegasu! Zlato ožarjene plešoče fontane so se dvigale iz lagune ob pravljično okrašenih puščavskih palmah in bleščečem se panoramskem kolesu."
+	},
+	"postcard_note_yosemite": {
+		"message": "Kako osupljiv razgled na dolino Yosemite! Z mesečino obsijana stena El Capitan, zasnežena gora Half Dome in srebrnkasti slap Bridalveil Fall so kraljevali nad toplo osvetljeno brunarico in reko Merced."
+	},
+	"postcard_note_san_francisco": {
+		"message": "Nad mostom Golden Gate v San Franciscu je nocoj jasno nebo! Preleteli smo Golden Gate in se usmerili proti otoku Alcatraz, stolpu Coit Tower in bleščeči silhueti mesta nad temnim zalivom."
+	},
+	"postcard_note_redding": {
+		"message": "Praznični pozdravi nad reko Sacramento v Reddingu! Slok bel pilon in turkizna steklena ploščad mostu Sundial Bridge sta se svetila pod zasneženo goro Mount Shasta."
+	},
+	"postcard_note_portland": {
+		"message": "Razgled z gričev West Hills v Portlandu v Oregonu! Laterne ob luninem mostu v japonskem vrtu in zeleni oboki mostu St. Johns so žareli pod mogočnim vulkanom Mount Hood."
+	},
+	"postcard_note_lihue": {
+		"message": "Mele Kalikimaka iz mesteca Lihue na otoku Kauai! Bela trakova slapov Wailua sta padala v džungelski tolmun, svetilnik Ninini Point pa je vodil naše sani vzdolž obale, obdane s palmami."
 	}
 }

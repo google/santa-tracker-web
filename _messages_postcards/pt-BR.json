@@ -135,7 +135,7 @@
 		"message": "Curtindo a brisa gelada na costa de Jersey, em Asbury Park! Os antigos postes iluminavam o píer de madeira que leva ao teatro Convention Hall e seu telhado de cobre, acima das ondas do Atlântico."
 	},
 	"postcard_note_new_york": {
-		"message": "Happy Holidays! Chegamos em Nova York! A Estátua da Liberdade erguia sua tocha brilhante sobre o porto, enquanto o Empire State brilhava em vermelho e verde além do horizonte cintilante de Manhattan."
+		"message": "\"Happy Holidays\" de Nova York! A Estátua da Liberdade ergueu sua tocha brilhante sobre o porto, enquanto o Empire State Building brilhava em vermelho e verde sobre os arranha-céus de Manhattan."
 	},
 	"postcard_note_newport": {
 		"message": "Ondas quebram ao longo do Cliff Walk coberto de neve em Newport, Rhode Island! No alto do penhasco à beira-mar, os grandes arcos de calcário da mansão The Breakers brilhavam com uma luz dourada e quente."
@@ -166,5 +166,287 @@
 	},
 	"postcard_note_seattle": {
 		"message": "Sem sono e cintilando em Seattle! O disco brilhante da torre Space Needle, os arcos brancos do Science Center e uma balsa colorida brilharam com tudo na Baía de Elliott."
+	},
+	"postcard_note_bikini": {
+		"message": "Troquei a neve por lagoas azuis de águas quentinhas! As estrelas brilhavam, iluminando os corais e as palmeiras das praias tranquilas lá embaixo do meu trenó."
+	},
+	"postcard_note_majuro": {
+		"message": "\"Yokwe\" de Majuro! Segui as luzes ao longo do estreito atol de corais que divide as águas calmas da lagoa e a imensidão do Oceano Pacífico."
+	},
+	"postcard_note_atafu": {
+		"message": "\"Mālō ni\" de Atafu! Esse atol de corais cheio de coqueiros cerca a lagoa mais tranquila de Tokelau. As renas deram uma voltinha (literalmente) e passaram por toda a vila de uma vez."
+	},
+	"postcard_note_auckland": {
+		"message": "\"Kia ora\" de Tāmaki Makaurau! Passamos com o trenó pela Sky Tower, iluminada em vermelho e verde, pelos arranha-céus da cidade e pelo movimentado porto de Waitematā, com iates ancorados na baía."
+	},
+	"postcard_note_vladivostok": {
+		"message": "Nada como a brisa do mar em Vladivostok para refrescar! O pequeno farol branco de Tokarevsky brilhava na ponta da península coberta de neve, e dava para ver ao longe as torres iluminadas da ponte Russky, lá do outro lado do estreito."
+	},
+	"postcard_note_chichi-jima_island": {
+		"message": "\"Konbanwa\" da ilha subtropical de Chichi-jima! Minha rena Cometa viu duas baleias-jubarte saltando na Baía de Futami, em frente ao mirante de madeira no topo do morro."
+	},
+	"postcard_note_melbourne": {
+		"message": "Sobrevoando o rio Yarra em Melbourne! Um antigo bonde verde cruzava a ponte Princes, vindo da estação Flinders Street em direção à torre iluminada do Arts Centre."
+	},
+	"postcard_note_ambon": {
+		"message": "\"Selamat malam\" da ilha de Ambon! As torres vermelhas da ponte Merah Putih brilhavam sobre a baía de Ambon, cheia de canoas de madeira."
+	},
+	"postcard_note_fuji": {
+		"message": "Que noite linda para sobrevoar o Monte Fuji no inverno! O pico nevado se reflete como um espelho nas águas tranquilas do Lago Kawaguchiko, ao lado de pousadas aconchegantes."
+	},
+	"postcard_note_yokohama": {
+		"message": "Sobrevoando a orla de Minato Mirai em Yokohama! A roda-gigante, o antigo armazém e o hotel em forma de vela iluminam a baía no inverno."
+	},
+	"postcard_note_pyongyang": {
+		"message": "Era uma noite clara e fria nos céus de Pyongyang! Junto às águas congeladas do rio Taedong, os telhados curvos do histórico Portão Taedong e as luzes da ponte Okryu estavam enfeitados pela neve nessa noite tranquila de inverno."
+	},
+	"postcard_note_yakutsk": {
+		"message": "Brrr, até as renas sentiram o frio siberiano de Yakutsk! As árvores com galhos nevados, as torres de madeira da Cidade Velha e a antena de TV iluminada brilhavam sobre a cidade coberta de branco."
+	},
+	"postcard_note_irkutsk": {
+		"message": "Que noite de inverno aconchegante em Irkutsk! Pelas janelas entalhadas, vimos as luzes das antigas casas de madeira ajudando as lanternas a iluminar as ruas históricas cobertas de neve."
+	},
+	"postcard_note_chongqing": {
+		"message": "Que lindas as montanhas de Chongqing! Construídas no penhasco junto ao rio Jialing, as casas de palafitas de madeira na caverna Hongya iluminavam a paisagem da ponte Qiansimen."
+	},
+	"postcard_note_shanghai": {
+		"message": "Sobrevoando o rio Huangpu em Xangai! As fachadas de pedra históricas do Bund e as torres futuristas de Pudong brilhavam na água."
+	},
+	"postcard_note_changsha": {
+		"message": "Sobrevoando o rio Xiang de Changsha em uma noite fria de inverno! Abaixo, o pavilhão Du Fu, iluminado em dourado, e o pavilhão Wangjiang, na Ilha Orange, brilham sob os fogos de artifício ao pé da montanha Yuelu."
+	},
+	"postcard_note_kowloon": {
+		"message": "\"Sing Daan Faai Lok\" de Kowloon! Um barco tradicional com velas vermelhas navegava pelo Victoria Harbour, passando pela histórica torre do relógio na orla."
+	},
+	"postcard_note_taipei": {
+		"message": "Um abraço de Taipé! Depois de sobrevoar a vegetação da Montanha do Elefante, vimos o arranha-céu Taipei 101 brilhando sobre a cidade."
+	},
+	"postcard_note_denpasar": {
+		"message": "\"Selamat Hari Natal\" de Bali! Lanternas de pedra iluminavam um antigo portal tradicional, chamado candi bentar, emoldurando o pico do Monte Agung sob o céu estrelado da ilha."
+	},
+	"postcard_note_broome": {
+		"message": "Que vista mágica da Baía de Roebuck em Broome! A Escada para a Lua brilhava sobre as águas, ao lado dos penhascos vermelhos e dos barcos de pérolas."
+	},
+	"postcard_note_the_settlement": {
+		"message": "Claro que a gente precisava visitar a Ilha Christmas! Caranguejos vermelhos corriam pelo caminho iluminado por lanternas acima de Flying Fish Cove."
+	},
+	"postcard_note_ho_chi_minh_city": {
+		"message": "\"Chuc Mung Giang Sinh\" da Cidade de Ho Chi Minh! Navegamos pelo rio Saigon para admirar o arranha-céu Bitexco Financial Tower e seu famoso heliporto iluminando a noite."
+	},
+	"postcard_note_lhasa": {
+		"message": "Entre as estrelas do Himalaia, sobrevoando Lhasa! As paredes inclinadas em brancas e vermelhas inclinadas do Palácio de Potala se erguiam acima da Praça de Potala, coberta de neve, e dos picos das montanhas distantes."
+	},
+	"postcard_note_bishkek": {
+		"message": "\"Salam\" de Bishkek! Passamos pela praça Ala-Too, coberta de neve, onde vimos o monumento Manas iluminado e o museu de mármore branco aos pés dos imponentes picos de Ala-Too, no Quirguistão."
+	},
+	"postcard_note_dushanbe": {
+		"message": "\"Salom\" de Dushanbe! Passamos pela grande rotunda com colunas do Palácio Navruz e pela ampla cúpula turquesa que brilha ao lado dos gazebos à beira do lago e das colinas de Hissar cobertas de neve!"
+	},
+	"postcard_note_mount_everest": {
+		"message": "\"Namastê\" do topo do mundo! Até a rena Corredora teve que se puxar para passar pelo cume nevado do Monte Everest, acima das barraquinhas amarelas do acampamento base."
+	},
+	"postcard_note_chiang_mai": {
+		"message": "\"Sawasdee\" de Chiang Mai! Lanternas de papel subiam em direção às colinas do norte, enquanto pequenas velas de lótus flutuavam pelo portão Tha Phae, de tijolos vermelhos."
+	},
+	"postcard_note_karachi": {
+		"message": "\"Adaab\" de Karachi! Lanternas de jardim iluminam as cúpulas de pedra amarela e rosa do Palácio Mohatta, em meio a caminhos cercados por palmeiras e gramados tranquilos em Clifton."
+	},
+	"postcard_note_islamabad": {
+		"message": "\"Adaab\" de Islamabad! Aos pés das colinas verdejantes de Margalla, as pétalas de granito do Monumento do Paquistão se abriam sobre o tranquilo lago Rawal."
+	},
+	"postcard_note_zarafshan": {
+		"message": "\"Salom\" de Zarafshan! No deserto de Kyzylkum, vimos um arco da Rota da Seda com azulejos turquesa ao lado de dunas de areia dourada e um oásis tranquilo iluminado por lanternas."
+	},
+	"postcard_note_abu_dhabi": {
+		"message": "\"Marhaba\" de Abu Dhabi! Sobrevoando a baía de West Corniche, avistamos as cúpulas douradas do Emirates Palace brilhando ao lado das imponentes torres azuis das Etihad Towers."
+	},
+	"postcard_note_saint-denis": {
+		"message": "\"Commen i le\" de Saint-Denis! As varandas em tons pastel ao longo da orla de Barachois, repleta de palmeiras, brilhavam sob os penhascos vulcânicos íngremes de La Montagne, juntinho ao Oceano Índico!"
+	},
+	"postcard_note_prince_edward_islands": {
+		"message": "\"Hello\" das Ilhas do Príncipe Eduardo, na região subantártica! As bases de pesquisa pintadas de cor de laranja, com suas passarelas de madeira, se destacavam na base do Pico Mascarin, coberto de neve."
+	},
+	"postcard_note_taolagnaro": {
+		"message": "\"Salama\" de Taolagnaro! As árvores-do-viajante, com seu formato de leque, e o farol branco emolduram as canoas de madeira aos pés de todo o verde do Pic Saint Louis."
+	},
+	"postcard_note_antananarivo": {
+		"message": "\"Manahoana\" de Antananarivo! No topo da colina, o palácio de pedra Rova, com quatro torres, tinha vista para as casas de tijolos na encosta e para os jacarandás ao lado do lago Anosy."
+	},
+	"postcard_note_nairobi": {
+		"message": "\"Jambo\" de Nairóbi! Na savana do Parque Nacional de Nairóbi, duas girafas descansam sob as acácias, com a torre KICC de terracota e os edifícios da cidade ao fundo."
+	},
+	"postcard_note_rovaniemi": {
+		"message": "De volta ao lar no Círculo Polar Ártico! A aurora boreal verde brilhava acima da floresta nevada da Lapônia enquanto as renas nos guiavam pelos telhados cônicos de madeira, pelas cabanas de madeira aconchegantes e pelas lanternas da praça da vila de Rovaniemi."
+	},
+	"postcard_note_helsinki": {
+		"message": "O Porto Sul de Helsinque estava em pleno clima natalino! As barracas iluminadas da Praça do Mercado e a árvore de Natal brilhavam ao lado da roda-gigante SkyWheel e do quebra-gelo finlandês amarelo ancorado na baía congelada."
+	},
+	"postcard_note_tartu": {
+		"message": "Que noite de inverno aconchegante em meio à neve na Raekoja Plats, em Tartu! A Prefeitura cor-de-rosa e sua torre do relógio brilhavam sobre os pavilhões festivos de madeira do mercado da Cidade Velha e a árvore de Natal iluminada."
+	},
+	"postcard_note_riga": {
+		"message": "\"Ziemassvētku\" de Riga! A praça da Prefeitura parecia um livro de histórias, com o telhado do Palacete das Cabeças Negras iluminado ao lado de uma árvore de Natal na neve."
+	},
+	"postcard_note_kaunas": {
+		"message": "Na confluência dos rios Nemunas e Neris, a torre redonda de tijolos vermelhos do Castelo de Kaunas e os telhados da Cidade Velha cobertos de neve reluziam na noite de inverno da Lituânia!"
+	},
+	"postcard_note_gomel": {
+		"message": "No alto do rio Sozh congelado, o Palácio Rumyantsev-Paskevich, em estilo neoclássico, e sua torre do relógio brilhavam sobre os terraços do parque cobertos de neve e a ponte em arco do rio em Gomel!"
+	},
+	"postcard_note_odessa": {
+		"message": "Saudações de inverno de Odessa! Deslizamos pelo céu sobre a Praça Teatralna enquanto a neve fresca cobria os arcos curvos e a cúpula de cobre verde da Ópera."
+	},
+	"postcard_note_beirut": {
+		"message": "A magia do inverno perto de Beirute! Atravessando os picos nevados do Líbano, passamos por Baalbek, onde seis imponentes colunas romanas e o Templo de Baco se erguiam acima dos telhados cobertos de neve."
+	},
+	"postcard_note_damascus": {
+		"message": "\"Marhaba\" de Damasco! O aroma de laranjas vinha de um pátio tradicional de pedra ablaq listrada e sua fonte octogonal, com milhares de luzes das casas pontilhando o monte Qasioun ao fundo."
+	},
+	"postcard_note_jerusalem": {
+		"message": "Olhando para o vale do moinho de vento Montefiore e das casas de telhado vermelho de Mishkenot Sha'ananim, as antigas muralhas de calcário dourado e as torres quadradas da Cidadela brilhavam na noite!"
+	},
+	"postcard_note_alexandria": {
+		"message": "Que vista incrível do Porto de Alexandria! O telhado em disco inclinado da Bibliotheca Alexandrina e a Cidadela de Qaitbay brilhavam na baía, além dos barcos de pesca de madeira balançando sobre as ondas."
+	},
+	"postcard_note_lagos": {
+		"message": "\"Ẹ kú ọdún\" de Lagos! O clima de fim de ano estava no ar enquanto nosso trenó voava sobre os cabos dourados da ponte Lekki-Ikoyi, que liga Ikoyi e Lekki em direção ao horizonte iluminado da Ilha Victoria."
+	},
+	"postcard_note_abuja": {
+		"message": "O enorme monte de granito de Aso Rock surgiu sob as estrelas quando sobrevoamos o elegante Portão da Cidade de Abuja, em forma de H, e as fontes brilhantes do Millennium Park!"
+	},
+	"postcard_note_tirana": {
+		"message": "\"Gezuar Krishtlindjet\" de Tirana! A Pirâmide de Tirana estava decorada com luzinhas, ao lado de avenidas iluminadas por lanternas e do Monte Dajti, coberto de neve."
+	},
+	"postcard_note_belgrade": {
+		"message": "Um abraço nevado de Belgrado! Passamos pela Torre do Relógio barroca iluminada e pelas muralhas de tijolos da Fortaleza de Kalemegdan, com vista para o rio Sava e a torre brilhante da ponte Ada."
+	},
+	"postcard_note_salzburg": {
+		"message": "Noite feliz, noite de neve em Salzburgo! Bem no alto, com vista para as casas em tons pastel às margens do rio Salzach, as paredes brancas da Fortaleza de Hohensalzburg brilhavam junto aos picos alpinos."
+	},
+	"postcard_note_stockholm": {
+		"message": "Voando sobre as águas geladas de Estocolmo! As três coroas douradas no topo da torre de tijolos vermelhos da Prefeitura de Estocolmo brilhavam sobre a ponte de pedra em direção aos telhados de Gamla Stan."
+	},
+	"postcard_note_luxembourg": {
+		"message": "A Cidade de Luxemburgo parece um conto de fadas! Os arcos de pedra das Casemates du Bock brilhavam no alto do penhasco nevado acima das casas com telhado de ardósia do Grund, ao longo do rio Alzette."
+	},
+	"postcard_note_monte_carlo": {
+		"message": "Vendo a costa do Mediterrâneo do alto em Monte Carlo! As cúpulas da Belle Époque do cassino brilhavam na encosta acima de um porto cheio de iates iluminados em Port Hercule."
+	},
+	"postcard_note_essaouira": {
+		"message": "Hoje Essaouira mostrou por que é conhecida como \"Cidade dos Ventos\". As rajadas do Atlântico deixaram o pouso bem emocionante! Abaixo do nosso trenó, a Sqala du Port dourada brilhava ao lado de fileiras de barcos de pesca de madeira pintados de azul vivo."
+	},
+	"postcard_note_koudougou": {
+		"message": "Uma noite aconchegante do Sahel em Koudougou! Casas com pátios de terra decoradas com padrões geométricos de Burkinabe e antigos baobás de troncos largos brilhavam nas avenidas de argila vermelha iluminadas por lanternas."
+	},
+	"postcard_note_accra": {
+		"message": "\"Afehyia Pa\" de Acra! Na Praça da Estrela Negra, a ampla curva branca do Arco da Independência se destaca sob os holofotes dourados, ao lado de avenidas ladeadas por palmeiras e canoas de pesca pintadas."
+	},
+	"postcard_note_dakar": {
+		"message": "Em Dacar, faz calor na noite de Natal! As casas em tons de ocre e terracota ao longo do porto da Ilha de Gorée brilhavam no mar calmo, cheio das típicas canoas de madeira coloridas do Senegal."
+	},
+	"postcard_note_lisbon": {
+		"message": "Boa noite de Lisboa! Vimos luzes nas varandas e mirantes de calcário esculpido da Torre de Belém, na margem do rio Tejo, com a ponte 25 de Abril brilhando ao fundo."
+	},
+	"postcard_note_bilbao": {
+		"message": "\"Eguberri on\" de Bilbao! Ao longo do rio Nervión, passamos pelo portal vermelho da ponte de La Salve e pelas velas de titânio do Museu Guggenheim."
+	},
+	"postcard_note_swansea": {
+		"message": "\"Nadolig Llawen\" do País de Gales! Na ponta da Baía de Swansea, o farol de Mumbles e o píer vitoriano guiaram nosso trenó sobre o calçadão."
+	},
+	"postcard_note_liverpool": {
+		"message": "A orla de Liverpool estava brilhando no rio Mersey! As colunas de tijolos vermelhos do Royal Albert Dock e as grandes fachadas de pedra do Pier Head se refletiam nas águas."
+	},
+	"postcard_note_edinburgh": {
+		"message": "Uma noite fria em Edimburgo, na Escócia! No topo da rocha vulcânica Castle Rock, as muralhas de pedra iluminadas do Castelo de Edimburgo vigiavam as árvores iluminadas dos jardins da Princes Street."
+	},
+	"postcard_note_dublin": {
+		"message": "\"Happy Christmas\" de Dublin! Três antigas lanternas enfeitam o arco de ferro branco da ponte Ha'penny, que liga as ruas históricas de Temple Bar ao outro lado do rio Liffey."
+	},
+	"postcard_note_grytviken": {
+		"message": "Na Geórgia do Sul, uma ilha subantártica, a estação polar de Grytviken, com seu telhado vermelho, e um navio de pesquisa na enseada de King Edward Cove brilhavam sob os picos irregulares das montanhas cobertas por geleiras."
+	},
+	"postcard_note_punta_arenas": {
+		"message": "Nos confins da Patagônia, em Punta Arenas! As casas coloridas com telhado de zinco na encosta e as pilastras de madeira desgastadas do antigo píer Loreto brilhavam nas águas do Estreito de Magalhães, sob o céu estrelado."
+	},
+	"postcard_note_buenos_aires": {
+		"message": "\"Buenas noches\" de Buenos Aires! Ao longo das docas de Puerto Madero, o elegante mastro branco da Puente de la Mujer se inclinava sobre as águas calmas do porto."
+	},
+	"postcard_note_cordoba": {
+		"message": "O Parque Sarmiento de Córdoba estava brilhando hoje à noite! O Faro del Bicentenario parecia uma árvore de Natal gigante ao lado dos jacarandás, da ponte de arco branca e da lagoa calma."
+	},
+	"postcard_note_bogota": {
+		"message": "No alto dos Andes, acima de Bogotá! Passamos pelas sacadas coloridas de La Candelaria e pelos alumbrados brilhantes enquanto o teleférico de Monserrate subia até o santuário iluminado no topo da colina."
+	},
+	"postcard_note_coco_solo": {
+		"message": "Assistindo os navios passarem pelo Canal do Panamá em Coco Solo! Luzes douradas brilhantes iluminavam as enormes câmaras da eclusa, com a elegante ponte do Atlântico atravessando o canal ao fundo."
+	},
+	"postcard_note_charleston": {
+		"message": "Uma noite agradável em Charleston! As casas georgianas em tons pastel da Rainbow Row brilhavam atrás das palmeiras e dos antigos postes de luz ao longo da histórica rua de paralelepípedos."
+	},
+	"postcard_note_ottawa": {
+		"message": "\"Merry Christmas\" da capital do Canadá! A Peace Tower e os telhados de cobre verde da Colina do Parlamento brilhavam acima do rio Ottawa congelado. Hora de fazer uma pausa para comer um BeaverTail quentinho antes de seguir o voo!"
+	},
+	"postcard_note_toronto": {
+		"message": "\"Happy Holidays\" de Toronto! Sobre as águas escuras do lago Ontário, a imponente CN Tower e a cúpula azul brilhante do Rogers Centre receberam nosso trenó na noite de inverno."
+	},
+	"postcard_note_sault_ste_marie": {
+		"message": "No encontro dos lagos Superior e Huron, em Sault Ste. Marie! O prédio histórico do canal, feito de arenito vermelho, e os arcos de aço iluminados da ponte International brilhavam sobre o rio congelado."
+	},
+	"postcard_note_nashville": {
+		"message": "Uma noite harmoniosa no Centennial Park em Nashville! As colunas clássicas do Parthenon, com sua iluminação dourada, se refletem nas águas tranquilas do lago Watauga, ao lado das árvores do parque cheias de luzinhas."
+	},
+	"postcard_note_new_orleans": {
+		"message": "O jazz e o clima de fim de ano tomaram conta do Bairro Francês em Nova Orleans! As varandas de ferro forjado brilhavam com suas lâmpadas a gás vendo o antigo bonde passar."
+	},
+	"postcard_note_chicago": {
+		"message": "\"Happy Holidays\" de Chicago! Até o Rodolfo viu o próprio reflexo na superfície espelhada do Cloud Gate, em meio ao Millennium Park coberto de neve."
+	},
+	"postcard_note_monterrey": {
+		"message": "\"Feliz Navidad\" de Monterrey! As luzes do calçadão seguiram as curvas do canal Paseo Santa Lucia, passando pela antiga fundição do Parque Fundidora, aos pés do Cerro de la Silla."
+	},
+	"postcard_note_guadalajara": {
+		"message": "Lá do alto, ouvimos a música dos mariachis de Guadalajara! Os arcos do Hospicio Cabañas e um lindo coreto de ferro forjado brilhavam junto aos jardins de agave-azul."
+	},
+	"postcard_note_mexico_city": {
+		"message": "\"Feliz Navidad\" da Cidade do México! O Palácio de Belas Artes, feito de mármore branco, e sua cúpula de azulejos em tons de calêndula e esmeralda brilhavam ao lado das poinsétias e da Alameda Central, iluminada por lanternas."
+	},
+	"postcard_note_cabo_san_lucas": {
+		"message": "\"Buenas noches\", onde o Pacífico encontra o Mar de Cortez! Em Cabo San Lucas, vimos a curva de areia dourada da Playa de los Amantes levando ao El Arco e aos cactos cardon nos penhascos."
+	},
+	"postcard_note_el_paso": {
+		"message": "Olha a estrela iluminada nas montanhas de El Paso! As casas de adobe do deserto se iluminavam com lanternas de papel aos pés da cordilheira das montanhas Franklin."
+	},
+	"postcard_note_colorado_springs": {
+		"message": "Uma noite gelada nas Montanhas Rochosas em Colorado Springs! As formações de arenito vermelho cobertas de neve do Garden of the Gods brilhavam diante do majestoso Pikes Peak."
+	},
+	"postcard_note_boulder": {
+		"message": "Ar fresco da montanha em Boulder, Colorado! Luzinhas de Natal decoravam a varanda de madeira do histórico Chautauqua Dining Hall, no pé das montanhas Flatirons, cobertas de neve."
+	},
+	"postcard_note_phoenix": {
+		"message": "Fomos recebidos pela brisa quente do deserto em Phoenix, Arizona! Lanternas de papel dourado e grandes cactos saguaro brilhavam junto às trilhas ao lado do Papago Park, de rochas vermelhas."
+	},
+	"postcard_note_tucson": {
+		"message": "Vendo as estrelas no deserto de Sonora em Tucson! Cactos saguaro se erguiam como gigantes nas encostas rochosas abaixo das cúpulas brancas dos telescópios na cordilheira."
+	},
+	"postcard_note_los_angeles": {
+		"message": "Sobrevoando as colinas de Hollywood em Los Angeles! O nariz vermelho do Rodolfo combinou com o brilho noturno do famoso letreiro branco de Hollywood e das luzes da cidade."
+	},
+	"postcard_note_las_vegas": {
+		"message": "Las Vegas foi um espetáculo! Vimos fontes de águas dançantes com iluminação dourada, palmeiras do deserto cheias de luzinhas e uma roda-gigante cheia de brilho."
+	},
+	"postcard_note_yosemite": {
+		"message": "Que vista incrível do vale de Yosemite! O El Capitan iluminado pela lua, o Half Dome coberto de neve e a cachoeira de Bridalveil Fall se erguiam no horizonte sobre um chalé iluminado e o rio Merced."
+	},
+	"postcard_note_san_francisco": {
+		"message": "Uma linda noite de céu limpo em São Francisco! Sobrevoamos a ponte Golden Gate em direção à Ilha de Alcatraz, à Coit Tower e aos arranha-céus iluminados da cidade às margens da baía escura."
+	},
+	"postcard_note_redding": {
+		"message": "Boas Festas do rio Sacramento, em Redding! A elegante torre branca e o deck de vidro turquesa da ponte Sundial brilhavam ao pé do Monte Shasta, coberto de neve."
+	},
+	"postcard_note_portland": {
+		"message": "Uma vista das colinas de West Hills em Portland, Oregon! As lanternas da ponte do Jardim Japonês e os arcos verdes da ponte de St. Johns brilhavam aos pés do Monte Hood."
+	},
+	"postcard_note_lihue": {
+		"message": "\"Mele Kalikimaka\" de Lihue, em Kauai! As Cataratas de Wailua desaguavam em uma piscina na selva, enquanto o farol de Ninini Point guiava nosso trenó pelo litoral repleto de palmeiras."
 	}
 }
