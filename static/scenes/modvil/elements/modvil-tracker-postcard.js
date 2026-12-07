@@ -107,6 +107,7 @@ export class ModvilTrackerPostcard extends LitElement {
     return {
       postcard: {type: Object},
       flipped: {type: Boolean, reflect: true},
+      fullscreen: {type: Boolean, reflect: true},
       interactive: {type: Boolean},
       // Flip/download/share buttons under the card. Off for now: the card flips on click.
       showActions: {type: Boolean, attribute: 'show-actions'},
@@ -117,6 +118,7 @@ export class ModvilTrackerPostcard extends LitElement {
     super();
     this.postcard = null;
     this.flipped = false;
+    this.fullscreen = false;
     this.interactive = true;
     this.showActions = false;
   }
@@ -194,6 +196,10 @@ export class ModvilTrackerPostcard extends LitElement {
       ? POSTCARD_UI_STRINGS.flipToFront()
       : POSTCARD_UI_STRINGS.flipToBack();
 
+    const imageSizes = this.fullscreen
+      ? '(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), (min-width: 2200px) min(1280px, calc(100vw - 360px)), (min-width: 1400px) min(800px, calc(100vw - 240px)), min(640px, calc(100vw - 200px))'
+      : '(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), min(640px, calc(100vw - 200px))';
+
     return html`
       <div class="postcard-wrapper">
         <div
@@ -209,7 +215,7 @@ export class ModvilTrackerPostcard extends LitElement {
               class="front-illustration"
               src=${p.frontSmallUrl || p.frontUrl}
               srcset=${p.frontSmallUrl ? `${p.frontSmallUrl} 1200w, ${p.frontUrl} 2400w` : ''}
-              sizes="(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), min(640px, calc(100vw - 200px))"
+              sizes=${imageSizes}
               alt="${p.city}, ${p.region}"
               loading="lazy"
             />

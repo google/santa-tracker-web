@@ -159,6 +159,10 @@ $hard-shadow: rgba(0, 0, 0, 0.1);
   @media (max-height: 520px) {
     padding: 12px 16px;
   }
+
+  :host([fullscreen]) & {
+    padding: 24px 16px;
+  }
 }
 
 @keyframes scrim-in {

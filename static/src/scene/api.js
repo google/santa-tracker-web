@@ -156,6 +156,7 @@ const sceneApi = (function() {
     'tutorialQueue': true,
     'tutorialDismiss': true,
     'focusOnMenu': true,
+    'toggleMute': false,
     'gtag': true,
     'play': true,
     'data': false,

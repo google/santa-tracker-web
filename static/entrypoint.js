@@ -469,6 +469,7 @@ async function prepare(control, data) {
             trackerFlags: firebaseConfig.trackerFlags(),
             trackerOffset,
             loudCard: firebaseConfig.loudCard(),
+            muted: Boolean(global.getState().muted),
             data,
           };
           control.send({type: 'data', payload});
@@ -616,6 +617,11 @@ async function runner(control, route) {
         // into the santa-chrome element. But for the moment this works and is a
         // quick fix for an accessibility issue.
         document.querySelector('santa-chrome').shadowRoot.querySelector('.menu-button').focus();
+        continue;
+
+      case 'toggle-mute':
+        chromeElement.dispatchEvent(new CustomEvent('audio', {detail: global.getState().muted}));
+        continue;
     }
 
     console.debug('running scene unhandled', op);
