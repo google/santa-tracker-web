@@ -162,7 +162,7 @@ export class ModvilTrackerPostcard extends LitElement {
     }
     const link = document.createElement('a');
     link.href = this.postcard.frontUrl;
-    link.download = `santa-postcard-${this.postcard.id}.jpg`;
+    link.download = `santa-postcard-${this.postcard.id}.webp`;
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -207,7 +207,9 @@ export class ModvilTrackerPostcard extends LitElement {
           <div class="postcard-face postcard-front" ?inert=${this.flipped}>
             <img
               class="front-illustration"
-              src=${p.frontUrl}
+              src=${p.frontSmallUrl || p.frontUrl}
+              srcset=${p.frontSmallUrl ? `${p.frontSmallUrl} 1200w, ${p.frontUrl} 2400w` : ''}
+              sizes="(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), min(640px, calc(100vw - 200px))"
               alt="${p.city}, ${p.region}"
               loading="lazy"
             />
