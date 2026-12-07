@@ -166,5 +166,287 @@
 	},
 	"postcard_note_seattle": {
 		"message": "Seattle lấp lánh đêm không ngủ! Phần đỉnh hình đĩa bay rực sáng của Tháp Space Needle, những mái vòm trắng muốt của Trung tâm Khoa học cùng chiếc phà xanh trắng đan xen toả sáng khắp Vịnh Elliott."
+	},
+	"postcard_note_bikini": {
+		"message": "Rời xa những đụn tuyết trắng để đến với những đầm phá màu ngọc lam ấm áp! Ánh sao lung linh dịu dàng toả rạng vòng đai san hô tĩnh lặng và những bãi biển rợp bóng cọ ngay bên dưới cỗ xe trượt tuyết."
+	},
+	"postcard_note_majuro": {
+		"message": "Yokwe từ Majuro! Lướt theo dải sáng dọc đảo san hô vòng hẹp nằm giữa đầm phá tĩnh lặng và Thái Bình Dương bao la."
+	},
+	"postcard_note_atafu": {
+		"message": "Mālō ni từ Atafu nhỏ bé! Vòng đai san hô rợp bóng dừa này ôm trọn lấy đầm phá tĩnh lặng nhất Tokelau – những chú tuần lộc vừa lướt qua toàn bộ ngôi làng trong một vòng chạy lộng gió."
+	},
+	"postcard_note_auckland": {
+		"message": "Kia ora từ Tāmaki Makaurau! Chúng tôi lướt xe trượt tuyết qua Sky Tower rực rỡ trong sắc đèn đỏ và xanh lá, băng qua đường chân trời thành phố và Cảng Waitematā nhộn nhịp với những chiếc du thuyền neo đậu khắp vịnh."
+	},
+	"postcard_note_vladivostok": {
+		"message": "Không khí biển trong lành ở Vladivostok! Ngọn hải đăng Tokarevsky nhỏ nhắn trắng muốt toả sáng nơi đầu mũi đất phủ tuyết, trong khi những trụ cầu Russky xa xa lấp lánh bên kia eo biển."
+	},
+	"postcard_note_chichi-jima_island": {
+		"message": "Konbanwa từ Chichi-jima cận nhiệt đới! Chú tuần lộc Comet phát hiện một cặp cá voi lưng gù đang tung mình trên mặt nước ở Vịnh Futami, bên dưới đài quan sát bằng gỗ trên đỉnh đồi."
+	},
+	"postcard_note_melbourne": {
+		"message": "Vút bay dọc sông Yarra ở Melbourne! Chiếc tàu điện di sản màu xanh lục lạch cạch lăn bánh qua Cầu Princes, rời Ga Flinders Street để hướng về ngọn tháp rực sáng của Trung tâm Nghệ thuật."
+	},
+	"postcard_note_ambon": {
+		"message": "Selamat malam từ đảo gia vị Ambon! Những toà tháp đỏ rực của Cầu Merah Putih toả sáng trên Vịnh Ambon, ngay phía trên những chiếc thuyền gỗ có phao cân bằng."
+	},
+	"postcard_note_fuji": {
+		"message": "Thật là một đêm đông ngoạn mục trên Núi Phú Sĩ! Đỉnh núi phủ tuyết trắng soi bóng rõ nét Sakasa-Fuji lộn ngược trên mặt nước tĩnh lặng của Hồ Kawaguchiko, bên cạnh những lữ quán ven hồ ấm áp."
+	},
+	"postcard_note_yokohama": {
+		"message": "Bay vút lên trên khu bờ biển Minato Mirai ở Yokohama! Vòng đu quay khổng lồ, Nhà kho Gạch Đỏ và khách sạn hình cánh buồm thắp sáng cả vùng vịnh mùa đông."
+	},
+	"postcard_note_pyongyang": {
+		"message": "Một đêm lạnh giá, trong lành khi chúng tôi lướt qua Bình Nhưỡng! Dọc theo sông Đại Đồng băng giá, mái cong của Đại Đồng Môn cổ kính và những chiếc đèn trên Cầu Okryu đứng lặng lẽ giữa tuyết mùa đông."
+	},
+	"postcard_note_yakutsk": {
+		"message": "Lạnh quá! Ngay cả tuần lộc cũng cảm nhận được cái lạnh âm 40 độ của vùng Siberia ở Yakutsk! Những hàng cây phủ đầy sương giá, các toà tháp gỗ ở Phố cổ và tháp truyền hình rực rỡ ánh đèn lấp lánh khắp các khu phố phủ đầy tuyết."
+	},
+	"postcard_note_irkutsk": {
+		"message": "Đêm đông ở Irkutsk ấm cúng làm sao! Những cánh cửa chớp bằng gỗ chạm trổ trắng muốt của các ngôi nhà gỗ cổ kính tại Khu 130 toả ánh sáng ấm áp xuống con hẻm phủ tuyết lung linh ánh đèn lồng."
+	},
+	"postcard_note_chongqing": {
+		"message": "Trùng Khánh, thành phố núi rực rỡ đến ngỡ ngàng! Toạ lạc ngay trên vách đá dựng đứng dọc sông Gia Lăng, những ngôi nhà sàn gỗ xếp tầng của Hồng Nhai Động bừng sáng cạnh Cầu Thiên Tư Môn đỏ rực khi chúng tôi bay qua."
+	},
+	"postcard_note_shanghai": {
+		"message": "Vút bay trên cao ngắm sông Hoàng Phố ở Thượng Hải! Những dãy nhà mặt đá cổ kính của Bến Thượng Hải và các toà tháp mang hơi thở tương lai của khu Phố Đông lấp lánh trên mặt nước."
+	},
+	"postcard_note_changsha": {
+		"message": "Bay trên sông Tương của Trường Sa vào một đêm đông lạnh giá! Phía dưới, Đỗ Phủ Các lung linh ánh vàng và Vọng Giang Các trên Đảo Cam bừng sáng dưới pháo hoa lễ hội và Núi Nhạc Lộc."
+	},
+	"postcard_note_kowloon": {
+		"message": "Sing Daan Faai Lok từ Cửu Long! Một chiếc thuyền mành truyền thống với những cánh buồm đỏ thắm lướt nhẹ trên Cảng Victoria, băng qua tháp đồng hồ gạch đỏ cổ kính bên bờ nước."
+	},
+	"postcard_note_taipei": {
+		"message": "Gửi những lời chúc ấm áp từ Đài Bắc! Vượt lên trên những tán dương xỉ xanh mướt của Núi Voi, chúng tôi chiêm ngưỡng cả 8 tầng đốt tre rực rỡ của Taipei 101 vươn mình giữa thành phố."
+	},
+	"postcard_note_denpasar": {
+		"message": "Selamat Hari Natal từ Bali! Những chiếc đèn lồng đá thắp sáng cổng chẻ đôi Candi Bentar được chạm khắc tinh xảo, ôm trọn đỉnh Núi Agung thanh bình dưới trời đảo đầy sao."
+	},
+	"postcard_note_broome": {
+		"message": "Thật là một cảnh tượng kỳ diệu trên Vịnh Roebuck ở Broome! Hiện tượng Cầu thang lên Mặt trăng lấp lánh tựa chiếc thang vàng bắc qua mặt nước, bên những vách đá đỏ và những chiếc thuyền khai thác ngọc trai."
+	},
+	"postcard_note_the_settlement": {
+		"message": "Tất nhiên là chúng tôi phải ghé thăm Đảo Christmas rồi! Những chú cua đỏ rực nhanh nhẹn bò dọc con đường lung linh ánh đèn lồng phía trên Vịnh Flying Fish."
+	},
+	"postcard_note_ho_chi_minh_city": {
+		"message": "Chúc mừng Giáng sinh từ Thành phố Hồ Chí Minh! Chúng tôi lướt thấp dọc Bờ sông Sài Gòn lộng gió để chiêm ngưỡng Tháp Tài chính Bitexco với kiến trúc độc đáo cùng sân đỗ trực thăng nổi tiếng rực sáng trên nền trời đêm."
+	},
+	"postcard_note_lhasa": {
+		"message": "Trên dãy Himalaya đầy sao, cao vút trên bầu trời Lhasa! Những bức tường dốc màu trắng đỏ của Cung điện Potala vươn cao trên Quảng trường Potala lấm tấm tuyết và những đỉnh núi xa xăm."
+	},
+	"postcard_note_bishkek": {
+		"message": "Salam từ Bishkek! Chúng tôi lướt nhẹ trên Quảng trường Ala-Too lấm tấm tuyết, nơi Tượng đài Manas rực rỡ và bảo tàng đá cẩm thạch trắng nằm dưới những đỉnh núi Kyrgyz Ala-Too cao chót vót."
+	},
+	"postcard_note_dushanbe": {
+		"message": "Salom từ Dushanbe! Chúng tôi bay qua toà nhà tròn có hàng cột tráng lệ và mái vòm màu ngọc lam có gân nổi của Cung điện Navruz, toả sáng bên những vọng lâu ven hồ và những ngọn đồi Hissar lấm tấm tuyết!"
+	},
+	"postcard_note_mount_everest": {
+		"message": "Namaste từ nóc nhà của thế giới! Ngay cả chú tuần lộc Prancer cũng phải gắng sức bay thật cao mới vượt qua được đỉnh Núi Everest phủ tuyết, phía trên những chiếc lều thám hiểm nhỏ màu vàng ở Trại Căn cứ."
+	},
+	"postcard_note_chiang_mai": {
+		"message": "Sawasdee từ Chiang Mai! Những chiếc đèn trời bằng giấy bồng bềnh bay về phía những ngọn đồi phương bắc, trong khi những ngọn nến hoa sen nhỏ nhắn lững lờ trôi qua Cổng Tha Phae gạch đỏ cổ kính."
+	},
+	"postcard_note_karachi": {
+		"message": "Adaab từ Karachi! Những chiếc đèn lồng sân vườn ấm áp thắp sáng các mái vòm bằng đá sắc hồng vàng của Cung điện Mohatta, giữa những lối đi rợp bóng cọ và bãi cỏ yên bình ở Clifton."
+	},
+	"postcard_note_islamabad": {
+		"message": "Adaab từ Islamabad! Nằm dưới chân Đồi Margalla xanh mướt, những cánh hoa bằng đá granite nở rộ của Đài tưởng niệm Pakistan hướng ra Hồ Rawal tĩnh lặng."
+	},
+	"postcard_note_zarafshan": {
+		"message": "Salom từ Zarafshan! Giữa sa mạc Kyzylkum, cổng vòm Con đường tơ lụa lát gạch xanh ngọc lam sừng sững bên những cồn cát vàng óng và ốc đảo yên bình lung linh ánh đèn lồng."
+	},
+	"postcard_note_abu_dhabi": {
+		"message": "Marhaba từ Abu Dhabi! Lướt trên vịnh West Corniche, chúng tôi bắt gặp những mái vòm ánh vàng của Emirates Palace lấp lánh bên cạnh những toà tháp Etihad màu xanh dương sừng sững."
+	},
+	"postcard_note_saint-denis": {
+		"message": "Commen i le từ Saint-Denis! Những mái hiên kiểu Creole màu pastel dọc bờ sông Barachois rợp bóng cọ toả sáng ấm áp dưới những vách đá núi lửa dốc đứng của La Montagne bên bờ Ấn Độ Dương!"
+	},
+	"postcard_note_prince_edward_islands": {
+		"message": "Lời chào từ Quần đảo Prince Edward vùng cận Nam Cực! Những nhà gỗ nhỏ nghiên cứu màu cam sáng được nối với nhau bằng những lối đi bằng gỗ, nằm ấm cúng và yên bình dưới Đỉnh Mascarin phủ tuyết."
+	},
+	"postcard_note_taolagnaro": {
+		"message": "Salama từ Taolagnaro! Những tán chuối rẻ quạt và ngọn hải đăng trắng trên mũi đất làm nền cho những chiếc thuyền độc mộc bằng gỗ dưới chân núi Pic Saint Louis xanh mướt."
+	},
+	"postcard_note_antananarivo": {
+		"message": "Manahoana từ Antananarivo! Toạ lạc trên đỉnh núi, cung điện Rova bằng đá với bốn toà tháp nhìn xuống những ngôi nhà gạch xếp tầng trên sườn đồi và những hàng phượng tím bên Hồ Anosy."
+	},
+	"postcard_note_nairobi": {
+		"message": "Jambo từ Nairobi! Giữa đồng cỏ xavan của Vườn quốc gia Nairobi, hai chú hươu cao cổ dừng chân dưới những tán cây keo, phía sau là toà tháp KICC màu cam nâu cùng đường chân trời thành phố."
+	},
+	"postcard_note_rovaniemi": {
+		"message": "Vòng Bắc Cực thân thương! Ánh cực quang xanh lục rực rỡ trên khu rừng Lapland phủ tuyết khi chú tuần lộc Dasher dẫn lối chúng tôi băng qua những mái nhà gỗ hình nón dốc đứng, những ngôi nhà gỗ nhỏ ấm cúng và những cột đèn lồng nơi quảng trường làng Rovaniemi."
+	},
+	"postcard_note_helsinki": {
+		"message": "Cảng Nam Helsinki lấp lánh trong không khí Giáng sinh! Những gian hàng lung linh và cây vân sam rực rỡ tại Quảng trường Chợ toả sáng bên cạnh vòng đu quay SkyWheel lấp lánh cùng con tàu phá băng Phần Lan sắc vàng đang neo đậu trong vịnh băng giá."
+	},
+	"postcard_note_tartu": {
+		"message": "Đêm đông ở quảng trường Raekoja plats phủ tuyết tại Tartu mới ấm cúng làm sao! Toà thị chính mang sắc hồng cá hồi cùng tháp đồng hồ toả rạng ánh sáng ấm áp, phủ lên những gian hàng gỗ rực rỡ của khu chợ lễ hội nơi Phố Cổ và cây vân sam Giáng sinh lung linh ánh đèn."
+	},
+	"postcard_note_riga": {
+		"message": "Lời chúc Ziemassvētku từ Riga! Quảng trường Toà thị chính hiện lên tựa cuốn truyện dịp lễ, với những đầu hồi bậc thang màu cam nâu của Nhà Blackheads rực sáng bên cạnh cây vân sam lung linh giữa trời tuyết."
+	},
+	"postcard_note_kaunas": {
+		"message": "Tại nơi giao thoa của hai dòng sông Nemunas và Neris, tháp canh tròn bằng gạch đỏ của Lâu đài Kaunas cùng những mái đầu hồi phủ tuyết nơi Phố Cổ bừng sáng tựa những hòn than hồng ấm áp giữa đêm đông Lithuania!"
+	},
+	"postcard_note_gomel": {
+		"message": "Toạ lạc kiêu hãnh bên dòng sông Sozh băng giá, Cung điện Rumyantsev-Paskevich mang phong cách tân cổ điển với sắc vàng cùng tháp đồng hồ toả sáng lung linh, soi bóng những bậc thềm công viên phủ tuyết và cây cầu vòm bắc ngang sông ở Gomel!"
+	},
+	"postcard_note_odessa": {
+		"message": "Lời chúc mùa đông từ Odesa! Chúng tôi lặng lẽ lướt qua Quảng trường Teatralna, ngắm nhìn những bông tuyết tinh khôi phủ trắng những vòm cửa uốn cong và mái vòm bằng đồng xanh lục của Nhà hát Opera."
+	},
+	"postcard_note_beirut": {
+		"message": "Mùa đông kỳ ảo ngay thềm Beirut! Băng qua những đỉnh núi phủ tuyết của Liban, chúng tôi lướt trên bầu trời Baalbek, nơi sáu cột đá La Mã uy nghi cùng Đền Bacchus vươn cao giữa muôn vàn mái nhà phủ tuyết trắng xoá bên dưới."
+	},
+	"postcard_note_damascus": {
+		"message": "Marhaba từ Damascus! Hương cam thoang thoảng từ khoảng sân đá ablaq sọc truyền thống và đài phun nước hình bát giác, phía sau là Núi Qasioun lấp lánh hàng nghìn ánh đèn nhà ấm áp."
+	},
+	"postcard_note_jerusalem": {
+		"message": "Phóng tầm mắt qua thung lũng từ Cối xay gió Montefiore bằng đá trắng và những ngôi nhà mái đỏ của Mishkenot Sha'ananim, những thành luỹ bằng đá vôi cổ kính rực sắc vàng cùng các toà tháp vuông của Thành cổ bừng sáng giữa đêm đen!"
+	},
+	"postcard_note_alexandria": {
+		"message": "Cảng phía Đông của Alexandria mới tuyệt diệu làm sao! Chiếc đĩa nghiêng rực sáng của Thư viện Bibliotheca Alexandrina cùng Thành cổ Qaitbay ánh vàng lung linh soi bóng xuống mặt vịnh, vượt qua cả những con thuyền đánh cá bằng gỗ đang dập dềnh sóng nước."
+	},
+	"postcard_note_lagos": {
+		"message": "Ẹ kú ọdún từ Lagos! Không khí lễ hội rộn ràng lan toả khắp không gian khi cỗ xe trượt tuyết của chúng tôi lướt nhẹ trên những sợi cáp ánh vàng của cầu nối Lekki-Ikoyi, nối liền hai khu Ikoyi và Lekki, hướng về phía đường chân trời rực rỡ của Đảo Victoria."
+	},
+	"postcard_note_abuja": {
+		"message": "Mái vòm đá granite khổng lồ của Aso Rock vươn cao dưới bầu trời sao khi chúng tôi lướt qua Cổng thành Abuja hình chữ H trắng muốt và những đài phun nước lung linh của Công viên Thiên niên kỷ!"
+	},
+	"postcard_note_tirana": {
+		"message": "Gezuar Krishtlindjet từ Tirana! Muôn vàn ánh đèn lễ hội lấp lánh men theo những bậc thang của Kim tự tháp Tirana, bên cạnh những đại lộ rực rỡ ánh đèn lồng và Núi Dajti xa xăm phủ trắng tuyết mờ."
+	},
+	"postcard_note_belgrade": {
+		"message": "Lời chào từ Belgrade phủ tuyết! Chúng tôi lướt qua Tháp Đồng hồ kiểu Baroque rực sáng và những thành luỹ bằng gạch của Pháo đài Kalemegdan nhìn ra dòng sông Sava cùng ngọn tháp lung linh của Cầu Ada."
+	},
+	"postcard_note_salzburg": {
+		"message": "Đêm tĩnh lặng, đêm tuyết trắng ở Salzburg! Vút bay trên những dãy phố mặt tiền màu pastel soi bóng xuống sông Salzach, những bức tường trắng muốt của Pháo đài Hohensalzburg lấp lánh trên nền các đỉnh núi Alps."
+	},
+	"postcard_note_stockholm": {
+		"message": "Lướt trên làn nước băng giá của Stockholm! Biểu tượng Ba Vương miện vàng trên đỉnh tháp gạch đỏ của Toà thị chính Stockholm toả sáng rạng rỡ, soi bóng qua cây cầu đá hướng về những mái đầu hồi ấm áp của khu phố cổ Gamla Stan."
+	},
+	"postcard_note_luxembourg": {
+		"message": "Thung lũng đẹp như trong truyện cổ tích ở Thành phố Luxembourg! Những mái vòm đá của Casemates du Bock rực sáng trên vách đá phủ tuyết cao vút, soi bóng xuống những mái nhà đá phiến của khu Grund dọc sông Alzette."
+	},
+	"postcard_note_monte_carlo": {
+		"message": "Lướt trên bờ biển Địa Trung Hải lấp lánh ở Monte Carlo! Những mái vòm phong cách Belle Epoque của Sòng bạc toả sáng trên sườn đồi bậc thang phía trên bến cảng Port Hercule dập dềnh những du thuyền lung linh ánh đèn."
+	},
+	"postcard_note_essaouira": {
+		"message": "Essaouira đêm nay quả thực xứng danh Thành phố lộng gió – những luồng gió từ Đại Tây Dương tạo nên màn hạ cánh thật ngoạn mục! Phía dưới cỗ xe trượt tuyết, pháo đài Sqala du Port ánh vàng rực rỡ bên cạnh những hàng thuyền đánh cá bằng gỗ sơn màu xanh dương tươi tắn."
+	},
+	"postcard_note_koudougou": {
+		"message": "Một đêm Sahel ấm áp ở Koudougou! Những ngôi nhà đất có sân trong được điểm tô bằng hoa văn hình học kiểu Burkinabe cùng những cây bao báp cổ thụ thân rộng rực sáng dọc theo các đại lộ đất sét đỏ lung linh ánh đèn lồng."
+	},
+	"postcard_note_accra": {
+		"message": "Afehyia Pa từ Accra! Tại Quảng trường Sao Đen, đường cong trắng muốt của Cổng vòm Độc lập bừng sáng dưới ánh đèn pha vàng rực, bên cạnh những đại lộ rợp bóng cọ và những chiếc thuyền độc mộc sơn màu sặc sỡ."
+	},
+	"postcard_note_dakar": {
+		"message": "Một đêm ấm áp bên bờ Đại Tây Dương ở Dakar! Những ngôi nhà màu vàng thổ nhạt và cam nâu dọc theo bến cảng uốn cong của Đảo Goree toả sáng bên cạnh những chiếc thuyền pirogue bằng gỗ sặc sỡ của người Senegal trên mặt biển tĩnh lặng."
+	},
+	"postcard_note_lisbon": {
+		"message": "Boa noite từ Lisbon! Những ban công bằng đá vôi chạm trổ cùng các tháp canh của Tháp Belem bừng sáng trong ánh vàng ấm áp bên bờ sông Tagus, xa xa là cây cầu 25 de Abril đang toả sáng."
+	},
+	"postcard_note_bilbao": {
+		"message": "Eguberri on từ Bilbao! Dọc theo sông Nervion, chúng tôi lướt qua cổng chào sắc đỏ kiêu hãnh của Cầu La Salve và những cánh buồm titan lấp lánh của Bảo tàng Guggenheim."
+	},
+	"postcard_note_swansea": {
+		"message": "Nadolig Llawen từ xứ Wales! Nơi đầu mũi Vịnh Swansea, Ngọn hải đăng Mumbles hình bát giác trắng muốt cùng bến tàu thời Victoria dẫn lối cho cỗ xe trượt tuyết của chúng tôi dọc con đường đi dạo uốn lượn."
+	},
+	"postcard_note_liverpool": {
+		"message": "Bờ sông Liverpool rực sáng bên sông Mersey! Những dãy cột gạch đỏ của Royal Albert Dock và mặt tiền bằng đá uy nghi của Pier Head soi bóng ấm áp xuống mặt nước."
+	},
+	"postcard_note_edinburgh": {
+		"message": "Một đêm Scotland lạnh giá ở Edinburgh! Toạ lạc trên đỉnh Castle Rock hùng vĩ vốn là một ngọn núi lửa đã tắt, những tường thành bằng đá rực sáng của Lâu đài Edinburgh canh giữ những hàng cây lung linh ánh đèn cổ tích trong Công viên Princes Street Gardens."
+	},
+	"postcard_note_dublin": {
+		"message": "Giáng sinh an lành từ Dublin! Ba chiếc đèn lồng cổ kính ngự trên nhịp vòm gang trắng muốt của Cầu Ha'penny, nối liền những con phố lịch sử của khu Temple Bar ngay bên kia sông Liffey."
+	},
+	"postcard_note_grytviken": {
+		"message": "Tại vùng cận Nam Cực South Georgia, trạm nghiên cứu vùng cực mái đỏ ở Grytviken và con tàu nghiên cứu tại Vịnh King Edward bừng sáng dưới những đỉnh núi lởm chởm khoác lớp sông băng!"
+	},
+	"postcard_note_punta_arenas": {
+		"message": "Nơi rìa Patagonia, tại Punta Arenas! Những ngôi nhà mái tôn rực rỡ trên sườn đồi và những hàng cọc gỗ nhuốm màu thời gian của Cầu tàu Loreto cổ kính toả sáng dọc eo biển Magellan đầy sao."
+	},
+	"postcard_note_buenos_aires": {
+		"message": "Buenas noches từ Buenos Aires! Dưới những bến tàu gạch cổ kính của Puerto Madero, cột trụ trắng muốt thanh thoát của cầu Puente de la Mujer vươn mình duyên dáng trên mặt nước cảng tĩnh lặng."
+	},
+	"postcard_note_cordoba": {
+		"message": "Đêm nay, Công viên Parque Sarmiento ở Cordoba bừng sáng lung linh! Ngọn tháp Faro del Bicentenario vươn cao như cây thông Giáng sinh khổng lồ lấp lánh, bên cạnh những hàng phượng tím, cây cầu vòm trắng muốt và đầm phá tĩnh lặng."
+	},
+	"postcard_note_bogota": {
+		"message": "Trên đỉnh Andes, cao vút trên bầu trời Bogotá! Chúng tôi lướt nhẹ trên những ban công rực rỡ sắc màu và muôn vàn ánh đèn alumbrados lung linh của khu La Candelaria, giữa lúc cáp treo Monserrate chầm chậm tiến về phía thánh đường rực sáng trên đỉnh đồi."
+	},
+	"postcard_note_coco_solo": {
+		"message": "Ngắm tàu thuyền đi qua Kênh đào Panama tại Coco Solo! Ánh đèn vàng rực rỡ trải dọc các buồng âu tàu khổng lồ, phía sau là Cầu Đại Tây Dương hiện đại bắc ngang kênh đào."
+	},
+	"postcard_note_charleston": {
+		"message": "Một tối vùng Lowcountry ấm áp ở Charleston! Những ngôi nhà phố kiểu Georgia màu pastel ở Rainbow Row rực rỡ phía sau những hàng cọ và đèn đường cổ điển dọc con phố lát đá cuội lịch sử."
+	},
+	"postcard_note_ottawa": {
+		"message": "Giáng sinh an lành từ thủ đô của Canada! Tháp Hoà Bình và mái đồng xanh của Đồi Nghị viện toả sáng trên cao, soi bóng xuống sông Ottawa băng giá. Nghỉ tay ăn chiếc bánh BeaverTail nóng hổi rồi chúng ta lại bay tiếp nào!"
+	},
+	"postcard_note_toronto": {
+		"message": "Chúc mừng kỳ nghỉ lễ từ Toronto! Băng qua mặt nước đen của Hồ Ontario, Tháp CN sừng sững và mái vòm Rogers Centre rực rỡ ánh xanh chào đón cỗ xe trượt tuyết của chúng tôi vào đêm đông."
+	},
+	"postcard_note_sault_ste_marie": {
+		"message": "Nơi hồ Superior giao với hồ Huron tại Sault Ste. Marie! Toà nhà bằng đá sa thạch đỏ cổ kính ven kênh và những vòm thép rực sáng của Cầu Quốc tế lung linh soi bóng xuống dòng sông băng giá."
+	},
+	"postcard_note_nashville": {
+		"message": "Một đêm thanh bình tại Công viên Centennial ở Nashville! Những cột trụ cổ điển rực sáng ánh vàng của đền Parthenon soi bóng xuống mặt hồ Watauga tĩnh lặng, bên cạnh những hàng cây trong công viên lung linh ánh đèn cổ tích."
+	},
+	"postcard_note_new_orleans": {
+		"message": "Nhạc Jazz và không khí lễ hội rộn ràng lan toả từ Khu phố Pháp ở New Orleans! Những ban công sắt uốn tinh xảo treo đầy dương xỉ và đèn khí đốt sáng rực khi chiếc xe điện cổ điển lướt qua."
+	},
+	"postcard_note_chicago": {
+		"message": "Chúc mừng kỳ nghỉ lễ từ Thành phố Gió! Đến cả chú tuần lộc Rudolph cũng nhận ra hình ảnh phản chiếu của mình trên đường cong bạc bóng loáng của Cloud Gate giữa Công viên Thiên niên kỷ phủ tuyết, dưới bầu trời Chicago rực rỡ."
+	},
+	"postcard_note_monterrey": {
+		"message": "Feliz Navidad từ Monterrey! Những ánh đèn đường ấm áp trải dài theo dòng kênh Paseo Santa Lucia uốn lượn, dẫn lối qua lò cao bằng gạch cổ kính của Công viên Parque Fundidora ngay dưới chân núi Cerro de la Silla."
+	},
+	"postcard_note_guadalajara": {
+		"message": "Những giai điệu mariachi ấm áp vang lên từ Guadalajara! Những mái vòm màu vàng thổ của Hospicio Cabanas cùng chiếc vọng lâu bằng sắt uốn chạm trổ tinh xảo giữa quảng trường bừng sáng bên những hàng cây thùa xanh mướt."
+	},
+	"postcard_note_mexico_city": {
+		"message": "Feliz Navidad từ Thành phố Mexico! Cung điện Palacio de Bellas Artes bằng đá cẩm thạch trắng cùng mái vòm lát gạch sắc vàng cúc vạn thọ và ngọc lục bảo rạng rỡ bên những khóm hoa trạng nguyên và công viên Alameda Central lung linh ánh đèn lồng."
+	},
+	"postcard_note_cabo_san_lucas": {
+		"message": "Buenas noches, nơi Thái Bình Dương gặp Biển Cortez! Tại Cabo San Lucas, dải cát vàng uốn lượn của Bãi biển Lover dẫn lối tới mỏm đá El Arco và những rặng xương rồng cardon trên vách đá."
+	},
+	"postcard_note_el_paso": {
+		"message": "Hãy ngắm nhìn Ngôi sao trên núi toả sáng trên bầu trời El Paso! Những chiếc đèn lồng túi giấy ấm áp xếp dọc theo những bức tường gạch mộc giữa sa mạc, ngay dưới chân Dãy núi Franklin gồ ghề."
+	},
+	"postcard_note_colorado_springs": {
+		"message": "Một đêm se lạnh ở Dãy núi Rocky, phía trên Colorado Springs! Những phiến đá sa thạch đỏ lấm tấm tuyết của Garden of the Gods toả sáng ấm áp trước đỉnh Pikes Peak hùng vĩ."
+	},
+	"postcard_note_boulder": {
+		"message": "Không khí núi rừng trong lành ở Boulder, Colorado! Những dải đèn lễ hội trang hoàng cho dãy hiên gỗ bao quanh Nhà hàng Chautauqua cổ kính, ngay dưới chân những ngọn núi Flatirons lấm tấm tuyết trắng."
+	},
+	"postcard_note_phoenix": {
+		"message": "Những làn gió sa mạc ấm áp chào đón chúng tôi tại Phoenix, Arizona! Những chiếc đèn lồng giấy ánh vàng và những cây xương rồng saguaro cao vút toả sáng dọc những con đường mòn trong vườn, bên cạnh Công viên Papago với những rặng đá đỏ."
+	},
+	"postcard_note_tucson": {
+		"message": "Ngắm sao trên Sa mạc Sonoran ở Tucson! Những cây xương rồng saguaro khổng lồ với nhiều nhánh vươn cao sừng sững trên sườn núi đá, bên dưới những mái vòm kính thiên văn trắng rực rỡ trên đỉnh núi."
+	},
+	"postcard_note_los_angeles": {
+		"message": "Lướt bay trên Hollywood Hills ở Los Angeles! Ngay cả chiếc mũi đỏ của chú tuần lộc Rudolph cũng hoà vào ánh đèn đêm rực rỡ phía trên Biển hiệu Hollywood trắng muốt huyền thoại, những hàng cọ cao và ánh đèn thành phố lấp lánh."
+	},
+	"postcard_note_las_vegas": {
+		"message": "Một màn trình diễn rực rỡ ở Las Vegas! Những đài phun nước nhảy múa trong ánh vàng rực rỡ vút lên từ mặt đầm, bên cạnh những hàng cọ sa mạc lung linh ánh đèn cổ tích và vòng đu quay quan sát toả sáng rực rỡ."
+	},
+	"postcard_note_yosemite": {
+		"message": "Thung lũng Yosemite nhìn từ đây thật ngoạn mục! Núi El Capitan dưới ánh trăng, đỉnh Half Dome phủ tuyết và Thác Bridalveil lấp lánh ánh bạc sừng sững phía trên khu nhà nghỉ rực rỡ và sông Merced."
+	},
+	"postcard_note_san_francisco": {
+		"message": "Bầu trời đêm nay quang đãng trên Cầu Cổng Vàng ở San Francisco! Chúng tôi lướt qua Cầu Cổng Vàng về phía Đảo Alcatraz, Tháp Coit và đường chân trời thành phố lấp lánh trên mặt vịnh tối."
+	},
+	"postcard_note_redding": {
+		"message": "Lời chúc mùa lễ trên sông Sacramento ở Redding! Ngọn tháp vươn hẫng trắng muốt thanh thoát và mặt cầu kính màu xanh ngọc của Cầu Sundial lung linh dưới chân Núi Shasta phủ tuyết."
+	},
+	"postcard_note_portland": {
+		"message": "Phóng tầm mắt từ West Hills ở Portland, Oregon! Những chiếc đèn lồng bên cây cầu trăng trong Vườn Nhật Bản cùng những nhịp cầu xanh ngọc của Cầu St. Johns toả sáng dưới chân Núi Hood."
+	},
+	"postcard_note_lihue": {
+		"message": "Mele Kalikimaka từ Lihue trên đảo Kauai! Hai dải lụa trắng của Thác Wailua đổ xuống hồ nước giữa rừng, trong khi Ngọn hải đăng Ninini Point dẫn lối cho cỗ xe trượt tuyết của chúng tôi dọc theo bờ biển rợp bóng dừa."
 	}
 }

@@ -135,7 +135,7 @@
 		"message": "在阿斯伯里公園的澤西海岸，享受雪中微風！復古的球形燈火點亮了木製步道，引領著目光投向大西洋海浪之上、擁有紅銅色屋頂的會議廳拱廊。"
 	},
 	"postcard_note_new_york": {
-		"message": "在紐約州向你說聲佳節快樂！自由女神像在海港上高舉著熠熠生輝的火炬，而遠處曼哈頓璀璨的天際線外，帝國大廈正閃耀著紅綠交織的節日燈光。"
+		"message": "在紐約市向你說聲佳節快樂！自由女神像在海港上高舉著熠熠生輝的火炬，而遠處曼哈頓璀璨的天際線外，帝國大廈正閃耀著紅綠交織的節日燈光。"
 	},
 	"postcard_note_newport": {
 		"message": "羅德島州紐波特市積雪的懸崖步道旁，海浪正拍岸激起千層浪！矗立在海濱懸崖的高處，聽濤山莊宏偉的石灰岩拱門在溫暖的金光下熠熠生輝。"
@@ -166,5 +166,287 @@
 	},
 	"postcard_note_seattle": {
 		"message": "西雅圖不眠夜，星光熠熠！太空針塔發光的圓盤屋頂、科學中心的白色拱門，以及綠白相間的渡輪，在埃利奧特灣的映襯下閃閃發光。"
+	},
+	"postcard_note_bikini": {
+		"message": "告別重重積雪，來到碧波綠水的溫暖潟湖！星光柔和閃爍，雪橇下的珊瑚礁和棕櫚樹沙灘一片寧靜。"
+	},
+	"postcard_note_majuro": {
+		"message": "Yokwe！來自馬久羅的問候。沿著狹窄珊瑚環礁上的點點燈光，穿梭於寧靜的潟湖與廣闊的太平洋之間。"
+	},
+	"postcard_note_atafu": {
+		"message": "Mālō ni！來自阿塔富小島的問候。這個由椰子樹組成的珊瑚環礁圍繞著托克勞最寧靜的潟湖，馴鹿在微風中繞著整個村莊飛了一圈。"
+	},
+	"postcard_note_auckland": {
+		"message": "Kia ora！來自奧克蘭的問候。我們駕著雪橇飛越亮起紅綠燈飾的天空塔、城市天際線和繁忙的懷特瑪塔港，海灣上停泊著一艘艘遊艇。"
+	},
+	"postcard_note_vladivostok": {
+		"message": "海參崴的海風真清爽！白色的托卡列夫斯基小燈塔在雪白沙嘴盡頭閃耀，而海峽對岸，遠處俄羅斯島大橋的塔樓正點點閃爍。"
+	},
+	"postcard_note_chichi-jima_island": {
+		"message": "Konbanwa！來自亞熱帶父島的問候。Comet 在山頂木製觀景台下方的二見灣發現一對座頭鯨躍出水面。"
+	},
+	"postcard_note_melbourne": {
+		"message": "沿著墨爾本的雅拉河奔馳！一架綠色的傳統電車由 Flinders Street 車站駛過 Princes Bridge，向著尖頂閃閃發光的 Arts Centre 駛去。"
+	},
+	"postcard_note_ambon": {
+		"message": "Selamat malam！來自香料之島安汶的問候。紅白大橋鮮紅色的橋塔在安汶灣上閃耀，下方有木製舷外浮桿獨木舟。"
+	},
+	"postcard_note_fuji": {
+		"message": "富士山的冬夜令人多麼驚嘆！河口湖平靜的水面宛如明鏡，清晰地倒映出白雪皚皚的「逆富士」奇景，湖畔旅館散發溫暖燈光。"
+	},
+	"postcard_note_yokohama": {
+		"message": "在橫濱港未來海濱上空翱翔！巨大的摩天輪、紅磚倉庫和帆船形酒店照亮了冬日的海灣。"
+	},
+	"postcard_note_pyongyang": {
+		"message": "在清爽微冷的夜色中，我們在平壤上空滑翔！在結冰的大同江畔，古色古香的大同門曲線屋頂與玉流橋的燈火，在冬雪中靜靜佇立。"
+	},
+	"postcard_note_yakutsk": {
+		"message": "好凍呀！連馴鹿都感受到雅庫茨克零下四十度的西伯利亞嚴寒！結霜的樹木、舊城區的木塔和燈火通明的電視塔，在白雪皚皚的城市街區閃閃發光。"
+	},
+	"postcard_note_irkutsk": {
+		"message": "伊爾庫茨克的冬夜多麼溫馨寫意！在 130 街區，歷史悠久的小木屋裝著精緻的白色鏤空木百葉窗，在燈火掩映的雪道旁散發著溫暖的光芒。"
+	},
+	"postcard_note_chongqing": {
+		"message": "重慶山城，璀璨奪目！層層疊疊的木質吊腳樓依嘉陵江畔的陡峭懸崖而建。當我們飛過時，洪崖洞在紅色的千廝門大橋旁閃耀著璀璨光芒。"
+	},
+	"postcard_note_shanghai": {
+		"message": "在上海黃浦江上空滑翔！外灘古樸的石牆建築與浦東科幻感十足的摩天大樓，在黃浦江面互相輝映，閃耀著璀璨光芒。"
+	},
+	"postcard_note_changsha": {
+		"message": "在清爽的冬夜飛越長沙湘江！俯瞰金光映照的杜甫閣和橘子洲的望江亭，在節慶煙花與岳麓山的襯托下，於夜色中交織出迷人光芒。"
+	},
+	"postcard_note_kowloon": {
+		"message": "在九龍向你說聲聖誕快樂！一艘掛著紅帆的傳統中式帆船在維多利亞港上航行，駛過海傍歷史悠久的磚建鐘樓。"
+	},
+	"postcard_note_taipei": {
+		"message": "在台北向你送上溫暖祝福！我們攀上象山，越過茂密的筆筒樹，仰望台北 101 宛如八節通透發光的竹子，在城市上空傲然挺立。"
+	},
+	"postcard_note_denpasar": {
+		"message": "在峇里島向你說聲聖誕快樂！溫暖的石燈籠點亮了雕刻精美的 Candi Bentar 廟門，將島嶼星空下寧靜的阿貢山山峰鑲嵌成一幅畫作。"
+	},
+	"postcard_note_broome": {
+		"message": "布魯姆羅巴克灣的景色多麼奇妙！「月亮天梯」在水面上閃閃發光，宛如一條橫跨海面的金色階梯，映襯著旁邊的紅褐色懸崖和採珠船。"
+	},
+	"postcard_note_the_settlement": {
+		"message": "我們當然要到訪聖誕島！鮮紅的小螃蟹在飛魚灣上方燈火掩映的小徑上匆匆爬行。"
+	},
+	"postcard_note_ho_chi_minh_city": {
+		"message": "在胡志明市向你說聲聖誕快樂！我們在微風徐徐的西貢河畔低飛，欣賞雕塑般的 Bitexco 金融塔，看著它著名的直升機停機坪在城市夜空中閃耀。"
+	},
+	"postcard_note_lhasa": {
+		"message": "在繁星點點的拉薩上空，飛越喜馬拉雅山！布達拉宮紅白相間的斜牆，聳立在白雪點綴的布達拉宮廣場與遠處的山巒之上。"
+	},
+	"postcard_note_bishkek": {
+		"message": "Salam！來自比什凱克的問候。我們飛越白雪點綴的阿拉套廣場，下方燈火通明的瑪納斯紀念碑與白色大理石博物館，在巍峨的吉爾吉斯阿拉套山峰映襯下靜靜佇立。"
+	},
+	"postcard_note_dushanbe": {
+		"message": "Salom！來自杜尚別的問候。我們飛越了納烏魯孜宮宏偉的圓柱圓形大廳，寬闊的綠松石色肋拱圓頂在湖邊涼亭與白雪皚皚的希薩爾山丘旁閃閃發光！"
+	},
+	"postcard_note_mount_everest": {
+		"message": "Namaste！在世界之巔向你問好。連 Prancer 都要飛得特別高，才能越過白雪皚皚的珠穆朗瑪峰，以及大本營上那些小小的黃色探險帳篷。"
+	},
+	"postcard_note_chiang_mai": {
+		"message": "Sawasdee！來自清邁的問候。紙製天燈飄向北部山丘，小小的蓮花蠟燭漂過紅磚塔佩門。"
+	},
+	"postcard_note_karachi": {
+		"message": "Adaab！來自卡拉奇的問候。在克利夫頓，溫暖的花園燈籠照亮了莫哈塔宮玫瑰粉紅與黃色相間的石造圓頂；宮殿坐落在棕櫚樹林立的步道與寧靜的草坪之間。"
+	},
+	"postcard_note_islamabad": {
+		"message": "Adaab！來自伊斯蘭堡的問候。巴基斯坦紀念碑坐落於翠綠的馬爾加拉山下，花崗岩花瓣如花朵般盛開，俯瞰著平靜的拉瓦爾湖。"
+	},
+	"postcard_note_zarafshan": {
+		"message": "Salom！來自扎拉夫尚的問候。在克孜勒庫姆沙漠中，一座鑲嵌著綠松石瓷磚的絲綢之路拱門，靜靜矗立在金色沙丘與燈火掩映的綠洲旁。"
+	},
+	"postcard_note_abu_dhabi": {
+		"message": "Marhaba！來自阿布扎比的問候。我們飛越西濱海灣，看見酋長皇宮酒店的金色圓頂在阿提哈德塔連綿的藍色高塔旁，閃耀著璀璨光芒。"
+	},
+	"postcard_note_saint-denis": {
+		"message": "Commen i le！來自聖但尼的問候。La Montagne 陡峭的火山懸崖下，連接印度洋的 Barachois 海濱長廊棕櫚簇擁，沿岸淡彩色的克里奧爾式陽台正散發著溫暖的光芒！"
+	},
+	"postcard_note_prince_edward_islands": {
+		"message": "來自亞南極愛德華王子群島的問候！在白雪皚皚的馬斯卡林峰下，亮橙色的研究小木屋由木製走道相連，顯得格外溫暖舒適。"
+	},
+	"postcard_note_taolagnaro": {
+		"message": "Salama！來自陶拉納魯的問候。扇形的旅人蕉和白色岬角燈塔，映襯著綠意盎然聖路易斯峰下的木製獨木舟。"
+	},
+	"postcard_note_antananarivo": {
+		"message": "Manahoana！來自安塔那那利佛的問候。Rova 宮殿擁有四座高聳於山脊之上的石造塔樓，俯瞰著山坡上錯落有致的磚屋，以及 Anosy 湖畔的藍花楹樹。"
+	},
+	"postcard_note_nairobi": {
+		"message": "Jambo！來自奈羅比的問候。在奈羅比國家公園的熱帶草原上，兩隻長頸鹿在金合歡樹下駐足，身後便是赤陶色的 KICC 塔和城市天際線。"
+	},
+	"postcard_note_rovaniemi": {
+		"message": "終於回到溫馨的北極圈！綠色的北極光在拉普蘭白雪皚皚的森林上空閃耀，Dasher 帶領我們穿過羅瓦涅米村莊廣場，飛越陡峭的圓錐形木屋頂、溫暖的小木屋和一根根燈柱。"
+	},
+	"postcard_note_helsinki": {
+		"message": "赫爾辛基南港洋溢著聖誕歡樂氣氛！市集廣場上燈火通明的攤位與充滿節慶氣息的雲杉，在亮起燈光的摩天輪以及停泊於冰封海灣中的黃色芬蘭破冰船旁，交織出璀璨光芒。"
+	},
+	"postcard_note_tartu": {
+		"message": "塔爾圖市政廳廣場的雪景多麼迷人，冬夜氣氛溫馨又愜意！橙粉色的市政廳與鐘樓，在老城區熱鬧的木製市集小木屋和點亮的聖誕雲杉映襯下，散發著溫暖的光芒。"
+	},
+	"postcard_note_riga": {
+		"message": "來自里加的聖誕祝福！市政廳廣場就像童話故事書中的節慶場景，黑頭宮那赤陶色的階梯狀山牆，在雪地裡的節慶雲杉旁閃耀著光芒。"
+	},
+	"postcard_note_kaunas": {
+		"message": "在尼曼河與內里斯河的交匯處，考納斯城堡圓形的紅磚主塔與老城區白雪皚皚的山牆，在立陶宛的冬夜裡有如暖烘烘的餘燼般閃耀！"
+	},
+	"postcard_note_gomel": {
+		"message": "在結冰的索日河高處，金色的新古典主義風格魯緬采夫-帕斯凱維奇宮與鐘樓互相輝映，俯瞰著戈梅利白雪皚皚的公園露台和拱形河橋！"
+	},
+	"postcard_note_odessa": {
+		"message": "來自敖德薩的冬日問候！我們靜靜地飛越劇院廣場，看著潔白的雪花點綴在歌劇院的圓弧拱門與綠色銅製圓頂上。"
+	},
+	"postcard_note_beirut": {
+		"message": "在貝魯特上空見證冬日奇景！我們越過黎巴嫩白雪皚皚的山巔，飛過巴勒貝克上空。在那裡，六根巍峨的羅馬石柱與巴克科斯神廟高高聳立，俯瞰著下方覆滿積雪、錯落有致的密集群屋。"
+	},
+	"postcard_note_damascus": {
+		"message": "Marhaba！來自大馬士革的問候。傳統的阿卜拉克條紋石砌庭院與八角形噴泉飄來陣陣橙香，後方的卡松山點綴著溫暖的萬家燈火。"
+	},
+	"postcard_note_jerusalem": {
+		"message": "從米什肯諾特沙阿納尼姆的白石風車與紅頂小屋遠眺山谷，古老的金色石灰岩城牆和城堡的方形塔樓在夜色中閃閃生輝！"
+	},
+	"postcard_note_alexandria": {
+		"message": "亞歷山大東港的景色多麼迷人！亞歷山大圖書館發光的傾斜圓盤與金色的蓋特貝城堡，在海灣對岸互相輝映，前方海面上還有木製漁船隨波晃動。"
+	},
+	"postcard_note_lagos": {
+		"message": "Ẹ kú ọdún！在拉哥斯向你說聲佳節快樂！當我們的雪橇輕快飛過連接 Lekki 和 Ikoyi 的 Lekki-Ikoyi Link Bridge 大橋金色纜索，朝著維多利亞島璀璨的天際線前進時，空氣中到處洋溢著節日歡騰的氣息。"
+	},
+	"postcard_note_abuja": {
+		"message": "Aso Rock 巨大的花崗岩圓頂在星空下巍然屹立，我們正飛越那座線條俐落的白色 H 形阿布賈城市門，俯瞰千禧公園的噴泉在夜色中閃耀著迷人光芒！"
+	},
+	"postcard_note_tirana": {
+		"message": "Gezuar Krishtlindjet！在地拉那說聲聖誕快樂！地拉那金字塔的階梯外牆點亮了節慶燈飾，與燈火通明的林蔭大道，以及遠處白雪皚皚的達埃蒂山互相輝映。"
+	},
+	"postcard_note_belgrade": {
+		"message": "來自貝爾格萊德的雪地問候！我們飛過燈火通明的巴洛克式鐘樓和卡萊梅格丹城堡的磚造城牆，俯瞰薩瓦河和阿達大橋發光的尖頂。"
+	},
+	"postcard_note_salzburg": {
+		"message": "薩爾斯堡的雪景平安夜！薩爾察赫河畔的粉彩色建築群上方，薩爾斯堡要塞潔白的牆垣在阿爾卑斯山脈的襯托下，顯得格外耀眼奪目。"
+	},
+	"postcard_note_stockholm": {
+		"message": "飛越斯德哥爾摩的冰河上空！斯德哥爾摩市政廳紅磚塔頂上的金色三王冠，隔著石橋閃閃生輝，映照著老城區那一抹抹溫暖的山牆。"
+	},
+	"postcard_note_luxembourg": {
+		"message": "盧森堡市的山谷就像童話世界一樣！貝克要塞的石拱門在白雪皚皚的懸崖上閃耀，俯瞰著阿爾澤特河畔格倫德區那一排排石板屋頂的房屋。"
+	},
+	"postcard_note_monte_carlo": {
+		"message": "在蒙地卡羅閃閃發光的波光中，在地中海海岸上空滑翔！充滿美好年代風格的賭場圓頂在梯田山坡上閃閃生輝，俯瞰著赫庫勒港內燈火通明、互相輝映的豪華遊艇。"
+	},
+	"postcard_note_essaouira": {
+		"message": "索維拉今晚的大西洋陣風令降落過程刺激萬分，真不愧為「風城」！在我們的雪橇下方，金色的港口堡壘 Sqala du Port 在一排排鮮藍色的木製漁船旁閃閃發光。"
+	},
+	"postcard_note_koudougou": {
+		"message": "庫杜古溫暖的薩赫勒之夜！一棟棟土坯庭院民居裝飾著布吉納法索幾何圖騰，與古老粗壯的猴麵包樹一起，在燈影搖曳的紅土大道旁泛著柔光。"
+	},
+	"postcard_note_accra": {
+		"message": "Afehyia Pa！在阿克拉向你說聲佳節快樂。在黑星廣場上，獨立拱門優美的白色弧線在金色泛光燈照耀下顯得格外明亮，身旁則是棕櫚樹林立的大道與彩繪獨木舟。"
+	},
+	"postcard_note_dakar": {
+		"message": "在達喀爾渡過溫暖的大西洋之夜！在平靜的海面上，戈雷島弧形港口沿岸的淡赭色與赤陶色房屋，與色彩繽紛的塞內加爾木製獨木舟互相輝映。"
+	},
+	"postcard_note_lisbon": {
+		"message": "Boa noite！來自里斯本的問候。貝倫塔精雕細琢的石灰岩露台與瞭望塔在塔霍河畔散發著溫暖的金黃光芒，與遠處的 4 月 25 日大橋互相輝映，閃閃發光。"
+	},
+	"postcard_note_bilbao": {
+		"message": "Eguberri on！在畢爾包向你說聲聖誕快樂。我們沿著內維翁河滑翔，越過 La Salve 大橋鮮紅色的拱門，以及古根漢美術館那如風帆般閃耀的鈦金屬建築。"
+	},
+	"postcard_note_swansea": {
+		"message": "Nadolig Llawen！在威爾斯向你說聲聖誕快樂。在斯旺西灣的盡頭，潔白的八角形曼波斯燈塔與維多利亞式碼頭交相輝映，指引著我們的雪橇沿著蜿蜒的海濱長廊前行。"
+	},
+	"postcard_note_liverpool": {
+		"message": "利物浦海濱在默西河畔閃閃發光！利物浦默西河畔的海濱正閃耀著光芒！皇家阿爾伯特碼頭的紅磚柱廊與碼頭頂宏偉的石造建築，在水池中倒映出溫暖的影子。"
+	},
+	"postcard_note_edinburgh": {
+		"message": "愛丁堡的蘇格蘭寒夜！在火山岩構成的城堡岩高處，愛丁堡城堡燈火通明的石造城牆，靜靜守護著王子大街花園中掛滿裝飾燈的樹木。"
+	},
+	"postcard_note_dublin": {
+		"message": "在都柏林向你說聲聖誕快樂！掛著三盞復古燈籠的白色鑄鐵拱門點綴著橫跨利菲河的半便士橋，將坦普爾酒吧區的歷史街道連接在一起。"
+	},
+	"postcard_note_grytviken": {
+		"message": "在亞南極的南喬治亞島，格里特維肯那座紅頂極地站與愛德華國王灣的研究船，在冰川覆蓋的鋸齒狀山峰下互相輝映，閃耀著迷人光芒！"
+	},
+	"postcard_note_punta_arenas": {
+		"message": "來到蓬塔阿雷納斯巴塔哥尼亞的邊陲地帶！在星光熠熠的麥哲倫海峽沿岸，山坡上色彩繽紛的鐵皮屋頂房屋，與古老 Loreto Pier 風化的木樁，一同閃耀著光芒。"
+	},
+	"postcard_note_buenos_aires": {
+		"message": "Buenas noches！來自布宜諾斯艾利斯的問候。在馬德羅港的紅磚碼頭邊，女人橋線條俐落的白色桅杆優雅地斜跨在平靜的港灣水面上。"
+	},
+	"postcard_note_cordoba": {
+		"message": "哥多華的 Parque Sarmiento 公園今晚閃閃發光！Faro del Bicentenario 燈塔就像一棵閃耀奪目的巨型聖誕樹，在藍花楹樹、白色拱橋與寧靜潟湖的映襯下傲然挺立。"
+	},
+	"postcard_note_bogota": {
+		"message": "在波哥大上空飛越安第斯山脈！我們飛越波哥大老城區 La Candelaria 色彩繽紛的露台與閃爍的燈飾，看著蒙塞拉特纜車緩緩攀向燈火通明的山頂聖殿。"
+	},
+	"postcard_note_coco_solo": {
+		"message": "在科科索洛觀看船隻通過巴拿馬運河！璀璨的金光沿著巨大的水閘室排開，後方則是橫跨運河、線條俐落的大西洋大橋。"
+	},
+	"postcard_note_charleston": {
+		"message": "查爾斯頓低地溫暖的晚上！在歷史悠久的鵝卵石街道兩旁，Rainbow Row 的粉彩色喬治亞式聯排別墅，在棕櫚樹和復古街燈的映襯下，散發迷人光芒。"
+	},
+	"postcard_note_ottawa": {
+		"message": "在加拿大首都向你說聲聖誕快樂！和平塔和國會山莊的綠色銅屋頂在結冰的渥太華河上閃閃發光。在繼續飛行前，先吃個熱騰騰的 BeaverTail 吧！"
+	},
+	"postcard_note_toronto": {
+		"message": "在多倫多向你說聲佳節快樂！在安大略湖漆黑的湖水對面，高聳的加拿大國家電視塔和發出藍光的羅渣士中心圓頂迎接我們的雪橇進入冬夜。"
+	},
+	"postcard_note_sault_ste_marie": {
+		"message": "來到蘇必略湖與曉倫湖在蘇聖瑪麗的交匯之處！歷史悠久的紅砂岩運河建築與國際大橋亮起的鋼拱門，在冰冷的河面上互相輝映。"
+	},
+	"postcard_note_nashville": {
+		"message": "納什維爾百年紀念公園的和諧之夜！巴特農神殿那沐浴在金光下的古典石柱，倒映在平靜的瓦陶加湖面上，與一旁點綴著裝飾燈的公園樹木相映成趣。"
+	},
+	"postcard_note_new_orleans": {
+		"message": "新奧爾良法國區傳來陣陣爵士樂和節日歡呼聲！鏤空鍛鐵露台掛滿蕨類植物，煤氣燈影搖曳生輝，一輛復古電車悠然滑過。"
+	},
+	"postcard_note_chicago": {
+		"message": "在風城向你說聲佳節快樂！在明亮的芝加哥天際線下，連 Rudolph 也能從白雪皚皚的千禧公園中的「雲門」拋光銀色的弧形鏡面看到自己的倒影。"
+	},
+	"postcard_note_monterrey": {
+		"message": "Feliz Navidad！在蒙特雷向你說聲聖誕快樂。在 Cerro de la Silla 山底沿著由溫暖街燈照亮的蜿蜒聖露西亞運河河濱步道，飛過 Parque Fundidora 公園歷史悠久的磚砌高爐。"
+	},
+	"postcard_note_guadalajara": {
+		"message": "瓜達拉哈拉傳來熱情的墨西哥街頭樂隊旋律！卡瓦尼亞斯救濟所的赭色拱門與廣場上精緻的鍛鐵涼亭，在成排的藍色龍舌蘭映襯下，散發著迷人光芒。"
+	},
+	"postcard_note_mexico_city": {
+		"message": "Feliz Navidad！在墨西哥城向你說聲聖誕快樂。白色大理石堆砌而成的藝術宮和黃綠色的瓷磚圓頂，在聖誕紅和燈影搖曳的阿拉米達中央公園旁閃耀著光芒。"
+	},
+	"postcard_note_cabo_san_lucas": {
+		"message": "Buenas noches！在太平洋和科爾特斯海的交匯之處向你問好。在卡波聖盧卡斯，情人海灘那道金色的弧形沙灘一直延伸至卡波聖盧卡斯拱門，懸崖上還長著高大的卡頓仙人掌。"
+	},
+	"postcard_note_el_paso": {
+		"message": "看看山上的星星，照亮著埃爾帕索！在富蘭克林山脈崎嶇的山脊下，溫暖的紙袋燈籠點亮了沙漠中的土坯牆。"
+	},
+	"postcard_note_colorado_springs": {
+		"message": "科羅拉多斯普林斯洛磯山脈的清爽夜晚！在雄偉的派克峰映襯下，眾神花園那覆蓋著薄雪的紅砂岩石林，正散發著溫暖的光芒。"
+	},
+	"postcard_note_boulder": {
+		"message": "科羅拉多州波德的清爽山間空氣！在白雪皚皚的 Flatirons 山下，圍繞歷史悠久的 Chautauqua Dining Hall 四周的木製門廊上，點綴著閃閃發光的節日燈串。"
+	},
+	"postcard_note_phoenix": {
+		"message": "我們在亞利桑那州鳳凰城感受到溫暖的沙漠微風！在紅岩巴巴哥公園旁，金色的紙燈籠與高大的巨柱仙人掌沿著花園小徑散發著柔和光芒。"
+	},
+	"postcard_note_tucson": {
+		"message": "在圖森的索諾蘭沙漠觀星！在山脊上發光的白色天文台圓頂下，巨大的多臂巨柱仙人掌在岩石斜坡上傲然挺立。"
+	},
+	"postcard_note_los_angeles": {
+		"message": "飛越洛杉磯荷里活山！連 Rudolph 的紅鼻子也湊熱鬧，在經典的白色荷里活標誌、高聳的棕櫚樹與萬家燈火之上，為這片迷人夜色增添一抹亮紅。"
+	},
+	"postcard_note_las_vegas": {
+		"message": "拉斯維加斯的表演精彩絕倫！金光閃閃的音樂噴泉從潟湖中騰空而起，與岸邊掛滿裝飾燈的沙漠棕櫚、閃閃生輝的摩天輪互相輝映。"
+	},
+	"postcard_note_yosemite": {
+		"message": "優山美地谷的景致令人嘆為觀止！月色下的酋長岩、白雪皚皚的半圓頂，與銀光閃閃的新娘面紗瀑布，巍然矗立在燈火溫馨的小屋與默塞德河之上。"
+	},
+	"postcard_note_san_francisco": {
+		"message": "今晚三藩市金門大橋上空晴朗！我們飛越金門大橋，朝著阿爾卡特拉斯島、科伊特塔，以及黑夜海灣上閃爍的城市天際線前行。"
+	},
+	"postcard_note_redding": {
+		"message": "在雷丁的沙加緬度河畔向你說聲佳節快樂！日晷橋線條俐落的白色懸臂尖頂與綠松石色玻璃橋面，在白雪皚皚的沙斯塔山映襯下，正泛著迷人光芒。"
+	},
+	"postcard_note_portland": {
+		"message": "從俄勒岡州波特蘭的西山遠望！胡德山下的日式庭園月橋燈影搖曳，與聖約翰斯大橋的綠色拱門互相輝映。"
+	},
+	"postcard_note_lihue": {
+		"message": "Mele Kalikimaka！在考艾島的利胡埃向你說聲聖誕快樂。威陸亞瀑布就像兩條白色絲帶，傾瀉入叢林深潭。與此同時，Ninini Point Lighthouse 正指引著我們的雪橇，沿著棕櫚樹林立的海岸前行。"
 	}
 }
