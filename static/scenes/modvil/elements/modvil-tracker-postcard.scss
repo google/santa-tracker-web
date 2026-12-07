@@ -29,7 +29,8 @@
 
 .postcard-scene {
   container-type: inline-size;  // enables cqw units on the back side
-  // Leaves room for the carousel arrows on both sides and the header/footer above and below.
+  // Leaves room for the carousel arrows on both sides and keeps the card + Flip button
+  // inside the 720px-tall tracker map above the bottom divider on desktop/TV screens.
   width: min(640px, calc(100vw - 200px), calc((100vh - 220px) * 4 / 3));
   aspect-ratio: 4 / 3;
   perspective: 1200px;
@@ -37,8 +38,14 @@
   position: relative;
   outline: none;
 
+  // Mobile portrait: prev/next move below the card, freeing full width for legibility.
   @media (max-width: 600px) {
-    width: min(calc(100vw - 132px), calc((100vh - 220px) * 4 / 3));
+    width: min(calc(100vw - 44px), calc((100vh - 170px) * 4 / 3));
+  }
+
+  // Mobile landscape / short viewports: keep card and footer comfortably inside viewport height.
+  @media (max-height: 520px) {
+    width: min(calc(100vw - 140px), calc((100vh - 96px) * 4 / 3));
   }
 
   &:focus-visible .postcard-face {
@@ -87,7 +94,7 @@
 .front-overlay {
   position: absolute;
   inset: auto 0 0 0;
-  padding: 24px 16px 12px;
+  padding: clamp(14px, 3.8cqw, 36px) clamp(12px, 2.5cqw, 24px) clamp(8px, 1.9cqw, 18px);
   background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
   color: #fff;
   display: flex;
@@ -103,12 +110,12 @@
 
   .city {
     font-family: 'Lobster', cursive, sans-serif;
-    font-size: 26px;
+    font-size: clamp(18px, 4.2cqw, 40px);
     line-height: 1.1;
   }
 
   .region {
-    font-size: 13px;
+    font-size: clamp(11px, 2.1cqw, 20px);
     opacity: 0.9;
   }
 }

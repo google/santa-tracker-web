@@ -51,6 +51,8 @@ export class ModvilTrackerMailbox extends LitElement {
     this._unreadCount = 0;
     this._lastSeenStopId = null;
     this._flipped = false;  // whether the carousel card shows its back (mirrors the postcard)
+    this._touchStartX = null;
+    this._touchStartY = null;
     this._onKeyDown = this._onKeyDown.bind(this);
   }
 
@@ -205,6 +207,29 @@ export class ModvilTrackerMailbox extends LitElement {
     }
   }
 
+  _onTouchStart(ev) {
+    if (ev.touches.length !== 1) {
+      this._touchStartX = null;
+      this._touchStartY = null;
+      return;
+    }
+    this._touchStartX = ev.touches[0].clientX;
+    this._touchStartY = ev.touches[0].clientY;
+  }
+
+  _onTouchEnd(ev) {
+    if (this._touchStartX === null || !ev.changedTouches.length) {
+      return;
+    }
+    const dx = ev.changedTouches[0].clientX - this._touchStartX;
+    const dy = ev.changedTouches[0].clientY - this._touchStartY;
+    this._touchStartX = null;
+    this._touchStartY = null;
+    if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      this._step(dx < 0 ? +1 : -1);
+    }
+  }
+
   _renderCarousel(cards) {
     const index = Math.min(this._selectedIndex, cards.length - 1);
     const activeCard = cards[index];
@@ -220,7 +245,11 @@ export class ModvilTrackerMailbox extends LitElement {
           aria-label=${POSTCARD_UI_STRINGS.previous()}
           @click=${() => this._step(-1)}
         >${tabChevronSvg}</button>
-        <div class="slot-frame">
+        <div
+          class="slot-frame"
+          @touchstart=${this._onTouchStart}
+          @touchend=${this._onTouchEnd}
+        >
           <modvil-tracker-postcard
             .postcard=${activeCard}
             .flipped=${this._flipped}
@@ -235,10 +264,22 @@ export class ModvilTrackerMailbox extends LitElement {
         >${tabChevronSvg}</button>
       </div>
       <div class="carousel-footer">
+        <button
+          class="mobile-nav-btn prev"
+          ?hidden=${!multiple}
+          aria-label=${POSTCARD_UI_STRINGS.previous()}
+          @click=${() => this._step(-1)}
+        >${tabChevronSvg}</button>
         <button class="pill-btn primary" aria-label=${flipLabel} @click=${this._toggleFlip}>
           <span class="badge">${flipSvg}</span>
           <span class="label">${POSTCARD_UI_STRINGS.flip()}</span>
         </button>
+        <button
+          class="mobile-nav-btn next"
+          ?hidden=${!multiple}
+          aria-label=${POSTCARD_UI_STRINGS.next()}
+          @click=${() => this._step(+1)}
+        >${tabChevronSvg}</button>
       </div>
     `;
   }
@@ -264,7 +305,7 @@ export class ModvilTrackerMailbox extends LitElement {
       ${this._flyInPostcard
         ? html`
             <div class="fly-in-preview" @click=${this._toggleOpen}>
-              <img src=${this._flyInPostcard.frontUrl} alt="" />
+              <img src=${this._flyInPostcard.frontSmallUrl || this._flyInPostcard.frontUrl} alt="" />
               <span>${this._flyInPostcard.city}</span>
             </div>
           `
