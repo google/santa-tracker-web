@@ -48,6 +48,18 @@
     width: min(calc(100vw - 140px), calc((100vh - 96px) * 4 / 3));
   }
 
+  // Fullscreen map mode (e.g. TV / big screen): no 720px map ceiling, so scale up for 2400w WebP
+  // while leaving generous breathing room around the card and Flip button.
+  :host([fullscreen]) & {
+    @media (min-width: 1400px) {
+      width: min(800px, calc(100vw - 240px), calc((100vh - 260px) * 4 / 3));
+    }
+
+    @media (min-width: 2200px) {
+      width: min(1280px, calc(100vw - 360px), calc((100vh - 360px) * 4 / 3));
+    }
+  }
+
   &:focus-visible .postcard-face {
     box-shadow: 0 0 0 4px #ffeb3b, 0 12px 32px rgba(0, 0, 0, 0.35);
   }
