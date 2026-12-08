@@ -42,6 +42,21 @@ app.Point = function(game, options) {
 
   this.draw = options.hasOwnProperty('draw') ? options.draw : true;
   this.constrain = options.hasOwnProperty('constrain') ? options.constrain : true;
+  this.spray = null;
+  this.pattern = null;
+  this.decoration = null;
+
+  // Pseudo-random deterministic offsets and radius for irregular white dots pattern
+  var h1 = Math.abs(Math.sin(this.x * 12.9898 + this.y * 78.233) * 43758.5453) % 1;
+  var h2 = Math.abs(Math.sin(this.x * 39.3456 + this.y * 11.789) * 24634.6345) % 1;
+  var h3 = Math.abs(Math.sin(this.x * 73.1592 + this.y * 91.357) * 58392.1947) % 1;
+
+  this.dotOffsetX = (h2 - 0.5) * 12;
+  this.dotOffsetY = (h3 - 0.5) * 12;
+  this.dotRadius = 12 + h1 * 4; // radius 12px to 16px (diameter 24px to 32px)
+  this.triangleRotation = Math.random() * 2 * Math.PI;
+  // The wave strokes that sprayed this point, see app.Cloth. Stroke 0 is the restored beard.
+  this.waveStrokes = [0];
 };
 
 app.Point.prototype.reset = function() {
@@ -50,9 +65,13 @@ app.Point.prototype.reset = function() {
   if (this.draw) {
     var decoration = this.decoration;
     var spray = this.spray;
+    var pattern = this.pattern;
     point = new app.Point(this.game_, this.options);
     point.decoration = decoration;
     point.spray = spray;
+    point.pattern = pattern;
+    point.triangleRotation = this.triangleRotation;
+    point.waveStrokes = this.waveStrokes;
   } else {
     point = new app.Point(this.game_, this.options);
   }
@@ -132,6 +151,52 @@ app.Point.prototype.drawSpray = function(ctx, scale) {
 
     ctx.drawImage(this.spray, x * scale, y * scale, this.spray.width * scale,
                   this.spray.height * scale);
+  }
+};
+
+/**
+ * Draws the dot or triangle pattern sprayed on this point.
+ * @param {!CanvasRenderingContext2D} ctx
+ * @param {number} scale current scale factor
+ * @param {string} color CSS colour to draw the pattern in, see app.Cloth
+ */
+app.Point.prototype.drawPattern = function(ctx, scale, color) {
+  if (this.pattern && !this.decoration && this.draw) {
+    // this.pattern is the hidden <img id="spray--..."> of the pattern spray that was used
+    // The wave isn't drawn here but by app.Cloth, as the waves on neighbouring points are one
+    // line.
+    if (this.pattern.id === 'spray--triangle') {
+      var xCenter = this.x * scale;
+      var yCenter = this.y * scale;
+      var side = 55 * scale;
+      var r = side / Math.sqrt(3);
+
+      ctx.save();
+      ctx.translate(xCenter, yCenter);
+      ctx.rotate(this.triangleRotation);
+
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 5 * scale;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      ctx.beginPath();
+      ctx.moveTo(0, -r);
+      ctx.lineTo(side / 2, r / 2);
+      ctx.lineTo(-side / 2, r / 2);
+      ctx.closePath();
+      ctx.stroke();
+      ctx.restore();
+    } else if (this.pattern.id === 'spray--whitedots') {
+      var dotX = (this.x + this.dotOffsetX) * scale;
+      var dotY = (this.y + this.dotOffsetY) * scale;
+      var dotRadius = this.dotRadius * scale;
+
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(dotX, dotY, dotRadius, 0, Math.PI * 2);
+      ctx.fill();
+    }
   }
 };
 
