@@ -49,38 +49,20 @@ async function destinationsFor(url) {
 }
 
 
-export async function fetchRoute(url, year = (new Date().getFullYear())) {
-  // Skews route data over the passed year, suitable for future years if nothing else changes.
-  const from = +Date.UTC(year, 11, 24, 10, 0, 0);  // 24th Dec at 10:00 UTC
-  const to = (function() {
-    const t = new Date(+from);
-    t.setHours(t.getHours() + routeHourDuration);
-    return +t;
-  })();
-
-  const langUrl = url.replace('|LANG|', document.documentElement.lang || 'en');
-  const fallbackUrl = url.replace('|LANG|', 'en');
-
-  let destinations;
-  try {
-    destinations = await destinationsFor(langUrl);
-  } catch (e) {
-    console.warn('failed to fetch route', langUrl, e);
-    try {
-      // If this is "en" twice, at least we tried twice.
-      destinations = await destinations(fallbackUrl);
-    } catch (e) {
-      console.warn('failed to fetch fallback', fallbackUrl, e);
-      window.gtag('event', 'tracker', {action: 'failure', label: 'destinations'});
-    }
-  }
-
+export function skewDestinations(destinations, year = (new Date().getFullYear())) {
   if (!destinations || !destinations.length) {
     return destinations || [];
   }
 
+  // Skews route data over the passed year, suitable for future years if nothing else changes.
+  const from = +Date.UTC(year, 11, 24, 10, 0, 0);  // 24th Dec at 10:00 UTC
+  const to = from + routeHourDuration * 60 * 60 * 1000;
+
   const actualFrom = destinations[0].departure;
   const actualTo = destinations[destinations.length - 1].arrival;
+  if (actualFrom === actualTo || (actualFrom === from && actualTo === to)) {
+    return destinations;
+  }
 
   console.info('range', from, to, 'vs actual', actualFrom, actualTo);
 
@@ -102,15 +84,42 @@ export async function fetchRoute(url, year = (new Date().getFullYear())) {
 }
 
 
+export async function fetchRoute(url, year = (new Date().getFullYear())) {
+  const langUrl = url.replace('|LANG|', document.documentElement.lang || 'en');
+  const fallbackUrl = url.replace('|LANG|', 'en');
+
+  let destinations;
+  try {
+    destinations = await destinationsFor(langUrl);
+  } catch (e) {
+    console.warn('failed to fetch route', langUrl, e);
+    try {
+      // If this is "en" twice, at least we tried twice.
+      destinations = await destinations(fallbackUrl);
+    } catch (e) {
+      console.warn('failed to fetch fallback', fallbackUrl, e);
+      window.gtag('event', 'tracker', {action: 'failure', label: 'destinations'});
+    }
+  }
+
+  return skewDestinations(destinations, year);
+}
+
+
 export class DestinationsCache {
   constructor(listener) {
     if (localStorage['destinations']) {
       try {
         this._destinations = JSON.parse(localStorage['destinations']);
-        if (!this._destinations.length) {
+        if (!Array.isArray(this._destinations) || !this._destinations.length) {
           // For some reason, we cached an empty destinations array. Force us to be refreshed, this
           // is basically like we had bad/invalid JSON stored.
           throw new Error('trigger exception block');
+        }
+        const previousDeparture = this._destinations[0].departure;
+        skewDestinations(this._destinations);
+        if (this._destinations[0].departure !== previousDeparture) {
+          localStorage['destinations'] = JSON.stringify(this._destinations);
         }
       } catch (e) {
         this._destinations = null;
