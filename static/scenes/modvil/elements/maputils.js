@@ -42,6 +42,14 @@ const PRESENTS_IN_CITY = 0.7;
 export const northpoleLocation = {lat: 84.6, lng: 168};
 
 
+function resolveRouteUrl(url) {
+  if (!url) {
+    return '';
+  }
+  return url.replace('|LANG|', document.documentElement.lang || 'en');
+}
+
+
 async function destinationsFor(url) {
   const r = await fetch(url);
   const data = await r.json();
@@ -85,7 +93,7 @@ export function skewDestinations(destinations, year = (new Date().getFullYear())
 
 
 export async function fetchRoute(url, year = (new Date().getFullYear())) {
-  const langUrl = url.replace('|LANG|', document.documentElement.lang || 'en');
+  const langUrl = resolveRouteUrl(url);
   const fallbackUrl = url.replace('|LANG|', 'en');
 
   let destinations;
@@ -95,7 +103,7 @@ export async function fetchRoute(url, year = (new Date().getFullYear())) {
     console.warn('failed to fetch route', langUrl, e);
     try {
       // If this is "en" twice, at least we tried twice.
-      destinations = await destinations(fallbackUrl);
+      destinations = await destinationsFor(fallbackUrl);
     } catch (e) {
       console.warn('failed to fetch fallback', fallbackUrl, e);
       window.gtag('event', 'tracker', {action: 'failure', label: 'destinations'});
@@ -108,6 +116,8 @@ export async function fetchRoute(url, year = (new Date().getFullYear())) {
 
 export class DestinationsCache {
   constructor(listener) {
+    this._routeUrl = localStorage['routeUrl'] || '';
+
     if (localStorage['destinations']) {
       try {
         this._destinations = JSON.parse(localStorage['destinations']);
@@ -123,11 +133,13 @@ export class DestinationsCache {
         }
       } catch (e) {
         this._destinations = null;
+        this._routeUrl = '';
         localStorage['routeUrl'] = '';
       }
     }
 
     this._task = null;
+    this._pendingRouteUrl = '';
     this._listener = listener;
 
     if (this._destinations) {
@@ -144,26 +156,40 @@ export class DestinationsCache {
   }
 
   set routeUrl(routeUrl) {
-    if (localStorage['routeUrl'] === routeUrl) {
+    if (!routeUrl) {
       return;
     }
-    localStorage['routeUrl'] = routeUrl;
+    const resolvedUrl = resolveRouteUrl(routeUrl);
+    if (this._routeUrl === resolvedUrl && this._destinations) {
+      this._task = null;
+      this._pendingRouteUrl = '';
+      return;
+    }
+    if (this._task && this._pendingRouteUrl === resolvedUrl) {
+      return;
+    }
+    this._pendingRouteUrl = resolvedUrl;
 
     const p = fetchRoute(routeUrl).then((destinations) => {
       if (this._task === p) {
-        this._destinations = destinations;
-        localStorage['destinations'] = JSON.stringify(destinations);
-        this._listener(destinations);
         this._task = null;
+        this._pendingRouteUrl = '';
+        if (destinations.length) {
+          this._routeUrl = resolvedUrl;
+          this._destinations = destinations;
+          localStorage['routeUrl'] = resolvedUrl;
+          localStorage['destinations'] = JSON.stringify(destinations);
+          this._listener(destinations);
+        }
         window.gtag('event', 'tracker', {action: 'fetch', label: 'destinations'});
       }
-      return destinations;
+      return this._destinations || destinations;
     });
     this._task = p;
   }
 
   get routeUrl() {
-    return routeUrl;
+    return this._routeUrl;
   }
 }
 
