@@ -129,6 +129,10 @@ export class SantaCardNavElement extends LitElement {
       placeholders.push(html`<div class="placeholder"></div>`);
     }
 
+    // For Germany specifically, we were requested to show an additional legal link.
+    // We don't have the user's actual locale so we use language as the best proxy that we have.
+    const isGerman = (document.documentElement.lang || '').toLowerCase().split('-')[0] === 'de';
+
     return html`
 <div id="wrap">
 <div id="scroll">
@@ -193,6 +197,11 @@ export class SantaCardNavElement extends LitElement {
   <li>
     <a target="_blank" rel="noopener" href="https://policies.google.com/">${unsafeHTML(_msg`terms-and-privacy`)}</a>
   </li>
+  ${isGerman ? html`
+  <li>
+    <a target="_blank" rel="noopener" href="https://www.google.de/contact/impressum.html">Impressum</a>
+  </li>
+  ` : ''}
   <li>
     <a href="notices.html">Third-Party Notices</a>
   </li>
