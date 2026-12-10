@@ -33,4 +33,43 @@ test.describe('Home Page', () => {
       expect(titleAttr).not.toBeNull();
     }
   });
+
+  test('should show Impressum link in footer only for German language', async ({ page }) => {
+    await page.goto('/');
+
+    // Open the menu so santa-cardnav is mounted
+    const menuButton = page.locator('santa-chrome santa-button.menu-button');
+    await menuButton.click();
+
+    const cardnav = page.locator('santa-cardnav');
+    await expect(cardnav).toBeAttached();
+
+    const impressumLink = cardnav.locator('footer .links a[href="https://www.google.de/contact/impressum.html"]');
+
+    // Default (non-German) should not show Impressum link
+    await expect(impressumLink).toHaveCount(0);
+
+    // German language should show Impressum link
+    await page.evaluate(async () => {
+      document.documentElement.lang = 'de';
+      const el = document.querySelector('santa-cardnav');
+      el.requestUpdate();
+      await el.updateComplete;
+    });
+
+    await expect(impressumLink).toHaveCount(1);
+    await expect(impressumLink).toHaveText('Impressum');
+    await expect(impressumLink).toHaveAttribute('target', '_blank');
+    await expect(impressumLink).toHaveAttribute('rel', 'noopener');
+
+    // Other languages (e.g. French) should not show Impressum link
+    await page.evaluate(async () => {
+      document.documentElement.lang = 'fr';
+      const el = document.querySelector('santa-cardnav');
+      el.requestUpdate();
+      await el.updateComplete;
+    });
+
+    await expect(impressumLink).toHaveCount(0);
+  });
 });
