@@ -109,6 +109,7 @@ const config = {
   staticScope: `${baseurl}${yargs.prefix}/`,
   version: `dev-${(new Date).toISOString().replace(/[^\d]/g, '')}`,
   baseurl,
+  isDev: true,
 };
 
 async function serve() {
@@ -158,9 +159,10 @@ async function serve() {
       return next();
     }
 
-    // Serve the raw HTML.
+    // Serve the raw HTML, injecting the dev language onto <html>.
     const filename = path.join('prod', servePath);
-    const content = await fs.readFile(filename, 'utf-8');
+    let content = await fs.readFile(filename, 'utf-8');
+    content = content.replace(/<html>/i, `<html lang="${yargs.lang}">`);
 
     res.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'});
     res.end(content);

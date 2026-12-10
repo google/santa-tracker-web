@@ -20,7 +20,10 @@ import scenes from '../strings/scenes.js';
 import {_msg} from '../magic.js';
 
 // TODO(samthor): Load support HTML if required.
-const lang = document.documentElement.lang;
+const isDev = Boolean(window.santaConfig && window.santaConfig.isDev);
+// Dev doesn't generate files with suffixes, so just for dev we ignore the
+// language when getting the index path.
+const lang = isDev ? '' : document.documentElement.lang;
 const trailingIndex = `index${lang ? `_${lang}` : ''}.html`;
 
 function urlFor(sceneName, fallback, route, hash) {

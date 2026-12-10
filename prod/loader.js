@@ -30,9 +30,9 @@ import isAndroidTWA from './src/android-twa.js';
 
 window.santaConfig = config;
 
-// In prod, the documentElement has `lang="en"` or similar.
 const documentLang = document.documentElement.lang || null;
-const isProd = (documentLang !== null);
+// `lang="en"` is added in prod OR when running in dev. So we can infer prod-ness by checking if it's set (and ensuring we're not dev).
+const isProd = (documentLang !== null) && !config.isDev;
 const fallback = checkFallback() || (location.search || '').match(/\bfallback=.*?\b/);
 const ignoreErrors = (location.search || '').match(/\bignore=.*?\b/);
 console.info('Santa Tracker', config.version, documentLang, fallback ? '(fallback)' : '');
