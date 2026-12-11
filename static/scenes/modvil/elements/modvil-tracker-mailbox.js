@@ -34,6 +34,7 @@ export class ModvilTrackerMailbox extends LitElement {
       destinations: {type: Array},
       stops: {type: Array},
       open: {type: Boolean, reflect: true},
+      fullscreen: {type: Boolean, reflect: true},
       _selectedIndex: {type: Number},
       _flyInPostcard: {type: Object},
       _unreadCount: {type: Number},
@@ -47,6 +48,7 @@ export class ModvilTrackerMailbox extends LitElement {
     this.destinations = [];
     this.stops = [];
     this.open = false;
+    this.fullscreen = false;
     this._selectedIndex = 0;
     this._flyInPostcard = null;
     this._unreadCount = 0;
@@ -349,6 +351,7 @@ export class ModvilTrackerMailbox extends LitElement {
           <modvil-tracker-postcard
             .postcard=${activeCard}
             .flipped=${this._flipped}
+            .fullscreen=${this.fullscreen}
             @flipped-changed=${this._onFlippedChanged}
           ></modvil-tracker-postcard>
         </div>

@@ -87,7 +87,7 @@ export class Loader {
     const iframe = document.createElement('iframe');
     iframe.src = href;
     iframe.setAttribute('sandbox', 'allow-forms allow-same-origin allow-scripts allow-popups allow-top-navigation allow-top-navigation-by-user-activation allow-downloads allow-popups-to-escape-sandbox');
-    iframe.setAttribute('allow', 'autoplay');  // ... ignored in Safari
+    iframe.setAttribute('allow', 'autoplay; fullscreen');  // ... ignored in Safari
     iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
     return iframe;
   }

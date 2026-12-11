@@ -87,6 +87,20 @@ if (window.top == window) {
   mainElement.prepend(trackerElement);
 }
 
+api.addEventListener('muted', () => {
+  trackerElement.muted = true;
+});
+api.addEventListener('unmuted', () => {
+  trackerElement.muted = false;
+});
+trackerElement.addEventListener('toggle-mute', () => {
+  if (window.top !== window) {
+    api.toggleMute();
+  } else {
+    trackerElement.muted = !trackerElement.muted;
+  }
+});
+
 const featuredAssets = 'boatload buildandbolt codeboogie codelab elfmaker elfski holidayslopes glider gumball jamband jetpack mercator penguindash presentbounce santascanvas santaselfie seasonofgiving snowball snowbox snowflake traditions translations wrapbattle'.split(/\s+/g);
 const fallbackFeaturedImageSrc = featuredImage.src;
 
@@ -106,6 +120,9 @@ api.addEventListener('data', (ev) => {
   }
   trackerElement.routeJitter = trackerFlags.routeJitter;
   trackerElement.trackerOffset = trackerOffset || 0;
+  if (typeof payload.muted === 'boolean') {
+    trackerElement.muted = payload.muted;
+  }
 
   loudCardElement.hidden = !payload.loudCard;
   loudCardElement.scene = payload.loudCard || null;
