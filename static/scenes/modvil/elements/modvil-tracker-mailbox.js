@@ -38,6 +38,7 @@ export class ModvilTrackerMailbox extends LitElement {
       _flyInPostcard: {type: Object},
       _unreadCount: {type: Number},
       _flipped: {type: Boolean},
+      _liveAnnouncement: {type: String},
     };
   }
 
@@ -51,6 +52,7 @@ export class ModvilTrackerMailbox extends LitElement {
     this._unreadCount = 0;
     this._lastSeenStopId = null;
     this._flipped = false;  // whether the carousel card shows its back (mirrors the postcard)
+    this._liveAnnouncement = '';
     this._touchStartX = null;
     this._touchStartY = null;
     this._onKeyDown = this._onKeyDown.bind(this);
@@ -88,10 +90,13 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   async _triggerFlyIn(postcard) {
-    this._flyInPostcard = postcard;
     if (!this.open) {
       this._unreadCount += 1;
     }
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return;
+    }
+    this._flyInPostcard = postcard;
     if (this._flyInAnimation) {
       this._flyInAnimation.cancel();
     }
@@ -128,15 +133,78 @@ export class ModvilTrackerMailbox extends LitElement {
     };
   }
 
+  _announceCard(card, includeNote = false) {
+    if (!card) {
+      this._liveAnnouncement = POSTCARD_UI_STRINGS.emptyMailbox();
+      return;
+    }
+    const loc = card.region ? `${card.city}, ${card.region}` : card.city;
+    this._liveAnnouncement = includeNote && card.message ? `${loc}. ${card.message}` : loc;
+  }
+
+  _getDeepActiveElement() {
+    let active = this.renderRoot.activeElement || document.activeElement;
+    while (active && active.shadowRoot && active.shadowRoot.activeElement) {
+      active = active.shadowRoot.activeElement;
+    }
+    return active;
+  }
+
+  _getDialogFocusables() {
+    const scrim = this.renderRoot.querySelector('.scrim');
+    if (!scrim) {
+      return [];
+    }
+    const result = [];
+    const walk = (root) => {
+      for (const el of root.querySelectorAll('*')) {
+        if (el.hasAttribute('hidden') || el.hasAttribute('inert') || el.disabled) {
+          continue;
+        }
+        const style = window.getComputedStyle(el);
+        if (style.display === 'none' || style.visibility === 'hidden') {
+          continue;
+        }
+        if (el.matches('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')) {
+          result.push(el);
+        }
+        if (el.shadowRoot) {
+          walk(el.shadowRoot);
+        }
+      }
+    };
+    walk(scrim);
+    return result;
+  }
+
+  async _focusDialog() {
+    await this.updateComplete;
+    const closeBtn = this.renderRoot.querySelector('.close-btn');
+    if (closeBtn) {
+      closeBtn.focus();
+    }
+  }
+
+  async _restoreFocus() {
+    await this.updateComplete;
+    const btn = this.renderRoot.querySelector('.mailbox-button');
+    if (btn) {
+      btn.focus();
+    }
+  }
+
   _toggleOpen() {
     this.open = !this.open;
     if (this.open) {
       this._unreadCount = 0;
       this._selectedIndex = 0;
       this._flipped = false;
+      this._announceCard(this.collectedPostcards[0] || null);
       window.addEventListener('keydown', this._onKeyDown);
+      this._focusDialog();
     } else {
       window.removeEventListener('keydown', this._onKeyDown);
+      this._restoreFocus();
     }
   }
 
@@ -157,10 +225,12 @@ export class ModvilTrackerMailbox extends LitElement {
     this._unreadCount = 0;
     this._selectedIndex = idx;
     this._flipped = false;
+    this._announceCard(cards[idx]);
     if (!this.open) {
       this.open = true;
       window.addEventListener('keydown', this._onKeyDown);
     }
+    this._focusDialog();
     return true;
   }
 
@@ -171,7 +241,23 @@ export class ModvilTrackerMailbox extends LitElement {
 
   _onKeyDown(ev) {
     if (ev.key === 'Escape') {
+      ev.preventDefault();
       this._toggleOpen();
+    } else if (ev.key === 'Tab') {
+      const focusables = this._getDialogFocusables();
+      if (!focusables.length) {
+        return;
+      }
+      const active = this._getDeepActiveElement();
+      const idx = focusables.indexOf(active);
+      ev.preventDefault();
+      if (ev.shiftKey) {
+        const prev = idx <= 0 ? focusables.length - 1 : idx - 1;
+        focusables[prev].focus();
+      } else {
+        const next = idx === -1 || idx >= focusables.length - 1 ? 0 : idx + 1;
+        focusables[next].focus();
+      }
     } else if (ev.key === 'ArrowLeft') {
       this._step(-1);
     } else if (ev.key === 'ArrowRight') {
@@ -184,20 +270,30 @@ export class ModvilTrackerMailbox extends LitElement {
    * @param {number} delta
    */
   _step(delta) {
-    const count = this.collectedPostcards.length;
+    const cards = this.collectedPostcards;
+    const count = cards.length;
     if (count < 2) {
       return;
     }
     this._selectedIndex = (this._selectedIndex + delta + count) % count;
     this._flipped = false;
+    this._announceCard(cards[this._selectedIndex]);
   }
 
   _toggleFlip() {
     this._flipped = !this._flipped;
+    const cards = this.collectedPostcards;
+    const activeCard = cards[Math.min(this._selectedIndex, cards.length - 1)];
+    this._announceCard(activeCard, this._flipped);
   }
 
   _onFlippedChanged(ev) {
-    this._flipped = ev.detail.flipped;
+    if (this._flipped !== ev.detail.flipped) {
+      this._flipped = ev.detail.flipped;
+      const cards = this.collectedPostcards;
+      const activeCard = cards[Math.min(this._selectedIndex, cards.length - 1)];
+      this._announceCard(activeCard, this._flipped);
+    }
   }
 
   _onScrimClick(ev) {
@@ -321,6 +417,7 @@ export class ModvilTrackerMailbox extends LitElement {
               @click=${this._onScrimClick}
             >
               <button class="close-btn" aria-label=${POSTCARD_UI_STRINGS.close()} @click=${this._toggleOpen}>${closeSvg}</button>
+              <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">${this._liveAnnouncement}</div>
               ${body}
             </div>
           `

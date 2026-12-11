@@ -521,3 +521,64 @@ $tab-tuck: 12px;  // how far each tab slides under the frame
   padding: 24px 32px;
   border-radius: 12px;
 }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mailbox-button,
+  .mailbox-button.receiving,
+  .scrim,
+  .slot-frame,
+  .close-btn,
+  .nav-tab,
+  .mobile-nav-btn,
+  .pill-btn,
+  .pill-btn::before {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .mailbox-button,
+  .close-btn,
+  .nav-tab,
+  .mobile-nav-btn,
+  .pill-btn {
+    border: 2px solid ButtonText;
+    color: ButtonText;
+  }
+
+  .close-btn svg,
+  .pill-btn .badge svg {
+    fill: currentColor;
+  }
+
+  .nav-tab svg,
+  .mobile-nav-btn svg {
+    stroke: currentColor;
+  }
+
+  .slot-frame,
+  .empty-msg {
+    border: 2px solid CanvasText;
+  }
+
+  .mailbox-button:focus-visible,
+  .close-btn:focus-visible,
+  .nav-tab:focus-visible,
+  .mobile-nav-btn:focus-visible,
+  .pill-btn:focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
