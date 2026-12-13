@@ -10604,5 +10604,337 @@
   "postcard_note_lihue": {
     "message": "Mele Kalikimaka from Lihue on Kauai! The twin white ribbons of Wailua Falls plunged into a jungle pool while Ninini Point Lighthouse guided our sleigh along the palm-lined coast.",
     "description": "Santa's travel-journal postcard note from Lihue, Hawaii, United States."
+  },
+  "postcard_note_wellington": {
+    "message": "Not even windy tonight in Wellington! The reindeer raced the little red cable car right up the green hills above the harbor. We won by a nose!",
+    "description": "Santa's travel-journal postcard note from Wellington, New Zealand."
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Now this feels just like home in Antarctica! We dropped off warm holiday treats at McMurdo Station while the reindeer stared at the giant icebergs.",
+    "description": "Santa's travel-journal postcard note from McMurdo Station, Antarctica."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir from Nouméa! Those tall wooden pavilions at the Tjibaou Cultural Centre looked like giant woven lanterns. Even the reindeer tilted their heads!",
+    "description": "Santa's travel-journal postcard note from Noumea, New Caledonia."
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Over snowy Sakhalin Island now! Right at the edge of Yuzhno-Sakhalinsk, ski gondolas climbed up the mountain above the city blocks. Looks like great sledding!",
+    "description": "Santa's travel-journal postcard note from Yuzhno-Sakhalinsk, Sakhalin."
+  },
+  "postcard_note_port_moresby": {
+    "message": "Waved hello to Port Moresby! Surrounded by tall palms in Waigani, the sweeping roof of Parliament Haus looked grand against the night sky.",
+    "description": "Santa's travel-journal postcard note from Port Moresby, Papua New Guinea."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo from Busan! The huge double-deck Gwangan Bridge lit up the whole bay for us, all the way from Gwangalli Beach to the towers of Marine City.",
+    "description": "Santa's travel-journal postcard note from Busan, South Korea."
+  },
+  "postcard_note_tokyo": {
+    "message": "Happy holidays from Tokyo! Lantern boats drifted across Tokyo Bay under Rainbow Bridge, with red Tokyo Tower standing tall in the distance. Busy city tonight!",
+    "description": "Santa's travel-journal postcard note from Tokyo, Japan."
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo from snowy Seoul! We flew past Namsan Tower and followed the Seoul fortress winding along pine-covered Namsan Mountain above the city.",
+    "description": "Santa's travel-journal postcard note from Seoul, South Korea."
+  },
+  "postcard_note_hohhot": {
+    "message": "Chilly northern wind in Hohhot! We passed round white yurts and the wing-shaped Inner Mongolia Museum under snowy peaks, wishing we had time for warm milk tea and shaomai.",
+    "description": "Santa's travel-journal postcard note from Hohhot, China."
+  },
+  "postcard_note_xian": {
+    "message": "Red paper lanterns everywhere in ancient Xi'an! We flew right along the giant stone City Wall over to the Bell Tower. Hard to miss from the sky!",
+    "description": "Santa's travel-journal postcard note from Xi'an, China."
+  },
+  "postcard_note_baguio": {
+    "message": "Nice cool mountain air in Baguio! The pine trees around Burnham Park Lagoon are all wrapped in holiday lights, and the reindeer stared at the little swan boats!",
+    "description": "Santa's travel-journal postcard note from Baguio, Philippines."
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko from Manila! Big star-shaped parol lanterns lit our way over Intramuros while a bright jeepney rolled down the cobblestones below.",
+    "description": "Santa's travel-journal postcard note from Manila, Philippines."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko from Cebu! We spotted star-shaped parol lanterns hanging in the huge acacia trees at Plaza Independencia right outside old Fort San Pedro.",
+    "description": "Santa's travel-journal postcard note from Cebu, Philippines."
+  },
+  "postcard_note_muara": {
+    "message": "Nice and warm tonight near Muara, Brunei! We raced right along the huge Sultan Haji Omar 'Ali Saifuddien Bridge across Brunei Bay. The reindeer loved flying beside all those bridge lights!",
+    "description": "Santa's travel-journal postcard note from Muara, Brunei."
+  },
+  "postcard_note_perth": {
+    "message": "Lovely summer evening in Perth! We looped past the curved white arches of Elizabeth Quay Bridge right in front of the bright downtown skyline.",
+    "description": "Santa's travel-journal postcard note from Perth, Australia."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Warm tropical night in Siem Reap! We flew right over the five stone towers of Angkor Wat and spotted them reflected in the calm moat below. What a sight!",
+    "description": "Santa's travel-journal postcard note from Siem Reap, Cambodia."
+  },
+  "postcard_note_kunming": {
+    "message": "Greetings from Kunming, the City of Eternal Spring! Even in December it feels mild down here as we flew over the carved Golden Horse and Jade Rooster Archways.",
+    "description": "Santa's travel-journal postcard note from Kunming, China."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar from Kolkata! The huge steel Howrah Bridge lit up below us as we crossed the Hooghly River past Prinsep Ghat and wooden riverboats.",
+    "description": "Santa's travel-journal postcard note from Kolkata, India."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba from Yangon! I spotted the gold royal barge of Karaweik Hall out on Kandawgyi Lake while warm lanterns lined the wooden boardwalk below.",
+    "description": "Santa's travel-journal postcard note from Yangon, Myanmar (Burma)."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Quiet ocean breeze over Diego Garcia! The reindeer enjoyed a peaceful stretch across the turquoise coral lagoon and swaying coconut palms.",
+    "description": "Santa's travel-journal postcard note from Diego Garcia, British Indian Ocean Territory."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan from Galle! The white lighthouse atop the old stone walls of Galle Fort guided our sleigh right along the warm terracotta roofs by the coast.",
+    "description": "Santa's travel-journal postcard note from Galle, Sri Lanka."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Up in the chilly hills of Mussoorie! Cozy hillside cottages and a cable car sat right below the snowy Garhwal Himalayas. Reminds me of our village back north!",
+    "description": "Santa's travel-journal postcard note from Mussoorie, India."
+  },
+  "postcard_note_ashgabat": {
+    "message": "Past ancient dinosaur tracks and legendary horse country into Ashgabat! We flew over white-marble boulevards, gold fountains, and a star-framed Ferris wheel by the Kopet Dag mountains.",
+    "description": "Santa's travel-journal postcard note from Ashgabat, Turkmenistan."
+  },
+  "postcard_note_samara": {
+    "message": "Just swept along the snowy Volga in Samara! The tall white Ladya sailboat monument stood lit by warm lanterns across from the frosty Zhiguli Hills.",
+    "description": "Santa's travel-journal postcard note from Samara, Russia."
+  },
+  "postcard_note_baghdad": {
+    "message": "Clear desert sky over Baghdad! We flew above the lit brick arches and tall clock tower of Al-Qishla, with palm gardens and a bright bridge crossing the Tigris River.",
+    "description": "Santa's travel-journal postcard note from Baghdad, Iraq."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Snowy night along the Don in Rostov-on-Don! The reindeer did a double take at the white ship-shaped River Station right beside tall Voroshilovsky Bridge!",
+    "description": "Santa's travel-journal postcard note from Rostov-on-Don, Russia."
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut from snowy Cluj-Napoca! I pulled my scarf up tight as we flew over Cetățuia Hill. Down in Unirii Square, the tall spire of St. Michael's Church pointed right up at our sleigh!",
+    "description": "Santa's travel-journal postcard note from Cluj-Napoca, Romania."
+  },
+  "postcard_note_sorrento": {
+    "message": "I could smell fresh lemons drifting right up from Sorrento's cliffs! Down in the little cove of Marina Grande, pastel houses and fishing boats welcomed us.",
+    "description": "Santa's travel-journal postcard note from Sorrento, Italy."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale from Rome! We zipped right between the Arch of Constantine and the big stone arches of the Colosseum. The reindeer felt like Roman emperors tonight!",
+    "description": "Santa's travel-journal postcard note from Rome, Italy."
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste from Vatican City! We flew gently over St. Peter's Basilica and the big square, spotting the tall holiday tree standing right next to the obelisk.",
+    "description": "Santa's travel-journal postcard note from Vatican City."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike from Ljubljana! Snow dusted all three curved stone spans of the Triple Bridge over the Ljubljanica River, leading us straight into Prešeren Square.",
+    "description": "Santa's travel-journal postcard note from Ljubljana, Slovenia."
+  },
+  "postcard_note_lucerne": {
+    "message": "Crisp Swiss air in Lucerne! With snowy Mount Pilatus behind us, we flew right over the lit wooden Chapel Bridge and octagonal Water Tower on the Reuss River.",
+    "description": "Santa's travel-journal postcard note from Lucerne, Switzerland."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, spiced gingerbread filled the snowy air in Nuremberg! We zoomed past the Imperial Castle straight to the red-and-white stalls of the Christkindlesmarkt. Almost stopped for a snack!",
+    "description": "Santa's travel-journal postcard note from Nuremberg, Germany."
+  },
+  "postcard_note_trondheim": {
+    "message": "Snowy night in Trondheim! We swooped over the red wooden arch of the Old Town Bridge and admired the colorful stilted wharves of Bryggene along the Nidelva River.",
+    "description": "Santa's travel-journal postcard note from Trondheim, Norway."
+  },
+  "postcard_note_antwerp": {
+    "message": "What a cozy market in Antwerp! Down in Grote Markt, wooden stalls and a giant tree lit up the square under the guild houses and Cathedral spire. Almost stopped for waffles!",
+    "description": "Santa's travel-journal postcard note from Antwerp, Belgium."
+  },
+  "postcard_note_madrid": {
+    "message": "Nighttime wonder in Madrid's Retiro Park! The big glass Palacio de Cristal looked like a giant golden lantern reflected right in the pond below our sleigh.",
+    "description": "Santa's travel-journal postcard note from Madrid, Spain."
+  },
+  "postcard_note_shannon": {
+    "message": "Near the Shannon Estuary in Ireland! We circled the four stone towers of Bunratty Castle and the whitewashed thatched cottages by the arched river bridge.",
+    "description": "Santa's travel-journal postcard note from Shannon, Ireland."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Over São Filipe on Fogo Island! Warm lights welcomed us across the pastel cliff-top houses above the ocean waves, with big volcanic Pico do Fogo rising behind town.",
+    "description": "Santa's travel-journal postcard note from Sao Filipe, Cabo Verde."
+  },
+  "postcard_note_montevideo": {
+    "message": "Warm summer breeze off the Río de la Plata in Montevideo! We followed the green lawns of the Rambla right out to Punta Brava Lighthouse on the rocky point.",
+    "description": "Santa's travel-journal postcard note from Montevideo, Uruguay."
+  },
+  "postcard_note_castries": {
+    "message": "Season's greetings from Saint Lucia! We flew past colorful veranda cottages along the palm-lined bay, with the huge twin peaks of the Pitons rising out of the sea.",
+    "description": "Santa's travel-journal postcard note from Castries, Saint Lucia."
+  },
+  "postcard_note_san_juan": {
+    "message": "Felices Fiestas from Old San Juan! I love this warm breeze. We flew right down Calle de la Fortaleza past all the colorful balconies and a giant holiday tree.",
+    "description": "Santa's travel-journal postcard note from San Juan, Puerto Rico."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Just flew down snowy Victoria Row in Charlottetown! Brick storefronts, the lit archway, and a bright holiday tree made this little island lane feel so welcoming.",
+    "description": "Santa's travel-journal postcard note from Charlottetown, Prince Edward Island, Canada."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Ahoy from Dartmouth, Nova Scotia! The reindeer tried racing the harbour ferry right under green Macdonald Bridge. Our sleigh won, and the captain gave us a big wave!",
+    "description": "Santa's travel-journal postcard note from Dartmouth, Nova Scotia, Canada."
+  },
+  "postcard_note_st_john": {
+    "message": "Music in the snowy air over Saint John's King's Square! We circled the two-storey bandstand with its little brass cornet on top, tucked between winter trees and green tree-shaped lampposts.",
+    "description": "Santa's travel-journal postcard note from Saint John, New Brunswick, Canada."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas from Mato Grosso near Cuiabá! Red sandstone cliffs framed the tall white ribbon of Véu de Noiva waterfall, and even the reindeer leaned over for a look!",
+    "description": "Santa's travel-journal postcard note from Cuiabá, Brazil."
+  },
+  "postcard_note_lima": {
+    "message": "Ocean breeze along the high green cliffs of Miraflores in Lima! We flew past the bright mosaic walls of Parque del Amor and the striped lighthouse above the waves.",
+    "description": "Santa's travel-journal postcard note from Lima, Peru."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Splashy tropical stop near Montego Bay! We swooped over the limestone steps of Dunn's River Falls tumbling right down into a calm moonlit bay.",
+    "description": "Santa's travel-journal postcard note from Montego Bay, Jamaica."
+  },
+  "postcard_note_orlando": {
+    "message": "Big smiles over Lake Eola in Orlando! We flew past the colorful fountain, a giant lakeside holiday tree, and white swan boats wearing tiny red hats just like mine!",
+    "description": "Santa's travel-journal postcard note from Orlando, Florida, United States."
+  },
+  "postcard_note_atlanta": {
+    "message": "Now I see why they call Atlanta the City in a Forest! Even at night it's so green down there. We flew over the glass dome in Piedmont Park before heading toward downtown.",
+    "description": "Santa's travel-journal postcard note from Atlanta, Georgia, USA."
+  },
+  "postcard_note_raleigh": {
+    "message": "Oh, the reindeer loved Pullen Park in Raleigh! There's a little holiday train down there, and they wanted to stop for a ride on the carousel. Maybe next year, boys!",
+    "description": "Santa's travel-journal postcard note from Raleigh, North Carolina, United States."
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Over the hills and into Charleston, West Virginia! The gold dome on the State Capitol is so bright I spotted it from miles away. All the stockings here are stuffed!",
+    "description": "Santa's travel-journal postcard note from Charleston, West Virginia, USA."
+  },
+  "postcard_note_newport_news": {
+    "message": "Greetings from Newport News! Someone put big festive wreaths with red bows on the stone lions at Lions Bridge. It gave me a good chuckle. Wish you could see them!",
+    "description": "Santa's travel-journal postcard note from Newport News, Virginia, United States."
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoy from Baltimore's Inner Harbor! We flew past the tall ships, the Aquarium, and a giant guitar on the Power Plant. I kept the sleigh quiet so the blue crabs could sleep!",
+    "description": "Santa's travel-journal postcard note from Baltimore, Maryland, USA."
+  },
+  "postcard_note_wilmington": {
+    "message": "What a grand sight in Wilmington! Nemours Estate has six big holiday trees lined up right between its stone columns. I think the elves would love to decorate our porch like that!",
+    "description": "Santa's travel-journal postcard note from Wilmington, Delaware, USA."
+  },
+  "postcard_note_hershey": {
+    "message": "You can actually smell chocolate in the air here in Hershey! We passed a little holiday train winding through the woods, and now I'm definitely ready for milk and cookies.",
+    "description": "Santa's travel-journal postcard note from Hershey, Pennsylvania, United States."
+  },
+  "postcard_note_new_haven": {
+    "message": "Snow is falling softly in Hartford! I waved at Mark Twain's old house as we flew by. Did you know he once wrote a holiday letter pretending to be me? He did a pretty good job!",
+    "description": "Santa's travel-journal postcard note from New Haven, Connecticut, USA."
+  },
+  "postcard_note_detroit": {
+    "message": "Hello from Detroit! The holiday tree in Campus Martius Park is huge, and the ice rink looked so fun I almost traded my boots for skates. Back to deliveries!",
+    "description": "Santa's travel-journal postcard note from Detroit, Michigan, USA."
+  },
+  "postcard_note_columbus": {
+    "message": "Such a warm welcome in Columbus! Big glowing globes line the Scioto Mile, and the bridge arch shines right over the river. Made it very easy to find our way!",
+    "description": "Santa's travel-journal postcard note from Columbus, Ohio, USA."
+  },
+  "postcard_note_indianapolis": {
+    "message": "My toes are chilly over Indianapolis! We crossed the White River over the Washington Street Bridge and spotted the Statehouse dome ahead. Time for warm cocoa!",
+    "description": "Santa's travel-journal postcard note from Indianapolis, Indiana, USA."
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho ho ho from my very own town, Santa Claus, Indiana! The reindeer always insist on doing an extra lap over Santa's Candy Castle. I can't say I blame them!",
+    "description": "Santa's travel-journal postcard note from Santa Claus, Indiana, USA."
+  },
+  "postcard_note_louisville": {
+    "message": "Toot-toot from Louisville! The Belle of Louisville riverboat is all dressed up in wreaths tonight, and the Big Four Bridge is lit up red and green for the holidays.",
+    "description": "Santa's travel-journal postcard note from Louisville, Kentucky, USA."
+  },
+  "postcard_note_st_louis": {
+    "message": "Made it to St. Louis! The reindeer begged to fly right through the Gateway Arch, so we did one quick loop around it. Don't worry, dear, I held onto my hat!",
+    "description": "Santa's travel-journal postcard note from Saint Louis, Missouri, USA."
+  },
+  "postcard_note_montgomery": {
+    "message": "Good evening from Montgomery! We followed the Alabama River past the glowing paddlewheel riverboat, white amphitheater, and Union Station. Nice to thaw out my beard for a bit!",
+    "description": "Santa's travel-journal postcard note from Montgomery, Alabama, United States."
+  },
+  "postcard_note_jackson": {
+    "message": "Warm December night in Jackson, Mississippi! The golden eagle on the green-and-gold Capitol dome was shining bright right next to downtown's glowing red holiday clock tower. Every stocking is stuffed!",
+    "description": "Santa's travel-journal postcard note from Jackson, Mississippi, USA."
+  },
+  "postcard_note_milwaukee": {
+    "message": "Look down by Lake Michigan in Milwaukee! The Art Museum looks like it has giant white wings. The reindeer thought it might take off and fly right beside us!",
+    "description": "Santa's travel-journal postcard note from Milwaukee, Wisconsin, USA."
+  },
+  "postcard_note_minneapolis": {
+    "message": "Bundle up, it's freezing here in Minneapolis! We crossed the icy Mississippi right over the Stone Arch Bridge. My nose is almost as red as my coat tonight!",
+    "description": "Santa's travel-journal postcard note from Minneapolis, Minnesota, USA."
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, it's brisk in Winnipeg! Warm lanterns lined the frozen river skating trail at The Forks right under Esplanade Riel's tall white spire. Sure glad I packed my warmest mittens!",
+    "description": "Santa's travel-journal postcard note from Winnipeg, Manitoba, Canada."
+  },
+  "postcard_note_lincoln": {
+    "message": "Finished our stops in Lincoln, Nebraska! We waved at the gold Capitol dome and peeked at the old steam train and red boxcar parked in the Haymarket, all covered in lights.",
+    "description": "Santa's travel-journal postcard note from Lincoln, Nebraska, USA."
+  },
+  "postcard_note_lawrence": {
+    "message": "Down on Massachusetts Street in Lawrence, hundreds of trees are wrapped in red, green, and white lights! It felt like flying right down a holiday runway.",
+    "description": "Santa's travel-journal postcard note from Lawrence, Kansas, USA."
+  },
+  "postcard_note_tulsa": {
+    "message": "Checking in from downtown Tulsa! The tall Art Deco towers are lit up green and gold tonight, and there's a big holiday tree right in the square below.",
+    "description": "Santa's travel-journal postcard note from Tulsa, Oklahoma, USA."
+  },
+  "postcard_note_dallas": {
+    "message": "Everything really is big in Dallas! We flew over the huge white arch of the Margaret Hunt Hill Bridge and waved at Reunion Tower's lit-up globe on the skyline.",
+    "description": "Santa's travel-journal postcard note from Dallas, Texas, United States."
+  },
+  "postcard_note_easter_island": {
+    "message": "Way out in the South Pacific at Rapa Nui! I tipped my hat to five ancient carved stone moai standing quietly on their coastal platform under the stars.",
+    "description": "Santa's travel-journal postcard note from Easter Island, Chile."
+  },
+  "postcard_note_calgary": {
+    "message": "Crisp winter night above Calgary! We followed the Bow River right past the curved red Peace Bridge, with the bright downtown skyline lighting up the snowy banks.",
+    "description": "Santa's travel-journal postcard note from Calgary, Alberta, Canada."
+  },
+  "postcard_note_edmonton": {
+    "message": "Snowy river valley in Edmonton tonight! We swooped past the four glass pyramids of Muttart Conservatory lit up gold, green, and red in front of the downtown towers.",
+    "description": "Santa's travel-journal postcard note from Edmonton, Alberta, Canada."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Frosty hello from Saskatoon, the City of Bridges! We circled the castle-like Bessborough Hotel and crossed the arched Broadway Bridge over the icy river.",
+    "description": "Santa's travel-journal postcard note from Saskatoon, Saskatchewan, Canada."
+  },
+  "postcard_note_boise": {
+    "message": "Stopped by Boise tonight! The old 1925 train depot looks wonderful above the frozen pond in Platt Gardens, with snowy hills behind it. Every chimney here is taken care of!",
+    "description": "Santa's travel-journal postcard note from Boise, Idaho, USA."
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Fresh snow all over the mountains in Salt Lake City! We flew over the ski slopes and a quiet chairlift, and the reindeer almost asked to trade their hooves for skis!",
+    "description": "Santa's travel-journal postcard note from Salt Lake City, Utah, USA."
+  },
+  "postcard_note_san_diego": {
+    "message": "No snow boots needed in San Diego! I loosened my scarf as we flew over Balboa Park. All the red, green, and gold lights on the Botanical Building reflected right in the Lily Pond.",
+    "description": "Santa's travel-journal postcard note from San Diego, California, USA."
+  },
+  "postcard_note_tacoma": {
+    "message": "I had to slow the sleigh down over Tacoma! From up above Foss Waterway, the Murray Morgan Bridge frames Mount Rainier right in the distance. What a view!",
+    "description": "Santa's travel-journal postcard note from Tacoma, Washington, United States."
+  },
+  "postcard_note_vancouver": {
+    "message": "Happy holidays from Vancouver's waterfront! Across Burrard Inlet, we cheered at the five sails of Canada Place lit up festive red and green below snowy mountain peaks.",
+    "description": "Santa's travel-journal postcard note from Vancouver, British Columbia, Canada."
+  },
+  "postcard_note_anchorage": {
+    "message": "Fireworks over icy Cook Inlet in Anchorage! We steered clear of the bright bursts above downtown and waved at that big star shining on the snowy Chugach Mountains!",
+    "description": "Santa's travel-journal postcard note from Anchorage, Alaska, USA."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha from Waipahu! Warm Oahu breezes feel so nice after Alaska. Down at Hawaii's Plantation Village, holiday lights line the red hall, the old cottages, and the palm trees.",
+    "description": "Santa's travel-journal postcard note from Waipahu, Hawaii, USA."
+  },
+  "postcard_note_maui": {
+    "message": "Oh, what a splash in Maui! Humpback whales jumped right out of the bay below our sleigh! On shore, lit palms and a holiday tree stood under the West Maui Mountains. Almost done!",
+    "description": "Santa's travel-journal postcard note from Maui, Hawaii, USA."
   }
 }
