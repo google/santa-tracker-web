@@ -52,11 +52,31 @@ export const POSTCARD_UI_STRINGS = {
 };
 
 const POSTCARD_FALLBACK_NOTES = [
-  () => _msg`postcard_fallback_note_1`,
-  () => _msg`postcard_fallback_note_2`,
-  () => _msg`postcard_fallback_note_3`,
-  () => _msg`postcard_fallback_note_4`,
-  () => _msg`postcard_fallback_note_5`,
+  {
+    stickerKind: 'cookie',
+    stickerUrl: _static`img/postcards/sticker_cookie.svg`,
+    getMessage: () => _msg`postcard_fallback_note_1`,
+  },
+  {
+    stickerKind: 'santa',
+    stickerUrl: _static`img/postcards/sticker_santa.svg`,
+    getMessage: () => _msg`postcard_fallback_note_2`,
+  },
+  {
+    stickerKind: 'rudolph',
+    stickerUrl: _static`img/postcards/sticker_rudolph.svg`,
+    getMessage: () => _msg`postcard_fallback_note_3`,
+  },
+  {
+    stickerKind: 'sleigh',
+    stickerUrl: _static`img/postcards/sticker_sleigh.svg`,
+    getMessage: () => _msg`postcard_fallback_note_4`,
+  },
+  {
+    stickerKind: 'presents',
+    stickerUrl: _static`img/postcards/sticker_presents.svg`,
+    getMessage: () => _msg`postcard_fallback_note_5`,
+  },
 ];
 
 const NON_CITY_STOP_IDS = new Set(['takeoff', 'landing']);
@@ -1193,14 +1213,16 @@ export function getFallbackNoteForDestination(destination, nextDestination = nul
     return null;
   }
   const city = destination.city || '';
-  const template = POSTCARD_FALLBACK_NOTES[hashStopId(destination.id) % POSTCARD_FALLBACK_NOTES.length]();
+  const variant = POSTCARD_FALLBACK_NOTES[hashStopId(destination.id) % POSTCARD_FALLBACK_NOTES.length];
   return {
     id: destination.id,
     city,
     region: destination.region || '',
     postmarkDay: postmarkDayForDestination(destination),
     nextCity: nextDestination && nextDestination.id !== 'landing' ? nextDestination.city || '' : '',
-    message: template.replace('{city}', city),
+    message: variant.getMessage().replace('{city}', city),
+    stickerKind: variant.stickerKind,
+    stickerUrl: variant.stickerUrl,
     noteOnly: true,
   };
 }

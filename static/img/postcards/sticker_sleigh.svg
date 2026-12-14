@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 156" width="216" height="156">
+  <!-- Oval night-sky luggage sticker for fallback note 4 (uses official Santa sled vector). -->
+  <defs>
+    <clipPath id="sleigh-oval">
+      <ellipse cx="108" cy="78" rx="94" ry="64"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="108" cy="78" rx="102" ry="72" fill="#fffdf8"/>
+  <ellipse cx="108" cy="78" rx="94" ry="64" fill="#264073"/>
+  <ellipse cx="108" cy="78" rx="87" ry="57" fill="none" stroke="#ffe082" stroke-opacity="0.5" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <g clip-path="url(#sleigh-oval)">
+    <circle cx="42" cy="40" r="2.4" fill="#ffe082"/>
+    <circle cx="168" cy="42" r="2.2" fill="#ffe082"/>
+    <circle cx="152" cy="112" r="1.8" fill="#ffffff"/>
+    <path d="M24 94 Q54 90 76 98" stroke="#ffe082" stroke-width="3" stroke-linecap="round" opacity="0.65" fill="none"/>
+    <path d="M18 106 Q46 102 64 109" stroke="#ffe082" stroke-width="2.2" stroke-linecap="round" opacity="0.45" fill="none"/>
+    <g transform="translate(114, 78) rotate(-4) scale(0.31) translate(-216, -172.5)">
+      <path fill="#c62828" d="M382.44,344.47a52.32,52.32,0,0,1-9.11.5c-79.07-2.64-340.71-133.63-351.81-139.2l7.19-14.32C31.39,192.79,282,325.19,357,327.7c19.37.65,40.94-51.81,33.71-68.49l-25.53-27.53L398.38,242c13.41,6,23,14.51,28.53,25.39a47.17,47.17,0,0,1,3.65,32.32,59.64,59.64,0,0,1-20.08,32.11A56.47,56.47,0,0,1,382.44,344.47Z"/>
+      <path fill="none" stroke="#f9ce1d" stroke-width="18.85" d="M4.36,187.41S262.81,322.42,340.72,325c42.77,1.43,73.78-61.4,20.89-84.95"/>
+      <circle fill="#e53935" cx="164.34" cy="188.18" r="76.73"/>
+      <polygon fill="#212121" points="240.85 194.05 238.76 218.85 85.94 207.13 87.84 182.31 240.85 194.05"/>
+      <path fill="#f5c9ae" d="M193.49,46.41a41.48,41.48,0,0,0-46,36.38L142.66,124l82.39,9.64,4.82-41.19A41.49,41.49,0,0,0,193.49,46.41Z"/>
+      <path fill="#e53935" d="M159.76,17.41l-.45,0-5.79,49.42L231.79,76C235,48.65,202.74,22.44,159.76,17.41Z"/>
+      <circle fill="#fff" cx="141.7" cy="15.5" r="12.4"/>
+      <rect fill="#fff" x="179.6" y="11.07" width="24.89" height="95.39" rx="6.22" transform="translate(111.36 242.69) rotate(-83.33)"/>
+      <path fill="#fff" d="M207.45,87.72l-78.25-9.15c-4.92,42.09,25.93,80.29,68.91,85.31a38.36,38.36,0,1,0,9.34-76.16Z"/>
+      <ellipse fill="#ef9a9a" cx="230.6" cy="90.5" rx="11.4" ry="9.3"/>
+    </g>
+  </g>
+</svg>

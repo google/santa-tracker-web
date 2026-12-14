@@ -171,7 +171,7 @@ $back-ink: #2f2923;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 8.2cqw 10.5cqw 6.2cqw;
+    padding: 7.4cqw 8cqw 5.2cqw;
   }
 }
 
@@ -184,19 +184,78 @@ $back-ink: #2f2923;
   justify-content: safe center;
   flex: 1;
   min-height: 0;
+  padding: 0.6cqw 2cqw 1.8cqw;
   overflow-y: auto;
   scrollbar-width: thin;
+}
+
+.note-signoff {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 3.5cqw;
+  margin-top: 2cqw;
+}
+
+.note-signoff-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: end;
+  margin-inline-start: auto;
+  padding-bottom: 1.4cqw;
+  min-width: 0;
+
+  .dispatch-next {
+    margin-top: 0;
+  }
+
+  .dispatch-signature {
+    margin: 1.6cqw 0 0;
+  }
+}
+
+.note-sticker {
+  flex: 0 0 auto;
+  display: block;
+  height: auto;
+  filter: drop-shadow(0 0.55cqw 0.9cqw rgba(47, 41, 35, 0.22));
+  pointer-events: none;
+
+  &.sticker-cookie {
+    width: 19.5cqw;
+    transform: rotate(-8deg);
+  }
+
+  &.sticker-santa {
+    width: 19cqw;
+    transform: rotate(-6deg);
+  }
+
+  &.sticker-rudolph {
+    width: 17.5cqw;
+    transform: rotate(7deg);
+  }
+
+  &.sticker-sleigh {
+    width: 22.5cqw;
+    transform: rotate(-5deg);
+  }
+
+  &.sticker-presents {
+    width: 19.8cqw;
+    transform: rotate(6deg);
+  }
 }
 
 .note-footer {
   position: relative;
   z-index: 1;
-  margin-top: 2.4cqw;
+  margin-top: 1.8cqw;
   text-align: center;
   font-family: 'Google Sans', 'Roboto', 'Arial', sans-serif;
-  font-size: 2.15cqw;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 2.35cqw;
+  letter-spacing: 0.02em;
   color: #645847;
 }
 
@@ -405,5 +464,9 @@ $back-ink: #2f2923;
 
   .note-footer {
     color: CanvasText;
+  }
+
+  .note-sticker {
+    filter: none;
   }
 }

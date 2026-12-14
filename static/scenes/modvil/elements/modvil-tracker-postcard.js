@@ -60,10 +60,10 @@ function noteSizingStyle(p) {
   const nextLine = p.nextCity ? POSTCARD_UI_STRINGS.nextStop(p.nextCity) : '';
   const total = (p.message || '').length + nextLine.length;
   if (p.noteOnly) {
-    const t = Math.max(0, Math.min(1, (total - 210) / 140));
-    const size = (3.6 - t * 0.75).toFixed(2);
-    const lh = (1.52 - t * 0.12).toFixed(2);
-    const gap = (1.05 - t * 0.25).toFixed(2);
+    const t = Math.max(0, Math.min(1, (total - 195) / 140));
+    const size = (3.45 - t * 0.7).toFixed(2);
+    const lh = (1.5 - t * 0.12).toFixed(2);
+    const gap = (1.0 - t * 0.25).toFixed(2);
     return `--note-size: ${size}cqw; --note-lh: ${lh}; --note-gap: ${gap}em;`;
   }
   const t = Math.max(0, Math.min(1, (total - 150) / 115));
@@ -224,10 +224,22 @@ export class ModvilTrackerPostcard extends LitElement {
               <div class="inset-frame" aria-hidden="true"></div>
               <div class="note-body">
                 <p class="dispatch-message">${p.message}</p>
-                ${p.nextCity
-                  ? html`<p class="dispatch-next">${POSTCARD_UI_STRINGS.nextStop(p.nextCity)}</p>`
-                  : ''}
-                <p class="dispatch-signature">${POSTCARD_UI_STRINGS.santaSignature()}</p>
+                <div class="note-signoff">
+                  ${p.stickerUrl
+                    ? html`<img
+                        class="note-sticker sticker-${p.stickerKind || 'santa'}"
+                        src=${p.stickerUrl}
+                        alt=""
+                        aria-hidden="true"
+                      />`
+                    : ''}
+                  <div class="note-signoff-text">
+                    ${p.nextCity
+                      ? html`<p class="dispatch-next">${POSTCARD_UI_STRINGS.nextStop(p.nextCity)}</p>`
+                      : ''}
+                    <p class="dispatch-signature">${POSTCARD_UI_STRINGS.santaSignature()}</p>
+                  </div>
+                </div>
               </div>
               ${footerLabel ? html`<div class="note-footer">${footerLabel}</div>` : ''}
             </div>
