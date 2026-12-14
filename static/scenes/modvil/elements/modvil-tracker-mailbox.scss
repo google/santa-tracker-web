@@ -360,6 +360,21 @@ $tab-tuck: 12px;  // how far each tab slides under the frame
   @media (max-height: 520px) {
     margin-top: 10px;
   }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Preserves the Flip button's vertical height on desktop so stepping between a note-only card
+// and a real postcard does not shift the red mailbox frame vertically.
+.footer-spacer {
+  display: block;
+  height: 44px;
+
+  @media (max-width: 600px) {
+    display: none;
+  }
 }
 
 // Compact circular prev/next controls shown alongside Flip on narrow mobile screens

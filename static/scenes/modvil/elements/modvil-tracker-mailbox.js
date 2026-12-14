@@ -16,7 +16,12 @@
 
 import {html, LitElement} from 'lit-element';
 import styles from './modvil-tracker-mailbox.css';
-import {getPostcardForDestination, POSTCARD_SHARED_ASSETS, POSTCARD_UI_STRINGS} from './postcards-data.js';
+import {
+  getFallbackNoteForDestination,
+  getPostcardForDestination,
+  POSTCARD_SHARED_ASSETS,
+  POSTCARD_UI_STRINGS,
+} from './postcards-data.js';
 import './modvil-tracker-postcard.js';
 
 // Rounded stroke chevron for the side tabs; CSS flips it for "previous".
@@ -38,6 +43,7 @@ export class ModvilTrackerMailbox extends LitElement {
       _flyInPostcard: {type: Object},
       _unreadCount: {type: Number},
       _flipped: {type: Boolean},
+      _fallbackNote: {type: Object},
       _liveAnnouncement: {type: String},
     };
   }
@@ -52,6 +58,8 @@ export class ModvilTrackerMailbox extends LitElement {
     this._unreadCount = 0;
     this._lastSeenStopId = null;
     this._flipped = false;  // whether the carousel card shows its back (mirrors the postcard)
+    this._fallbackNote = null;  // note-only card shown when clicking a visited stop without a postcard
+    this._fallbackDestIndex = -1;
     this._liveAnnouncement = '';
     this._touchStartX = null;
     this._touchStartY = null;
@@ -68,7 +76,7 @@ export class ModvilTrackerMailbox extends LitElement {
       if (visitedSet.has(dest.id)) {
         const card = getPostcardForDestination(dest, this.destinations[i + 1]);
         if (card) {
-          collected.push(card);
+          collected.push({...card, destIndex: i});
         }
       }
     });
@@ -195,6 +203,8 @@ export class ModvilTrackerMailbox extends LitElement {
 
   _toggleOpen() {
     this.open = !this.open;
+    this._fallbackNote = null;
+    this._fallbackDestIndex = -1;
     if (this.open) {
       this._unreadCount = 0;
       this._selectedIndex = 0;
@@ -209,9 +219,10 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   /**
-   * Opens the mailbox directly to the postcard for `stopId`, if one has been collected.
+   * Opens the mailbox directly to the postcard for `stopId` if collected, or to a fallback note
+   * if `stopId` is a visited city stop without a postcard this year.
    * @param {string} stopId
-   * @return {boolean} whether a matching postcard was found and opened
+   * @return {boolean} whether a matching postcard or fallback note was opened
    */
   openForStop(stopId) {
     if (!stopId) {
@@ -219,13 +230,39 @@ export class ModvilTrackerMailbox extends LitElement {
     }
     const cards = this.collectedPostcards;
     const idx = cards.findIndex((card) => card.id === stopId);
-    if (idx === -1) {
+    if (idx !== -1) {
+      this._fallbackNote = null;
+      this._fallbackDestIndex = -1;
+      this._unreadCount = 0;
+      this._selectedIndex = idx;
+      this._flipped = false;
+      this._announceCard(cards[idx]);
+      if (!this.open) {
+        this.open = true;
+        window.addEventListener('keydown', this._onKeyDown);
+      }
+      this._focusDialog();
+      return true;
+    }
+
+    if (!this.stops || !this.stops.includes(stopId) || !this.destinations) {
       return false;
     }
-    this._unreadCount = 0;
-    this._selectedIndex = idx;
+    const destIdx = this.destinations.findIndex((d) => d.id === stopId);
+    if (destIdx === -1) {
+      return false;
+    }
+    const fallback = getFallbackNoteForDestination(
+      this.destinations[destIdx],
+      this.destinations[destIdx + 1]
+    );
+    if (!fallback) {
+      return false;
+    }
+    this._fallbackNote = fallback;
+    this._fallbackDestIndex = destIdx;
     this._flipped = false;
-    this._announceCard(cards[idx]);
+    this._announceCard(fallback, true);
     if (!this.open) {
       this.open = true;
       window.addEventListener('keydown', this._onKeyDown);
@@ -266,12 +303,48 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   /**
-   * Moves the carousel by `delta` cards, wrapping around at both ends.
+   * Moves the carousel by `delta` cards, wrapping around at both ends. When viewing a fallback
+   * note for an unsupported stop, steps directly onto the nearest supported postcard in that
+   * direction (preserving the carousel's newest-first ordering).
    * @param {number} delta
    */
   _step(delta) {
     const cards = this.collectedPostcards;
     const count = cards.length;
+    if (this._fallbackNote) {
+      if (!count) {
+        return;
+      }
+      let targetIdx;
+      if (delta < 0) {
+        // Newer supported stop (smallest destIndex still greater than _fallbackDestIndex).
+        targetIdx = -1;
+        for (let i = 0; i < count; i++) {
+          if (cards[i].destIndex > this._fallbackDestIndex) {
+            targetIdx = i;
+          }
+        }
+        if (targetIdx === -1) {
+          targetIdx = count - 1;
+        }
+      } else {
+        // Older supported stop (largest destIndex still less than _fallbackDestIndex).
+        targetIdx = cards.findIndex((card) => card.destIndex < this._fallbackDestIndex);
+        if (targetIdx === -1) {
+          targetIdx = 0;
+        }
+      }
+      this._fallbackNote = null;
+      this._fallbackDestIndex = -1;
+      this._unreadCount = 0;
+      this._selectedIndex = targetIdx;
+      this._flipped = false;
+      this._announceCard(cards[targetIdx]);
+      if (count === 1) {
+        this._focusDialog();
+      }
+      return;
+    }
     if (count < 2) {
       return;
     }
@@ -281,6 +354,9 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   _toggleFlip() {
+    if (this._fallbackNote) {
+      return;
+    }
     this._flipped = !this._flipped;
     const cards = this.collectedPostcards;
     const activeCard = cards[Math.min(this._selectedIndex, cards.length - 1)];
@@ -288,6 +364,9 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   _onFlippedChanged(ev) {
+    if (this._fallbackNote) {
+      return;
+    }
     if (this._flipped !== ev.detail.flipped) {
       this._flipped = ev.detail.flipped;
       const cards = this.collectedPostcards;
@@ -327,9 +406,10 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   _renderCarousel(cards) {
-    const index = Math.min(this._selectedIndex, cards.length - 1);
-    const activeCard = cards[index];
-    const multiple = cards.length > 1;
+    const isNoteOnly = Boolean(this._fallbackNote);
+    const index = Math.min(this._selectedIndex, Math.max(0, cards.length - 1));
+    const activeCard = isNoteOnly ? this._fallbackNote : cards[index];
+    const showNav = isNoteOnly ? cards.length > 0 : cards.length > 1;
     const flipLabel = this._flipped
       ? POSTCARD_UI_STRINGS.flipToFront()
       : POSTCARD_UI_STRINGS.flipToBack();
@@ -337,7 +417,7 @@ export class ModvilTrackerMailbox extends LitElement {
       <div class="carousel">
         <button
           class="nav-tab prev"
-          ?hidden=${!multiple}
+          ?hidden=${!showNav}
           aria-label=${POSTCARD_UI_STRINGS.previous()}
           @click=${() => this._step(-1)}
         >${tabChevronSvg}</button>
@@ -354,25 +434,29 @@ export class ModvilTrackerMailbox extends LitElement {
         </div>
         <button
           class="nav-tab next"
-          ?hidden=${!multiple}
+          ?hidden=${!showNav}
           aria-label=${POSTCARD_UI_STRINGS.next()}
           @click=${() => this._step(+1)}
         >${tabChevronSvg}</button>
       </div>
-      <div class="carousel-footer">
+      <div class="carousel-footer" ?hidden=${isNoteOnly && !showNav}>
         <button
           class="mobile-nav-btn prev"
-          ?hidden=${!multiple}
+          ?hidden=${!showNav}
           aria-label=${POSTCARD_UI_STRINGS.previous()}
           @click=${() => this._step(-1)}
         >${tabChevronSvg}</button>
-        <button class="pill-btn primary" aria-label=${flipLabel} @click=${this._toggleFlip}>
-          <span class="badge">${flipSvg}</span>
-          <span class="label">${POSTCARD_UI_STRINGS.flip()}</span>
-        </button>
+        ${isNoteOnly
+          ? html`<span class="footer-spacer" aria-hidden="true"></span>`
+          : html`
+              <button class="pill-btn primary" aria-label=${flipLabel} @click=${this._toggleFlip}>
+                <span class="badge">${flipSvg}</span>
+                <span class="label">${POSTCARD_UI_STRINGS.flip()}</span>
+              </button>
+            `}
         <button
           class="mobile-nav-btn next"
-          ?hidden=${!multiple}
+          ?hidden=${!showNav}
           aria-label=${POSTCARD_UI_STRINGS.next()}
           @click=${() => this._step(+1)}
         >${tabChevronSvg}</button>
@@ -382,7 +466,7 @@ export class ModvilTrackerMailbox extends LitElement {
 
   render() {
     const cards = this.collectedPostcards;
-    const body = !cards.length
+    const body = !cards.length && !this._fallbackNote
       ? html`<p class="empty-msg">${POSTCARD_UI_STRINGS.emptyMailbox()}</p>`
       : this._renderCarousel(cards);
 

@@ -10041,6 +10041,26 @@
     "description": "Last line of Santa's handwritten note on the back of a postcard, telling the reader where he is flying to next. Keep {city} exactly as is; it is replaced with the name of the next city on Santa's route (e.g. 'Off to Hartford next!'). [CHAR_LIMIT=50]",
     "message": "Off to {city} next!"
   },
+  "postcard_fallback_note_1": {
+    "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 1 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
+    "message": "{city} was such a sweet stop! I delivered every present, then got so distracted by the delicious treats that I forgot to snap a postcard. Next year I'll take the photo before grabbing a cookie!"
+  },
+  "postcard_fallback_note_2": {
+    "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 2 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
+    "message": "{city} was so peaceful tonight! I tiptoed in with every gift and had to be so quiet I didn't dare click my camera. Don't worry — it's at the top of my postcard list for next year!"
+  },
+  "postcard_fallback_note_3": {
+    "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 3 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
+    "message": "{city} was a blast! We loved gliding over the rooftops delivering presents, but Rudolph got so excited he photobombed the postcard shot! Better luck with the picture next year!"
+  },
+  "postcard_fallback_note_4": {
+    "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 4 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
+    "message": "{city} went by in a joyful blur! The reindeer were flying at top speed to deliver every present on time, so I didn't have a second to mail a postcard. I'm saving a special stamp for next year!"
+  },
+  "postcard_fallback_note_5": {
+    "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 5 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
+    "message": "{city} had so many presents on my list that my camera got buried at the very bottom of the sleigh! Every gift made it safely, and next year I'll keep my camera right in my coat pocket!"
+  },
   "postcard_note_brisbane": {
     "message": "G'day from starry Brisbane! The steel trusses of the Story Bridge glowed Christmas red and green over the river as we flew past Kangaroo Point.",
     "description": "Santa's travel-journal postcard note from Brisbane, Australia."
