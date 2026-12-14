@@ -35,14 +35,37 @@ function postmarkDate(day) {
 }
 
 /**
+ * Formats Santa's flight month and day in natural locale order (e.g. "Dec 24", "24 déc.", "12月24日")
+ * for the quiet footer on note-only fallback cards.
+ * @param {number} day
+ * @return {string}
+ */
+function formatNoteDate(day) {
+  const lang = document.documentElement.lang || undefined;
+  const date = new Date(Date.UTC(new Date().getUTCFullYear(), 11, day));
+  return new Intl.DateTimeFormat(lang, {
+    timeZone: 'UTC',
+    month: 'short',
+    day: 'numeric',
+  }).format(date);
+}
+
+/**
  * Computes CSS custom properties so longer notes or expanded translations fit naturally on the
- * unlined left half of the postcard without clipping the next-stop line or signature.
- * @param {!Object} p resolved postcard
+ * cardstock without clipping the next-stop line or signature.
+ * @param {!Object} p resolved postcard or fallback note
  * @return {string}
  */
 function noteSizingStyle(p) {
   const nextLine = p.nextCity ? POSTCARD_UI_STRINGS.nextStop(p.nextCity) : '';
   const total = (p.message || '').length + nextLine.length;
+  if (p.noteOnly) {
+    const t = Math.max(0, Math.min(1, (total - 195) / 140));
+    const size = (3.45 - t * 0.7).toFixed(2);
+    const lh = (1.5 - t * 0.12).toFixed(2);
+    const gap = (1.0 - t * 0.25).toFixed(2);
+    return `--note-size: ${size}cqw; --note-lh: ${lh}; --note-gap: ${gap}em;`;
+  }
   const t = Math.max(0, Math.min(1, (total - 150) / 115));
   const size = (3.55 - t * 0.9).toFixed(2);
   const lh = (1.5 - t * 0.14).toFixed(2);
@@ -141,7 +164,7 @@ export class ModvilTrackerPostcard extends LitElement {
   }
 
   _toggleFlip(ev) {
-    if (!this.interactive) {
+    if (!this.interactive || (this.postcard && this.postcard.noteOnly)) {
       return;
     }
     if (ev) {
@@ -190,6 +213,41 @@ export class ModvilTrackerPostcard extends LitElement {
     const p = this.postcard;
     if (!p) {
       return html``;
+    }
+
+    if (p.noteOnly) {
+      const location = [p.city, p.region].filter(Boolean).join(', ');
+      const dateLabel = formatNoteDate(p.postmarkDay || 24);
+      const footerLabel = [location, dateLabel].filter(Boolean).join(' · ');
+      return html`
+        <div class="postcard-wrapper">
+          <div class="postcard-scene note-only">
+            <div class="postcard-face postcard-back note-only-face" style=${noteSizingStyle(p)}>
+              <div class="inset-frame" aria-hidden="true"></div>
+              <div class="note-body">
+                <p class="dispatch-message">${p.message}</p>
+                <div class="note-signoff">
+                  ${p.stickerUrl
+                    ? html`<img
+                        class="note-sticker sticker-${p.stickerKind || 'santa'}"
+                        src=${p.stickerUrl}
+                        alt=""
+                        aria-hidden="true"
+                      />`
+                    : ''}
+                  <div class="note-signoff-text">
+                    ${p.nextCity
+                      ? html`<p class="dispatch-next">${POSTCARD_UI_STRINGS.nextStop(p.nextCity)}</p>`
+                      : ''}
+                    <p class="dispatch-signature">${POSTCARD_UI_STRINGS.santaSignature()}</p>
+                  </div>
+                </div>
+              </div>
+              ${footerLabel ? html`<div class="note-footer">${footerLabel}</div>` : ''}
+            </div>
+          </div>
+        </div>
+      `;
     }
 
     const flipLabel = this.flipped

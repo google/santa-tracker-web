@@ -51,6 +51,36 @@ export const POSTCARD_UI_STRINGS = {
   close: () => _msg`postcard_close_mailbox`,
 };
 
+const POSTCARD_FALLBACK_NOTES = [
+  {
+    stickerKind: 'cookie',
+    stickerUrl: _static`img/postcards/sticker_cookie.svg`,
+    getMessage: () => _msg`postcard_fallback_note_1`,
+  },
+  {
+    stickerKind: 'santa',
+    stickerUrl: _static`img/postcards/sticker_santa.svg`,
+    getMessage: () => _msg`postcard_fallback_note_2`,
+  },
+  {
+    stickerKind: 'rudolph',
+    stickerUrl: _static`img/postcards/sticker_rudolph.svg`,
+    getMessage: () => _msg`postcard_fallback_note_3`,
+  },
+  {
+    stickerKind: 'sleigh',
+    stickerUrl: _static`img/postcards/sticker_sleigh.svg`,
+    getMessage: () => _msg`postcard_fallback_note_4`,
+  },
+  {
+    stickerKind: 'presents',
+    stickerUrl: _static`img/postcards/sticker_presents.svg`,
+    getMessage: () => _msg`postcard_fallback_note_5`,
+  },
+];
+
+const NON_CITY_STOP_IDS = new Set(['takeoff', 'landing']);
+
 export const POSTCARDS_BY_STOP_ID = {
   provideniya: {
     id: 'provideniya',
@@ -1716,5 +1746,64 @@ export function getPostcardForDestination(destination, nextDestination = null) {
     postmarkDay: entry.postmarkDay,
     nextCity: nextDestination && nextDestination.id !== 'landing' ? nextDestination.city || '' : '',
     message: entry.getMessage(),
+  };
+}
+
+/**
+ * Computes a stable unsigned hash for a stop ID so each unsupported city consistently picks the
+ * same fallback note across clicks and sessions.
+ * @param {string} id
+ * @return {number}
+ */
+function hashStopId(id) {
+  let hash = 0;
+  for (let i = 0; i < id.length; i++) {
+    hash = (hash * 31 + id.charCodeAt(i)) >>> 0;
+  }
+  return hash;
+}
+
+/**
+ * Derives Santa's flight date (Dec 24 or Dec 25) from a destination's arrival timestamp.
+ * @param {!Object} destination
+ * @return {number}
+ */
+function postmarkDayForDestination(destination) {
+  if (typeof destination.arrival === 'number' && Number.isFinite(destination.arrival) && destination.arrival > 0) {
+    const tzOffsetSec = (destination.details && typeof destination.details.timezone === 'number')
+      ? destination.details.timezone
+      : 0;
+    const day = new Date(destination.arrival + tzOffsetSec * 1000).getUTCDate();
+    if (day === 24 || day === 25) {
+      return day;
+    }
+  }
+  return 24;
+}
+
+/**
+ * Returns a note-only cardstock object for a visited route stop that does not have a dedicated
+ * postcard this year, or null for non-city endpoints (North Pole takeoff/landing).
+ * @param {?Object} destination Route destination object from `santa_<lang>.json`
+ * @param {?Object=} nextDestination The following stop on the route, used for Santa's
+ *     "Off to <city> next!" line. Omitted when there is none or it's the North Pole landing.
+ * @return {?Object}
+ */
+export function getFallbackNoteForDestination(destination, nextDestination = null) {
+  if (!destination || !destination.id || NON_CITY_STOP_IDS.has(destination.id)) {
+    return null;
+  }
+  const city = destination.city || '';
+  const variant = POSTCARD_FALLBACK_NOTES[hashStopId(destination.id) % POSTCARD_FALLBACK_NOTES.length];
+  return {
+    id: destination.id,
+    city,
+    region: destination.region || '',
+    postmarkDay: postmarkDayForDestination(destination),
+    nextCity: nextDestination && nextDestination.id !== 'landing' ? nextDestination.city || '' : '',
+    message: variant.getMessage().replace('{city}', city),
+    stickerKind: variant.stickerKind,
+    stickerUrl: variant.stickerUrl,
+    noteOnly: true,
   };
 }
