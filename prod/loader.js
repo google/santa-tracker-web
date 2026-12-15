@@ -17,8 +17,7 @@
 /**
  * @fileoverview Loader code for Santa Tracker. Adds a <script ...> pointing to the entrypoint.
  *
- * This is transpiled down to ES5-compatible code before being run. It should not use modern
- * library code, like `Promise`, until the support library is loaded.
+ * Bundled as a standalone classic-script IIFE (without IE11 transpilation) for prod.
  */
 
 import config from './src/:config.json';
