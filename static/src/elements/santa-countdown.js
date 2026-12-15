@@ -81,11 +81,13 @@ export class SantaCountdownElement extends LitElement {
     if (changedProperties.has('until')) {
       const now = +new Date;
 
-      if (this.until < now) {
-        window.clearInterval(this._interval);
-        this._interval = 0;
+      window.clearInterval(this._interval);
+      this._interval = 0;
+
+      if (this.until <= now) {
         this._currentSplit = {count: 0};
-      } else if (!this._interval) {
+        this.removeAttribute('aria-label');
+      } else {
         this._tick();
         this._interval = window.setInterval(() => this._tick(), 1000);
       }

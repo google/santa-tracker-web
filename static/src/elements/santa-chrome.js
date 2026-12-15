@@ -58,6 +58,7 @@ export class SantaChromeElement extends LitElement {
       showHome: {type: Boolean},
       hasScore: {type: Boolean},
       muted: {type: Boolean},
+      trackerOffset: {type: Number},
     };
   }
 
@@ -71,6 +72,7 @@ export class SantaChromeElement extends LitElement {
     this._id = prefix.id();
     this.navOpen = false;
     this.action = null;
+    this.trackerOffset = 0;
 
     this._onWindowBlur = this._onWindowBlur.bind(this);
   }
@@ -107,7 +109,7 @@ export class SantaChromeElement extends LitElement {
     <div class="grow"></div>
     <div><slot name="game"></slot></div>
     <div class="grow"></div>
-    <santa-countdown .until=${countdownTo}></santa-countdown>
+    <santa-countdown .until=${countdownTo - (this.trackerOffset || 0)}></santa-countdown>
     <div id="active-fixer"></div>
   </header>
 </div>
