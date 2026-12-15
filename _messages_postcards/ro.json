@@ -1,452 +1,1001 @@
 {
-	"postcard_note_provideniya": {
-		"message": "Prima noastră oprire din noapte în Provideniya înzăpezită! Renul a trecut în viteză peste Emma Bay. Luminile portului străluceau pe gheață."
-	},
-	"postcard_note_anadyr": {
-		"message": "Chiar și în noaptea geroasă de iarnă, casele viu colorate din Anadyr strălucesc de bucuria sărbătorilor! Dasher și Dancer au intrat deja în ritm."
-	},
-	"postcard_note_petropavlovsk-kamchatsky": {
-		"message": "Ce priveliște maiestuoasă spre Golful Avacha! Am trecut pe lângă vulcanii înzăpeziți din Kamchatka, sub o pătură de stele strălucitoare."
-	},
-	"postcard_note_tarawa": {
-		"message": "Mauri din Tarawa! Frunzele de palmier foșnesc în briza caldă de la ecuator, iar Rudolph conduce sania peste recifele de corali strălucitoare."
-	},
-	"postcard_note_funafuti": {
-		"message": "Talofa din micul Funafuti! Laguna este atât de liniștită în seara aceasta, încât stelele de deasupra par să plutească pe apă."
-	},
-	"postcard_note_apia": {
-		"message": "Talofa din Apia! Aerul tropical cald și cântecele festive de pe insulă ne-au întâmpinat când ne învârteam deasupra Muntelui Vaea și a portului."
-	},
-	"postcard_note_brisbane": {
-		"message": "Salutări din Brisbane-ul înstelat! Grinzile de oțel ale podului Story Bridge străluceau în roșu și verde de Crăciun deasupra râului, în timp ce zburam pe lângă Kangaroo Point."
-	},
-	"postcard_note_sydney": {
-		"message": "Ce priveliște clasică în Ajunul Crăciunului deasupra portului Sydney! Pânzele albe strălucitoare ale Operei și arcul grandios al Podului Harbour străluceau sub sania noastră."
-	},
-	"postcard_note_wollongong": {
-		"message": "Călătorim de-a lungul coastei Illawarra spre Wollongong! Nimic nu se compară cu curba amplă a podului Sea Cliff, care îmbrățișează panta abruptă chiar deasupra valurilor oceanului."
-	},
-	"postcard_note_hobart": {
-		"message": "În Hobart, Tasmania! Depozitele din gresie din Salamanca Place și iahturile din port străluceau cald sub stâncile de pe Mount Wellington."
-	},
-	"postcard_note_darwin": {
-		"message": "Brize calde din Top End peste Darwin Harbour! Ambarcațiunile de croazieră din port se legănau pe lângă magaziile strălucitoare din Stokes Hill Wharf în această noapte plăcută din Teritoriul de Nord."
-	},
-	"postcard_note_singapore": {
-		"message": "Ce orizont uimitor deasupra orașului Singapore! Marina Bay Sands, Muzeul ArtScience în formă de lotus și Supercopacii strălucitori au luminat portul liniștit în noaptea tropicală."
-	},
-	"postcard_note_kuala_lumpur": {
-		"message": "Crăciun fericit din Kuala Lumpur! Ce priveliște — Turnurile Gemene Petronas, Turnul KL de pe deal și turla elegantă a Turnului Merdeka Maybank se ridică deasupra parcurilor verzi ale orașului."
-	},
-	"postcard_note_astana": {
-		"message": "Salem din Astana! Sfera aurie din vârful turnului alb Baiterek și cortul uriaș Khan Shatyr strălucesc peste râul înghețat Ishim în această seară!"
-	},
-	"postcard_note_mumbai": {
-		"message": "Namaskar din Mumbai! Chiar de-a lungul digului Apollo Bunder, cupola roșie a hotelului Taj Mahal Palace și Poarta Indiei, de culoarea mierii, ne-au întâmpinat de la Marea Arabiei."
-	},
-	"postcard_note_taj_mahal": {
-		"message": "Ce priveliște uluitoare în Agra! Domurile de marmură alb-fildeș ale Taj Mahalului strălucesc ușor sub stele și se reflectă în piscina liniștită de dedesubt, mărginită de chiparoși!"
-	},
-	"postcard_note_tbilisi": {
-		"message": "Gamarjoba din Tbilisi! Balcoanele din lemn sculptat de pe stânci, cupolele băilor cu sulf din cărămidă caldă și Podul Păcii strălucitor arată magic de-a lungul râului Mtkvari!"
-	},
-	"postcard_note_tehran": {
-		"message": "Salam din Teheran! Sub Munții Alborz acoperiți de zăpadă, arcul alb al Turnului Azadi, Turnul Milad înalt și Podul Tabiat Park de pe deal luminează cerul de iarnă."
-	},
-	"postcard_note_moscow": {
-		"message": "Privet din Moscova înzăpezită! Arcadele aurii de lumini de sărbători încadrau coloanele strălucitoare ale Teatrului Bolșoi. Parcă auzeam baletul Spărgătorul de nuci răsunând în noaptea de iarnă."
-	},
-	"postcard_note_st_petersburg": {
-		"message": "Privet din Sankt Petersburg înzăpezit! Deasupra canalului înghețat Griboyedov, cei patru grifoni cu aripi aurii ai Podului Băncii stăteau de pază lângă Banca de Stat galbenă — chiar și renul le admira aripile!"
-	},
-	"postcard_note_thessaloniki": {
-		"message": "Kalispera din Salonic! O briză proaspătă dinspre Marea Egee ne-a purtat sania de-a lungul promenadei largi de pe malul mării, pe lângă Turnul Alb iluminat și sculptura Umbrele de lângă Golful Thermaic."
-	},
-	"postcard_note_istanbul": {
-		"message": "Merhaba din Istanbul, unde se întâlnesc două continente! Am zburat deasupra Bosforului, pe lângă vârful conic de piatră al Turnului Galata, Turnul Fecioarei de pe insulă, un feribot clasic verde și alb și podul luminat."
-	},
-	"postcard_note_johannesburg": {
-		"message": "Sawubona din Johannesburg! Copaci verzi de vară mărgineau străzile din centrul orașului, în timp ce sania noastră aluneca peste pilonii gemeni ai Podului Nelson Mandela și peste orizontul luminos al orașului."
-	},
-	"postcard_note_cape_town": {
-		"message": "Howzit din Cape Town! Muntele Table cu vârful plat se ridica sub stelele de vară în spatele Turnului cu ceas victorian roșu, a roții Cape Wheel luminate și a bărcilor din portul V&A Waterfront."
-	},
-	"postcard_note_palermo": {
-		"message": "O seară siciliană grandioasă în Palermo! Coloanele neoclasice și cupola de la Teatro Massimo străluceau sub reflectoare aurii, cu promontoriul stâncos Monte Pellegrino ridicându-se lângă mare."
-	},
-	"postcard_note_venice": {
-		"message": "Plimbare pe Canal Grande din Veneția! Arcul din piatră albă al Podului Rialto și palatele gotice venețiene colorate străluceau în apă, în timp ce gondolele luminate de felinare pluteau dedesubt."
-	},
-	"postcard_note_split": {
-		"message": "De-a lungul promenadei Riva din Split, mărginită de palmieri, arcadele antice din calcar alb ale Palatului lui Dioclețian și bărcile de lemn din port se reflectau ca aurul în Marea Adriatică liniștită!"
-	},
-	"postcard_note_szekesfehervar": {
-		"message": "Renului i-a plăcut să zboare deasupra Castelului Bory din Szekesfehervar! Arcadele romantice din piatră și turnurile cu acoperiș de teracotă străluceau printre coniferele încărcate de zăpadă în această noapte geroasă din Ungaria."
-	},
-	"postcard_note_bratislava": {
-		"message": "Zburăm deasupra Dunării în Bratislava! Cele patru turnuri din colțurile Castelului Bratislava, văruit în alb, străluceau pe dealul înzăpezit, chiar lângă pilonul futurist în formă de farfurie zburătoare al Podului UFO."
-	},
-	"postcard_note_prague": {
-		"message": "Farmecul celor o sută de turnuri din Praga a fost în plină strălucire de sărbători! Felinarul stradal vintage auriu luminează arcadele din gresie ale Podului Carol și Turnul Podului din Orașul Vechi, în stil gotic, peste râul Vltava înghețat."
-	},
-	"postcard_note_katowice": {
-		"message": "Uite, altă farfurie zburătoare pe cerul nopții! Emblematica arenă înclinată Spodek din Katowice strălucea în nuanțe vibrante de auriu, turcoaz și violet, lângă piețele acoperite de zăpadă din Zona Culturală."
-	},
-	"postcard_note_berlin": {
-		"message": "Frohe Weihnachten din Berlin! În Pariser Platz înzăpezită, reflectoare calde luminează cele șase coloane de gresie și Quadriga verde cu patru cai a Porții Brandenburg, lângă tei luminați de sărbători."
-	},
-	"postcard_note_hamburg": {
-		"message": "Moin din Hamburg, de pe Elba! Coroana de sticlă în formă de val a Elbphilharmonie și canalele cu depozite din cărămidă roșie din Speicherstadt luminează noaptea geroasă de iarnă."
-	},
-	"postcard_note_copenhagen": {
-		"message": "Glaedelig Jul și hygge de iarnă în Copenhaga! Case colorate din secolul al XVII-lea și nave clasice din lemn mărginesc canalul Nyhavn cu lumini calde de sărbători."
-	},
-	"postcard_note_netherlands": {
-		"message": "Vrolijk Kerstfeest din Amsterdam! Bicicletele se aliniau pe podul de cărămidă de peste canal, luminat de beculețe, iar casele înguste cu frontoane în trepte și bărcile strălucitoare de pe canal sclipeau sub sania noastră."
-	},
-	"postcard_note_paris": {
-		"message": "Joyeux Noel din Orașul Luminilor! De la grilajul auriu al Turnului Eiffel la un pod de piatră ornamentat peste Sena și acoperișurile calde în stil Haussmann, Parisul era în plină formă de sărbătoare."
-	},
-	"postcard_note_mont_saint_michel": {
-		"message": "Ca un castel care se ridică din stele! Zidurile medievale de piatră și acoperișurile de ardezie ale Mont Saint-Michel se reflectă în golful cu maree din Normandia, ca o oglindă sub sania noastră."
-	},
-	"postcard_note_london": {
-		"message": "Crăciun fericit din Londra! Chiar și Dasher a încetinit pentru a admira Tower Bridge luminat în albastru și auriu peste Tamisa, chiar lângă zidurile de piatră străvechi ale Turnului Londrei."
-	},
-	"postcard_note_belfast": {
-		"message": "Crăciun fericit din Belfast! Pe rampele istorice de lângă Belfast Lough, provele argintii unghiulare ale Titanic Belfast străluceau în nuanțe de auriu cald și albastru de iarnă."
-	},
-	"postcard_note_sao_paulo": {
-		"message": "Sao Paulo știe cum să lumineze o noapte de vară! Pilonul emblematic în formă de X și punțile de traversare ale podului Estaiada străluceau în culorile sărbătorilor peste râul Pinheiros."
-	},
-	"postcard_note_rio_de_janeiro": {
-		"message": "Zbor deasupra Orașului minunat din Rio de Janeiro! Telecabine luminoase urcau spre Muntele Sugarloaf, iar bărci cu pânze albe și Golful Botafogo, mărginit de palmieri, străluceau sub stele."
-	},
-	"postcard_note_manaus": {
-		"message": "Chiar în inima Amazonului, la Manaus! Teatro Amazonas, de culoare roz-coral, și cupola sa cu plăci verzi și aurii străluceau deasupra pietrelor din piață, cu mozaicuri în formă de valuri, și a nufărului uriaș Victoria."
-	},
-	"postcard_note_machu_picchu": {
-		"message": "Sus în Anzii peruvieni, deasupra orașului Machu Picchu! Terasele antice din piatră incașă și vârful verde abrupt al Huayna Picchu arătau magic sub cerul înstelat de munte."
-	},
-	"postcard_note_washington": {
-		"message": "O noapte liniștită de iarnă deasupra Tidal Basin din Washington, D.C.! Coloana de marmură albă a Memorialului Jefferson reflectată în apa calmă de lângă cireșii luminați."
-	},
-	"postcard_note_asbury_park": {
-		"message": "O briză pe coasta înzăpezită Jersey Shore din Asbury Park! Lămpi glob vintage luminează pasarela din lemn care duce la arcada Convention Hall cu acoperiș de cupru, deasupra valurilor Atlanticului."
-	},
-	"postcard_note_new_york": {
-		"message": "Sărbători fericite din New York! Am văzut Statuia Libertății cu torța sa strălucitoare deasupra portului, în timp ce Empire State Building strălucea în roșu și verde dincolo de orizontul sclipitor al Manhattanului."
-	},
-	"postcard_note_newport": {
-		"message": "Valurile s-au spart de-a lungul Cliff Walk din Newport, Rhode Island, acoperit de zăpadă! Sus, pe faleza de la ocean, arcadele grandioase din calcar ale conacului The Breakers străluceau cu o lumină aurie caldă."
-	},
-	"postcard_note_boston": {
-		"message": "Farmecul sărbătorilor în Boston! Pietrele de pavaj acoperite cu zăpadă de pe strada Acorn din Beacon Hill străluceau sub lămpile cu gaz din fontă, casele înșiruite din cărămidă roșie și coronițele festive de pe uși."
-	},
-	"postcard_note_burlington": {
-		"message": "Magia iernii în Vermont, lângă Burlington! Un pod acoperit din lemn, de un roșu clasic, strălucește în lumina caldă a unui lampion, peste un pârâu înghețat, sub Munții Verzi înzăpeziți."
-	},
-	"postcard_note_maine": {
-		"message": "Ghidăm sania de-a lungul coastei accidentate din Portland, Maine! Farul istoric Portland Head Light și casa paznicului cu acoperiș roșu strălucesc de pe stâncile de granit înzăpezite deasupra valurilor Atlanticului."
-	},
-	"postcard_note_quebec_city": {
-		"message": "Joyeux Noel din Quebecul înzăpezit! Turnurile verzi din cupru ale Chateau Frontenac și toboganul din lemn iluminat de pe Dufferin Terrace străluceau deasupra râului înghețat St. Lawrence."
-	},
-	"postcard_note_montreal": {
-		"message": "Joyeux Noel din Montreal! În Parc Jean-Drapeau, sfera uriașă din oțel a Biosferei strălucea în nuanțe de smarald și aur lângă un iaz înghețat pentru patinaj și Podul Jacques Cartier."
-	},
-	"postcard_note_iqaluit": {
-		"message": "Înapoi în Arctica deasupra orașului Iqaluit! Un inukshuk de piatră stătea de veghe pe o creastă înzăpezită, sub panglicile verzi ale aurorei boreale, deasupra caselor colorate și a gheții marine din Golful Frobisher."
-	},
-	"postcard_note_kingston": {
-		"message": "O noapte geroasă unde Lacul Ontario se întâlnește cu St. Lawrence în Kingston! Zidurile rotunde din calcar ale Turnului Murney străluceau pe movila înzăpezită de lângă malul înghețat al lacului."
-	},
-	"postcard_note_roswell": {
-		"message": "Suntem singurii care zboară deasupra Roswellului în seara asta? Rotunda argintie a muzeului, în formă de farfurie zburătoare, și felinarele verzi în formă de ochi de extraterestru i-au făcut cu ochiul renului nostru!"
-	},
-	"postcard_note_seattle": {
-		"message": "Insomnie și strălucire în Seattle! Farfuria strălucitoare a Space Needle, arcadele albe ale Science Center și un feribot verde cu alb străluceau în Elliott Bay."
-	},
-	"postcard_note_bikini": {
-		"message": "Schimbăm troienele de zăpadă cu lagune cu ape turcoaz calde! Sub sanie, lumina stelelor strălucea blând peste inelul de corali liniștit și plajele mărginite de palmieri."
-	},
-	"postcard_note_majuro": {
-		"message": "Yokwe din Majuro! Urmează panglica de lumini de-a lungul atolului de corali îngust, între laguna liniștită și imensitatea Oceanului Pacific."
-	},
-	"postcard_note_atafu": {
-		"message": "Mālō ni din micul Atafu! Acest inel de corali cu cocotieri împrejmuiește cea mai liniștită lagună din Tokelau — renul a înconjurat tot satul într-o buclă purtată de vânt."
-	},
-	"postcard_note_auckland": {
-		"message": "Kia ora din Tāmaki Makaurau! Am condus sania pe lângă Sky Tower, luminat în roșu și verde, pe lângă orizontul orașului și pe lângă portul Waitematā, cu iahturi ancorate în golf."
-	},
-	"postcard_note_vladivostok": {
-		"message": "Aerul proaspăt al mării în Vladivostok! Micul far alb Tokarevski strălucea în vârful limbii de pământ înzăpezite, în timp ce turnurile îndepărtate ale Podului Ruski sclipeau în depărtare peste strâmtoare."
-	},
-	"postcard_note_chichi-jima_island": {
-		"message": "Konbanwa din insula subtropicală Chichi-jima! Comet a observat o pereche de balene cu cocoașă care săreau din apă în Golful Futami, sub punctul de observație din lemn de pe vârful dealului."
-	},
-	"postcard_note_melbourne": {
-		"message": "Mergem de-a lungul râului Yarra din Melbourne! Un tramvai verde de epocă a traversat zgomotos Podul Princes de la Gara Flinders Street spre turla strălucitoare a Centrului pentru Arte."
-	},
-	"postcard_note_ambon": {
-		"message": "Selamat malam de pe insula condimentelor, Ambon! Turnurile roșii strălucitoare ale podului Merah Putih străluceau deasupra golfului Ambon, chiar deasupra canoelor din lemn cu flotoare."
-	},
-	"postcard_note_fuji": {
-		"message": "Ce noapte de iarnă uimitoare deasupra Muntelui Fuji! Vârful său acoperit de zăpadă se oglindește clar sub forma Sakasa-Fuji răsturnat în apele liniștite ale lacului Kawaguchiko, lângă hanurile calde de pe malul lacului."
-	},
-	"postcard_note_yokohama": {
-		"message": "Zburăm deasupra malului apei Minato Mirai din Yokohama! Roata uriașă, Red Brick Warehouse și hotelul în formă de velă luminează golful iarna."
-	},
-	"postcard_note_pyongyang": {
-		"message": "O noapte rece și înghețată în timp ce plutim deasupra orașului Phenian! De-a lungul râului înghețat Taedong, acoperișurile curbate ale porții istorice Taedong și lămpile podului Okryu stăteau tăcute în zăpada iernii."
-	},
-	"postcard_note_yakutsk": {
-		"message": "Brrr—până și renii au simțit gerul siberian de minus 40 de grade din Yakuțk! Copaci înghețați, turnuri din lemn din centrul istoric și turnul TV luminat puternic strălucesc în cartierele înzăpezite ale orașului."
-	},
-	"postcard_note_irkutsk": {
-		"message": "Ce noapte de iarnă confortabilă în Irkuțk! Obloanele din lemn alb ornat ale caselor istorice din bușteni din Cartierul 130 străluceau cald de-a lungul aleii înzăpezite, luminate de felinare."
-	},
-	"postcard_note_chongqing": {
-		"message": "Ce oraș montan uimitor în Chongqing! Construite direct în stânca abruptă de-a lungul râului Jialing, casele pe piloni din lemn etajate din Peștera Hongya străluceau lângă podul roșu Qiansimen în timp ce zburam pe lângă ele."
-	},
-	"postcard_note_shanghai": {
-		"message": "Zburăm deasupra râului Huangpu din Shanghai! Fațadele istorice din piatră de lângă Bund și turnurile futuriste din Pudong străluceau pe apă."
-	},
-	"postcard_note_changsha": {
-		"message": "Zbor deasupra râului Xiang din Changsha într-o noapte geroasă de iarnă! Mai jos, Pavilionul Du Fu și Pavilionul Wangjiang de pe Insula Portocalie, luminate în nuanțe aurii, strălucesc sub artificii festive la poalele Muntelui Yuelu."
-	},
-	"postcard_note_kowloon": {
-		"message": "Sing Daan Faai Lok din Kowloon! O barcă tradițională cu pânze roșii aluneca în Portul Victoria, chiar pe lângă turnul cu ceas istoric din cărămidă de pe malul apei."
-	},
-	"postcard_note_taipei": {
-		"message": "Salutări din Taipei! Urcând deasupra ferigilor luxuriante de pe Muntele Elefanților, am admirat toate cele opt niveluri de bambus strălucitor ale clădirii Taipei 101, care se înalță deasupra orașului."
-	},
-	"postcard_note_denpasar": {
-		"message": "Selamat Hari Natal din Bali! Felinare din piatră, cu o strălucire caldă, luminau o poartă Candi Bentar sculptată, care încadrează vârful liniștit al Muntelui Agung sub cerul înstelat al insulei."
-	},
-	"postcard_note_broome": {
-		"message": "Ce priveliște magică spre Golful Roebuck din Broome! Scara către Lună strălucea aurie pe apă, lângă stâncile roșii și ambarcațiunile de pescuit perle."
-	},
-	"postcard_note_the_settlement": {
-		"message": "Desigur, a trebuit să vizităm Insula Crăciunului! Crabi roșii strălucitori mergeau de-a lungul căii luminate de felinare de deasupra Flying Fish Cove."
-	},
-	"postcard_note_ho_chi_minh_city": {
-		"message": "Chuc Mung Giang Sinh din orașul Ho Chi Minh! Am coborât de-a lungul malului râului Saigon pentru a admira Bitexco Financial Tower și faimosul său heliport strălucind pe cerul nopții."
-	},
-	"postcard_note_lhasa": {
-		"message": "Zburăm deasupra munților Himalaya și a orașului Lhasa! Zidurile înclinate albe și roșii ale Palatului Potala se ridicau deasupra Pieței Potala acoperite de zăpadă și a vârfurilor muntoase din depărtare."
-	},
-	"postcard_note_bishkek": {
-		"message": "Salam din Bishkek! Am zburat deasupra Pieței Ala-Too, acoperită de zăpadă, unde Monumentul Manas iluminat și muzeul din marmură albă se aflau sub vârfurile semețe ale munților Ala-Too din Kârgâzstan."
-	},
-	"postcard_note_dushanbe": {
-		"message": "Salom din Dușanbe! Am zburat pe lângă rotonda cu coloane a Palatului Navruz și cupola turcoaz cu nervuri care strălucește lângă foișoarele de pe malul lacului și dealurile Hissar acoperite de zăpadă!"
-	},
-	"postcard_note_mount_everest": {
-		"message": "Namaste de pe acoperișul lumii! Chiar și Prancer a trebuit să urce foarte sus pentru a trece de Muntele Everest înzăpezit, peste micile corturi galbene ale expediției din Tabăra de bază."
-	},
-	"postcard_note_chiang_mai": {
-		"message": "Sawasdee din Chiang Mai! Lampioane de hârtie zburau spre dealurile din nord, iar lumânări mici în formă de lotus pluteau pe lângă Poarta Tha Phae din cărămidă roșie."
-	},
-	"postcard_note_karachi": {
-		"message": "Adaab din Karachi! Lampioane de grădină calde luminează cupolele din piatră roz și galbenă ale Palatului Mohatta, printre aleile mărginite de palmieri și peluzele liniștite din Clifton."
-	},
-	"postcard_note_islamabad": {
-		"message": "Adaab din Islamabad! Ascunse sub dealurile verzi Margalla, petalele de granit înflorite ale Monumentului Pakistanului domină lacul liniștit Rawal."
-	},
-	"postcard_note_zarafshan": {
-		"message": "Salom din Zarafshan! În deșertul Kyzylkum, o arcadă cu plăci turcoaz de pe Drumul Mătăsii se afla lângă dune de nisip aurii și o oază liniștită, luminată de felinare."
-	},
-	"postcard_note_abu_dhabi": {
-		"message": "Marhaba din Abu Dhabi! Alunecând peste golful West Corniche, am observat cupolele aurii ale Palatului Emirates, strălucind lângă turnurile albastre ale clădirii Etihad Towers."
-	},
-	"postcard_note_saint-denis": {
-		"message": "Commen i le din Saint-Denis! Verandele creole pastelate de-a lungul falezei Barachois, mărginită de palmieri, străluceau cald sub stâncile vulcanice abrupte ale La Montagne, lângă Oceanul Indian!"
-	},
-	"postcard_note_prince_edward_islands": {
-		"message": "Salutări din Insulele Prince Edward, din regiunea subantarctică! Cabanele portocalii ale centrelor de cercetare, legate prin pasarele de lemn, se cuibăresc sub vârful înzăpezit Mascarin."
-	},
-	"postcard_note_taolagnaro": {
-		"message": "Salama din Taolagnaro! Palmieri evantai și un far alb pe promontoriu încadrează pirogile din lemn sub verdele Pic Saint Louis."
-	},
-	"postcard_note_antananarivo": {
-		"message": "Manahoana din Antananarivo! Sus pe creastă, palatul de piatră Rova, cu patru turnuri, domină casele din cărămidă de pe deal și arborii jacaranda de lângă Lacul Anosy."
-	},
-	"postcard_note_nairobi": {
-		"message": "Jambo din Nairobi! Pe iarba de savană din Parcul Național Nairobi, două girafe s-au oprit sub salcâmi, cu turnul KICC de culoarea teracotei și orizontul chiar în spatele lor."
-	},
-	"postcard_note_rovaniemi": {
-		"message": "Casă, dulce casă la Cercul Polar de Nord! Aurora boreală verde strălucea deasupra pădurii înzăpezite din Laponia, în timp ce Dasher ne ghida pe lângă acoperișurile conice abrupte din lemn, cabanele calde din bușteni și stâlpii cu felinare din piața satului Rovaniemi."
-	},
-	"postcard_note_helsinki": {
-		"message": "Portul de sud din Helsinki strălucea cu bucuria Crăciunului! Tarabele strălucitoare și molidul festiv din Piața Centrală străluceau lângă roata SkyWheel luminată și spărgătorul de gheață finlandez galben ancorat în golful înghețat."
-	},
-	"postcard_note_tartu": {
-		"message": "Ce noapte de iarnă plăcută în Raekoja plats din Tartu, acoperită de zăpadă! Clădirea roz a primăriei și turnul cu ceas străluceau cald deasupra pavilioanelor festive din lemn ale pieței din Orașul Vechi și a molidului de Crăciun iluminat."
-	},
-	"postcard_note_riga": {
-		"message": "Ziemassvētku greetings din Riga! Piața Primăriei arăta ca o carte de povești de sărbători, cu frontoanele în trepte din teracotă ale Casei Capetelor Negre luminate lângă un molid festiv în zăpadă."
-	},
-	"postcard_note_kaunas": {
-		"message": "La confluența râurilor Nemunas și Neris, turnul rotund din cărămidă roșie al Castelului Kaunas și frontoanele acoperite de zăpadă ale centrului istoric străluceau ca niște tăciuni calzi în noaptea de iarnă lituaniană!"
-	},
-	"postcard_note_gomel": {
-		"message": "Cocoțat deasupra râului înghețat Sozh, Palatul Rumianțev-Paskevici, în stil neoclasic, și turnul său cu ceas străluceau puternic deasupra teraselor parcului acoperit de zăpadă și a podului arcuit de peste râu în Gomel!"
-	},
-	"postcard_note_odessa": {
-		"message": "Salutări de iarnă din Odesa! Am alunecat în liniște deasupra Pieței Teatralna, în timp ce zăpada proaspătă acoperea arcadele curbate și cupola verde de cupru a Operei."
-	},
-	"postcard_note_beirut": {
-		"message": "Magia iernii chiar lângă Beirut! Traversând vârfurile înzăpezite ale Libanului, am trecut peste Baalbek, unde șase coloane romane impunătoare și Templul lui Bacchus se înălțau deasupra acoperișurilor înzăpezite de dedesubt."
-	},
-	"postcard_note_damascus": {
-		"message": "Marhaba din Damasc! Parfumul portocalelor se ridica dintr-o curte tradițională din piatră ablaq în dungi și fântâna sa octogonală, cu mii de lumini calde din case împânzind Muntele Qasioun în spatele ei."
-	},
-	"postcard_note_jerusalem": {
-		"message": "Cu priveliște peste vale de la Moara de vânt Montefiore din piatră albă și căsuțele cu acoperiș roșu din Mishkenot Sha'ananim, vechile ziduri de calcar auriu și turnurile pătrate ale Citadelei străluceau în noapte!"
-	},
-	"postcard_note_alexandria": {
-		"message": "Ce priveliște de-a lungul Portului de Est din Alexandria! Discul înclinat strălucitor al Bibliotecii Alexandrina și Cetatea de Aur din Qaitbay străluceau de-a lungul golfului, dincolo de bărcile de pescuit din lemn care se legănau."
-	},
-	"postcard_note_lagos": {
-		"message": "Ẹ kú ọdún din Lagos! Atmosfera de sărbătoare ne-a cuprins pe măsură ce sania noastră a alunecat peste cablurile aurii ale podului Lekki-Ikoyi, care leagă Ikoyi și Lekki de orizontul luminos al insulei Victoria."
-	},
-	"postcard_note_abuja": {
-		"message": "Domul masiv de granit al stâncii Aso Rock se înălța sub stele în timp ce zburam deasupra porții albe elegante în formă de H a orașului Abuja și a fântânilor strălucitoare din Millennium Park!"
-	},
-	"postcard_note_tirana": {
-		"message": "Gezuar Krishtlindjet din Tirana! Lumini festive împodobesc scările Piramidei din Tirana, pe lângă bulevardele luminate de felinare și Muntele Dajti acoperit de zăpadă."
-	},
-	"postcard_note_belgrade": {
-		"message": "Salutări înzăpezite din Belgrad! Am zburat pe lângă Turnul cu ceas baroc iluminat și zidurile de cărămidă ale Fortăreței Kalemegdan, cu vedere la râul Sava și la turla strălucitoare a Podului Ada."
-	},
-	"postcard_note_salzburg": {
-		"message": "Noapte liniștită, noapte cu zăpadă în Salzburg! Deasupra fațadelor pastelate de pe malul râului Salzach, zidurile văruite în alb ale Fortăreței Hohensalzburg străluceau pe fundalul vârfurilor alpine."
-	},
-	"postcard_note_stockholm": {
-		"message": "Zburăm deasupra apelor înghețate din Stockholm! Cele trei coroane aurii de deasupra turnului din cărămidă roșie al Primăriei din Stockholm străluceau peste podul de piatră, spre frontoanele calde din Gamla Stan."
-	},
-	"postcard_note_luxembourg": {
-		"message": "Ce vale de poveste în Luxemburg! Arcadele de piatră ale Casemates du Bock străluceau pe stânca înzăpezită de deasupra caselor cu acoperișuri de ardezie din Grund, de-a lungul râului Alzette."
-	},
-	"postcard_note_monte_carlo": {
-		"message": "Zburăm deasupra coastei mediteraneene strălucitoare din Monte Carlo! Domurile Belle Epoque ale Cazinoului străluceau pe dealul terasat de deasupra unui port plin de iahturi strălucitoare în Port Hercule."
-	},
-	"postcard_note_essaouira": {
-		"message": "În seara asta, Essaouira și-a meritat cu adevărat pseudonimul de Orașul vânturilor — rafalele dinspre Atlantic au făcut aterizarea foarte interesantă! Sub sania noastră, Sqala du Port strălucea lângă șirurile de bărci de pescuit din lemn, de un albastru strălucitor."
-	},
-	"postcard_note_koudougou": {
-		"message": "O noapte caldă în Sahel, în Koudougou! Casele din pământ cu curte, decorate cu modele geometrice burkinabe, și baobabii străvechi cu trunchiuri groase străluceau de-a lungul bulevardelor din lut roșu luminate de felinare."
-	},
-	"postcard_note_accra": {
-		"message": "Afehyia Pa din Accra! În Piața Stelei Negre, Arcul Independenței, de un alb strălucitor, se înalță sub reflectoare aurii, lângă bulevarde mărginite de palmieri și canoe de pescuit pictate."
-	},
-	"postcard_note_dakar": {
-		"message": "Ce noapte caldă pe malul Atlanticului în Dakar! Casele în nuanțe pastelate de ocru și teracotă de-a lungul portului curbat al insulei Goree străluceau lângă pirogile senegaleze din lemn colorat de pe marea calmă."
-	},
-	"postcard_note_lisbon": {
-		"message": "Boa noite din Lisabona! Balcoanele și turnurile de veghe din calcar sculptat ale Turnului Belem sclipeau în lumina aurie caldă de pe malul râului Tagus, cu Podul 25 de Abril strălucind în depărtare."
-	},
-	"postcard_note_bilbao": {
-		"message": "Eguberri on din Bilbao! De-a lungul râului Nervion, am trecut pe lângă poarta roșie a podului La Salve și pânzele strălucitoare din titan ale Muzeului Guggenheim."
-	},
-	"postcard_note_swansea": {
-		"message": "Nadolig Llawen din Țara Galilor! La capătul golfului Swansea, farul octogonal Mumbles, văruit în alb, și debarcaderul victorian ne-au ghidat sania de-a lungul promenadei curbate."
-	},
-	"postcard_note_liverpool": {
-		"message": "Faleza din Liverpool strălucea pe râul Mersey! Coloanele din cărămidă roșie ale Royal Albert Dock și fațadele grandioase din piatră ale Pier Head se reflectă într-o lumină caldă în bazin."
-	},
-	"postcard_note_edinburgh": {
-		"message": "O noapte scoțiană geroasă în Edinburgh! Sus, pe vârful vulcanic Castle Rock, zidurile de piatră iluminate ale Castelului Edinburgh vegheau asupra copacilor luminați feeric din Princes Street Gardens."
-	},
-	"postcard_note_dublin": {
-		"message": "Crăciun fericit din Dublin! Trei felinare vechi încoronau arcada albă din fontă a podului Ha'penny, care leagă străzile istorice din Temple Bar de cealaltă parte a râului Liffey."
-	},
-	"postcard_note_grytviken": {
-		"message": "În Georgia de Sud, în regiunea subantarctică, stația polară cu acoperiș roșu din Grytviken și o navă de cercetare din King Edward Cove străluceau sub creasta vârfurilor acoperite de ghețari!"
-	},
-	"postcard_note_punta_arenas": {
-		"message": "La marginea Patagoniei, în Punta Arenas! Casele colorate cu acoperiș de tablă de pe deal și pilonii tociți, din lemn, ai vechiului debarcader Loreto străluceau de-a lungul Strâmtorii Magellan, sub cerul înstelat."
-	},
-	"postcard_note_buenos_aires": {
-		"message": "Buenas noches din Buenos Aires! De-a lungul docurilor din cărămidă din Puerto Madero, catargul alb elegant al Puente de la Mujer se întindea grațios peste apa liniștită a portului."
-	},
-	"postcard_note_cordoba": {
-		"message": "Parque Sarmiento din Cordoba a strălucit în seara aceasta! Faro del Bicentenario se înălța ca un brad de Crăciun uriaș și strălucitor lângă arbori jacaranda, podul cu arc alb și laguna liniștită."
-	},
-	"postcard_note_bogota": {
-		"message": "Sus în Anzi, deasupra Bogotei! Am zburat deasupra balcoanelor colorate și a luminilor sclipitoare din La Candelaria, în timp ce telecabina Monserrate urca spre sanctuarul luminat din vârful dealului."
-	},
-	"postcard_note_coco_solo": {
-		"message": "Privim vapoarele care trec prin Canalul Panama la Coco Solo! Lumini aurii strălucitoare încadrează ecluzele uriașe, cu elegantul Pod Atlantic deasupra canalului, în spate."
-	},
-	"postcard_note_charleston": {
-		"message": "O seară plăcută în Lowcountry, Charleston! Casele georgiene în nuanțe pastelate din Rainbow Row străluceau în spatele palmierilor mici și al felinarelor stradale de epocă, de-a lungul străzii istorice cu piatră cubică."
-	},
-	"postcard_note_ottawa": {
-		"message": "Crăciun fericit din capitala Canadei! Turnul Păcii și acoperișurile verzi din cupru ale Dealului Parlamentului străluceau deasupra râului Ottawa înghețat. E timpul pentru un BeaverTail cald înainte să zburăm mai departe!"
-	},
-	"postcard_note_toronto": {
-		"message": "Sărbători fericite din Toronto! Peste apele întunecate ale Lacului Ontario, CN Tower și cupola albastră strălucitoare a Rogers Centre ne-au întâmpinat sania în noaptea de iarnă."
-	},
-	"postcard_note_sault_ste_marie": {
-		"message": "Unde Lacul Superior se întâlnește cu Lacul Huron în Sault Ste. Marie! Clădirea istorică din gresie roșie de pe canal și arcadele din oțel luminate ale Podului Internațional străluceau deasupra râului înghețat."
-	},
-	"postcard_note_nashville": {
-		"message": "O noapte armonioasă deasupra Centennial Park din Nashville! Coloanele clasice luminate în nuanțe aurii ale Partenonului, reflectate în apele calme ale lacului Watauga, lângă copacii din parc, iluminați feeric."
-	},
-	"postcard_note_new_orleans": {
-		"message": "Jazzul și veselia de sărbători au răsunat în Cartierul Francez din New Orleans! Balcoane din fier forjat cu ferigi și lămpi cu gaz strălucesc în timp ce un tramvai de epocă trece pe lângă ele."
-	},
-	"postcard_note_chicago": {
-		"message": "Sărbători fericite din Orașul Vânturilor! Chiar și Rudolph și-a văzut reflexia în curba argintie lustruită a sculpturii Cloud Gate din Millennium Park înzăpezit, sub orizontul strălucitor al orașului Chicago."
-	},
-	"postcard_note_monterrey": {
-		"message": "Feliz Navidad din Monterrey! Lămpile cu lumină caldă de pe promenadă urmăreau canalul șerpuitor Paseo Santa Lucia, trecând pe lângă furnalul istoric din cărămidă din Parque Fundidora, sub Cerro de la Silla."
-	},
-	"postcard_note_guadalajara": {
-		"message": "Am auzit melodiile mariachilor când zburam deasupra orașului Guadalajara! Arcadele în ocru ale Hospicio Cabanas și un foișor din fier forjat decorat strălucesc lângă rânduri de agave albastre."
-	},
-	"postcard_note_mexico_city": {
-		"message": "Feliz Navidad din Ciudad de México! Palacio de Bellas Artes din marmură albă și cupola sa cu plăci de smarald și gălbenele străluceau lângă poinsettia și Alameda Central luminată de felinare."
-	},
-	"postcard_note_cabo_san_lucas": {
-		"message": "Buenas noches, unde Pacificul întâlnește Marea Cortez! În Cabo San Lucas, curba de nisip auriu de pe Lover's Beach duce la El Arco și la cactușii cardon de pe stânci."
-	},
-	"postcard_note_el_paso": {
-		"message": "Admirăm Steaua de pe munte care strălucește deasupra orașului El Paso! Luminarias calde din pungi de hârtie se aliniază de-a lungul zidurilor de chirpici din deșert, sub creasta aspră a Munților Franklin."
-	},
-	"postcard_note_colorado_springs": {
-		"message": "O noapte răcoroasă în Munții Stâncoși, deasupra orașului Colorado Springs! Formațiunile de gresie roșie acoperite cu zăpadă din Garden of the Gods străluceau într-o lumină caldă în fața maiestuosului Pikes Peak."
-	},
-	"postcard_note_boulder": {
-		"message": "Aerul proaspăt de munte deasupra orașului Boulder, Colorado! Ghirlande luminoase de sărbători împodobesc veranda din lemn a clădirii istorice Chautauqua Dining Hall, chiar sub munții Flatirons acoperiți de zăpadă."
-	},
-	"postcard_note_phoenix": {
-		"message": "Briza caldă a deșertului ne-a întâmpinat în Phoenix, Arizona! Luminare din hârtie aurie și cactuși saguaro înalți străluceau de-a lungul potecilor din grădină, lângă Parcul Papago cu stânci roșii."
-	},
-	"postcard_note_tucson": {
-		"message": "Admirăm stelelor deasupra Deșertului Sonoran din Tucson! Cactuși saguaro uriași se înălțau pe pantele stâncoase de sub cupolele albe strălucitoare ale telescoapelor de pe creastă."
-	},
-	"postcard_note_los_angeles": {
-		"message": "Zburăm peste Hollywood Hills în Los Angeles! Chiar și nasul roșu al lui Rudolph a strălucit la unison cu emblematicul semn alb Hollywood, peste palmierii înalți și luminile strălucitoare ale orașului."
-	},
-	"postcard_note_las_vegas": {
-		"message": "Ce spectacol uimitor în Las Vegas! Fântâni arteziene cu lumini aurii se înălțau din lagună, lângă palmieri de deșert iluminați și roata de observație strălucitoare."
-	},
-	"postcard_note_yosemite": {
-		"message": "Ce priveliște uluitoare asupra Văii Yosemite! El Capitan luminat de lună, Half Dome înzăpezit și Cascada Bridalveil argintie se înălțau deasupra cabanei strălucitoare și a râului Merced."
-	},
-	"postcard_note_san_francisco": {
-		"message": "Cer senin în această seară deasupra podului Golden Gate din San Francisco! Am zburat deasupra podului Golden Gate spre insula Alcatraz, Coit Tower și orizontul strălucitor al orașului deasupra golfului întunecat."
-	},
-	"postcard_note_redding": {
-		"message": "Sărbători fericite deasupra râului Sacramento din Redding! Turnul alb elegant și puntea din sticlă turcoaz a podului Sundial străluceau sub muntele Shasta acoperit de zăpadă."
-	},
-	"postcard_note_portland": {
-		"message": "Admirăm West Hills în Portland, Oregon! Lampioanele de lângă podul lunii din Grădina Japoneză și arcadele verzi ale podului St. Johns străluceau sub Mount Hood."
-	},
-	"postcard_note_lihue": {
-		"message": "Mele Kalikimaka din Lihue, Kauai! Cele două panglici albe ale Cascadei Wailua cad într-un bazin din junglă, în timp ce Farul Ninini Point ne ghida sania de-a lungul coastei mărginite de palmieri."
-	}
+  "postcard_mailbox_label": {
+    "message": "Cărțile poștale ale lui Moș Crăciun"
+  },
+  "postcard_flip": {
+    "message": "Întoarce"
+  },
+  "postcard_flip_to_back": {
+    "message": "Întoarce și citește mesajul"
+  },
+  "postcard_flip_to_front": {
+    "message": "Întoarce pe față"
+  },
+  "postcard_download": {
+    "message": "Descarcă cartea poștală"
+  },
+  "postcard_share": {
+    "message": "Distribuie cartea poștală"
+  },
+  "postcard_recipient_name": {
+    "message": "Doamna Crăciun"
+  },
+  "postcard_recipient_street": {
+    "message": "Strada Spiridușilor 123"
+  },
+  "postcard_santa_signature": {
+    "message": "Moș Crăciun"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Încă nu sunt cărți poștale! Revino pe măsură ce Moș Crăciun face opriri prin lume."
+  },
+  "postcard_note_provideniya": {
+    "message": "Prima noastră oprire din noapte în Provideniya înzăpezită! Renul a trecut în viteză peste Emma Bay. Luminile portului străluceau pe gheață."
+  },
+  "postcard_note_anadyr": {
+    "message": "Chiar și în noaptea geroasă de iarnă, casele viu colorate din Anadyr strălucesc de bucuria sărbătorilor! Dasher și Dancer au intrat deja în ritm."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Ce priveliște maiestuoasă spre Golful Avacha! Am trecut pe lângă vulcanii înzăpeziți din Kamchatka, sub o pătură de stele strălucitoare."
+  },
+  "postcard_note_bikini": {
+    "message": "Schimbăm troienele de zăpadă cu lagune cu ape turcoaz calde! Sub sanie, lumina stelelor strălucea blând peste inelul de corali liniștit și plajele mărginite de palmieri."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe din Majuro! Urmează panglica de lumini de-a lungul atolului de corali îngust, între laguna liniștită și imensitatea Oceanului Pacific."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri din Tarawa! Frunzele de palmier foșnesc în briza caldă de la ecuator, iar Rudolph conduce sania peste recifele de corali strălucitoare."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa din micul Funafuti! Laguna este atât de liniștită în seara aceasta, încât stelele de deasupra par să plutească pe apă."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni din micul Atafu! Acest inel de corali cu cocotieri împrejmuiește cea mai liniștită lagună din Tokelau — renul a înconjurat tot satul într-o buclă purtată de vânt."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa din Apia! Aerul tropical cald și cântecele festive de pe insulă ne-au întâmpinat când ne învârteam deasupra Muntelui Vaea și a portului."
+  },
+  "postcard_note_suva": {
+    "message": "Bula din Suva! Dealurile verzi, luxuriante și luminile portului din Fiji arătau magic în timp ce livram cadouri pe toată insula."
+  },
+  "postcard_previous": {
+    "message": "Cartea poștală anterioară"
+  },
+  "postcard_next": {
+    "message": "Cartea poștală următoare"
+  },
+  "postcard_view_all": {
+    "message": "Vezi toate cărțile poștale"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Înapoi la cartea poștală"
+  },
+  "postcard_close_mailbox": {
+    "message": "Închide cutia poștală"
+  },
+  "postcard_recipient_city": {
+    "message": "Polul Nord, 888888"
+  },
+  "postcard_journal_title": {
+    "message": "Jurnalul de călătorie al Moșului"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Creat cu Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Acum pornim spre {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} a fost o oprire atât de dulce! Am livrat toate cadourile, apoi m-am lăsat distras de bunătăți și am uitat să fac poza pentru cartea poștală. La anul fac poza înainte să iau un fursec!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "În {city} a fost atâta liniște în seara asta! Am pășit pe vârfuri cu fiecare cadou și n-am îndrăznit să declanșez aparatul foto. Nu-ți face griji — e în capul listei de cărți poștale pentru la anul!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "În {city} a fost grozav! Ne-a plăcut să alunecăm peste acoperișuri împărțind cadouri, dar Rudolph s-a entuziasmat atât de tare, încât s-a băgat în poza pentru cartea poștală! Mai mult noroc la poză la anul!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "Am trecut prin {city} ca vântul, plini de bucurie! Renii zburau cu viteză maximă ca să livrăm toate cadourile la timp, așa că n-am apucat să trimit o carte poștală. Păstrez un timbru special pentru la anul!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "Pentru {city} erau atâtea cadouri pe listă, încât aparatul meu foto a rămas îngropat tocmai pe fundul saniei! Toate cadourile au ajuns cu bine, iar la anul îmi țin aparatul chiar în buzunarul hainei!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day din Brisbane, sub cerul înstelat! Grinzile de oțel ale Podului Story străluceau festiv în roșu și verde deasupra râului, în timp ce zburam pe lângă Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day din însoritul — ei bine, înstelatul — Sydney! Renii au încercat să se întreacă cu un feribot chiar pe sub marele Harbour Bridge, în timp ce celebrele acoperișuri albe ca niște pânze luminau golful. Clar mai bine decât nămeții!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Călătorim de-a lungul coastei Illawarra spre Wollongong! Nimic nu se compară cu curba amplă a podului Sea Cliff, care îmbrățișează panta abruptă chiar deasupra valurilor oceanului."
+  },
+  "postcard_note_hobart": {
+    "message": "În Hobart, Tasmania! Depozitele din gresie din Salamanca Place și iahturile din port străluceau cald sub stâncile de pe Mount Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "Brize calde din Top End peste Darwin Harbour! Ambarcațiunile de croazieră din port se legănau pe lângă magaziile strălucitoare din Stokes Hill Wharf în această noapte plăcută din Teritoriul de Nord."
+  },
+  "postcard_note_singapore": {
+    "message": "Ce oprire tropicală caldă în Singapore! Renii nu-și mai puteau lua ochii de la turnurile uriașe cu o navă deasupra și de la turnurile luminoase în formă de copaci de lângă golf. Aproape am uitat că acasă e iarnă!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Sărbători fericite din Kuala Lumpur! Ce panoramă — emblematicele turnuri gemene, turnul de observație de pe deal și zgârie-norul uriaș cu vârf zvelt se înălțau toate deasupra parcurilor verzi ale orașului."
+  },
+  "postcard_note_astana": {
+    "message": "Salem din Astana! Sfera aurie din vârful turnului alb Baiterek și cortul uriaș Khan Shatyr strălucesc peste râul înghețat Ishim în această seară!"
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar din căldurosul Mumbai! Am trecut în zbor chiar pe lângă marele arc de piatră al Porții Indiei, în timp ce bărcile de lemn pluteau prin golf. Aproape că mi-am schimbat haina groasă roșie cu o cămașă de vară!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Ce priveliște uluitoare în Agra! Domurile de marmură alb-fildeș ale Taj Mahalului strălucesc ușor sub stele și se reflectă în piscina liniștită de dedesubt, mărginită de chiparoși!"
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba din Tbilisi! Balcoanele din lemn sculptat de pe stânci, cupolele băilor cu sulf din cărămidă caldă și Podul Păcii strălucitor arată magic de-a lungul râului Mtkvari!"
+  },
+  "postcard_note_tehran": {
+    "message": "Salam din Teheran! Sub Munții Alborz acoperiți de zăpadă, arcul alb al Turnului Azadi, Turnul Milad înalt și Podul Tabiat Park de pe deal luminează cerul de iarnă."
+  },
+  "postcard_note_moscow": {
+    "message": "Privet din Moscova înzăpezită! Arcadele aurii de lumini de sărbători încadrau coloanele strălucitoare ale Teatrului Bolșoi. Parcă auzeam baletul Spărgătorul de nuci răsunând în noaptea de iarnă."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privet din Sankt Petersburg înzăpezit! Deasupra canalului înghețat Griboyedov, cei patru grifoni cu aripi aurii ai Podului Băncii stăteau de pază lângă Banca de Stat galbenă — chiar și renul le admira aripile!"
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera din Salonic! Am coborât în zbor de-a lungul falezei, pe lângă vechiul Turn Alb de piatră, și am zărit în golf o barcă de lemn împodobită cu lumini de sărbători. Ador această tradiție grecească!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba din Istanbul, unde se întâlnesc două continente! Am zburat deasupra Bosforului, pe lângă vârful conic de piatră al Turnului Galata, Turnul Fecioarei de pe insulă, un feribot clasic verde și alb și podul luminat."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona din Johannesburg! Copaci verzi de vară mărgineau străzile din centrul orașului, în timp ce sania noastră aluneca peste pilonii gemeni ai Podului Nelson Mandela și peste orizontul luminos al orașului."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit din Cape Town! Muntele Table, cu vârful său plat, se înălța impunător sub stelele de vară, în spatele Turnului cu Ceas roșu, în stil victorian, al roții panoramice luminate și al bărcilor din portul plin de viață."
+  },
+  "postcard_note_palermo": {
+    "message": "O seară siciliană grandioasă în Palermo! Coloanele neoclasice și cupola de la Teatro Massimo străluceau sub reflectoare aurii, cu promontoriul stâncos Monte Pellegrino ridicându-se lângă mare."
+  },
+  "postcard_note_venice": {
+    "message": "Plimbare pe Canal Grande din Veneția! Arcul din piatră albă al Podului Rialto și palatele gotice venețiene colorate străluceau în apă, în timp ce gondolele luminate de felinare pluteau dedesubt."
+  },
+  "postcard_note_split": {
+    "message": "De-a lungul promenadei Riva din Split, mărginită de palmieri, arcadele antice din calcar alb ale Palatului lui Dioclețian și bărcile de lemn din port se reflectau ca aurul în Marea Adriatică liniștită!"
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Renului i-a plăcut să zboare deasupra Castelului Bory din Szekesfehervar! Arcadele romantice din piatră și turnurile cu acoperiș de teracotă străluceau printre coniferele încărcate de zăpadă în această noapte geroasă din Ungaria."
+  },
+  "postcard_note_bratislava": {
+    "message": "Zburăm deasupra Dunării în Bratislava! Cele patru turnuri din colțurile Castelului Bratislava, văruit în alb, străluceau pe dealul înzăpezit, chiar lângă pilonul futurist în formă de farfurie zburătoare al Podului UFO."
+  },
+  "postcard_note_prague": {
+    "message": "Farmecul celor o sută de turnuri din Praga a fost în plină strălucire de sărbători! Felinarul stradal vintage auriu luminează arcadele din gresie ale Podului Carol și Turnul Podului din Orașul Vechi, în stil gotic, peste râul Vltava înghețat."
+  },
+  "postcard_note_katowice": {
+    "message": "Uite, altă farfurie zburătoare pe cerul nopții! Emblematica arenă înclinată Spodek din Katowice strălucea în nuanțe vibrante de auriu, turcoaz și violet, lângă piețele acoperite de zăpadă din Zona Culturală."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten din Berlin! În Pariser Platz înzăpezită, reflectoare calde luminează cele șase coloane de gresie și Quadriga verde cu patru cai a Porții Brandenburg, lângă tei luminați de sărbători."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin din Hamburg, de pe Elba! Coroana de sticlă în formă de val a Elbphilharmonie și canalele cu depozite din cărămidă roșie din Speicherstadt luminează noaptea geroasă de iarnă."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glaedelig Jul și hygge de iarnă în Copenhaga! Case colorate din secolul al XVII-lea și nave clasice din lemn mărginesc canalul Nyhavn cu lumini calde de sărbători."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk Kerstfeest din Amsterdam! Bicicletele se aliniau pe podul de cărămidă de peste canal, luminat de beculețe, iar casele înguste cu frontoane în trepte și bărcile strălucitoare de pe canal sclipeau sub sania noastră."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir din Paris! Am alunecat peste podurile de piatră ale Senei, ne-am strecurat pe lângă silueta înaltă și întunecată a Turnului Eiffel și am simțit miros de patiserie caldă plutind deasupra acoperișurilor. Să nu le spui spiridușilor că am tras cu ochiul!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Ca un castel care se ridică din stele! Zidurile medievale de piatră și acoperișurile de ardezie ale Mont Saint-Michel se reflectă în golful cu maree din Normandia, ca o oglindă sub sania noastră."
+  },
+  "postcard_note_london": {
+    "message": "Sărbători fericite din Londra! Până și Dasher a încetinit ca să admire Tower Bridge luminat în albastru și auriu peste Tamisa, chiar lângă zidurile vechi de piatră ale Turnului Londrei."
+  },
+  "postcard_note_belfast": {
+    "message": "Sărbători fericite din Belfast! Jos, pe vechile cale de lansare de la Belfast Lough, prorele argintii și unghiulare de pe malul apei străluceau în auriu cald și albastru de iarnă."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "Sao Paulo știe cum să lumineze o noapte de vară! Pilonul emblematic în formă de X și punțile de traversare ale podului Estaiada străluceau în culorile sărbătorilor peste râul Pinheiros."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Zbor deasupra Orașului minunat din Rio de Janeiro! Telecabine luminoase urcau spre Muntele Sugarloaf, iar bărci cu pânze albe și Golful Botafogo, mărginit de palmieri, străluceau sub stele."
+  },
+  "postcard_note_manaus": {
+    "message": "Chiar în inima Amazonului, la Manaus! Teatro Amazonas, de culoare roz-coral, și cupola sa cu plăci verzi și aurii străluceau deasupra pietrelor din piață, cu mozaicuri în formă de valuri, și a nufărului uriaș Victoria."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Sus în Anzii peruvieni, deasupra orașului Machu Picchu! Terasele antice din piatră incașă și vârful verde abrupt al Huayna Picchu arătau magic sub cerul înstelat de munte."
+  },
+  "postcard_note_washington": {
+    "message": "O noapte liniștită de iarnă deasupra Tidal Basin din Washington, D.C.! Coloana de marmură albă a Memorialului Jefferson reflectată în apa calmă de lângă cireșii luminați."
+  },
+  "postcard_note_asbury_park": {
+    "message": "O briză pe coasta înzăpezită Jersey Shore din Asbury Park! Lămpi glob vintage luminează pasarela din lemn care duce la arcada Convention Hall cu acoperiș de cupru, deasupra valurilor Atlanticului."
+  },
+  "postcard_note_new_york": {
+    "message": "Salutări din New York! Mi-am ridicat căciula în semn de salut spre torța strălucitoare a Statuii Libertății din port, în timp ce întreaga panoramă a Manhattanului se aprindea în roșu și verde în fața noastră. Noapte plină în Big Apple!"
+  },
+  "postcard_note_newport": {
+    "message": "Valurile s-au spart de-a lungul Cliff Walk din Newport, Rhode Island, acoperit de zăpadă! Sus, pe faleza de la ocean, arcadele grandioase din calcar ale conacului The Breakers străluceau cu o lumină aurie caldă."
+  },
+  "postcard_note_boston": {
+    "message": "Farmecul sărbătorilor în Boston! Pietrele de pavaj acoperite cu zăpadă de pe strada Acorn din Beacon Hill străluceau sub lămpile cu gaz din fontă, casele înșiruite din cărămidă roșie și coronițele festive de pe uși."
+  },
+  "postcard_note_burlington": {
+    "message": "Magia iernii în Vermont, lângă Burlington! Un pod acoperit din lemn, de un roșu clasic, strălucește în lumina caldă a unui lampion, peste un pârâu înghețat, sub Munții Verzi înzăpeziți."
+  },
+  "postcard_note_maine": {
+    "message": "Ghidăm sania de-a lungul coastei accidentate din Portland, Maine! Farul istoric Portland Head Light și casa paznicului cu acoperiș roșu strălucesc de pe stâncile de granit înzăpezite deasupra valurilor Atlanticului."
+  },
+  "postcard_note_quebec_city": {
+    "message": "Sărbători fericite din orașul înzăpezit Québec! Mărețele turnulețe verzi de cupru de deasupra Vechiului Québec și pista luminată de săniuș din lemn de pe Terasa Dufferin străluceau sus, deasupra fluviului înghețat Sfântul Laurențiu."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel din Montreal! În Parc Jean-Drapeau, sfera uriașă din oțel a Biosferei strălucea în nuanțe de smarald și aur lângă un iaz înghețat pentru patinaj și Podul Jacques Cartier."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Înapoi în Arctica deasupra orașului Iqaluit! Un inukshuk de piatră stătea de veghe pe o creastă înzăpezită, sub panglicile verzi ale aurorei boreale, deasupra caselor colorate și a gheții marine din Golful Frobisher."
+  },
+  "postcard_note_kingston": {
+    "message": "O noapte geroasă unde Lacul Ontario se întâlnește cu St. Lawrence în Kingston! Zidurile rotunde din calcar ale Turnului Murney străluceau pe movila înzăpezită de lângă malul înghețat al lacului."
+  },
+  "postcard_note_roswell": {
+    "message": "Suntem singurii care zboară deasupra Roswellului în seara asta? Renii au chicotit când au văzut clădirea în formă de farfurie zburătoare și felinarele verzi în formă de extratereștri de dedesubt. Mai bine mergem mai departe!"
+  },
+  "postcard_note_seattle": {
+    "message": "Nopți albe și strălucitoare în Seattle! Turnul luminos cu cupolă ca o farfurie zburătoare, arcele albe grațioase și un feribot verde cu alb străluceau peste Golful Elliott."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora din Tāmaki Makaurau! Am ghidat sania pe lângă înaltul turn luminat în roșu și verde, panorama scânteietoare a orașului și portul animat Waitematā, cu iahturi ancorate prin golf."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Aerul proaspăt al mării în Vladivostok! Micul far alb Tokarevski strălucea în vârful limbii de pământ înzăpezite, în timp ce turnurile îndepărtate ale Podului Ruski sclipeau în depărtare peste strâmtoare."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa din insula subtropicală Chichi-jima! Comet a observat o pereche de balene cu cocoașă care săreau din apă în Golful Futami, sub punctul de observație din lemn de pe vârful dealului."
+  },
+  "postcard_note_melbourne": {
+    "message": "Mergem de-a lungul râului Yarra din Melbourne! Un tramvai verde de epocă a traversat zgomotos Podul Princes de la Gara Flinders Street spre turla strălucitoare a Centrului pentru Arte."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam de pe insula condimentelor, Ambon! Turnurile roșii strălucitoare ale podului Merah Putih străluceau deasupra golfului Ambon, chiar deasupra canoelor din lemn cu flotoare."
+  },
+  "postcard_note_fuji": {
+    "message": "Ce noapte de iarnă uimitoare deasupra Muntelui Fuji! Vârful său acoperit de zăpadă se oglindește clar sub forma Sakasa-Fuji răsturnat în apele liniștite ale lacului Kawaguchiko, lângă hanurile calde de pe malul lacului."
+  },
+  "postcard_note_yokohama": {
+    "message": "Zburăm deasupra malului apei Minato Mirai din Yokohama! Roata uriașă, Red Brick Warehouse și hotelul în formă de velă luminează golful iarna."
+  },
+  "postcard_note_pyongyang": {
+    "message": "O noapte rece și înghețată în timp ce plutim deasupra orașului Phenian! De-a lungul râului înghețat Taedong, acoperișurile curbate ale porții istorice Taedong și lămpile podului Okryu stăteau tăcute în zăpada iernii."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr—până și renii au simțit gerul siberian de minus 40 de grade din Yakuțk! Copaci înghețați, turnuri din lemn din centrul istoric și turnul TV luminat puternic strălucesc în cartierele înzăpezite ale orașului."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Ce noapte de iarnă confortabilă în Irkuțk! Obloanele din lemn alb ornat ale caselor istorice din bușteni din Cartierul 130 străluceau cald de-a lungul aleii înzăpezite, luminate de felinare."
+  },
+  "postcard_note_chongqing": {
+    "message": "Ce oraș montan uimitor în Chongqing! Construite direct în stânca abruptă de-a lungul râului Jialing, casele pe piloni din lemn etajate din Peștera Hongya străluceau lângă podul roșu Qiansimen în timp ce zburam pe lângă ele."
+  },
+  "postcard_note_shanghai": {
+    "message": "Zburăm deasupra râului Huangpu din Shanghai! Fațadele istorice din piatră de lângă Bund și turnurile futuriste din Pudong străluceau pe apă."
+  },
+  "postcard_note_changsha": {
+    "message": "Zbor deasupra râului Xiang din Changsha într-o noapte geroasă de iarnă! Mai jos, Pavilionul Du Fu și Pavilionul Wangjiang de pe Insula Portocalie, luminate în nuanțe aurii, strălucesc sub artificii festive la poalele Muntelui Yuelu."
+  },
+  "postcard_note_kowloon": {
+    "message": "Sing Daan Faai Lok din Kowloon! O barcă tradițională cu pânze roșii aluneca în Portul Victoria, chiar pe lângă turnul cu ceas istoric din cărămidă de pe malul apei."
+  },
+  "postcard_note_taipei": {
+    "message": "Salutări din Taipei! Urcând deasupra ferigilor luxuriante de pe Muntele Elefanților, am admirat toate cele opt niveluri de bambus strălucitor ale clădirii Taipei 101, care se înalță deasupra orașului."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal din Bali! Felinare din piatră, cu o strălucire caldă, luminau o poartă Candi Bentar sculptată, care încadrează vârful liniștit al Muntelui Agung sub cerul înstelat al insulei."
+  },
+  "postcard_note_broome": {
+    "message": "Ce priveliște magică spre Golful Roebuck din Broome! Scara către Lună strălucea aurie pe apă, lângă stâncile roșii și ambarcațiunile de pescuit perle."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Desigur, a trebuit să vizităm Insula Crăciunului! Crabi roșii strălucitori mergeau de-a lungul căii luminate de felinare de deasupra Flying Fish Cove."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Salutări calde din orașul Ho Chi Minh! Am zburat jos de-a lungul malului răcorit de briză al râului Saigon ca să admirăm turnul sculptat în formă de lotus și heliportul său luminos, sus pe cerul nopții."
+  },
+  "postcard_note_lhasa": {
+    "message": "Zburăm deasupra munților Himalaya și a orașului Lhasa! Zidurile înclinate albe și roșii ale Palatului Potala se ridicau deasupra Pieței Potala acoperite de zăpadă și a vârfurilor muntoase din depărtare."
+  },
+  "postcard_note_bishkek": {
+    "message": "Salam din Bishkek! Am zburat deasupra Pieței Ala-Too, acoperită de zăpadă, unde Monumentul Manas iluminat și muzeul din marmură albă se aflau sub vârfurile semețe ale munților Ala-Too din Kârgâzstan."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom din Dușanbe! Am zburat pe lângă rotonda cu coloane a Palatului Navruz și cupola turcoaz cu nervuri care strălucește lângă foișoarele de pe malul lacului și dealurile Hissar acoperite de zăpadă!"
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste de pe acoperișul lumii! Chiar și Prancer a trebuit să urce foarte sus pentru a trece de Muntele Everest înzăpezit, peste micile corturi galbene ale expediției din Tabăra de bază."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee din Chiang Mai! Lampioane de hârtie zburau spre dealurile din nord, iar lumânări mici în formă de lotus pluteau pe lângă Poarta Tha Phae din cărămidă roșie."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab din Karachi! Lampioane de grădină calde luminează cupolele din piatră roz și galbenă ale Palatului Mohatta, printre aleile mărginite de palmieri și peluzele liniștite din Clifton."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab din Islamabad! Ascunse sub dealurile verzi Margalla, petalele de granit înflorite ale Monumentului Pakistanului domină lacul liniștit Rawal."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom din Samarkand! Cupolele cu mozaic turcoaz și arcadele înalte cu plăci ceramice din Piața Registan străluceau ca niște bijuterii de-a lungul vechiului Drum al Mătăsii. Până și Rudolph s-a oprit o clipă să admire priveliștea!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba din Abu Dhabi! Nici urmă de fulg de zăpadă — doar brize calde dinspre golf, cupole aurii mărețe și turnuri înalte din sticlă albastră pe malul apei. Renilor le-a prins tare bine pauza de la zăpadă!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le din Saint-Denis! Verandele creole pastelate de-a lungul falezei Barachois, mărginită de palmieri, străluceau cald sub stâncile vulcanice abrupte ale La Montagne, lângă Oceanul Indian!"
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Salutări din Insulele Prince Edward, din regiunea subantarctică! Cabanele portocalii ale centrelor de cercetare, legate prin pasarele de lemn, se cuibăresc sub vârful înzăpezit Mascarin."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama din Taolagnaro! Palmieri evantai și un far alb pe promontoriu încadrează pirogile din lemn sub verdele Pic Saint Louis."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana din Antananarivo! Sus pe creastă, palatul de piatră Rova, cu patru turnuri, domină casele din cărămidă de pe deal și arborii jacaranda de lângă Lacul Anosy."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo din Nairobi! Pe iarba de savană din Parcul Național Nairobi, două girafe s-au oprit sub salcâmi, cu turnul KICC de culoarea teracotei și orizontul chiar în spatele lor."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Casă, dulce casă la Cercul Polar de Nord! Aurora boreală verde strălucea deasupra pădurii înzăpezite din Laponia, în timp ce Dasher ne ghida pe lângă acoperișurile conice abrupte din lemn, cabanele calde din bușteni și stâlpii cu felinare din piața satului Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Portul de Sud din Helsinki strălucea de bucuria sărbătorilor! Tarabele luminate din piață și molidul festiv sclipeau lângă roata panoramică luminată și spărgătorul de gheață finlandez de culoare galbenă, ancorat în golful înghețat."
+  },
+  "postcard_note_tartu": {
+    "message": "Ce noapte de iarnă primitoare în piața înzăpezită Raekoja plats din Tartu! Primăria roz-somon și turnul ei cu ceas străluceau cald deasupra pavilioanelor festive de lemn ale târgului din Orașul Vechi și a molidului luminat de sărbători."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku greetings din Riga! Piața Primăriei arăta ca o carte de povești de sărbători, cu frontoanele în trepte din teracotă ale Casei Capetelor Negre luminate lângă un molid festiv în zăpadă."
+  },
+  "postcard_note_kaunas": {
+    "message": "La confluența râurilor Nemunas și Neris, turnul rotund din cărămidă roșie al Castelului Kaunas și frontoanele acoperite de zăpadă ale centrului istoric străluceau ca niște tăciuni calzi în noaptea de iarnă lituaniană!"
+  },
+  "postcard_note_gomel": {
+    "message": "Cocoțat deasupra râului înghețat Sozh, Palatul Rumianțev-Paskevici, în stil neoclasic, și turnul său cu ceas străluceau puternic deasupra teraselor parcului acoperit de zăpadă și a podului arcuit de peste râu în Gomel!"
+  },
+  "postcard_note_odessa": {
+    "message": "Salutări de iarnă din Odesa! Am alunecat în liniște deasupra Pieței Teatralna, în timp ce zăpada proaspătă acoperea arcadele curbate și cupola verde de cupru a Operei."
+  },
+  "postcard_note_beirut": {
+    "message": "Magia iernii chiar lângă Beirut! Traversând vârfurile înzăpezite ale Libanului, am trecut peste Baalbek, unde șase coloane romane impunătoare și Templul lui Bacchus se înălțau deasupra acoperișurilor înzăpezite de dedesubt."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba din Damasc! Parfumul portocalelor se ridica dintr-o curte tradițională din piatră ablaq în dungi și fântâna sa octogonală, cu mii de lumini calde din case împânzind Muntele Qasioun în spatele ei."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Cu priveliște peste vale de la Moara de vânt Montefiore din piatră albă și căsuțele cu acoperiș roșu din Mishkenot Sha'ananim, vechile ziduri de calcar auriu și turnurile pătrate ale Citadelei străluceau în noapte!"
+  },
+  "postcard_note_alexandria": {
+    "message": "Ce priveliște de-a lungul Portului de Est din Alexandria! Discul înclinat strălucitor al Bibliotecii Alexandrina și Cetatea de Aur din Qaitbay străluceau de-a lungul golfului, dincolo de bărcile de pescuit din lemn care se legănau."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún din Lagos! Atmosfera de sărbătoare ne-a cuprins pe măsură ce sania noastră a alunecat peste cablurile aurii ale podului Lekki-Ikoyi, care leagă Ikoyi și Lekki de orizontul luminos al insulei Victoria."
+  },
+  "postcard_note_abuja": {
+    "message": "Domul masiv de granit al stâncii Aso Rock se înălța sub stele în timp ce zburam deasupra porții albe elegante în formă de H a orașului Abuja și a fântânilor strălucitoare din Millennium Park!"
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet din Tirana! Lumini festive împodobesc scările Piramidei din Tirana, pe lângă bulevardele luminate de felinare și Muntele Dajti acoperit de zăpadă."
+  },
+  "postcard_note_belgrade": {
+    "message": "Salutări înzăpezite din Belgrad! Am zburat pe lângă Turnul cu ceas baroc iluminat și zidurile de cărămidă ale Fortăreței Kalemegdan, cu vedere la râul Sava și la turla strălucitoare a Podului Ada."
+  },
+  "postcard_note_salzburg": {
+    "message": "Noapte liniștită, noapte cu zăpadă în Salzburg! Deasupra fațadelor pastelate de pe malul râului Salzach, zidurile văruite în alb ale Fortăreței Hohensalzburg străluceau pe fundalul vârfurilor alpine."
+  },
+  "postcard_note_stockholm": {
+    "message": "Zburăm deasupra apelor înghețate din Stockholm! Cele trei coroane aurii de deasupra turnului din cărămidă roșie al Primăriei din Stockholm străluceau peste podul de piatră, spre frontoanele calde din Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Ce vale de poveste în Luxemburg! Arcadele de piatră ale Casemates du Bock străluceau pe stânca înzăpezită de deasupra caselor cu acoperișuri de ardezie din Grund, de-a lungul râului Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir din Monte Carlo! Am planat chiar pe deasupra vechiului palat cocoțat pe stânca impunătoare și am numărat zeci de bărci albe legănându-se în Port Hercule. Niciun țurțure cât vezi cu ochii!"
+  },
+  "postcard_note_essaouira": {
+    "message": "În seara asta, Essaouira și-a meritat cu adevărat pseudonimul de Orașul vânturilor — rafalele dinspre Atlantic au făcut aterizarea foarte interesantă! Sub sania noastră, Sqala du Port strălucea lângă șirurile de bărci de pescuit din lemn, de un albastru strălucitor."
+  },
+  "postcard_note_koudougou": {
+    "message": "O noapte caldă în Sahel, în Koudougou! Casele din pământ cu curte, decorate cu modele geometrice burkinabe, și baobabii străvechi cu trunchiuri groase străluceau de-a lungul bulevardelor din lut roșu luminate de felinare."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa din Accra! În Piața Stelei Negre, Arcul Independenței, de un alb strălucitor, se înalță sub reflectoare aurii, lângă bulevarde mărginite de palmieri și canoe de pescuit pictate."
+  },
+  "postcard_note_dakar": {
+    "message": "Ce noapte caldă pe malul Atlanticului în Dakar! Casele în nuanțe pastelate de ocru și teracotă de-a lungul portului curbat al insulei Goree străluceau lângă pirogile senegaleze din lemn colorat de pe marea calmă."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite din Lisabona! Balcoanele și turnurile de veghe din calcar sculptat ale Turnului Belem sclipeau în lumina aurie caldă de pe malul râului Tagus, cu Podul 25 de Abril strălucind în depărtare."
+  },
+  "postcard_note_bilbao": {
+    "message": "Sărbători fericite din Bilbao! De-a lungul râului Nervión, am trecut în zbor pe lângă arcul roșu îndrăzneț al Podului La Salve și curbele strălucitoare din titan de pe malul apei."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen din Țara Galilor! La capătul golfului Swansea, farul octogonal Mumbles, văruit în alb, și debarcaderul victorian ne-au ghidat sania de-a lungul promenadei curbate."
+  },
+  "postcard_note_liverpool": {
+    "message": "Faleza din Liverpool strălucea pe râul Mersey! Coloanele din cărămidă roșie ale Royal Albert Dock și fațadele grandioase din piatră ale Pier Head se reflectă într-o lumină caldă în bazin."
+  },
+  "postcard_note_edinburgh": {
+    "message": "O noapte scoțiană geroasă în Edinburgh! Sus, pe vârful vulcanic Castle Rock, zidurile de piatră iluminate ale Castelului Edinburgh vegheau asupra copacilor luminați feeric din Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Sărbători fericite din Dublin! Trei felinare vintage încoronau arcul alb din fontă al Podului Ha'penny, care leagă străzile istorice din Temple Bar chiar peste râul Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "În Georgia de Sud, în regiunea subantarctică, stația polară cu acoperiș roșu din Grytviken și o navă de cercetare din King Edward Cove străluceau sub creasta vârfurilor acoperite de ghețari!"
+  },
+  "postcard_note_punta_arenas": {
+    "message": "La marginea Patagoniei, în Punta Arenas! Casele colorate cu acoperiș de tablă de pe deal și pilonii tociți, din lemn, ai vechiului debarcader Loreto străluceau de-a lungul Strâmtorii Magellan, sub cerul înstelat."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches din Buenos Aires! De-a lungul docurilor din cărămidă din Puerto Madero, catargul alb elegant al Puente de la Mujer se întindea grațios peste apa liniștită a portului."
+  },
+  "postcard_note_cordoba": {
+    "message": "Parque Sarmiento din Córdoba strălucea puternic în seara asta! Faro del Bicentenario se înălța ca un brad uriaș și scânteietor de sărbători, lângă arborii de jacaranda, podul alb cu arc și laguna liniștită."
+  },
+  "postcard_note_bogota": {
+    "message": "Sus în Anzi, deasupra orașului Bogotá! Am alunecat peste balcoanele colorate și luminițele alumbrados din La Candelaria, în timp ce telecabina Monserrate urca spre vârful luminat."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Privim vapoarele care trec prin Canalul Panama la Coco Solo! Lumini aurii strălucitoare încadrează ecluzele uriașe, cu elegantul Pod Atlantic deasupra canalului, în spate."
+  },
+  "postcard_note_charleston": {
+    "message": "O seară plăcută în Lowcountry, Charleston! Casele georgiene în nuanțe pastelate din Rainbow Row străluceau în spatele palmierilor mici și al felinarelor stradale de epocă, de-a lungul străzii istorice cu piatră cubică."
+  },
+  "postcard_note_ottawa": {
+    "message": "Sărbători fericite din capitala Canadei! Turnul Păcii și acoperișurile verzi de cupru de pe Parliament Hill străluceau sus, deasupra râului înghețat Ottawa. E timpul pentru o prăjitură caldă de iarnă înainte să zburăm mai departe!"
+  },
+  "postcard_note_toronto": {
+    "message": "Noapte friguroasă deasupra orașului Toronto! Am urmat marele turn ascuțit și cupola albastră luminoasă a stadionului chiar dinspre Lacul Ontario. Fiecare acoperiș e pudrat cu zăpadă — exact vremea mea preferată!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Unde Lacul Superior se întâlnește cu Lacul Huron în Sault Ste. Marie! Clădirea istorică din gresie roșie de pe canal și arcadele din oțel luminate ale Podului Internațional străluceau deasupra râului înghețat."
+  },
+  "postcard_note_nashville": {
+    "message": "O noapte armonioasă deasupra Centennial Park din Nashville! Coloanele clasice luminate în nuanțe aurii ale Partenonului, reflectate în apele calme ale lacului Watauga, lângă copacii din parc, iluminați feeric."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Jazzul și veselia de sărbători au răsunat în Cartierul Francez din New Orleans! Balcoane din fier forjat cu ferigi și lămpi cu gaz strălucesc în timp ce un tramvai de epocă trece pe lângă ele."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, chiar nu glumesc când îi spun Orașul Vânturilor! Am trecut razant peste podurile de pe râul înghețat Chicago, ținându-mi căciula cu ambele mâini. Bine că pe Rudolph nu-l deranjează o adiere!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad din Monterrey! Lămpile cu lumină caldă de pe promenadă urmăreau canalul șerpuitor Paseo Santa Lucia, trecând pe lângă furnalul istoric din cărămidă din Parque Fundidora, sub Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Am auzit melodiile mariachilor când zburam deasupra orașului Guadalajara! Arcadele în ocru ale Hospicio Cabanas și un foișor din fier forjat decorat strălucesc lângă rânduri de agave albastre."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad din Ciudad de México! Palacio de Bellas Artes din marmură albă și cupola sa cu plăci de smarald și gălbenele străluceau lângă poinsettia și Alameda Central luminată de felinare."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches, unde Pacificul întâlnește Marea Cortez! În Cabo San Lucas, curba de nisip auriu de pe Lover's Beach duce la El Arco și la cactușii cardon de pe stânci."
+  },
+  "postcard_note_el_paso": {
+    "message": "Admirăm Steaua de pe munte care strălucește deasupra orașului El Paso! Luminarias calde din pungi de hârtie se aliniază de-a lungul zidurilor de chirpici din deșert, sub creasta aspră a Munților Franklin."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "O noapte răcoroasă în Munții Stâncoși, deasupra orașului Colorado Springs! Formațiunile de gresie roșie acoperite cu zăpadă din Garden of the Gods străluceau într-o lumină caldă în fața maiestuosului Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Aerul proaspăt de munte deasupra orașului Boulder, Colorado! Ghirlande luminoase de sărbători împodobesc veranda din lemn a clădirii istorice Chautauqua Dining Hall, chiar sub munții Flatirons acoperiți de zăpadă."
+  },
+  "postcard_note_phoenix": {
+    "message": "Briza caldă a deșertului ne-a întâmpinat în Phoenix, Arizona! Luminare din hârtie aurie și cactuși saguaro înalți străluceau de-a lungul potecilor din grădină, lângă Parcul Papago cu stânci roșii."
+  },
+  "postcard_note_tucson": {
+    "message": "Admirăm stelelor deasupra Deșertului Sonoran din Tucson! Cactuși saguaro uriași se înălțau pe pantele stâncoase de sub cupolele albe strălucitoare ale telescoapelor de pe creastă."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Salutări din Los Angeles! Am făcut cu mâna marelui observator cu cupolă verde de pe dealurile cu palmieri — sper că nu ne-a zărit nimeni sania prin telescop! Luminile orașului se întind la nesfârșit acolo jos."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Ce spectacol uimitor în Las Vegas! Fântâni arteziene cu lumini aurii se înălțau din lagună, lângă palmieri de deșert iluminați și roata de observație strălucitoare."
+  },
+  "postcard_note_yosemite": {
+    "message": "Ce priveliște uluitoare asupra Văii Yosemite! El Capitan luminat de lună, Half Dome înzăpezit și Cascada Bridalveil argintie se înălțau deasupra cabanei strălucitoare și a râului Merced."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Cer senin în această seară deasupra podului Golden Gate din San Francisco! Am zburat deasupra podului Golden Gate spre insula Alcatraz, Coit Tower și orizontul strălucitor al orașului deasupra golfului întunecat."
+  },
+  "postcard_note_redding": {
+    "message": "Sărbători fericite deasupra râului Sacramento din Redding! Turnul alb elegant și puntea din sticlă turcoaz a podului Sundial străluceau sub muntele Shasta acoperit de zăpadă."
+  },
+  "postcard_note_portland": {
+    "message": "Admirăm West Hills în Portland, Oregon! Lampioanele de lângă podul lunii din Grădina Japoneză și arcadele verzi ale podului St. Johns străluceau sub Mount Hood."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha din Lihue, pe insula Kauai! Rudolph a încetinit bine de tot ca să privească cascadele gemene Wailua revărsându-se într-un bazin din junglă, înconjurat de palmieri. Cred că am nevoie de un scurt pui de somn pe plajă după traseul ăsta!"
+  },
+  "postcard_note_wellington": {
+    "message": "Nici măcar nu bate vântul în Wellington în seara asta! Renul s-a întrecut cu micul tramvai roșu pe dealurile verzi de deasupra portului. Am câștigat la mustață!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Acum mă simt ca acasă în Antarctica! Am lăsat bunătăți calde de sărbători la stația McMurdo, în timp ce renii se uitau la aisbergurile uriașe."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir din Nouméa! Pavilioanele înalte din lemn de la Centrul Cultural Tjibaou arătau ca niște felinare uriașe împletite. Chiar și renii au înclinat capul!"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Zburăm deasupra insulei înzăpezite Sahalin! Chiar la marginea orașului Yuzhno-Sakhalinsk, gondolele de schi urcau pe munte deasupra blocurilor din oraș. Pare un loc grozav pentru săniuș!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Am făcut cu mâna în Port Moresby! Înconjurat de palmieri înalți în Waigani, acoperișul amplu al clădirii Parlamentului arăta grandios, cu cerul nopții ca fundal."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo din Busan! Uriașul Pod Gwangan cu două niveluri a luminat întregul golf pentru noi, de la Plaja Gwangalli până la turnurile din Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa din Tokyo! Turnul acela înalt, roșu-portocaliu, a luminat toată panorama ca o lumânare uriașă de sărbători, chiar deasupra copacilor din parc. Milioane de acoperișuri aici — bine că renii sunt rapizi!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo din Seulul înzăpezit! Am zburat pe lângă turnul luminos de observație de pe deal și am urmat vechea fortăreață de piatră ce șerpuiește pe Muntele Namsan, acoperit de pini, deasupra orașului."
+  },
+  "postcard_note_hohhot": {
+    "message": "Vânt rece din nord în Hohhot! Am trecut pe lângă iurte albe rotunde și Muzeul Mongoliei Interioare în formă de aripi, sub vârfuri înzăpezite, dorindu-ne să avem timp pentru un ceai cald cu lapte și shaomai."
+  },
+  "postcard_note_xian": {
+    "message": "Lampioane roșii din hârtie peste tot în Xi'anul antic! Am zburat de-a lungul zidului uriaș de piatră al orașului până la Turnul cu Clopotniță. Greu de ratat din aer!"
+  },
+  "postcard_note_baguio": {
+    "message": "Aer plăcut și răcoros de munte în Baguio! Pinii din jurul Burnham Park Lagoon sunt înfășurați în luminițe de Crăciun, iar renul s-a uitat la bărcile în formă de lebădă!"
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko din Manila! Felinare mari în formă de stea ne-au luminat drumul deasupra Intramuros, în timp ce un jeepney strălucitor se rostogolea pe pietrele de pavaj de dedesubt."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko din Cebu! Am văzut felinare în formă de stea atârnând în salcâmii uriași din Plaza Independencia, chiar în fața vechiului Fort San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Frumos și cald în seara asta lângă Muara, Brunei! Am zburat de-a lungul uriașului pod Sultan Haji Omar 'Ali Saifuddien peste Golful Brunei. Renului i-a plăcut să zboare pe lângă toate acele lumini de pe pod!"
+  },
+  "postcard_note_perth": {
+    "message": "O seară de vară minunată în Perth! Am trecut pe lângă arcadele albe curbate ale podului Elizabeth Quay, chiar în fața orizontului luminos al centrului orașului."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Noapte tropicală caldă în Siem Reap! Am zburat chiar deasupra celor cinci turnuri de piatră din Angkor Wat și le-am văzut reflectate în șanțul cu apă liniștit de dedesubt. Ce priveliște!"
+  },
+  "postcard_note_kunming": {
+    "message": "Salutări din Kunming, Orașul Primăverii Eterne! Chiar și în decembrie, aici este cald, în timp ce zburăm deasupra arcadelor sculptate Golden Horse și Jade Rooster."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar din Calcutta! Uriașul pod de oțel Howrah s-a luminat sub noi în timp ce traversam râul Hooghly, pe lângă Prinsep Ghat și bărci de lemn."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba din Yangon! Am văzut barja regală aurie a Karaweik Hall pe lacul Kandawgyi, în timp ce felinare calde se aliniau pe pasarela din lemn de dedesubt."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Briza liniștită a oceanului deasupra insulei Diego Garcia! Renilor le-a plăcut întinderea liniștită de-a lungul lagunei de corali turcoaz și a cocotierilor legănați de vânt."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan din Galle! Farul alb de deasupra zidurilor vechi de piatră ale Fortului Galle ne-a ghidat sania chiar de-a lungul acoperișurilor calde din teracotă de pe coastă."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Sus pe dealurile răcoroase din Mussoorie! Cabane confortabile pe deal și o telecabină se aflau chiar sub înzăpeziții Munți Garhwal din Himalaya. Îmi amintește de satul nostru din nord!"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Am trecut pe lângă urmele dinozaurilor antici și prin ținutul legendar al cailor, spre Ashgabat! Am zburat deasupra bulevardelor din marmură albă, a fântânilor aurii și a unei roți înconjurată de stele, lângă munții Kopet Dag."
+  },
+  "postcard_note_samara": {
+    "message": "Tocmai am trecut pe lângă Volga înzăpezită în Samara! Monumentul înalt al bărcii cu pânze Ladya, de culoare albă, era luminat de felinare calde, vizavi de dealurile înghețate Zhiguli."
+  },
+  "postcard_note_baghdad": {
+    "message": "Cer senin de deșert deasupra Bagdadului! Am zburat deasupra arcadelor din cărămidă luminate și a turnului cu ceas înalt din Al-Qishla, cu grădini de palmieri și un pod luminos care traversează râul Tigru."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Noapte cu zăpadă de-a lungul râului Don în Rostov-pe-Don! Renul s-a uitat de două ori la River Station, clădirea albă în formă de navă, chiar lângă înaltul pod Voroșilovski!"
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut din înzăpezitul Cluj-Napoca! Mi-am strâns fularul în timp ce zburam deasupra Dealului Cetățuia. În Piața Unirii, turla înaltă a Bisericii Sf. Mihail arăta direct spre sania noastră!"
+  },
+  "postcard_note_sorrento": {
+    "message": "Am simțit mirosul de lămâi proaspete de pe stâncile din Sorrento! În micul golf Marina Grande, ne-au întâmpinat case pastelate și bărci de pescuit."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale din Roma! Am trecut chiar printre Arcul lui Constantin și marile arcade de piatră ale Colosseumului. Renii s-au simțit ca niște împărați romani în seara asta!"
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste din Vatican! Am zburat ușor deasupra Bazilicii Sf. Petru și a pieței mari și am văzut bradul de Crăciun înalt chiar lângă obelisc."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike din Ljubljana! Zăpada acoperea toate cele trei deschideri curbate din piatră ale Podului Triplu peste râul Ljubljanica, ducându-ne direct în Piața Prešeren."
+  },
+  "postcard_note_lucerne": {
+    "message": "Aerul proaspăt al Elveției în Lucerna! Cu muntele înzăpezit Pilatus în spatele nostru, am zburat chiar deasupra Podului Capelei din lemn luminat și a Turnului de apă octogonal de pe râul Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, turtă dulce condimentată în aerul înzăpezit din Nürnberg! Am trecut pe lângă Castelul Imperial și tarabele roșii și albe din Christkindlesmarkt. Aproape că m-am oprit pentru o gustare!"
+  },
+  "postcard_note_trondheim": {
+    "message": "Noapte cu zăpadă în Trondheim! Am zburat deasupra arcului roșu din lemn al Podului Orașului Vechi și am admirat debarcaderele colorate pe piloni din Bryggene, de-a lungul râului Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "Ce piață confortabilă în Antwerp! În Grote Markt, tarabe de lemn și un brad uriaș luminau piața sub casele breslelor și turla catedralei. Era să ne oprim să mâncăm niște vafe!"
+  },
+  "postcard_note_madrid": {
+    "message": "Minune nocturnă în Parcul Retiro din Madrid! Palacio de Cristal, din sticlă, arăta ca un felinar auriu uriaș, reflectat în iazul de sub sania noastră."
+  },
+  "postcard_note_shannon": {
+    "message": "Lângă Estuarul Shannon din Irlanda! Am înconjurat cele patru turnuri de piatră ale Castelului Bunratty și căsuțele văruite în alb, cu acoperiș de paie, de lângă podul arcuit de peste râu."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Deasupra orașului São Filipe de pe insula Fogo! Lumini calde ne-au întâmpinat de-a lungul caselor pastelate de pe stâncă, deasupra valurilor oceanului, cu marele vulcan Pico do Fogo înălțându-se în spatele orașului."
+  },
+  "postcard_note_montevideo": {
+    "message": "Briză caldă de vară dinspre Río de la Plata în Montevideo! Am urmat peluzele verzi din Rambla până la Farul Punta Brava, pe vârful stâncos."
+  },
+  "postcard_note_castries": {
+    "message": "Sărbători fericite din Sfânta Lucia! Am zburat pe lângă căsuțe colorate cu verandă de-a lungul golfului mărginit de palmieri, cu vârfurile gemene uriașe ale Pitonilor ridicându-se din mare."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad din Vechiul San Juan! Îmi place briza caldă. Am zburat de-a lungul Calle de la Fortaleza, pe lângă balcoanele colorate și un brad de Crăciun uriaș."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Tocmai am zburat deasupra străzii Victoria Row din Charlottetown, acoperită de zăpadă! Fațadele din cărămidă, arcada luminată și un brad de Crăciun strălucitor făceau ca această alee mică de pe insulă să pară foarte primitoare."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Salutări din Dartmouth, Nova Scotia! Renii au încercat să se întreacă cu feribotul din port, chiar sub podul verde Macdonald. Sania noastră a câștigat, iar căpitanul ne-a făcut cu mâna!"
+  },
+  "postcard_note_st_john": {
+    "message": "Muzică în aerul înzăpezit deasupra King's Square din Saint John! Am înconjurat pavilionul cu două etaje, cu cornetul său mic de alamă deasupra, ascuns între copacii de iarnă și stâlpii de iluminat verzi în formă de copac."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas din Mato Grosso, lângă Cuiabá! Stâncile de gresie roșie încadrau panglica albă înaltă a cascadei Véu de Noiva și chiar și renii s-au aplecat să o vadă!"
+  },
+  "postcard_note_lima": {
+    "message": "Briza oceanului de-a lungul stâncilor verzi înalte din Miraflores, în Lima! Am zburat pe lângă zidurile cu mozaicuri strălucitoare din Parque del Amor și pe lângă farul în dungi."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Oprire tropicală spectaculoasă lângă Montego Bay! Am zburat deasupra treptelor de calcar ale Cascadei râului Dunn, care se varsă într-un golf liniștit, luminat de lună."
+  },
+  "postcard_note_orlando": {
+    "message": "Zâmbete largi deasupra lacului Eola din Orlando! Am zburat pe lângă fântâna colorată, un brad de Crăciun uriaș de pe malul lacului și bărci în formă de lebădă albă care purtau pălării roșii mici, la fel ca a mea!"
+  },
+  "postcard_note_atlanta": {
+    "message": "Acum înțeleg de ce Atlanta este numită Orașul din pădure! Chiar și noaptea este foarte verde. Am zburat deasupra cupolei de sticlă din Piedmont Park înainte de a ne îndrepta spre centrul orașului."
+  },
+  "postcard_note_raleigh": {
+    "message": "Renilor le-a plăcut Parcul Pullen din Raleigh! Există un trenuleț de Crăciun acolo și au vrut să se oprească pentru o plimbare cu caruselul. Poate la anul, băieți!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Peste dealuri și în Charleston, Virginia de Vest! Cupola aurie a Capitoliului Statelor Unite este atât de strălucitoare încât am văzut-o de la kilometri distanță. Toate șosetele de aici sunt pline!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Salutări din Newport News! Cineva a pus coronițe mari de Crăciun cu funde roșii pe leii de piatră pe Podul cu Lei. M-a făcut să râd. Mi-ar plăcea să le vezi!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoi din Inner Harbor, Baltimore! Am trecut pe lângă o corabie veche și înaltă, împodobită cu lumini de sărbători, și acvariul luminos cu piramidă de sticlă de la malul apei. Am ținut clopoțeii în surdină ca să poată dormi crabii albaștri!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Ce priveliște măreață în Wilmington! Șase brazi mari și luminoși de sărbători stăteau aliniați chiar între coloanele de marmură ale colonadei din grădina istorică. Cred că spiridușilor le-ar plăcea să ne împodobească veranda așa!"
+  },
+  "postcard_note_hershey": {
+    "message": "Chiar se simte mirosul de ciocolată în aer aici, în Hershey! Am trecut pe lângă un trenuleț de sărbători care se unduia prin pădure. Mi-ar plăcea niște lapte și fursecuri."
+  },
+  "postcard_note_new_haven": {
+    "message": "Ninge ușor în Hartford! I-am făcut cu mâna vechii case a lui Mark Twain când am trecut pe lângă ea. Știai că odată a scris o scrisoare de Crăciun pretinzând că era Moș Crăciun? S-a descurcat destul de bine!"
+  },
+  "postcard_note_detroit": {
+    "message": "Salutări din Detroit! Bradul de Crăciun din Campus Martius Park este uriaș, iar patinoarul părea atât de distractiv încât aproape că mi-am schimbat ghetele cu patine. Înapoi la livrări!"
+  },
+  "postcard_note_columbus": {
+    "message": "O primire atât de călduroasă în Columbus! Globuri mari strălucitoare încadrează Scioto Mile, iar arcul podului strălucește chiar deasupra râului. Ne-a ajutat să ne orientăm foarte ușor!"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Îmi îngheață degetele de la picioare deasupra orașului Indianapolis! Am traversat râul White pe podul Washington Street și am observat cupola clădirii Statehouse în față. E timpul pentru o ciocolată caldă!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho, ho, ho chiar din orașul meu, Santa Claus, Indiana! Renii insistă mereu să mai facem o tură pe deasupra castelului de poveste al sărbătorilor din oraș. Nu pot să-i condamn!"
+  },
+  "postcard_note_louisville": {
+    "message": "Salutări din Louisville! Vasul de croazieră Belle of Louisville este împodobit cu coronițe în seara aceasta, iar Big Four Bridge este iluminat în roșu și verde, special pentru Crăciun."
+  },
+  "postcard_note_st_louis": {
+    "message": "Am ajuns în St. Louis! Renii m-au rugat să zburăm prin Gateway Arch, așa că am făcut o buclă în jurul lui. Mi-am ținut căciula, să nu cadă!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Bună seara din Montgomery! Am urmat râul Alabama, trecând pe lângă barca cu zbaturi strălucitoare, amfiteatrul alb și Union Station. Mi-am dezghețat puțin barba!"
+  },
+  "postcard_note_jackson": {
+    "message": "O noapte caldă de decembrie în Jackson, Mississippi! Acvila aurie de pe cupola verde și aurie a Capitoliului strălucea puternic chiar lângă turnul cu ceas de Crăciun, roșu și strălucitor, din centrul orașului. Fiecare ciorap este plin!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Am traversat Lacul Michigan din Milwaukee! Muzeul de Artă pare să aibă aripi albe uriașe. Renii credeau că pot să-și ia zborul și să zboare chiar lângă noi!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Îmbracă-te bine, e frig la Minneapolis! Am traversat râul Mississippi înghețat chiar deasupra podului Stone Arch. Nasul meu este aproape la fel de roșu ca haina mea în seara asta!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, e frig în Winnipeg! Felinare calde se aliniază de-a lungul traseului de patinaj pe râul înghețat de la The Forks, chiar sub turnul alb înalt al Esplanadei Riel. Mă bucur că mi-am luat cele mai călduroase mănuși!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Am terminat opririle în Lincoln, Nebraska! Am făcut cu mâna cupolei aurii a Capitoliului și am aruncat o privire la vechiul tren cu aburi și la vagonul roșu parcat în Haymarket, toate acoperite de lumini."
+  },
+  "postcard_note_lawrence": {
+    "message": "Pe Massachusetts Street din Lawrence, sute de copaci sunt înfășurați în lumini roșii, verzi și albe! A fost ca și cum aș fi zburat deasupra unei piste de aterizare."
+  },
+  "postcard_note_tulsa": {
+    "message": "Salutări din centrul orașului Tulsa! Turnurile înalte Art Deco sunt luminate în verde și auriu în această seară și există un brad de Crăciun mare în piață."
+  },
+  "postcard_note_dallas": {
+    "message": "Chiar că totul e uriaș în Dallas! Am zburat peste arcul alb imens al Podului Margaret Hunt Hill și am făcut cu mâna globului geodezic luminos care se înalță deasupra orașului."
+  },
+  "postcard_note_easter_island": {
+    "message": "În Pacificul de Sud, la Rapa Nui! Am văzut cinci statui moai antice din piatră sculptată, care stăteau liniștite pe platforma lor de pe coastă, sub stele."
+  },
+  "postcard_note_calgary": {
+    "message": "Noapte geroasă de iarnă deasupra orașului Calgary! Am urmat râul Bow chiar pe lângă podul roșu curbat Peace Bridge, cu orizontul strălucitor al centrului orașului luminând malurile înzăpezite."
+  },
+  "postcard_note_edmonton": {
+    "message": "Am trecut prin valea înzăpezită a râului în Edmonton! Am trecut pe lângă cele patru piramide de sticlă ale Muttart Conservatory, luminate în auriu, verde și roșu, în fața turnurilor din centrul orașului."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Salutări geroase din Saskatoon, Orașul Podurilor! Am dat ocol hotelului cu aer de castel de pe malul râului, cu turla sa verde de cupru, și am traversat Podul Broadway cu arcade peste râul înghețat."
+  },
+  "postcard_note_boise": {
+    "message": "Am trecut prin Boise în seara asta! Vechiul depou de trenuri din 1925 arată minunat deasupra iazului înghețat din Platt Gardens, cu dealuri înzăpezite în spate. Fiecare coș de fum de aici este curățat!"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Zăpadă proaspătă pe toți munții din Salt Lake City! Am zburat peste pârtiile de schi și un telescaun liniștit, iar renii aproape că au cerut să-și schimbe copitele cu schiuri!"
+  },
+  "postcard_note_san_diego": {
+    "message": "Nu ai nevoie de cizme de zăpadă în San Diego! Mi-am slăbit fularul în timp ce zburam deasupra parcului Balboa. Toate luminile roșii, verzi și aurii de pe Botanical Building se reflectau în Lily Pond."
+  },
+  "postcard_note_tacoma": {
+    "message": "A trebuit să încetinesc sania deasupra orașului Tacoma! De deasupra Foss Waterway, podul Murray Morgan încadrează muntele Rainier în depărtare. Ce priveliște!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Sărbători fericite de pe faleza din Vancouver! Peste Burrard Inlet, am salutat cu entuziasm cele cinci vele luminoase de pe mal, aprinse festiv în roșu și verde, sub vârfurile înzăpezite ale munților."
+  },
+  "postcard_note_anchorage": {
+    "message": "Artificii deasupra golfului înghețat Cook din Anchorage! Am evitat artificiile de deasupra centrului orașului și am făcut cu mâna stelei mari care strălucește pe Munții Chugach înzăpeziți!"
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha din Waipahu! Briza caldă din Oahu este atât de plăcută după Alaska. În Hawaii's Plantation Village, luminile de sărbători împodobesc sala roșie, căsuțele vechi și palmierii."
+  },
+  "postcard_note_maui": {
+    "message": "O, ce valuri în Maui! Balenele cu cocoașă au sărit din golf, chiar sub sania noastră! Pe țărm, palmieri luminați și un brad de Crăciun se aflau sub Munții West Maui. Aproape am terminat!"
+  },
+  "postcard_note_christchurch": {
+    "message": "A sosit vara în Christchurch! Jos, sub sanie, un tramvai vechi trecea podul peste râul Avon, în timp ce sălciile se legănau de-a lungul malurilor."
+  },
+  "postcard_note_queenstown": {
+    "message": "O, ce priveliște în Queenstown! Vârfurile zimțate ale Munților The Remarkables se reflectau chiar pe suprafața Lacului Wakatipu. Aproape am oprit sania doar ca să le admir."
+  },
+  "postcard_note_gizo": {
+    "message": "O oprire tropicală liniștită în Gizo! Am zburat peste căsuțe pe piloni din lagună, cu marele con vulcanic Kolombangara înălțându-se în spatele lor."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai din Hagåtña! E atât de cald aici în Guam, încât aproape mi-am scos mănușile. Jos, lângă palmieri, am zărit vechii stâlpi de piatră latte ai poporului chamorro, luminați în noapte."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day din tropicalul Cairns! Chiar și la miezul nopții, briza caldă a mării adia printre cocotierii de pe promenada de la mal, iar stelele sclipeau peste golful liniștit. N-ai nevoie de mănuși aici!"
+  },
+  "postcard_note_townsville": {
+    "message": "Adieri calde de vară în Townsville! Am zburat chiar pe lângă versanții mari și roz ai dealului Castle Hill, deasupra falezei The Strand, cu Insula Magnetic în largul golfului."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra strălucește puternic în seara asta! Am zburat jos peste Lacul Burley Griffin, în timp ce luminile calde de pe mal și fântâna luminoasă sclipeau pe apa liniștită de vară!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Ce priveliște festivă în Adelaide! Jos, în Piața Victoria, bradul uriaș împodobit scânteia chiar lângă turnul cu ceas al vechiului oficiu poștal."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Sub stelele mari ale Outbackului, în Alice Springs! Am urmat albia uscată și nisipoasă a râului Todd chiar printre pereții de stâncă roșie de la Heavitree Gap. Niciun nor pe cer!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ din Naha, Okinawa! Sus, pe zidurile sale curbate de piatră, Castelul Shuri cel roșu privea peste palmierii tropicali și apele limpezi ale insulei. Sigur e mai blândă vremea aici decât la Polul Nord!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Ce noapte plină de viață în Fukuoka! Luminile puternice de neon scăldau panorama cartierului Nakasu chiar în spatele șirurilor de tarabe yatai luminate, cu tăiței, de pe malul râului Naka. Mirosea delicios până aici sus!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Ce priveliște liniștită în orașul înzăpezit Kyoto! Lumina caldă a felinarelor și zăpada proaspătă îmbrăcau acoperișurile tăcute din lemn și grădinile luminate cu iazuri de jos — aproape mi-a venit să fac o pauză pentru un ceai fierbinte!"
+  },
+  "postcard_note_sendai": {
+    "message": "Noapte scânteietoare peste Sendai, Orașul Copacilor! Sute de arbori zelkova luminați de-a lungul bulevardului înzăpezit Jozenji-dori aproape că au întrecut în strălucire nasul roșu al lui Rudolph chiar sub sania noastră!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Stai să vezi Hakodate de aici de sus! Chiar sub sania noastră, Fortul înzăpezit Goryokaku strălucește ca o stea aurie uriașă, la poalele Muntelui Hakodate. Cea mai ușoară oprire de pe harta mea!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao din Beijing! Am dat ocol acoperișului rotund și albastru al Templului Cerului, înălțat pe terasele sale albe de marmură acoperite de zăpadă. Ce priveliște măreață în noaptea de iarnă!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Seară animată în Jakarta! Deasupra fântânilor luminoase din Piața Merdeka, întreaga panoramă a orașului scânteia cald în aerul nopții tropicale. Bine că renilor le place briza!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Salutări calde de pe largul râu Musi din Palembang! Felinarele aprinse luminau bărcile tradiționale de lemn și zidurile vechi și albe ale fortului de pe mal. Rudolph tot trăgea cu ochiul la undele apei!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee din Bangkok! Am coborât în zbor peste râul luminos Chao Phraya, chiar pe lângă vechiul fort alb Phra Sumen, în timp ce jos pluteau bărci animate, luminate de felinare!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Felinare peste tot în inima orașului Hanoi! Am făcut o buclă peste podul roșu din lemn The Huc de pe Lacul Hoan Kiem, apoi am săltat peste casele galbene cu prăvălii și acoperișurile cu țiglă din Cartierul Vechi."
+  },
+  "postcard_note_urumqi": {
+    "message": "Noapte geroasă de iarnă în Urumqi! De pe promontoriul înzăpezit al Dealului Roșu, vechea pagodă din cărămidă lumina cald deasupra luminilor scânteietoare ale orașului, cu crestele albe ale Munților Tianshan înălțându-se în spatele nostru!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar și salam din Dhaka! Le-am făcut cu mâna celor de pe un vapor cu zbaturi luminat de pe râul Buriganga, chiar în fața palatului Ahsan Manzil cu cupolă roz."
+  },
+  "postcard_note_maldives": {
+    "message": "Brize calde de mare peste Maldive! Am zburat lin peste vilele pe apă cu acoperiș de paie, de-a lungul unui ponton de lemn, în timp ce o barcă dhoni plutea jos. Aproape am uitat că e decembrie!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Urări vesele de seară din New Delhi! Am urmat bulevardul mărginit de copaci Kartavya Path direct de la arcul de piatră al Porții Indiei până la marea cupolă a palatului Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Noapte cu vânt la Marea Caspică, în Baku! Am coborât de-a lungul Bulevardului Baku, luminat de felinare, pe lângă vechiul Turn al Fecioarei, din piatră, și Turnurile Flacără, aprinse ca focul deasupra golfului. Ține-te bine de pălărie!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev din Erevan! Lumini calde de sărbători străluceau pe celebrele terase și arcade din piatră roz ale orașului, în timp ce Muntele Ararat înzăpezit ne veghea pe cerul limpede al nopții!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba din orașul Kuweit! Am trecut în zbor pe lângă sferele strălucitoare cu plăci albastre ale Turnurilor Kuweit și am făcut cu mâna unei bărci tradiționale dhow din lemn care aluneca de-a lungul falezei cu palmieri!"
+  },
+  "postcard_note_doha": {
+    "message": "Noapte cu briză deasupra orașului Doha! Bărci tradiționale dhow din lemn alunecau pe lângă zidurile în trepte din calcar ale muzeului de pe mal, iar turnurile strălucitoare din West Bay luminau golful. Nici urmă de fulg de zăpadă!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo din Zanzibar! Am coborât peste pânzele bărcilor dhow din lemn, chiar pe lângă verandele largi ale Casei Minunilor și Vechiul Fort din piatră de coral al orașului Stone Town."
+  },
+  "postcard_note_bucharest": {
+    "message": "Ce noapte grozavă de iarnă în București! Am dat ocol cupolei și coloanelor înalte ale Ateneului Român, din grădina sa înzăpezită, înainte să trecem în viteză pe Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Salutări înzăpezite din Sofia! Cu impunătorul Munte Vitoșa înălțându-se în spatele orașului, am zburat chiar pe lângă Teatrul Național Ivan Vazov și fântâna din Grădina Orașului."
+  },
+  "postcard_note_myra": {
+    "message": "O oprire foarte specială pentru mine în Demre, antica Myra! Aici a început Sfântul Nicolae legenda darurilor oferite în taină. Mi-am ridicat căciula în semn de respect în fața vechiului teatru de piatră și a mormintelor săpate în stâncă!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Am auzit vuietul Cascadei Victoria de sus, din cer! Un curcubeu lunar strălucitor se arcuia prin ceața de la Mosi-oa-Tunya, chiar lângă podul luminat al Cascadei Victoria."
+  },
+  "postcard_note_luanda": {
+    "message": "Aer cald de coastă în Luanda! De deasupra zidurilor albe ale Fortăreței São Miguel, am privit cum Avenida Marginal, mărginită de palmieri, se curbează de-a lungul Golfului Luanda."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema din Tunis! Sus, în Sidi Bou Said, casele de un alb imaculat cu balcoane de un albastru viu priveau peste Golful Tunis. Ador ușile acelea albastre!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba din Gozo! Am zburat peste zidurile luminoase, aurii ca mierea, ale Citadelei de pe deal și am privit câmpurile terasate coborând spre Marea Mediterană."
+  },
+  "postcard_note_encamp": {
+    "message": "Sus în Pirineii înzăpeziți, la Encamp! Renilor le-a plăcut la nebunie aerul proaspăt de munte, în timp ce treceam pe lângă cabane din piatră și ardezie și un pod vechi cu arc peste râu."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes din Barcelona! De pe terasa colorată din mozaic de ceramică a Parcului Güell, am zărit turlele aurii și semețe de la Sagrada Família strălucind spre mare. Ce priveliște!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches din călduroasa Sevilla! Am dat ocol largilor arcade de cărămidă și podețelor din ceramică din Plaza de España. Niciun fulg de zăpadă aici jos!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Sub o pătură de stele ale Saharei, în Kiffa! Am zburat peste curți din gresie pictată și curmali adunați în jurul unui iaz liniștit de oază, lângă dune."
+  },
+  "postcard_note_divo": {
+    "message": "Aromă dulce de cacao în briza caldă deasupra orașului Divo! Am zburat pe lângă verande din teracotă, plantații de cacao și palmieri înalți împodobiți cu lumini festive peste dealuri."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Peste munții verzi Bong, spre Gbarnga! Am zărit un pavilion palava rotund, cu acoperiș de paie, verande calde din cărămidă și un pod cu arc peste râul Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Seară tropicală caldă în Bo, Sierra Leone! Turnul cu ceas în culori pastelate al orașului și verandele luminate ale prăvăliilor de-a lungul bulevardului cu palmieri ne-au întâmpinat cu veselie."
+  },
+  "postcard_note_labe": {
+    "message": "Sus în podișul Fouta Djallon din Guineea, la Labé! Am coborât pe lângă gospodării rotunde cu acoperiș de paie, luminate de felinare, chiar lângă stânci de gresie și o cascadă învolburată."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches din Santa Cruz de Tenerife! Am trecut în zbor pe lângă sala de concerte albă în formă de val și vechiul fort din piatră vulcanică, cu munți semeți înălțându-se în spatele palmierilor!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir din Toulouse, Orașul Roz! Clădirile calde din cărămidă rozalie și vechile arcade de piatră ale podului Pont Neuf au luminat malurile râului Garonne pentru noi."
+  },
+  "postcard_note_douglas": {
+    "message": "Stropi sărați de mare deasupra Golfului Douglas, pe Insula Man! Am trecut în viteză pe lângă vechiul Turn al Refugiului, din piatră, de pe stânca Conister, spre promenada colorată și luminoasă de la malul mării."
+  },
+  "postcard_note_akureyri": {
+    "message": "Aurora boreală dansa chiar deasupra orașului Akureyri! Am zburat peste case colorate din lemn, acoperite de zăpadă, și digul din fiord, sub munții cu vârf plat ai Islandei. E tare plăcut aici!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoi de pe coasta din Georgetown! Farul cu dungi roșii și albe și verandele albe cu obloane de-a lungul digului de la Atlantic ne-au ajutat să ne găsim ușor drumul."
+  },
+  "postcard_note_kingstown": {
+    "message": "Coborâm în zbor pe lângă arcadele de piatră din Kingstown! Am făcut cu mâna spre vechiul Fort Charlotte, în timp ce bărcile cu pânze se odihneau liniștite jos, în golful calm din Saint Vincent."
+  },
+  "postcard_note_nuuk": {
+    "message": "Înapoi în adevărata zăpadă arctică, deasupra orașului Nuuk! Aurora boreală verde dansa deasupra noastră în timp ce treceam peste casele colorate din Portul Colonial, aisberguri plutitoare și muntele înzăpezit Sermitsiaq."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Primire geroasă din Newfoundland, în Grand Falls-Windsor! Am trecut în viteză peste păduri înzăpezite de molid și podul luminat de deasupra cascadelor învolburate și reci ca gheața ale râului Exploits."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Îmbracă-te bine deasupra orașului Labrador City! Am urmat pârtiile de schi luminate de felinare de lângă lacul înghețat Little Wabush, sub aurora boreală verde și molizi grei de zăpadă."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches din Caracas! Sus deasupra văii, am trecut razant pe lângă versanții verzi și luxurianți ai muntelui Cerro El Ávila, privind în jos spre o mare scânteietoare de lumini ale orașului!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Voie bună și căldură de sărbători în Guayaquil! De-a lungul animatei faleze Malecón, roata panoramică uriașă și luminoasă scânteia chiar lângă casele colorate care urcă pe dealul Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Zburăm deasupra cartierului Zona Colonial din Santo Domingo! Am trecut pe lângă vechile arcade de calcar ale palatului Alcázar de Colón, deasupra pieței cu palmieri și a podului luminat de pe râul Ozama."
+  },
+  "postcard_note_manchester": {
+    "message": "Salutări înzăpezite din Manchester, New Hampshire! Sania noastră a alunecat de-a lungul râului înghețat Merrimack, pe lângă complexul luminos din cărămidă roșie Amoskeag Millyard, copacii de iarnă cu ghirlande luminoase și turnurile cu vârf verde din centru."
+  },
+  "postcard_note_sandusky": {
+    "message": "Uf, vântul tăios de pe Lacul Erie ne-a împins cu putere spre Sandusky! Am urmat lumina caldă a vechiului far alb Marblehead, strălucind peste țărmul stâncos și înzăpezit. Ține-te bine de pălărie!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida din San José, Costa Rica! Lumini calde străluceau pe dalele în carouri și pe fântâna de piatră din Plaza de la Cultura, în fața Teatrului Național luminat."
+  },
+  "postcard_note_fernandina": {
+    "message": "Oprire liniștită pe insula Fernandina din Galápagos! Țestoase uriașe și iguane marine se odihneau pe rocile de lavă de sub vulcanul La Cumbre. Am ținut clopoțeii saniei cât mai în surdină!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Am zărit Fayetteville de la kilometri depărtare! Luminile din Ozarks acoperă toată piața centrală a orașului. E atâta lumină acolo jos, încât abia a trebuit să mă uit pe hartă!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "O insulă chiar în mijlocul orașului Cedar Rapids! Am traversat cele două poduri peste râul înghețat ca să ajungem pe Insula Mays. Clopoțeii saniei sunau minunat în aerul rece."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, ce ger e în Fargo în seara asta! Am alunecat chiar peste turla roșie a clădirii Old Main și toți brazii înzăpeziți de jos. Bine că renilor le place frigul!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, ceața de la Falls Park din Sioux Falls aproape mi-a înghețat mustața! Cascadele înghețate sunt luminate în verde și auriu lângă vechea moară de piatră. Chiar mă bucur că zburăm!"
+  },
+  "postcard_note_laramie": {
+    "message": "Sus în noaptea geroasă din Wyoming, deasupra orașului Laramie! Luminile de sărbători sclipeau de-a lungul vechii gări de cărămidă și al trenului vintage de zăpadă, cu bolovanii de granit pudrați cu nea de la Vedauwoo înălțându-se pe câmpie."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Departe în nord, la Echo Bay, pe Marele Lac al Ursului! Stânci abrupte înzăpezite, insule acoperite de molizi și gheața albastră nesfârșită a lacului se întindeau jos, în timp ce aurora boreală dansa deasupra."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Noapte liniștită în Yukon, deasupra istoricului Forty Mile! Am zburat lin pe lângă cabanele de lemn acoperite de zăpadă din Klondike, acolo unde râurile înghețate Fortymile și Yukon se întâlnesc sub stele."
+  },
+  "postcard_note_missoula": {
+    "message": "Stai așa, renii aproape că au oprit sania în Missoula! Au zărit caruselul luminos de lângă râul Clark Fork și au vrut o tură. În schimb, le-am promis morcovi în plus."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy din Elko, Nevada! Aici, sub Munții Ruby înzăpeziți, cerul e plin de stele. Mărețul tribunal din piatră și bradul luminat străluceau în noaptea de iarnă!"
+  },
+  "postcard_note_eugene": {
+    "message": "Fix la timp deasupra orașului Eugene, Oregon! Vechea gară din cărămidă roșie strălucea lângă șinele ude de ploaie, cu coronițe la uși și un brad scânteietor în piațetă."
+  },
+  "postcard_note_prince_george": {
+    "message": "Acolo unde Nechako se întâlnește cu râul Fraser, în Prince George! Am traversat podul feroviar luminat Fort George, deasupra molizilor înzăpeziți, sub aurora boreală verde."
+  },
+  "postcard_note_sitka": {
+    "message": "Sus pe coastă, spre Sitka, Alaska! Am făcut cu mâna bărcilor de pescuit luminate, înghesuite în port, în timp ce vârfurile înzăpezite Three Sisters ne priveau din spatele înalților molizi de Sitka."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Mi-am făcut un prieten în McGrath, Alaska! Un mic avion roșu cu schiuri era parcat chiar lângă o cabană din bușteni de pe malul râului înghețat Kuskokwim. Ce plăcere să întâlnesc un alt zburător de iarnă!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Mush, băieți, mush! Tocmai am zburat peste celebrul arc de finiș din molid din Nome, Alaska, cu aurora boreală verde dansând deasupra și sloiuri de gheață plutind pe apă."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha din Molokaʻi! Rudolph și-a aprins nasul roșu ca răspuns la înaltul far alb din Peninsula Kalaupapa, în timp ce planam pe lângă falezele verzi de pe coastă."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha din Hilo, ultima noastră oprire! Până și Mauna Kea are zăpadă pe vârf în seara asta, chiar în spatele podului roșu și al palmierilor. Pune ceainicul pe foc, draga mea, vin acasă!"
+  }
 }

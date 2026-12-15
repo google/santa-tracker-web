@@ -1,452 +1,1001 @@
 {
-	"postcard_note_provideniya": {
-		"message": "A ma esti első megállónk a havas Provigyenyija! A rénszarvasok átszáguldottak az Emma-öböl felett, alattunk pedig a kikötő fényei csillogtak a jégen."
-	},
-	"postcard_note_anadyr": {
-		"message": "Anadir élénk színekben pompázó házai még ezen a fagyos téli éjszakán is ünnepi hangulatot árasztottak! Táltos és Táncos már lendületbe jöttek."
-	},
-	"postcard_note_petropavlovsk-kamchatsky": {
-		"message": "Micsoda fenséges kilátás az Avacsa-öbölre! Szikrázó csillagok takarója alatt siklottunk el Kamcsatka hófödte vulkánjai mellett."
-	},
-	"postcard_note_tarawa": {
-		"message": "Mauri Tarawából! A pálmalevelek susogtak a meleg egyenlítői szellőben, miközben Rudolf átvezette a szánt az élénk korallzátonyokon."
-	},
-	"postcard_note_funafuti": {
-		"message": "Talofa az apró Funafutiból! A lagúna ma este olyan nyugodt volt, hogy úgy tűnt, mintha a csillagok a vízen lebegnének."
-	},
-	"postcard_note_apia": {
-		"message": "Talofa Apiából! Meleg, trópusi levegő és ünnepi dalok fogadtak minket a szigeten, miközben a Vaea-hegy és a kikötő felett köröztünk."
-	},
-	"postcard_note_brisbane": {
-		"message": "Üdv a csillagos Brisbane-ből! A Story Bridge acélváza karácsonyi piros és zöld színekben ragyogott a folyó felett, miközben elhagytuk a Kangaroo Point városrészt."
-	},
-	"postcard_note_sydney": {
-		"message": "Micsoda klasszikus karácsony esti látvány a Sydney Harbour városrész felett! Az Operaház ragyogó fehér vitorlái és a Harbour Bridge hatalmas íve szikráztak a szánunk alatt."
-	},
-	"postcard_note_wollongong": {
-		"message": "Kényelmes utazás az Illawarra parti régióban Wollongong felé! Semmi sem hasonlítható a meredek sziklafal mellett kanyargó Sea Cliff Bridge ívéhez, közvetlenül az óceán hullámai felett."
-	},
-	"postcard_note_hobart": {
-		"message": "Érkezés a hangulatos Hobartba Tasmanián! A Salamanca Place homokkőből épült raktárai és a kikötőben horgonyzó vitorlás jachtok melegen fénylettek a Wellington-hegy szirtjei alatt."
-	},
-	"postcard_note_darwin": {
-		"message": "A Top End régióra jellemző meleg szellő fújdogál a Darwin Harbour felett! A kikötői sétahajók a Stokes Hill rakpart világító raktárai mellett ringatóztak ezen a kellemes északi területi éjszakán."
-	},
-	"postcard_note_singapore": {
-		"message": "Micsoda káprázatos városlátkép Szingapúr felett! A Marina Bay Sands, a lótuszvirág alakú ArtScience Museum és a fénylő szuperfák megvilágították a nyugodt kikötőt a trópusi éjszakában."
-	},
-	"postcard_note_kuala_lumpur": {
-		"message": "Boldog karácsonyt Kuala Lumpurból! Micsoda látkép – a Petronas ikertorony, a dombtetőn álló KL-torony és a Maybank-torony elegáns csúcsai mind a zöld városi parkok fölé magasodtak."
-	},
-	"postcard_note_astana": {
-		"message": "Szalám Asztanából! A fehér Bajterek-kilátó tetején ülő aranygömb és a Han Satir hatalmas sátra a befagyott Isim folyó túloldalán szikráztak ma este!"
-	},
-	"postcard_note_mumbai": {
-		"message": "Namaszkár Mumbaiból! Az Arab-tenger felől érkezve rögtön az Apollo Bunder kikötőgátja, a Tádzs Mahal Palota szálloda vörös kupolája és az India-kapu mézszínű kövei köszöntöttek minket."
-	},
-	"postcard_note_taj_mahal": {
-		"message": "Micsoda lélegzetelállító látvány Agrában! A Tádzs Mahal elefántcsontfehér márványkupolái lágyan ragyogtak a csillagok alatt, és visszatükröződtek a ciprusokkal szegélyezett, nyugodt medence vizén!"
-	},
-	"postcard_note_tbilisi": {
-		"message": "Gamarjoba Tbilisziből! A sziklákon látható faragott faerkélyek, a meleg téglából épült kénfürdők kupolái és a ragyogó Béke hídja varázslatosan festettek a Mtkvari folyó mentén!"
-	},
-	"postcard_note_tehran": {
-		"message": "Szalám Teheránból! A hófödte Alborz-hegység alatt az Azadi-torony fehér íve, a magas Milád-torony és a dombtetőn álló Tabiat-híd világították meg a téli égboltot."
-	},
-	"postcard_note_moscow": {
-		"message": "Privet a havas Moszkvából! Arany ünnepi fényívek keretezték a Nagyszínház ragyogó oszlopait – szinte hallottuk, ahogy a Diótörő balett dallamai kiszűrődnek a téli éjszakába."
-	},
-	"postcard_note_st_petersburg": {
-		"message": "Privet a havas Szentpétervárról! A befagyott Gribojedov-csatorna felett a Bank-híd négy aranyszárnyú griffje őrködött a sárga Asszignációs Bank mellett – még a rénszarvasok is megcsodálták a szárnyaikat!"
-	},
-	"postcard_note_thessaloniki": {
-		"message": "Káliszpera Szalonikiből! Az Égei-tenger friss szele repítette szánunkat a széles tengerparti sétány mentén, elhaladva a kivilágított Fehér torony és a Thermaikosz-öböl melletti szoborszerű Esernyők felett."
-	},
-	"postcard_note_istanbul": {
-		"message": "Merhaba Isztambulból, ahol két kontinens találkozik! Elrepültünk a Boszporusz felett, elhaladva a Galata-torony kúp alakú kőcsúcsa, a szigeten álló a Szűz tornya, egy klasszikus zöld-fehér komp és a kivilágított híd mellett."
-	},
-	"postcard_note_johannesburg": {
-		"message": "Sawubona Johannesburgból! Lombos, zöld fák szegélyezték a nyári belvárosi utcákat, miközben szánunk a Nelson Mandela híd két ferdekábeles pilonja és a fényes városi látkép felett siklott."
-	},
-	"postcard_note_cape_town": {
-		"message": "Howzit Fokvárosból! A lapos tetejű Tábla-hegy merészen emelkedett a nyári csillagok alatt a vörös viktoriánus óratorony, a kivilágított Cape Wheel óriáskerék és a V&A Waterfront kikötői hajói mögött."
-	},
-	"postcard_note_palermo": {
-		"message": "Nagyszerű szicíliai este Palermóban! A Teatro Massimo neoklasszikus oszlopai és kupolája aranyszínű reflektorfényben ragyogtak, a tenger mellett pedig a Monte Pellegrino sziklás hegyfoka magasodott."
-	},
-	"postcard_note_venice": {
-		"message": "Siklás Velence Canal Grandéja felett! A Rialto híd fehér kőíve és a színpompás velencei gótikus paloták csillámlottak a vízben, amelyen lámpásokkal megvilágított gondolák sodródtak."
-	},
-	"postcard_note_split": {
-		"message": "Split pálmafákkal szegélyezett Riva korzója mentén Diocletianus palotájának ősi, fehér mészkőből készült árkádjai és a kikötőben horgonyzó fahajók aranyként tükröződtek a nyugodt Adriai-tengerben!"
-	},
-	"postcard_note_szekesfehervar": {
-		"message": "A rénszarvasok imádtak a székesfehérvári Bory-vár felett repülni! Romantikus kőárkádjai és terrakotta tetős tornyai szikráztak a hóval borított örökzöldek között ezen a fagyos magyar éjszakán."
-	},
-	"postcard_note_bratislava": {
-		"message": "Szárnyalás a Duna felett Pozsonyban! A havas dombon álló, fehérre meszelt pozsonyi vár négy saroktornya ragyogott közvetlenül az UFO híd futurisztikus, repülő csészealjra emlékeztető pilonja mellett."
-	},
-	"postcard_note_prague": {
-		"message": "A száztornyú Prága ünnepi fényben ragyogott! Régies, aranyszínű utcai lámpák világították meg a homokkőből készült Károly híd íveit és a gótikus Óvárosi hídtornyot a jeges Moldva folyó felett."
-	},
-	"postcard_note_katowice": {
-		"message": "Nézd – egy másik repülő csészealj az éjszakai égbolton! Katowice ikonikus, döntött Spodek arénája élénk arany, kékeszöld és lila színekben ragyogott a kulturális zóna hóval borított terei mellett."
-	},
-	"postcard_note_berlin": {
-		"message": "Frohe Weihnachten Berlinből! A havas Pariser Platzon meleg fényű reflektorok világították meg a Brandenburgi kapu hat homokkő oszlopát és a zöld, négylovas szekeret az ünnepi fényekkel feldíszített hársfák mellett."
-	},
-	"postcard_note_hamburg": {
-		"message": "Moin az Elba partján fekvő Hamburgból! Az Elbai Filharmónia hullámalakú üvegkoronája és a Speicherstadt vörös téglás raktárakkal övezett csatornái megvilágították a hűvös téli éjszakát."
-	},
-	"postcard_note_copenhagen": {
-		"message": "Glaedelig Jul és tiszta téli hygge Koppenhágában! A Nyhavn-csatorna partján színes, 17. századi, oromzatos sorházak és klasszikus fahajók sorakoztak, meleg ünnepi fényekkel megvilágítva."
-	},
-	"postcard_note_netherlands": {
-		"message": "Vrolijk Kerstfeest Amszterdamból! A fényfüzérekkel kivilágított, téglából épült csatornahídon kerékpárok sorakoztak, míg a szánunk alatt keskeny, lépcsős oromzatú házak és fénylő csónakok világítottak."
-	},
-	"postcard_note_paris": {
-		"message": "Joyeux Noel a Fény városából! Az Eiffel-torony arany rácsozatától a Szajna feletti díszes kőhídon át a barátságos manzárdtetőkig Párizs teljes ünnepi pompájában tündökölt."
-	},
-	"postcard_note_mont_saint_michel": {
-		"message": "Mintha egy kastély emelkedne ki a csillagokból! Mont Saint-Michel középkori kőbástyái és zsúfolt palatetői tükröződtek a szánunk alatt elterülő normandiai dagályöböl tükörsima vizében."
-	},
-	"postcard_note_london": {
-		"message": "Boldog karácsonyt Londonból! Még Táltos is lelassított, hogy megcsodálja a Temze felett kék és arany színben kivilágított Tower Bridge-et, közvetlenül a londoni Tower ősi kőfalai mellett."
-	},
-	"postcard_note_belfast": {
-		"message": "Boldog karácsonyt Belfastból! Lent, a Belfast Lough történelmi sólyáin a Titanic Belfast szögletes, ezüstös hajóorrai meleg arany és téli kék színben csillogtak."
-	},
-	"postcard_note_sao_paulo": {
-		"message": "São Paulo tudja, hogyan kell feldobni egy nyári éjszakát! Az Estaiada híd ikonikus X alakú pilonja és egymást keresztező hídpályái ünnepi színekben szikráztak a Pinheiros folyó felett."
-	},
-	"postcard_note_rio_de_janeiro": {
-		"message": "Repülés Rio de Janeiro, a csodálatos város felett! Kivilágított felvonók siklottak fel a Cukorsüveg-hegyre, miközben fehér vitorlások és a pálmákkal szegélyezett Botafogo-öböl fénylettek a csillagok alatt."
-	},
-	"postcard_note_manaus": {
-		"message": "Az Amazonas szívében, Manausban! A korallrózsaszín Teatro Amazonas és zöld-arany cserepes kupolája a hullámos mozaikokkal kirakott tér és az amazonasi óriás-tündérrózsák felett ragyogott."
-	},
-	"postcard_note_machu_picchu": {
-		"message": "A perui Andok magaslatain, a Machu Picchu felett! Az ősi, lépcsőzetes inka kőteraszok és a Huayna Picchu meredek, zöld csúcsa varázslatosan festett a csillagos égbolt alatt a hegyekben."
-	},
-	"postcard_note_washington": {
-		"message": "Békés téli éjszaka a Tidal Basin felett Washingtonban! A Jefferson-emlékmű fehér márvány oszlopsora tükröződött a nyugodt vízben, a fényfüzérekkel megvilágított cseresznyefák mellett."
-	},
-	"postcard_note_asbury_park": {
-		"message": "Feltámad a szél a havas Jersey tengerparton az Asbury Parkban! Klasszikus gömblámpák világították meg a fapallós sétányt, amely az Atlanti-óceán hullámai felett álló, réztetős Convention Hall árkádjához vezet."
-	},
-	"postcard_note_new_york": {
-		"message": "Kellemes ünnepeket New Yorkból! A Szabadság-szobor felemelte ragyogó fáklyáját a kikötő felett, miközben az Empire State Building pirosan és zölden világított a fénylő manhattani látkép mögött."
-	},
-	"postcard_note_newport": {
-		"message": "Hullámok csapódtak a Rhode Island-i Newport Cliff Walk havas sétányának szikláihoz! Az óceánparti meredély tetején a Breakers-kastély grandiózus mészkő boltívei meleg, arany fényben ragyogtak."
-	},
-	"postcard_note_boston": {
-		"message": "Hangulatos ünnepi varázs Bostonban! A Beacon Hillen található Acorn Street hólepte macskakövei ragyogtak az öntöttvas gázlámpák, a vörös téglás sorházak és az ünnepi ajtókoszorúk alatt."
-	},
-	"postcard_note_burlington": {
-		"message": "A vermonti tél hamisítatlan varázsa Burlington közelében! Egy klasszikus, pajtavörös, fából készült fedett híd meleg lámpafényben ragyogott egy befagyott patak felett a havas Zöld-hegység alatt."
-	},
-	"postcard_note_maine": {
-		"message": "A szánunk a Maine állambeli Portland sziklás partvidékén! A történelmi Portland Head világítótorony és piros tetős őrháza a havas gránitsziklákon világított az Atlanti-óceán hullámai felett."
-	},
-	"postcard_note_quebec_city": {
-		"message": "Joyeux Noel a havas Québecből! A Château Frontenac zöld réztetős tornyai és a Terrasse Dufferin kivilágított, fából készült szánkópályája magasan a jeges Szent Lőrinc-folyó felett ragyogtak."
-	},
-	"postcard_note_montreal": {
-		"message": "Joyeux Noel Montréalból! A Parc Jean-Drapeau-ban a Biosphere óriási, acélrácsos gömbje smaragd és arany színben ragyogott a befagyott korcsolyázótó és a Jacques Cartier híd mellett."
-	},
-	"postcard_note_iqaluit": {
-		"message": "Vissza az Északi-sarkvidékre, Iqaluit fölé! Egy kőből készült inukshuk állt őrt egy havas hegygerincen, a sarki fény zöld szalagjai alatt, színes házak és a Frobisher-öböl jegs tengervize felett."
-	},
-	"postcard_note_kingston": {
-		"message": "Egy fagyos éjszaka, ahol az Ontario-tó és a Szent Lőrinc-folyó találkozik Kingstonban! A történelmi Murney-torony kerek mészkőfalai ki voltak világítva a havas dombon, a jeges tópart mellett."
-	},
-	"postcard_note_roswell": {
-		"message": "Csak mi repülünk ma Roswell felett? A múzeum ezüstszínű, csészealj alakú kupolával fedett épülete és a zöld, ufószemes utcai lámpák vidáman kacsintottak a rénszarvasokra!"
-	},
-	"postcard_note_seattle": {
-		"message": "A sohasem alvó és ragyogó Seattle-ben! A Space Needle világító tányérjának, a Science Center fehér boltíveinek és egy zöld-fehér kompnak a fényei ragyogtak az Elliott-öböl vizében."
-	},
-	"postcard_note_bikini": {
-		"message": "A hófúvásokat meleg, türkizkék lagúnákra cseréltük! A csillagfény lágyan csillogott a csendes korallgyűrűn és a pálmafákkal szegélyezett strandokon a szán alatt."
-	},
-	"postcard_note_majuro": {
-		"message": "Yokwe Majuróból! A keskeny korallzátony mentén húzódó fényszalagot követve a nyugodt lagúna és a széles Csendes-óceán között."
-	},
-	"postcard_note_atafu": {
-		"message": "Mālō ni az apró Atafuról! Ez a kókuszpálmákkal borított korallgyűrű Tokelau legcsendesebb lagúnáját veszi körül – a rénszarvasok egyetlen könnyed kanyarral megkerülték az egész falut."
-	},
-	"postcard_note_auckland": {
-		"message": "Kia ora Tāmaki Makaurauból! A szánt elkormányoztuk a piros és zöld fénnyel megvilágított Sky Tower, a város látképe és a forgalmas Waitematā kikötő felett, ahol jachtok horgonyoztak az öbölben."
-	},
-	"postcard_note_vladivostok": {
-		"message": "Csípős tengeri levegő Vlagyivosztokban! A kis fehér Tokarevszkij-világítótorony a havas földnyelv csúcsán világított, míg a Russzkij híd távoli tornyai a szoros túloldalán csillogtak."
-	},
-	"postcard_note_chichi-jima_island": {
-		"message": "Konbanwa a szubtrópusi Csicsidzsima szigetéről! Üstökös észrevett egy pár hosszúszárnyú bálnát, amint a Futami-öbölben, a dombtetőn lévő, fából készült kilátó alatt ugrálnak."
-	},
-	"postcard_note_melbourne": {
-		"message": "Száguldás a Yarra folyó mentén Melbourne-ben! Egy zöld nosztalgiavillamos csörömpölt át a Princes hídon a Flinders Street állomástól az Arts Centre ragyogó tornya felé."
-	},
-	"postcard_note_ambon": {
-		"message": "Selamat malam a fűszersziget Ambonból! A Merah Putih híd élénkvörös tornyai az Ambon-öböl felett ragyognak, közvetlenül a fából készült, oldalúszós kenuk felett."
-	},
-	"postcard_note_fuji": {
-		"message": "Milyen lélegzetelállító téli éjszaka a Fudzsi hegy felett! Hófödte csúcsa tisztán tükröződik a Kavagucsi-tó nyugodt vizében, a lakályos tóparti fogadók mellett."
-	},
-	"postcard_note_yokohama": {
-		"message": "Szárnyalás a jokohamai Minato Mirai vízpart felett! Az óriáskerék, a vöröstéglás raktár és a vitorla alakú szálloda megvilágítják a téli öblöt."
-	},
-	"postcard_note_pyongyang": {
-		"message": "Csípős, fagyos éjszaka volt, amikor Phenjan felett siklottunk! A befagyott Tedong folyó mentén a történelmi Tedong-kapu ívelt tetői és az Okryu híd lámpái csendesen álltak a téli hóban."
-	},
-	"postcard_note_yakutsk": {
-		"message": "Brrr – még a rénszarvasok is érezték a mínusz negyven fokos szibériai fagyot Jakutszkban! Deres fák, az óváros fatornyai és a fényesen kivilágított tévétorony szikráztak a havas városrészekben."
-	},
-	"postcard_note_irkutsk": {
-		"message": "Milyen hangulatos téli éjszaka Irkutszkban! A 130. negyed történelmi rönkházainak csipkézett, fehér, fából készült zsalugáterei melegen ragyogtak a lámpákkal megvilágított havas mellékutcában."
-	},
-	"postcard_note_chongqing": {
-		"message": "Micsoda káprázatos hegyi város Csungking! A Jialing folyó mentén, a meredek sziklába épített Hongya Cave többszintes, fából készült cölöpházai a piros Csienszemen-híd mellett ragyogtak, miközben elrepültünk felettük."
-	},
-	"postcard_note_shanghai": {
-		"message": "Siklás a Huangpu folyó felett Sanghajban! A Bund történelmi kőhomlokzata és Pudong kerület futurisztikus tornyai csillogtak a vízen."
-	},
-	"postcard_note_changsha": {
-		"message": "Repülés a csangsai Hsziang folyó felett egy hűvös téli éjszakán! Alattunk az aranyfényben úszó Du Fu-pavilon és a Narancs-sziget Vangcsiang-pavilonja ragyogtak az ünnepi tűzijáték és a Jüe-lu-hegy alatt."
-	},
-	"postcard_note_kowloon": {
-		"message": "Színg dán fáj lok Kaulunból! Egy hagyományos, vörös vitorlás dzsunka siklik a Victoria kikötőn, közvetlenül a vízparton álló, történelmi tégla óratorony mellett."
-	},
-	"postcard_note_taipei": {
-		"message": "Üdv Tajpejből! Az Elefánt-hegy buja páfrányfái fölé emelkedve megcsodáltuk a város fölé magasodó Taipei 101 mind a nyolc, fénylő bambuszszerű szintjét."
-	},
-	"postcard_note_denpasar": {
-		"message": "Selamat hari natal Baliról! Meleg kőlámpások világítják meg a faragott, kettéhasított Candi Bentar kaput, amely az Agung-hegy békés csúcsát keretezi a sziget csillagos égboltja alatt."
-	},
-	"postcard_note_broome": {
-		"message": "Milyen varázslatos látvány a Roebuck-öböl felett Broome-ban! A „lépcső a Holdhoz” arany létrához hasonlóan csillogott a vízen, a vörös sziklák és a gyöngyhalász hajók mellett."
-	},
-	"postcard_note_the_settlement": {
-		"message": "Természetesen meg kellett látogatnunk a Karácsony-szigetet! Élénkvörös rákok mászkáltak a lámpásokkal megvilágított ösvényen a Flying Fish Cove mellett."
-	},
-	"postcard_note_ho_chi_minh_city": {
-		"message": "Csuk mung jáng sin Ho Si Minh-városból! A szellős Saigon folyó partján alacsonyan repültünk, hogy megcsodáljuk a Bitexco Financial Tower szoborszerű épületét és híres helikopter-leszállóját, amely az éjszakai égbolton ragyogott."
-	},
-	"postcard_note_lhasa": {
-		"message": "Magasan a csillagos Himalájában, Lhásza felett! A Potala palota lejtős, fehér-piros falai a hóval borított Potala tér és a távoli hegycsúcsok fölé magasodtak."
-	},
-	"postcard_note_bishkek": {
-		"message": "Szalám Biskekből! A hóval borított Ala-Too tér felett suhantunk, ahol a kivilágított Manasz-emlékmű és a fehér márvány múzeum a magas kirgiz Ala-Too csúcsai alatt álltak."
-	},
-	"postcard_note_dushanbe": {
-		"message": "Sálom Dusanbéből! Elrepültünk a Navruz palota nagy, oszlopos rotundája és széles, bordázott, türkizkék kupolája mellett, amely a tóparti pavilonok és a hóval borított Hissar-dombok mellett ragyogott!"
-	},
-	"postcard_note_mount_everest": {
-		"message": "Namaszté a világ tetejéről! Még Pompásnak is extra magasra kellett másznia, hogy átjusson a havas Mount Everesten lévő alaptábor apró, sárga expedíciós sátrai felett."
-	},
-	"postcard_note_chiang_mai": {
-		"message": "Sawasdee Csiangmajból! Papírból készült égi lámpások sodródtak felfelé az északi dombok felé, miközben kis lótuszgyertyák lebegtek el a vörös téglából épült Tha Phae-kapu mellett."
-	},
-	"postcard_note_karachi": {
-		"message": "Adaab Karacsiból! Meleg kerti lámpák világították meg a Mohatta palota rózsaszín és sárga kőkupoláit a pálmákkal szegélyezett sétányok és a csendes pázsitok között Cliftonban."
-	},
-	"postcard_note_islamabad": {
-		"message": "Adaab Iszlámábádból! A zöld Margalla dombság alatt, a Pakisztán-emlékmű virágzó gránitszirmai a nyugodt Rawal-tóra néztek."
-	},
-	"postcard_note_zarafshan": {
-		"message": "Sálom Zarafshanból! A Kizil-kum sivatagban egy türkizkék csempés Selyemút-boltív állt az aranyszínű homokdűnék és egy csendes, lámpásokkal megvilágított oázis mellett."
-	},
-	"postcard_note_abu_dhabi": {
-		"message": "Marhaba Abu-Dzabiból! A West Corniche-öböl felett siklottunk, amikor megpillantottuk az Emirates Palace arany kupoláit, amelyek az Etihad Towers kék tornyai mellett csillogtak."
-	},
-	"postcard_note_saint-denis": {
-		"message": "Commen i le Saint-Denisből! A pálmákkal szegélyezett Barachois vízpart mentén húzódó pasztell kreol verandák melegen ragyogtak a La Montagne meredek vulkanikus sziklái alatt, az Indiai-óceán mellett!"
-	},
-	"postcard_note_prince_edward_islands": {
-		"message": "Üdvözlet a szubantarktiszi Prince Edward-szigetekről! A havas Mascarin-csúcs alatt meleg és barátságos, élénk narancssárga kutatókunyhók álltak, amelyeket fából készült pallók kötöttek össze."
-	},
-	"postcard_note_taolagnaro": {
-		"message": "Szaláma Taolagnaróból! Legyező alakú utazók pálmái és egy fehér, tengerbe nyúló világítótorony, amelyek fából készült pirogokat kereteznek a zöld Pic Saint Louis alatt."
-	},
-	"postcard_note_antananarivo": {
-		"message": "Manahoana Antananarivóból! A hegygerincen álló, négytornyú, kőből épült Rova palota az Anosy-tó melletti, téglából épült, domboldali házakra és jakaranda fákra néz."
-	},
-	"postcard_note_nairobi": {
-		"message": "Jambo Nairobiból! A Nairobi Nemzeti Park szavannáján két zsiráf áll az akácfák alatt, mögöttük a terrakotta KICC-torony és a város látképe."
-	},
-	"postcard_note_rovaniemi": {
-		"message": "Édes otthoni Északi sarkkör! Zöld sarki fény ragyogott a havas lappföldi erdő felett, miközben Táltos elvezetett minket Rovaniemi falu főterének meredek, kúpos, fagerendás tetői, meleg rönkházai és lámpaoszlopai mellett."
-	},
-	"postcard_note_helsinki": {
-		"message": "Helsinki déli kikötője karácsonyi hangulatban ragyogott! A piactér ragyogó bódéi és ünnepi fenyőfája a kivilágított SkyWheel és a jeges öbölben horgonyzó sárga finn jégtörő mellett tündököltek."
-	},
-	"postcard_note_tartu": {
-		"message": "Milyen hangulatos téli éjszaka Tartu hóval borított Raekoja terén! A lazacrózsaszín városháza és óratorony melegen ragyogott az óváros ünnepi, fából készült piaci pavilonjai és a kivilágított karácsonyi fenyő felett."
-	},
-	"postcard_note_riga": {
-		"message": "Ziemassvētku üdvözlet Rigából! A Városháza tér úgy nézett ki, mint egy ünnepi mesekönyv, a Feketefejűek házának lépcsőzetes terrakotta oromzata pedig ki volt világítva egy ünnepi lucfenyő mellett a hóban."
-	},
-	"postcard_note_kaunas": {
-		"message": "A Nemunas és a Neris folyók összefolyásánál a kaunasi vár kerek, vörös téglából épült bástyája és az óváros hófödte oromzatai parázsként izzottak a litván téli éjszakában!"
-	},
-	"postcard_note_gomel": {
-		"message": "A befagyott Szozs folyó felett magasodó, arany színű, neoklasszikus Rumjancev-Paszkievics-palota és óratornya fényesen ragyogott a hóval borított parkteraszok és az íves folyami híd felett Homelben!"
-	},
-	"postcard_note_odessa": {
-		"message": "Téli üdvözlet Odesszából! Csendesen siklottunk át a Teatralna téren, miközben ropogós hó borította az Operaház ívelt boltozatát és zöld rézkupoláját."
-	},
-	"postcard_note_beirut": {
-		"message": "Téli varázslat Bejrút közelében! Libanon havas csúcsain átkelve Baalbek felett repültünk, ahol hat tornyosuló római oszlop és Bacchus temploma magasodott a sűrű, hóval borított háztetők fölé."
-	},
-	"postcard_note_damascus": {
-		"message": "Marhaba Damaszkuszból! A narancs illata szállt fel a hagyományos, csíkos ablaq kőudvarból és annak nyolcszögletű szökőkútjából, mögötte pedig a Qasioun-hegyet pettyező több ezer, meleg fényű ház látszott."
-	},
-	"postcard_note_jerusalem": {
-		"message": "A Mishkenot Sha'ananim fehér kőből épült Montefiore szélmalmától és piros tetős házaitól a völgyön átnézve a citadella ősi, arany mészkőből épült bástyái és négyszögletes tornyai ragyogtak az éjszakában!"
-	},
-	"postcard_note_alexandria": {
-		"message": "Micsoda látvány Alexandria keleti kikötője mentén! A Bibliotheca Alexandrina fénylő, ferde korongja és a Qaitbay-erőd arany színe ragyog az öbölben a ringatózó, fából készült halászhajók mögött."
-	},
-	"postcard_note_lagos": {
-		"message": "Ẹ kú ọdún Lagosból! Ünnepi hangulat töltötte be a levegőt, miközben szánunk az Ikoyit és a Lekkit összekötő Lekki-Ikoyi híd arany kábelei felett siklott Victoria sziget fényes látképe felé."
-	},
-	"postcard_note_abuja": {
-		"message": "Az Aso Rock hatalmas gránitkupolája tornyosult a csillagok alatt, miközben a letisztult, fehér, H alakú Abuja városkapu és a Millennium Park fénylő szökőkútjai felett repültünk!"
-	},
-	"postcard_note_tirana": {
-		"message": "Gezuar Krishtlindjet Tiranából! Ünnepi fények kúsztak fel a tiranai piramis lépcsőin, a lámpákkal megvilágított sugárutak és a hófödte Dajti-hegy mellett."
-	},
-	"postcard_note_belgrade": {
-		"message": "Havas üdvözlet Belgrádból! Elrepültünk a kivilágított barokk óratorony és a Kalemegdán-erőd téglafalai mellett, amelyek a Száva folyóra és az Ada híd fénylő tornyára néznek."
-	},
-	"postcard_note_salzburg": {
-		"message": "Csendes éj, havas éj Salzburgban! Magasan a Salzach folyó pasztellszínű, vízparti homlokzatai felett, Hohensalzburg várának fehérre meszelt falai csillogtak az alpesi csúcsok előtt."
-	},
-	"postcard_note_stockholm": {
-		"message": "Siklás Stockholm jeges vizei felett! A stockholmi városháza vörös téglás tornyának tetején lévő arany Három Korona a kőhídon át az óváros meleg házoromjainak irányába ragyogott."
-	},
-	"postcard_note_luxembourg": {
-		"message": "Micsoda mesebeli völgy Luxembourg városában! A Bock kazamaták kőívei magasan ragyogtak a havas sziklán, az Alzette folyó mentén, a Grund palatetejű házai felett."
-	},
-	"postcard_note_monte_carlo": {
-		"message": "Siklás a csillogó mediterrán partok felett Monte-Carlóban! A kaszinó századfordulós stílusú kupolái ragyogtak a teraszos domboldalon, a Port Hercule kikötőben horgonyzó, kivilágított jachtok felett."
-	},
-	"postcard_note_essaouira": {
-		"message": "Esz-Szavíra ma este rászolgált a Szeles Város becenévre – az Atlanti-óceán felől fújó szél miatt izgalmas volt a landolás! Szánunk alatt az arany Sqala du Port ragyogott az élénkkék, fa halászhajók sorai mellett."
-	},
-	"postcard_note_koudougou": {
-		"message": "Meleg száheli éjszaka Koudougouban! A burkinai, geometrikus mintázatú, agyagból készült udvaros házak és az ősi, széles törzsű baobabfák lámpákkal megvilágított, vörös agyaggal borított sugárutak mentén ragyogtak."
-	},
-	"postcard_note_accra": {
-		"message": "Afehyia pa Accrából! A Black Star téren a nemzeti függetlenség emlékművének hatalmas, fehér íve fényesen állt az arany reflektorok alatt, pálmákkal szegélyezett sugárutak és festett halászkenuk mellett."
-	},
-	"postcard_note_dakar": {
-		"message": "Meleg atlanti éjszaka Dakarban! A Gorée sziget ívelt kikötője mentén álló pasztellokker és terrakotta házak ragyogtak a színes, fából készült szenegáli pirogok mellett a nyugodt tengeren."
-	},
-	"postcard_note_lisbon": {
-		"message": "Boa noite Lisszabonból! A Belém-torony faragott mészkő erkélyei és őrtornyai meleg, aranyszínű fényben ragyogtak a Tejo folyó partján, a háttérben az Április 25. híddal."
-	},
-	"postcard_note_bilbao": {
-		"message": "Eguberri on Bilbaóból! A Nervion folyó mentén elsuhantunk a La Salve híd merész vörös kapuja és a Guggenheim Múzeum csillogó titánvitorlái mellett."
-	},
-	"postcard_note_swansea": {
-		"message": "Nadolig llawen Walesből! A Swansea-öböl csücskében a fehérre meszelt, nyolcszögletű Mumbles világítótorony és a viktoriánus móló vezette szánunkat a kanyargós sétány mentén."
-	},
-	"postcard_note_liverpool": {
-		"message": "Liverpool vízpartja ragyogott a Mersey folyón! A Royal Albert Dock vörös téglás oszlopsorai és a Pier Head grandiózus kőhomlokzatai melegen tükröződtek a medencében."
-	},
-	"postcard_note_edinburgh": {
-		"message": "Egy fagyos skót éjszaka Edinburgh-ben! A vulkanikus Castle Rock tetején az edinburgh-i vár kivilágított kőbástyái őrizték a Princes Street Gardens fényfüzéres fáit."
-	},
-	"postcard_note_dublin": {
-		"message": "Boldog karácsonyt Dublinból! Három régi lámpa koronázza a Ha'penny híd fehér öntöttvas ívét, amely a Temple Bar történelmi utcáit köti össze a Liffey folyó túlpartjával."
-	},
-	"postcard_note_grytviken": {
-		"message": "A szubantarktiszi Déli-Georgia-szigeten a grytvikeni piros tetős sarki állomás és a King Edward-öbölben horgonyzó kutatóhajó a gleccserekkel borított, csipkézett hegycsúcsok alatt ragyogott!"
-	},
-	"postcard_note_punta_arenas": {
-		"message": "Patagónia szélén, Punta Arenasban! A színes, bádogtetős, domboldali házak és a régi Loreto móló viharvert facölöpjei ragyogtak a csillagfényes Magellán-szoros mentén."
-	},
-	"postcard_note_buenos_aires": {
-		"message": "Buenas noches Buenos Airesből! Puerto Madero téglarakpartja mentén a Puente de la Mujer kecses, fehér árboca elegánsan emelkedett a csendes kikötői víz fölé."
-	},
-	"postcard_note_cordoba": {
-		"message": "A córdobai Sarmiento park ma este fényesen ragyogott! A Faro del Bicentenario óriási, csillogó karácsonyfaként magasodott a jakaranda fák, a fehér ívhíd és a nyugodt lagúna mellett."
-	},
-	"postcard_note_bogota": {
-		"message": "Magasan az Andokban, Bogotá felett! La Candelaria színes erkélyei és csillogó díszkivilágítása felett siklottunk, miközben a Monserrate felvonó a kivilágított dombtetőn lévő szentélyhez emelkedett."
-	},
-	"postcard_note_coco_solo": {
-		"message": "A Panama-csatornán áthaladó hajókat nézem Coco Solónál! Élénk, aranyszínű fények szegélyezik a hatalmas zsilipeket, mögöttük pedig a csatornán átívelő, elegáns Atlanti-híd látható."
-	},
-	"postcard_note_charleston": {
-		"message": "Egy kellemes dél-karolinai tengerparti este Charlestonban! A Rainbow Row pasztellszínű, György-korabeli sorházai pálmafák és régies utcai lámpák mögött ragyogtak a történelmi macskaköves utca mentén."
-	},
-	"postcard_note_ottawa": {
-		"message": "Boldog karácsonyt Kanada fővárosából! A Béke-torony és a Parliament Hill zöld réztetői magasan a befagyott Ottawa folyó felett ragyogtak. Ideje egy meleg BeaverTailnek, mielőtt folytatjuk a repülést!"
-	},
-	"postcard_note_toronto": {
-		"message": "Kellemes ünnepeket Torontóból! Az Ontario-tó sötét vize felett a magasba törő CN Tower és a Rogers Centre kupolájának ragyogó kék fényei üdvözölték szánunkat a téli éjszakában."
-	},
-	"postcard_note_sault_ste_marie": {
-		"message": "Ahol a Felső-tó és a Huron-tó találkozik Sault Ste. Marie-nál! A történelmi, vörös homokkőből épült csatornaépület és az International híd kivilágított acélívei ragyogtak a jeges folyó felett."
-	},
-	"postcard_note_nashville": {
-		"message": "Harmonikus éjszaka a nashville-i Centennial Park felett! A Parthenon aranyfényben úszó klasszikus oszlopai tükröződtek a nyugodt Watauga-tóban, a park fényfüzérben úszó fái mellett."
-	},
-	"postcard_note_new_orleans": {
-		"message": "Jazz és ünnepi hangulat áradt New Orleans francia negyedéből! Páfrányokkal és gázlámpákkal díszített, csipkézett kovácsoltvas erkélyek ragyogtak, miközben egy régi villamos siklott el mellettük."
-	},
-	"postcard_note_chicago": {
-		"message": "Kellemes ünnepeket A szelek városából! Még Rudolf is meglátta a tükörképét a Cloud Gate csiszolt ezüst ívében a havas Millennium Parkban, a fényes chicagói látkép alatt."
-	},
-	"postcard_note_monterrey": {
-		"message": "Feliz Navidad Monterreyből! A sétány meleg fényű lámpái a kanyargós Paseo Santa Lucia csatornát követték, elhaladva a Parque Fundidora történelmi, téglából épült kohója mellett, a Cerro de la Silla alatt."
-	},
-	"postcard_note_guadalajara": {
-		"message": "Meleg mariachi dallamok szálltak fel Guadalajarából! A Hospicio Cabanas okkersárga boltívei és egy díszes, kovácsoltvasból készült pavilon ragyogtak a kék agavék sorai mellett."
-	},
-	"postcard_note_mexico_city": {
-		"message": "Feliz navidad Mexikóvárosból! A fehér márványból épült Palacio de Bellas Artes és annak körömvirág és smaragdzöld csempéjű kupolája ragyogott a mikulásvirágok és a lámpákkal megvilágított Alameda Central mellett."
-	},
-	"postcard_note_cabo_san_lucas": {
-		"message": "Buenas noches, ahol a Csendes-óceán és a Kaliforniai-öböl találkozik! Cabo San Lucasban a Lover’s Beach aranyszínű homokos íve az El Arco szikláihoz és a sziklákon növő kardon kaktuszokhoz vezetett."
-	},
-	"postcard_note_el_paso": {
-		"message": "Nézze meg az El Paso felett ragyogó Star on the Mountain nevezetességet! Meleg fényű papírzacskó-lámpások sorakoztak a sivatagi vályogfalak mentén, a Franklin-hegység göröngyös gerince alatt."
-	},
-	"postcard_note_colorado_springs": {
-		"message": "Egy hűvös éjszaka a Sziklás-hegységben, Colorado Springs felett! Az Istenek kertjének hóval borított vörös homokkő sziklái melegen izzottak a fenséges Pikes Peak előtt."
-	},
-	"postcard_note_boulder": {
-		"message": "Friss hegyi levegő a coloradói Boulder felett! Ünnepi fények díszítették a történelmi Chautauqua Dining Hall körbefutó fateraszát, közvetlenül a hóval borított Flatirons alatt."
-	},
-	"postcard_note_phoenix": {
-		"message": "Meleg sivatagi szellő fogadott minket Phoenixben, Arizonában! Arany papírlámpások és magas saguaro kaktuszok fénylettek a vörös sziklás Papago Park melletti tanösvényeken."
-	},
-	"postcard_note_tucson": {
-		"message": "Csillagles a Sonora-sivatag felett Tucsonban! Óriási, többkarú saguaro kaktuszok álltak a sziklás lejtőkön, a gerincen lévő, fehéren izzó teleszkópkupolák alatt."
-	},
-	"postcard_note_los_angeles": {
-		"message": "Siklás Los Angeles holllywoodi dombjai felett! Még Rudolf piros orra is csatlakozott az éjszakai ragyogáshoz az ikonikus fehér Hollywood felirat, a magas pálmafák és a város csillogó fényei felett."
-	},
-	"postcard_note_las_vegas": {
-		"message": "Micsoda káprázatos show Las Vegasban! Arany fénnyel megvilágított, táncoló szökőkutak törtek fel a lagúnából, a fényfüzérrel megvilágított sivatagi pálmák és a fénylő óriáskerék mellett."
-	},
-	"postcard_note_yosemite": {
-		"message": "Micsoda lélegzetelállító kilátás a Yosemite-völgyre! A holdfényben fürdő El Capitan, a havas Half Dome és az ezüstös Bridalveil-vízesés magasodik a kivilágított kunyhó és a Merced folyó fölé."
-	},
-	"postcard_note_san_francisco": {
-		"message": "Tiszta égbolt ma este a Golden Gate híd felett San Franciscóban! A Golden Gate híd felett repültünk az Alcatraz-sziget, a Coit-torony és a sötét öböl felett csillogó város felé."
-	},
-	"postcard_note_redding": {
-		"message": "Ünnepi üdvözlet a Sacramento folyó felett Reddingben! A Sundial híd elegáns, fehér konzolos tornya és türkizkék üvegfedélzete ragyogott a hófödte Shasta-hegy alatt."
-	},
-	"postcard_note_portland": {
-		"message": "Kilátás az oregoni Portlandben található West Hillsből! A Mount Hood alatt lámpások világítanak a japánkert holdhídja mellett és a St. Johns híd zöld ívein."
-	},
-	"postcard_note_lihue": {
-		"message": "Mele Kalikimaka a Kauai szigetén található Lihue-ból! A Wailua-vízesés iker fehér szalagjai egy dzsungelmedencébe zuhantak, miközben a Ninini Point világítótorony a pálmákkal szegélyezett part mentén vezette szánunkat."
-	}
+  "postcard_mailbox_label": {
+    "message": "A Mikulás képeslapjai"
+  },
+  "postcard_flip": {
+    "message": "Megfordítás"
+  },
+  "postcard_flip_to_back": {
+    "message": "Megfordítás az üzenethez"
+  },
+  "postcard_flip_to_front": {
+    "message": "Megfordítás az elejére"
+  },
+  "postcard_download": {
+    "message": "Képeslap letöltése"
+  },
+  "postcard_share": {
+    "message": "Képeslap megosztása"
+  },
+  "postcard_recipient_name": {
+    "message": "Mikulásné"
+  },
+  "postcard_recipient_street": {
+    "message": "Manó utca 123."
+  },
+  "postcard_santa_signature": {
+    "message": "Mikulás"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Még nincsenek képeslapok! Nézz vissza később, ahogy a Mikulás bejárja a világot."
+  },
+  "postcard_note_provideniya": {
+    "message": "A ma esti első megállónk a havas Provigyenyija! A rénszarvasok átszáguldottak az Emma-öböl felett, alattunk pedig a kikötő fényei csillogtak a jégen."
+  },
+  "postcard_note_anadyr": {
+    "message": "Anadir élénk színekben pompázó házai még ezen a fagyos téli éjszakán is ünnepi hangulatot árasztottak! Táltos és Táncos már lendületbe jöttek."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Micsoda fenséges kilátás az Avacsa-öbölre! Szikrázó csillagok takarója alatt siklottunk el Kamcsatka hófödte vulkánjai mellett."
+  },
+  "postcard_note_bikini": {
+    "message": "A hófúvásokat meleg, türkizkék lagúnákra cseréltük! A csillagfény lágyan csillogott a csendes korallgyűrűn és a pálmafákkal szegélyezett strandokon a szán alatt."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe Majuróból! A keskeny korallzátony mentén húzódó fényszalagot követve a nyugodt lagúna és a széles Csendes-óceán között."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri Tarawából! A pálmalevelek susogtak a meleg egyenlítői szellőben, miközben Rudolf átvezette a szánt az élénk korallzátonyokon."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa az apró Funafutiból! A lagúna ma este olyan nyugodt volt, hogy úgy tűnt, mintha a csillagok a vízen lebegnének."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni az apró Atafuról! Ez a kókuszpálmákkal borított korallgyűrű Tokelau legcsendesebb lagúnáját veszi körül – a rénszarvasok egyetlen könnyed kanyarral megkerülték az egész falut."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa Apiából! Meleg, trópusi levegő és ünnepi dalok fogadtak minket a szigeten, miközben a Vaea-hegy és a kikötő felett köröztünk."
+  },
+  "postcard_note_suva": {
+    "message": "Bula Suvából! Fidzsi buja zöld dombjai és kikötői fényei varázslatosan festettek, miközben szétosztottuk az ajándékokat a szigeten."
+  },
+  "postcard_previous": {
+    "message": "Előző képeslap"
+  },
+  "postcard_next": {
+    "message": "Következő képeslap"
+  },
+  "postcard_view_all": {
+    "message": "Összes képeslap"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Vissza a képeslaphoz"
+  },
+  "postcard_close_mailbox": {
+    "message": "Postaláda bezárása"
+  },
+  "postcard_recipient_city": {
+    "message": "8888 Északi-sark"
+  },
+  "postcard_journal_title": {
+    "message": "A Mikulás útinaplója"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Gemini segítségével"
+  },
+  "postcard_next_stop": {
+    "message": "Következő megálló: {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} igazán édes megálló volt! Minden ajándékot kézbesítettem, aztán annyira elterelték a figyelmem a finomságok, hogy elfelejtettem képeslapot készíteni. Jövőre a süti előtt fotózok!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city} olyan békés volt ma este! Lábujjhegyen vittem be minden ajándékot, és olyan csöndben kellett lennem, hogy még egy fotót sem mertem kattintani. Ne aggódj, jövőre az első lesz a képeslaplistámon!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city} szuper volt! Imádtunk a tetők felett siklani és ajándékot osztani, de Rudolf annyira izgatott lett, hogy beleugrott a képeslapfotóba! Jövőre több szerencsénk lesz a képpel!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} vidám szélvészként suhant el! A rénszarvasok csúcssebességgel repültek, hogy minden ajándék időben odaérjen, így nem jutott idő képeslapra. Jövőre félreteszek egy különleges bélyeget!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "{city} annyi ajándékkal szerepelt a listámon, hogy a fényképezőgépem eltemetődött a szán legalján! Minden ajándék biztonságban célba ért, jövőre pedig a kabátzsebemben tartom a gépet!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day a csillagos Brisbane-ből! A Story Bridge acélszerkezete ünnepi piros és zöld fényben ragyogott a folyó felett, miközben elrepültünk a Kangaroo Point mellett."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day a napos – vagyis inkább csillagos – Sydney-ből! A rénszarvasok versenyezni próbáltak egy komppal a hatalmas Harbour Bridge alatt, miközben a híres fehér tetővitorlák beragyogták az öblöt. Sokkal jobb, mint a hótorlaszok!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Kényelmes utazás az Illawarra parti régióban Wollongong felé! Semmi sem hasonlítható a meredek sziklafal mellett kanyargó Sea Cliff Bridge ívéhez, közvetlenül az óceán hullámai felett."
+  },
+  "postcard_note_hobart": {
+    "message": "Érkezés a hangulatos Hobartba Tasmanián! A Salamanca Place homokkőből épült raktárai és a kikötőben horgonyzó vitorlás jachtok melegen fénylettek a Wellington-hegy szirtjei alatt."
+  },
+  "postcard_note_darwin": {
+    "message": "A Top End régióra jellemző meleg szellő fújdogál a Darwin Harbour felett! A kikötői sétahajók a Stokes Hill rakpart világító raktárai mellett ringatóztak ezen a kellemes északi területi éjszakán."
+  },
+  "postcard_note_singapore": {
+    "message": "Micsoda meleg, trópusi megálló Szingapúrban! A rénszarvasok le sem tudták venni a szemüket az öböl menti, hajótetős óriástornyokról és a világító faszerű tornyokról. Majdnem elfelejtettem, hogy otthon tél van!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Boldog ünnepeket Kuala Lumpurból! Micsoda látkép – az ikonikus ikertornyok, a dombtetőn álló kilátótorony és a karcsú felhőkarcoló mind a zöld városi parkok fölé magasodtak."
+  },
+  "postcard_note_astana": {
+    "message": "Szalám Asztanából! A fehér Bajterek-kilátó tetején ülő aranygömb és a Han Satir hatalmas sátra a befagyott Isim folyó túloldalán szikráztak ma este!"
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar a meleg Mumbaiból! Elsüvítettünk az India kapujának hatalmas kőíve mellett, miközben fahajók ringatóztak az öbölben. Majdnem nyári ingre cseréltem a vastag piros kabátomat!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Micsoda lélegzetelállító látvány Agrában! A Tádzs Mahal elefántcsontfehér márványkupolái lágyan ragyogtak a csillagok alatt, és visszatükröződtek a ciprusokkal szegélyezett, nyugodt medence vizén!"
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba Tbilisziből! A sziklákon látható faragott faerkélyek, a meleg téglából épült kénfürdők kupolái és a ragyogó Béke hídja varázslatosan festettek a Mtkvari folyó mentén!"
+  },
+  "postcard_note_tehran": {
+    "message": "Szalám Teheránból! A hófödte Alborz-hegység alatt az Azadi-torony fehér íve, a magas Milád-torony és a dombtetőn álló Tabiat-híd világították meg a téli égboltot."
+  },
+  "postcard_note_moscow": {
+    "message": "Privet a havas Moszkvából! Arany ünnepi fényívek keretezték a Nagyszínház ragyogó oszlopait – szinte hallottuk, ahogy a Diótörő balett dallamai kiszűrődnek a téli éjszakába."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privet a havas Szentpétervárról! A befagyott Gribojedov-csatorna felett a Bank-híd négy aranyszárnyú griffje őrködött a sárga Asszignációs Bank mellett – még a rénszarvasok is megcsodálták a szárnyaikat!"
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera Szalonikiből! Végigsuhantunk a tengerparti sétányon a régi, kőből épült Fehér torony mellett, és kiszúrtunk az öbölben egy ünnepi fényekbe öltöztetett fahajót. Imádom ezt a görög hagyományt!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba Isztambulból, ahol két kontinens találkozik! Elrepültünk a Boszporusz felett, elhaladva a Galata-torony kúp alakú kőcsúcsa, a szigeten álló a Szűz tornya, egy klasszikus zöld-fehér komp és a kivilágított híd mellett."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona Johannesburgból! Lombos, zöld fák szegélyezték a nyári belvárosi utcákat, miközben szánunk a Nelson Mandela híd két ferdekábeles pilonja és a fényes városi látkép felett siklott."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit Fokvárosból! A lapos tetejű Tábla-hegy büszkén magasodott a nyári csillagok alatt a piros viktoriánus óratorony, a kivilágított óriáskerék és a nyüzsgő kikötő hajói mögött."
+  },
+  "postcard_note_palermo": {
+    "message": "Nagyszerű szicíliai este Palermóban! A Teatro Massimo neoklasszikus oszlopai és kupolája aranyszínű reflektorfényben ragyogtak, a tenger mellett pedig a Monte Pellegrino sziklás hegyfoka magasodott."
+  },
+  "postcard_note_venice": {
+    "message": "Siklás Velence Canal Grandéja felett! A Rialto híd fehér kőíve és a színpompás velencei gótikus paloták csillámlottak a vízben, amelyen lámpásokkal megvilágított gondolák sodródtak."
+  },
+  "postcard_note_split": {
+    "message": "Split pálmafákkal szegélyezett Riva korzója mentén Diocletianus palotájának ősi, fehér mészkőből készült árkádjai és a kikötőben horgonyzó fahajók aranyként tükröződtek a nyugodt Adriai-tengerben!"
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "A rénszarvasok imádtak a székesfehérvári Bory-vár felett repülni! Romantikus kőárkádjai és terrakotta tetős tornyai szikráztak a hóval borított örökzöldek között ezen a fagyos magyar éjszakán."
+  },
+  "postcard_note_bratislava": {
+    "message": "Szárnyalás a Duna felett Pozsonyban! A havas dombon álló, fehérre meszelt pozsonyi vár négy saroktornya ragyogott közvetlenül az UFO híd futurisztikus, repülő csészealjra emlékeztető pilonja mellett."
+  },
+  "postcard_note_prague": {
+    "message": "A száztornyú Prága ünnepi fényben ragyogott! Régies, aranyszínű utcai lámpák világították meg a homokkőből készült Károly híd íveit és a gótikus Óvárosi hídtornyot a jeges Moldva folyó felett."
+  },
+  "postcard_note_katowice": {
+    "message": "Nézd – egy másik repülő csészealj az éjszakai égbolton! Katowice ikonikus, döntött Spodek arénája élénk arany, kékeszöld és lila színekben ragyogott a kulturális zóna hóval borított terei mellett."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten Berlinből! A havas Pariser Platzon meleg fényű reflektorok világították meg a Brandenburgi kapu hat homokkő oszlopát és a zöld, négylovas szekeret az ünnepi fényekkel feldíszített hársfák mellett."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin az Elba partján fekvő Hamburgból! Az Elbai Filharmónia hullámalakú üvegkoronája és a Speicherstadt vörös téglás raktárakkal övezett csatornái megvilágították a hűvös téli éjszakát."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glaedelig Jul és tiszta téli hygge Koppenhágában! A Nyhavn-csatorna partján színes, 17. századi, oromzatos sorházak és klasszikus fahajók sorakoztak, meleg ünnepi fényekkel megvilágítva."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk Kerstfeest Amszterdamból! A fényfüzérekkel kivilágított, téglából épült csatornahídon kerékpárok sorakoztak, míg a szánunk alatt keskeny, lépcsős oromzatú házak és fénylő csónakok világítottak."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir Párizsból! Átsiklottunk a Szajna kőhídjai felett, elhúztunk a magas, sötét Eiffel-torony mellett, és a háztetőkről friss péksütemény illata szállt fel. Ne mondd el a manóknak, hogy belestem!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Mintha egy kastély emelkedne ki a csillagokból! Mont Saint-Michel középkori kőbástyái és zsúfolt palatetői tükröződtek a szánunk alatt elterülő normandiai dagályöböl tükörsima vizében."
+  },
+  "postcard_note_london": {
+    "message": "Boldog ünnepeket Londonból! Még Dasher is lelassított, hogy megcsodálja a Temze felett kékben és aranyban ragyogó Tower Bridge-et, közvetlenül a londoni Tower ősi kőfalai mellett."
+  },
+  "postcard_note_belfast": {
+    "message": "Boldog ünnepeket Belfastból! A Belfast-öböl melletti történelmi sólyákon a vízparton sorakozó szögletes, ezüstös hajóorrok meleg arany és téli kék fényben csillogtak."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "São Paulo tudja, hogyan kell feldobni egy nyári éjszakát! Az Estaiada híd ikonikus X alakú pilonja és egymást keresztező hídpályái ünnepi színekben szikráztak a Pinheiros folyó felett."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Repülés Rio de Janeiro, a csodálatos város felett! Kivilágított felvonók siklottak fel a Cukorsüveg-hegyre, miközben fehér vitorlások és a pálmákkal szegélyezett Botafogo-öböl fénylettek a csillagok alatt."
+  },
+  "postcard_note_manaus": {
+    "message": "Az Amazonas szívében, Manausban! A korallrózsaszín Teatro Amazonas és zöld-arany cserepes kupolája a hullámos mozaikokkal kirakott tér és az amazonasi óriás-tündérrózsák felett ragyogott."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "A perui Andok magaslatain, a Machu Picchu felett! Az ősi, lépcsőzetes inka kőteraszok és a Huayna Picchu meredek, zöld csúcsa varázslatosan festett a csillagos égbolt alatt a hegyekben."
+  },
+  "postcard_note_washington": {
+    "message": "Békés téli éjszaka a Tidal Basin felett Washingtonban! A Jefferson-emlékmű fehér márvány oszlopsora tükröződött a nyugodt vízben, a fényfüzérekkel megvilágított cseresznyefák mellett."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Feltámad a szél a havas Jersey tengerparton az Asbury Parkban! Klasszikus gömblámpák világították meg a fapallós sétányt, amely az Atlanti-óceán hullámai felett álló, réztetős Convention Hall árkádjához vezet."
+  },
+  "postcard_note_new_york": {
+    "message": "Üdv New Yorkból! Megemeltem a sapkámat a Szabadság-szobor fénylő fáklyája előtt a kikötőben, miközben Manhattan egész látképe pirosban és zöldben ragyogott előttünk. Sűrű este a Nagy Almában!"
+  },
+  "postcard_note_newport": {
+    "message": "Hullámok csapódtak a Rhode Island-i Newport Cliff Walk havas sétányának szikláihoz! Az óceánparti meredély tetején a Breakers-kastély grandiózus mészkő boltívei meleg, arany fényben ragyogtak."
+  },
+  "postcard_note_boston": {
+    "message": "Hangulatos ünnepi varázs Bostonban! A Beacon Hillen található Acorn Street hólepte macskakövei ragyogtak az öntöttvas gázlámpák, a vörös téglás sorházak és az ünnepi ajtókoszorúk alatt."
+  },
+  "postcard_note_burlington": {
+    "message": "A vermonti tél hamisítatlan varázsa Burlington közelében! Egy klasszikus, pajtavörös, fából készült fedett híd meleg lámpafényben ragyogott egy befagyott patak felett a havas Zöld-hegység alatt."
+  },
+  "postcard_note_maine": {
+    "message": "A szánunk a Maine állambeli Portland sziklás partvidékén! A történelmi Portland Head világítótorony és piros tetős őrháza a havas gránitsziklákon világított az Atlanti-óceán hullámai felett."
+  },
+  "postcard_note_quebec_city": {
+    "message": "Boldog ünnepeket a havas Québec városából! Ó-Québec impozáns zöld réztornyai és a Dufferin terasz kivilágított, fából készült szánkópályája magasan ragyogtak a jeges Szent Lőrinc-folyó felett."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel Montréalból! A Parc Jean-Drapeau-ban a Biosphere óriási, acélrácsos gömbje smaragd és arany színben ragyogott a befagyott korcsolyázótó és a Jacques Cartier híd mellett."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Vissza az Északi-sarkvidékre, Iqaluit fölé! Egy kőből készült inukshuk állt őrt egy havas hegygerincen, a sarki fény zöld szalagjai alatt, színes házak és a Frobisher-öböl jegs tengervize felett."
+  },
+  "postcard_note_kingston": {
+    "message": "Egy fagyos éjszaka, ahol az Ontario-tó és a Szent Lőrinc-folyó találkozik Kingstonban! A történelmi Murney-torony kerek mészkőfalai ki voltak világítva a havas dombon, a jeges tópart mellett."
+  },
+  "postcard_note_roswell": {
+    "message": "Csak mi repülünk ma Roswell felett? A rénszarvasok kuncogtak a repülő csészealj alakú épület és a zöld, ufószemes utcai lámpák láttán. Jobb, ha megyünk is tovább!"
+  },
+  "postcard_note_seattle": {
+    "message": "Álmatlan és ragyogó éjszaka Seattle-ben! A fénylő, csészealj tetejű torony, a kecses fehér ívek és egy zöld-fehér komp ragyogták be az Elliott-öblöt."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora Tāmaki Makaurau városából! Elkormányoztuk a szánt a magas, piros-zöld fényben ragyogó torony, a csillogó látkép és a nyüzsgő Waitematā-kikötő mellett, ahol jachtok horgonyoztak az öbölben."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Csípős tengeri levegő Vlagyivosztokban! A kis fehér Tokarevszkij-világítótorony a havas földnyelv csúcsán világított, míg a Russzkij híd távoli tornyai a szoros túloldalán csillogtak."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa a szubtrópusi Csicsidzsima szigetéről! Üstökös észrevett egy pár hosszúszárnyú bálnát, amint a Futami-öbölben, a dombtetőn lévő, fából készült kilátó alatt ugrálnak."
+  },
+  "postcard_note_melbourne": {
+    "message": "Száguldás a Yarra folyó mentén Melbourne-ben! Egy zöld nosztalgiavillamos csörömpölt át a Princes hídon a Flinders Street állomástól az Arts Centre ragyogó tornya felé."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam a fűszersziget Ambonból! A Merah Putih híd élénkvörös tornyai az Ambon-öböl felett ragyognak, közvetlenül a fából készült, oldalúszós kenuk felett."
+  },
+  "postcard_note_fuji": {
+    "message": "Milyen lélegzetelállító téli éjszaka a Fudzsi hegy felett! Hófödte csúcsa tisztán tükröződik a Kavagucsi-tó nyugodt vizében, a lakályos tóparti fogadók mellett."
+  },
+  "postcard_note_yokohama": {
+    "message": "Szárnyalás a jokohamai Minato Mirai vízpart felett! Az óriáskerék, a vöröstéglás raktár és a vitorla alakú szálloda megvilágítják a téli öblöt."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Csípős, fagyos éjszaka volt, amikor Phenjan felett siklottunk! A befagyott Tedong folyó mentén a történelmi Tedong-kapu ívelt tetői és az Okryu híd lámpái csendesen álltak a téli hóban."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr – még a rénszarvasok is érezték a mínusz negyven fokos szibériai fagyot Jakutszkban! Deres fák, az óváros fatornyai és a fényesen kivilágított tévétorony szikráztak a havas városrészekben."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Milyen hangulatos téli éjszaka Irkutszkban! A 130. negyed történelmi rönkházainak csipkézett, fehér, fából készült zsalugáterei melegen ragyogtak a lámpákkal megvilágított havas mellékutcában."
+  },
+  "postcard_note_chongqing": {
+    "message": "Micsoda káprázatos hegyi város Csungking! A Jialing folyó mentén, a meredek sziklába épített Hongya Cave többszintes, fából készült cölöpházai a piros Csienszemen-híd mellett ragyogtak, miközben elrepültünk felettük."
+  },
+  "postcard_note_shanghai": {
+    "message": "Siklás a Huangpu folyó felett Sanghajban! A Bund történelmi kőhomlokzata és Pudong kerület futurisztikus tornyai csillogtak a vízen."
+  },
+  "postcard_note_changsha": {
+    "message": "Repülés a csangsai Hsziang folyó felett egy hűvös téli éjszakán! Alattunk az aranyfényben úszó Du Fu-pavilon és a Narancs-sziget Vangcsiang-pavilonja ragyogtak az ünnepi tűzijáték és a Jüe-lu-hegy alatt."
+  },
+  "postcard_note_kowloon": {
+    "message": "Színg dán fáj lok Kaulunból! Egy hagyományos, vörös vitorlás dzsunka siklik a Victoria kikötőn, közvetlenül a vízparton álló, történelmi tégla óratorony mellett."
+  },
+  "postcard_note_taipei": {
+    "message": "Üdv Tajpejből! Az Elefánt-hegy buja páfrányfái fölé emelkedve megcsodáltuk a város fölé magasodó Taipei 101 mind a nyolc, fénylő bambuszszerű szintjét."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat hari natal Baliról! Meleg kőlámpások világítják meg a faragott, kettéhasított Candi Bentar kaput, amely az Agung-hegy békés csúcsát keretezi a sziget csillagos égboltja alatt."
+  },
+  "postcard_note_broome": {
+    "message": "Milyen varázslatos látvány a Roebuck-öböl felett Broome-ban! A „lépcső a Holdhoz” arany létrához hasonlóan csillogott a vízen, a vörös sziklák és a gyöngyhalász hajók mellett."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Természetesen meg kellett látogatnunk a Karácsony-szigetet! Élénkvörös rákok mászkáltak a lámpásokkal megvilágított ösvényen a Flying Fish Cove mellett."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Üdvözlet Ho Si Minh-városból! Alacsonyan fordultunk rá a szellős Saigon folyó partjára, hogy megcsodáljuk a lótusz formájú tornyot és az éjszakai látkép fölé nyúló, fénylő helikopter-leszállóját."
+  },
+  "postcard_note_lhasa": {
+    "message": "Magasan a csillagos Himalájában, Lhásza felett! A Potala palota lejtős, fehér-piros falai a hóval borított Potala tér és a távoli hegycsúcsok fölé magasodtak."
+  },
+  "postcard_note_bishkek": {
+    "message": "Szalám Biskekből! A hóval borított Ala-Too tér felett suhantunk, ahol a kivilágított Manasz-emlékmű és a fehér márvány múzeum a magas kirgiz Ala-Too csúcsai alatt álltak."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Sálom Dusanbéből! Elrepültünk a Navruz palota nagy, oszlopos rotundája és széles, bordázott, türkizkék kupolája mellett, amely a tóparti pavilonok és a hóval borított Hissar-dombok mellett ragyogott!"
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaszté a világ tetejéről! Még Pompásnak is extra magasra kellett másznia, hogy átjusson a havas Mount Everesten lévő alaptábor apró, sárga expedíciós sátrai felett."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee Csiangmajból! Papírból készült égi lámpások sodródtak felfelé az északi dombok felé, miközben kis lótuszgyertyák lebegtek el a vörös téglából épült Tha Phae-kapu mellett."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab Karacsiból! Meleg kerti lámpák világították meg a Mohatta palota rózsaszín és sárga kőkupoláit a pálmákkal szegélyezett sétányok és a csendes pázsitok között Cliftonban."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab Iszlámábádból! A zöld Margalla dombság alatt, a Pakisztán-emlékmű virágzó gránitszirmai a nyugodt Rawal-tóra néztek."
+  },
+  "postcard_note_samarkand": {
+    "message": "Szalom Szamarkandból! A Regisztán tér türkiz mozaikkupolái és magasba törő, csempével díszített boltívei ékkövekként szikráztak a régi selyemút mentén. Még Rudolf is megállt egy pillanatra, hogy megcsodálja!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba Abu-Dzabiból! Egyetlen hópehely sincs a láthatáron – csak meleg szellő az öböl felől, hatalmas aranykupolák és magas, kék üvegtornyok a vízparton. A rénszarvasok imádták ezt a hómentes kis pihenőt!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le Saint-Denisből! A pálmákkal szegélyezett Barachois vízpart mentén húzódó pasztell kreol verandák melegen ragyogtak a La Montagne meredek vulkanikus sziklái alatt, az Indiai-óceán mellett!"
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Üdvözlet a szubantarktiszi Prince Edward-szigetekről! A havas Mascarin-csúcs alatt meleg és barátságos, élénk narancssárga kutatókunyhók álltak, amelyeket fából készült pallók kötöttek össze."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Szaláma Taolagnaróból! Legyező alakú utazók pálmái és egy fehér, tengerbe nyúló világítótorony, amelyek fából készült pirogokat kereteznek a zöld Pic Saint Louis alatt."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana Antananarivóból! A hegygerincen álló, négytornyú, kőből épült Rova palota az Anosy-tó melletti, téglából épült, domboldali házakra és jakaranda fákra néz."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo Nairobiból! A Nairobi Nemzeti Park szavannáján két zsiráf áll az akácfák alatt, mögöttük a terrakotta KICC-torony és a város látképe."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Édes otthoni Északi sarkkör! Zöld sarki fény ragyogott a havas lappföldi erdő felett, miközben Táltos elvezetett minket Rovaniemi falu főterének meredek, kúpos, fagerendás tetői, meleg rönkházai és lámpaoszlopai mellett."
+  },
+  "postcard_note_helsinki": {
+    "message": "Helsinki Déli kikötője ünnepi hangulatban ragyogott! A Piactér kivilágított bódéi és ünnepi fenyője a fénylő óriáskerék és a jeges öbölben horgonyzó sárga finn jégtörő mellett csillogtak."
+  },
+  "postcard_note_tartu": {
+    "message": "Micsoda meghitt téli este Tartuban, a hóborította Raekoja platson! A lazacrózsaszín városháza és óratornya meleg fényt árasztott az óváros ünnepi fapavilonjaira és kivilágított fenyőfájára."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku üdvözlet Rigából! A Városháza tér úgy nézett ki, mint egy ünnepi mesekönyv, a Feketefejűek házának lépcsőzetes terrakotta oromzata pedig ki volt világítva egy ünnepi lucfenyő mellett a hóban."
+  },
+  "postcard_note_kaunas": {
+    "message": "A Nemunas és a Neris folyók összefolyásánál a kaunasi vár kerek, vörös téglából épült bástyája és az óváros hófödte oromzatai parázsként izzottak a litván téli éjszakában!"
+  },
+  "postcard_note_gomel": {
+    "message": "A befagyott Szozs folyó felett magasodó, arany színű, neoklasszikus Rumjancev-Paszkievics-palota és óratornya fényesen ragyogott a hóval borított parkteraszok és az íves folyami híd felett Homelben!"
+  },
+  "postcard_note_odessa": {
+    "message": "Téli üdvözlet Odesszából! Csendesen siklottunk át a Teatralna téren, miközben ropogós hó borította az Operaház ívelt boltozatát és zöld rézkupoláját."
+  },
+  "postcard_note_beirut": {
+    "message": "Téli varázslat Bejrút közelében! Libanon havas csúcsain átkelve Baalbek felett repültünk, ahol hat tornyosuló római oszlop és Bacchus temploma magasodott a sűrű, hóval borított háztetők fölé."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba Damaszkuszból! A narancs illata szállt fel a hagyományos, csíkos ablaq kőudvarból és annak nyolcszögletű szökőkútjából, mögötte pedig a Qasioun-hegyet pettyező több ezer, meleg fényű ház látszott."
+  },
+  "postcard_note_jerusalem": {
+    "message": "A Mishkenot Sha'ananim fehér kőből épült Montefiore szélmalmától és piros tetős házaitól a völgyön átnézve a citadella ősi, arany mészkőből épült bástyái és négyszögletes tornyai ragyogtak az éjszakában!"
+  },
+  "postcard_note_alexandria": {
+    "message": "Micsoda látvány Alexandria keleti kikötője mentén! A Bibliotheca Alexandrina fénylő, ferde korongja és a Qaitbay-erőd arany színe ragyog az öbölben a ringatózó, fából készült halászhajók mögött."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún Lagosból! Ünnepi hangulat töltötte be a levegőt, miközben szánunk az Ikoyit és a Lekkit összekötő Lekki-Ikoyi híd arany kábelei felett siklott Victoria sziget fényes látképe felé."
+  },
+  "postcard_note_abuja": {
+    "message": "Az Aso Rock hatalmas gránitkupolája tornyosult a csillagok alatt, miközben a letisztult, fehér, H alakú Abuja városkapu és a Millennium Park fénylő szökőkútjai felett repültünk!"
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet Tiranából! Ünnepi fények kúsztak fel a tiranai piramis lépcsőin, a lámpákkal megvilágított sugárutak és a hófödte Dajti-hegy mellett."
+  },
+  "postcard_note_belgrade": {
+    "message": "Havas üdvözlet Belgrádból! Elrepültünk a kivilágított barokk óratorony és a Kalemegdán-erőd téglafalai mellett, amelyek a Száva folyóra és az Ada híd fénylő tornyára néznek."
+  },
+  "postcard_note_salzburg": {
+    "message": "Csendes éj, havas éj Salzburgban! Magasan a Salzach folyó pasztellszínű, vízparti homlokzatai felett, Hohensalzburg várának fehérre meszelt falai csillogtak az alpesi csúcsok előtt."
+  },
+  "postcard_note_stockholm": {
+    "message": "Siklás Stockholm jeges vizei felett! A stockholmi városháza vörös téglás tornyának tetején lévő arany Három Korona a kőhídon át az óváros meleg házoromjainak irányába ragyogott."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Micsoda mesebeli völgy Luxembourg városában! A Bock kazamaták kőívei magasan ragyogtak a havas sziklán, az Alzette folyó mentén, a Grund palatetejű házai felett."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir Monte-Carlóból! Átsiklottunk a nagy sziklaszirten álló régi palota felett, és több tucat fehér hajót számoltunk meg, amint a Port Hercule vizén ringatóztak. Egyetlen jégcsap sincs a láthatáron!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Esz-Szavíra ma este rászolgált a Szeles Város becenévre – az Atlanti-óceán felől fújó szél miatt izgalmas volt a landolás! Szánunk alatt az arany Sqala du Port ragyogott az élénkkék, fa halászhajók sorai mellett."
+  },
+  "postcard_note_koudougou": {
+    "message": "Meleg száheli éjszaka Koudougouban! A burkinai, geometrikus mintázatú, agyagból készült udvaros házak és az ősi, széles törzsű baobabfák lámpákkal megvilágított, vörös agyaggal borított sugárutak mentén ragyogtak."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia pa Accrából! A Black Star téren a nemzeti függetlenség emlékművének hatalmas, fehér íve fényesen állt az arany reflektorok alatt, pálmákkal szegélyezett sugárutak és festett halászkenuk mellett."
+  },
+  "postcard_note_dakar": {
+    "message": "Meleg atlanti éjszaka Dakarban! A Gorée sziget ívelt kikötője mentén álló pasztellokker és terrakotta házak ragyogtak a színes, fából készült szenegáli pirogok mellett a nyugodt tengeren."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite Lisszabonból! A Belém-torony faragott mészkő erkélyei és őrtornyai meleg, aranyszínű fényben ragyogtak a Tejo folyó partján, a háttérben az Április 25. híddal."
+  },
+  "postcard_note_bilbao": {
+    "message": "Boldog ünnepeket Bilbaóból! A Nervión folyó mentén elsuhantunk a La Salve híd markáns piros kapuzata és a vízparton csillogó titánívek mellett."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig llawen Walesből! A Swansea-öböl csücskében a fehérre meszelt, nyolcszögletű Mumbles világítótorony és a viktoriánus móló vezette szánunkat a kanyargós sétány mentén."
+  },
+  "postcard_note_liverpool": {
+    "message": "Liverpool vízpartja ragyogott a Mersey folyón! A Royal Albert Dock vörös téglás oszlopsorai és a Pier Head grandiózus kőhomlokzatai melegen tükröződtek a medencében."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Egy fagyos skót éjszaka Edinburgh-ben! A vulkanikus Castle Rock tetején az edinburgh-i vár kivilágított kőbástyái őrizték a Princes Street Gardens fényfüzéres fáit."
+  },
+  "postcard_note_dublin": {
+    "message": "Boldog ünnepeket Dublinból! Három régies lámpás díszítette a Ha'penny híd fehér öntöttvas ívét, amely a Liffey folyón átívelve vezet Temple Bar történelmi utcáihoz."
+  },
+  "postcard_note_grytviken": {
+    "message": "A szubantarktiszi Déli-Georgia-szigeten a grytvikeni piros tetős sarki állomás és a King Edward-öbölben horgonyzó kutatóhajó a gleccserekkel borított, csipkézett hegycsúcsok alatt ragyogott!"
+  },
+  "postcard_note_punta_arenas": {
+    "message": "Patagónia szélén, Punta Arenasban! A színes, bádogtetős, domboldali házak és a régi Loreto móló viharvert facölöpjei ragyogtak a csillagfényes Magellán-szoros mentén."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches Buenos Airesből! Puerto Madero téglarakpartja mentén a Puente de la Mujer kecses, fehér árboca elegánsan emelkedett a csendes kikötői víz fölé."
+  },
+  "postcard_note_cordoba": {
+    "message": "Ma este fényesen ragyogott Córdobában a Parque Sarmiento! A Faro del Bicentenario óriási, csillogó ünnepi faként magasodott a jakarandafák, a fehér ívhíd és a csendes lagúna mellett."
+  },
+  "postcard_note_bogota": {
+    "message": "Magasan az Andokban, Bogotá felett! La Candelaria színes erkélyei és csillogó alumbrados fényei felett siklottunk, miközben a Monserrate felvonó felfelé haladt a kivilágított csúcsra."
+  },
+  "postcard_note_coco_solo": {
+    "message": "A Panama-csatornán áthaladó hajókat nézem Coco Solónál! Élénk, aranyszínű fények szegélyezik a hatalmas zsilipeket, mögöttük pedig a csatornán átívelő, elegáns Atlanti-híd látható."
+  },
+  "postcard_note_charleston": {
+    "message": "Egy kellemes dél-karolinai tengerparti este Charlestonban! A Rainbow Row pasztellszínű, György-korabeli sorházai pálmafák és régies utcai lámpák mögött ragyogtak a történelmi macskaköves utca mentén."
+  },
+  "postcard_note_ottawa": {
+    "message": "Boldog ünnepeket Kanada fővárosából! A Béketorony és a Parliament Hill zöld réztetői magasan ragyogtak a befagyott Ottawa folyó felett. Jöhet egy meleg téli sütemény, mielőtt továbbrepülünk!"
+  },
+  "postcard_note_toronto": {
+    "message": "Csípős éjszaka Toronto felett! A magas, tűszerű tornyot és a kék fényben ragyogó stadionkupolát követtük az Ontario-tó felől. Minden tetőt hó borít – pont az én időjárásom!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Ahol a Felső-tó és a Huron-tó találkozik Sault Ste. Marie-nál! A történelmi, vörös homokkőből épült csatornaépület és az International híd kivilágított acélívei ragyogtak a jeges folyó felett."
+  },
+  "postcard_note_nashville": {
+    "message": "Harmonikus éjszaka a nashville-i Centennial Park felett! A Parthenon aranyfényben úszó klasszikus oszlopai tükröződtek a nyugodt Watauga-tóban, a park fényfüzérben úszó fái mellett."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Jazz és ünnepi hangulat áradt New Orleans francia negyedéből! Páfrányokkal és gázlámpákkal díszített, csipkézett kovácsoltvas erkélyek ragyogtak, miközben egy régi villamos siklott el mellettük."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, nem viccelnek, amikor a szelek városának hívják! Alacsonyan suhantunk át a jeges Chicago folyó hídjai felett, miközben két kézzel fogtam a sapkámat. Még szerencse, hogy Rudolfot nem zavarja a szél!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad Monterreyből! A sétány meleg fényű lámpái a kanyargós Paseo Santa Lucia csatornát követték, elhaladva a Parque Fundidora történelmi, téglából épült kohója mellett, a Cerro de la Silla alatt."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Meleg mariachi dallamok szálltak fel Guadalajarából! A Hospicio Cabanas okkersárga boltívei és egy díszes, kovácsoltvasból készült pavilon ragyogtak a kék agavék sorai mellett."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz navidad Mexikóvárosból! A fehér márványból épült Palacio de Bellas Artes és annak körömvirág és smaragdzöld csempéjű kupolája ragyogott a mikulásvirágok és a lámpákkal megvilágított Alameda Central mellett."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches, ahol a Csendes-óceán és a Kaliforniai-öböl találkozik! Cabo San Lucasban a Lover’s Beach aranyszínű homokos íve az El Arco szikláihoz és a sziklákon növő kardon kaktuszokhoz vezetett."
+  },
+  "postcard_note_el_paso": {
+    "message": "Nézze meg az El Paso felett ragyogó Star on the Mountain nevezetességet! Meleg fényű papírzacskó-lámpások sorakoztak a sivatagi vályogfalak mentén, a Franklin-hegység göröngyös gerince alatt."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Egy hűvös éjszaka a Sziklás-hegységben, Colorado Springs felett! Az Istenek kertjének hóval borított vörös homokkő sziklái melegen izzottak a fenséges Pikes Peak előtt."
+  },
+  "postcard_note_boulder": {
+    "message": "Friss hegyi levegő a coloradói Boulder felett! Ünnepi fények díszítették a történelmi Chautauqua Dining Hall körbefutó fateraszát, közvetlenül a hóval borított Flatirons alatt."
+  },
+  "postcard_note_phoenix": {
+    "message": "Meleg sivatagi szellő fogadott minket Phoenixben, Arizonában! Arany papírlámpások és magas saguaro kaktuszok fénylettek a vörös sziklás Papago Park melletti tanösvényeken."
+  },
+  "postcard_note_tucson": {
+    "message": "Csillagles a Sonora-sivatag felett Tucsonban! Óriási, többkarú saguaro kaktuszok álltak a sziklás lejtőkön, a gerincen lévő, fehéren izzó teleszkópkupolák alatt."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Üdv Los Angelesből! Integettem a pálmákkal borított dombokon álló nagy, zöld kupolás csillagvizsgálónak – remélem, senki sem szúrta ki a szánunkat távcsővel! A város fényei a végtelenségig nyúlnak odalent."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Micsoda káprázatos show Las Vegasban! Arany fénnyel megvilágított, táncoló szökőkutak törtek fel a lagúnából, a fényfüzérrel megvilágított sivatagi pálmák és a fénylő óriáskerék mellett."
+  },
+  "postcard_note_yosemite": {
+    "message": "Micsoda lélegzetelállító kilátás a Yosemite-völgyre! A holdfényben fürdő El Capitan, a havas Half Dome és az ezüstös Bridalveil-vízesés magasodik a kivilágított kunyhó és a Merced folyó fölé."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Tiszta égbolt ma este a Golden Gate híd felett San Franciscóban! A Golden Gate híd felett repültünk az Alcatraz-sziget, a Coit-torony és a sötét öböl felett csillogó város felé."
+  },
+  "postcard_note_redding": {
+    "message": "Ünnepi üdvözlet a Sacramento folyó felett Reddingben! A Sundial híd elegáns, fehér konzolos tornya és türkizkék üvegfedélzete ragyogott a hófödte Shasta-hegy alatt."
+  },
+  "postcard_note_portland": {
+    "message": "Kilátás az oregoni Portlandben található West Hillsből! A Mount Hood alatt lámpások világítanak a japánkert holdhídja mellett és a St. Johns híd zöld ívein."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha Lihuéból, Kauai szigetéről! Rudolf lelassított, hogy megcsodálja a pálmákkal övezett dzsungeltóba zúduló Wailua-vízesés ikerzuhatagát. Talán jólesik majd egy kis tengerparti szundi az út után!"
+  },
+  "postcard_note_wellington": {
+    "message": "Ma este még csak nem is fúj a szél Wellingtonban! A rénszarvasok versenyt futottak a kis piros siklóval a kikötő feletti zöld dombokon. Egy orrhosszal nyertünk!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Az Antarktiszon olyan, mintha otthon lennék! Meleg ünnepi finomságokat dobtunk le a McMurdo kutatóállomáson, miközben a rénszarvasok a hatalmas jéghegyeket bámulták."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir Nouméából! A Tjibaou Kulturális Központ magas fapavilonjai úgy festettek, mint óriási, fonott lámpások. Még a rénszarvasok is oldalra döntötték a fejüket!"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Most a havas Szahalin-sziget felett! Juzsno-Szahalinszk szélén sífelvonók emelkedtek a hegyre a városi háztömbök felett. Úgy tűnik, remekül lehet itt szánkózni!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Üdvözlet Port Moresby városának! A Waiganiban a magas pálmákkal körülvett Parliament Haus ívelt teteje fenségesen festett az éjszakai égbolt alatt."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo Puszanból! A hatalmas, kétszintes Gwangan híd az egész öblöt megvilágította számunkra, egészen a Gwangalli strandtól a Marine City tornyaiig."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa Tokióból! Az a magas, narancsvörös torony óriási ünnepi gyertyaként világította be a látképet a park fái felett. Milliónyi háztető van itt – szerencse, hogy gyorsak a rénszarvasok!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo a havas Szöulból! Elrepültünk a dombtetőn fénylő kilátótorony mellett, és követtük a fenyvesekkel borított Namszan-hegyen kanyargó régi kőerődöt a város felett."
+  },
+  "postcard_note_hohhot": {
+    "message": "Hideg északi szél Hohhotban! A havas csúcsok alatt álló, kerek, fehér jurták és szárny alakú Belső-Mongóliai Múzeum mellett haladtunk el, és azt kívántuk, bárcsak lenne időnk egy meleg tejes teára és shaomaira."
+  },
+  "postcard_note_xian": {
+    "message": "Piros papírlámpások mindenhol az ősi Hszianban! Közvetlenül az óriási, kőből épült városfal mentén repültünk a harangtoronyhoz. Az égből is jól látható!"
+  },
+  "postcard_note_baguio": {
+    "message": "Kellemes, hűvös hegyi levegő Baguióban! A Burnham Park tava körüli fenyőfák mind karácsonyi fényekbe vannak öltöztetve, a rénszarvasok pedig a kis hattyúcsónakokat bámulják!"
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko Manilából! Nagy, csillag alakú parol lámpások világították meg az utunkat Intramuros felett, miközben egy fényes jeepney gurult az alattunk lévő macskaköveken."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko Cebuból! Csillag alakú parol lámpásokat láttunk lógni a hatalmas akácfákon a Plaza Independencia téren, közvetlenül a régi Fort San Pedro erőd mellett."
+  },
+  "postcard_note_muara": {
+    "message": "Kellemes meleg este van ma Muara közelében, Bruneiben! A Brunei-öböl felett átívelő hatalmas Haji Omar Ali Saifuddin szultán híd mentén száguldottunk. A rénszarvasok imádtak a híd fényei mellett repülni!"
+  },
+  "postcard_note_perth": {
+    "message": "Szép nyári este Perthben! Az Elizabeth Quay híd ívelt, fehér boltívei mellett kanyarodtunk el, közvetlenül a belváros fénylő látképe előtt."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Meleg trópusi éjszaka Sziemreapban! Közvetlenül Angkorvat öt kőtornya felett repültünk, és észrevettük, hogy tükröződnek az alattuk lévő nyugodt vizesárokban. Micsoda látvány!"
+  },
+  "postcard_note_kunming": {
+    "message": "Üdvözlet Kunmingból, az örök tavasz városából! Még decemberben is enyhe az idő itt, miközben az Arany Ló és a Jáde Kakas faragott boltívei felett repültünk."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar Kolkatából! A hatalmas acél Haora híd világított alattunk, miközben átkeltünk a Húgli folyón, elhaladva a folyópartra vezető Prinsep lépcsősor és a fából készült folyami hajók mellett."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba Jangonból! Megpillantottam a Karaweik Hall arany királyi bárkáját a Kandawgyi-tavon, miközben meleg fényű lámpások sorakoztak az alant lévő fapallós sétányon."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Csendes óceáni szellő Diego Garcia felett! A rénszarvasok élvezték a békés útszakaszt a türkizkék korallzátony és a ringatózó kókuszpálmák között."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan Gálléból! A Gálle-erőd régi kőfalainak tetején álló fehér világítótorony a part menti meleg terrakotta tetők mentén vezette szánunkat."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Fent Mussoorie hűvös dombjai között! A havas garvali Himalája alatt hangulatos házikók és egy felvonó látható a domboldalon. A mi északi falunkra emlékeztet!"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Ősi dinoszaurusznyomok és legendás lótartó vidékek felett elhaladva irány Aşgabat! Fehér márványból készült sugárutak, arany szökőkutak és egy csillag alakú óriáskerék felett repültünk a Köpet-dag hegység mellett."
+  },
+  "postcard_note_samara": {
+    "message": "Épp most száguldottam végig a havas Volga mentén Szamarában! A magas, fehér Ladja vitorlás emlékmű meleg lámpákkal megvilágítva állt a fagyos Zsiguli-hegységgel szemben."
+  },
+  "postcard_note_baghdad": {
+    "message": "Tiszta sivatagi égbolt Bagdad felett! Al-Qishla kivilágított téglaívei és magas óratornya felett repültünk, pálmakertek és a Tigris folyón átívelő fényes híd felett."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Havas éjszaka a Don folyó mentén Rosztov-na-Donuban! A rénszarvasok kétszer is megnézték a fehér, hajó alakú folyami állomást a magas Vorosilovszkij híd mellett!"
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut a havas Kolozsvárról! Szorosan a nyakam köré tekertem a sálamat, miközben a Fellegvár felett repültünk. Lent a Fő téren a Szent Mihály-templom magas tornya egyenesen a szánunkra mutatott!"
+  },
+  "postcard_note_sorrento": {
+    "message": "Éreztem a Sorrento szikláiról felszálló friss citrom illatát! Lent, a kikötő kis öblében pasztellszínű házak és halászhajók fogadtak minket."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale Rómából! Pontosan Constantinus diadalíve és a Colosseum nagy kőívei között suhantunk el. A rénszarvasok ma este római császároknak érezték magukat!"
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste Vatikánból! Óvatosan átrepültünk a Szent Péter-bazilika és a nagy tér felett, és észrevettük a magas karácsonyfát, amely közvetlenül az obeliszk mellett állt."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike Ljubljanából! A Ljubljanica folyó felett átívelő és a Prešeren térre vezető Három híd mindhárom kőívét hó borította."
+  },
+  "postcard_note_lucerne": {
+    "message": "Friss svájci levegő Luzernben! A havas Pilátus-heggyel a hátunk mögött közvetlenül a Reuss folyón álló, kivilágított, fából készült Kapellbrücke és a nyolcszögletű víztorony felett repültünk el."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, fűszeres mézeskalács illata lengi be a havas levegőt Nürnbergben! A Kaiserburg mellett elsuhanva egyenesen a Christkindlesmarkt piros-fehér bódéihoz repültünk. Majdnem megálltam egy kis nassolásra!"
+  },
+  "postcard_note_trondheim": {
+    "message": "Havas éjszaka Trondheimben! Az Óvárosi híd vörös faíve felett suhantunk el, és megcsodáltuk a Bryggene színes, cölöpökön álló rakpartjait a Nidelva mentén."
+  },
+  "postcard_note_antwerp": {
+    "message": "Milyen hangulatos piac Antwerpenben! Lent a Grote Markton fabódék és egy óriási fa világította meg a teret a céhházak és a katedrális tornya alatt. Majdnem megálltam gofrizni!"
+  },
+  "postcard_note_madrid": {
+    "message": "Éjszakai csoda a madridi Retiro parkban! A nagy, üveg Kristálypalota úgy nézett ki, mint egy óriási arany lámpás, amely közvetlenül a szánunk alatt lévő tóban tükröződött."
+  },
+  "postcard_note_shannon": {
+    "message": "A Shannon torkolatánál Írországban! Megkerültük a Bunratty-kastély négy kőtornyát és a fehérre meszelt, nádfedeles házakat az íves folyami híd mellett."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "São Filipe felett, Fogo szigetén! Meleg fények fogadtak minket az óceán hullámai felett, a sziklák tetején álló pasztellszínű házakban, a város mögött pedig a hatalmas vulkanikus Pico do Fogo magasodott."
+  },
+  "postcard_note_montevideo": {
+    "message": "Meleg nyári szellő fújt a Río de la Plata felől Montevideóban! A Rambla zöld pázsitját követtük egészen a sziklás csúcson álló Punta Brava világítótoronyig."
+  },
+  "postcard_note_castries": {
+    "message": "Ünnepi üdvözlet Saint Luciából! Elrepültünk a pálmákkal szegélyezett öböl mentén álló, színes, verandás nyaralóházak mellett, miközben a Piton-hegyek hatalmas ikercsúcsai emelkedtek ki a tengerből."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad San Juan óvárosából! Imádom ezt a meleg szellőt. A Calle de la Fortaleza felett repültünk, elhaladva a színes erkélyek és egy óriási karácsonyfa mellett."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Épp most repültem végig a havas Victoria Row felett Charlottetownban! A téglaépületekben lévő kirakatok, a kivilágított boltív és a fényes karácsonyfa olyan hívogatóvá tette ezt a kis szigeti utcát."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Üdv az új-skóciai Dartmouthból! A rénszarvasok megpróbáltak versenyezni a zöld Macdonald híd alatt elhaladó kikötői komppal. A mi szánunk nyert, és a kapitány hosszan integetett nekünk!"
+  },
+  "postcard_note_st_john": {
+    "message": "Zene a havas levegőben a Saint John-i King's Square felett! Megkerültük a téli fák és a zöld, fát formázó lámpaoszlopok közé ékelődött, kétszintes zenepavilont, amelynek a tetején egy kis rézkürt van."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas Mato Grossóból, Cuiabá közeléből! Vörös homokkő sziklák keretezték a Véu de Noiva-vízesés magasról lezúduló, fehér vízszalagját, és még a rénszarvasok is közelebb hajoltak, hogy megnézzék!"
+  },
+  "postcard_note_lima": {
+    "message": "Óceáni szellő a limai Miraflores magas, zöld sziklái mentén! Elrepültünk a Szerelmesek parkja fényes mozaikfalai és a hullámok felett álló csíkos világítótorony mellett."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Fröcskölő trópusi megálló Montego Bay közelében! A Dunn's River Falls mészkőlépcsői felett suhantunk át egyenesen egy nyugodt, holdfényes öbölbe."
+  },
+  "postcard_note_orlando": {
+    "message": "Nagy mosolyok az orlandói Eola-tó felett! Elrepültünk a színpompás szökőkút, egy óriási tóparti karácsonyfa és fehér hattyúcsónakok mellett, amelyek apró piros sapkát viseltek, akárcsak én!"
+  },
+  "postcard_note_atlanta": {
+    "message": "Most már értem, miért hívják Atlantát az erdőben lévő városnak! Még éjszaka is rendkívül zöld odalent. A Piedmont Parkban lévő üvegkupola felett repültünk el, mielőtt a belváros felé vettük volna az irányt."
+  },
+  "postcard_note_raleigh": {
+    "message": "Ó, a rénszarvasok imádták a raleigh-i Pullen Parkot! Van ott egy kis karácsonyi vonat, és meg akartak állni, hogy felüljenek a körhintára. Talán jövőre, fiúk!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "A dombokon át a nyugat-virginiai Charlestonba! Az állami parlament aranykupolája olyan fényes, hogy már kilométerekről észrevettem. Itt minden zokni tele van!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Üdvözlet Newport Newsból! Valaki nagy, piros masnis karácsonyi koszorúkat helyezett el az Oroszlán híd kőoroszlánjain. Jót nevettem rajta. Bárcsak láthatnád őket!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoj Baltimore belső kikötőjéből! Elrepültünk egy ünnepi fényekbe borult, magas, régi vitorlás és a vízparti, fénylő üvegpiramis alakú akvárium mellett. Halkra fogtam a csengőket, hogy a kék rákok aludhassanak!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Micsoda pompás látvány Wilmingtonban! Hat hatalmas, fénylő ünnepi fa sorakozott a történelmi kerti oszlopcsarnok márványoszlopai között. Azt hiszem, a manók imádnák így feldíszíteni a verandánkat!"
+  },
+  "postcard_note_hershey": {
+    "message": "Itt, Hershey-ben tényleg érezni lehet a csokoládé illatát a levegőben! Elhaladtunk egy kis ünnepi vonat mellett, amely az erdőben kanyargott, és most már határozottan készen állok a tejre és a sütire."
+  },
+  "postcard_note_new_haven": {
+    "message": "Csendesen havazik Hartfordban! Integettem Mark Twain régi házának, amikor elrepültünk mellette. Tudtad, hogy egyszer írt egy karácsonyi levelet, amelyben úgy tett, mintha én lennék? Egész jó munkát végzett!"
+  },
+  "postcard_note_detroit": {
+    "message": "Üdv Detroitból! A Campus Martius Park karácsonyfája hatalmas, a jégpálya pedig olyan szórakoztatónak tűnt, hogy majdnem korcsolyára cseréltem a csizmámat. Vissza az ajándékosztáshoz!"
+  },
+  "postcard_note_columbus": {
+    "message": "Micsoda meleg fogadtatás Columbusban! Nagy, világító gömbök szegélyezik a Scioto Mile-t, a híd íve pedig közvetlenül a folyó felett ragyog. Nagyon megkönnyítette a tájékozódást!"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Fázik a lábujjam Indianapolis felett! A Washington Street híd mentén keltünk át a White Riveren, és megpillantottuk az állami parlament épületének kupoláját. Itt az ideje egy meleg kakaónak!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho-ho-hó a saját városomból, az indianai Santa Clausból! A rénszarvasok mindig ragaszkodnak egy ráadáskörhöz a város mesebeli ünnepi kastélya felett. Nem is csodálom!"
+  },
+  "postcard_note_louisville": {
+    "message": "Tü-tü Louisville-ből! A Belle of Louisville folyami hajó ma este koszorúkkal van feldíszítve, a Big Four híd pedig piros és zöld fényekben tündököl – csak karácsonykor."
+  },
+  "postcard_note_st_louis": {
+    "message": "Megérkeztem St. Louis-ba! A rénszarvasok könyörögtek, hogy repüljünk át a Gateway Arch alatt, úgyhogy tettünk körülötte egy gyors kört. Ne aggódj, drágám, erősen fogtam a sapkámat!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Jó estét Montgomeryből! Az Alabama folyót követtük, elhaladva a fényes lapátkerekes folyami hajó, a fehér amfiteátrum és a Union Station felett. Jó egy kicsit kiolvasztani a szakállamat!"
+  },
+  "postcard_note_jackson": {
+    "message": "Meleg decemberi éjszaka Jacksonban, Mississippi államban! A kapitólium zöld-arany kupoláján lévő aranysas fényesen ragyogott a belváros vörösen izzó karácsonyi óratornya mellett. Minden zokni tele van!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "A Michigan-tó felülnézetből Milwaukee-ban! A Művészeti Múzeum úgy néz ki, mintha óriási fehér szárnyai lennének. A rénszarvasok azt hitték, hogy esetleg fel fog szállni, hogy közvetlenül mellettünk repüljön!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Meleg öltözetre van szükség, mert fagyos az idő itt, Minneapolisban! Átkeltünk a jeges Mississippi felett, közvetlenül a Stone Arch hidat követve. Az orrom ma este majdnem olyan piros, mint a kabátom!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, Winnipegben csípős az idő! Meleg fényű lámpások sorakoztak a befagyott folyón kialakított korcsolyapálya mentén a The Forksban, közvetlenül az Esplanade Riel magas, fehér tornya alatt. Örülök, hogy elhoztam a legmelegebb kesztyűmet!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Végeztünk a nebraskai Lincolnban tett megállóinkkal! Integettünk a kapitólium arany kupolájának, és bepillantottunk a Haymarketen parkoló régi gőzmozdonyba és a piros tehervagonba, amelyeket fényfüzérek borítottak."
+  },
+  "postcard_note_lawrence": {
+    "message": "A Lawrence-ben található Massachusetts Streeten több száz fát öltöztettek piros, zöld és fehér fényekbe! Olyan érzés volt, mintha egy ünnepi kifutópálya felett repülnék."
+  },
+  "postcard_note_tulsa": {
+    "message": "Bejelentkezés Tulsa belvárosából! A magas art deco tornyok ma este zöldben és aranyban pompáznak, és egy nagy karácsonyfa áll a téren, közvetlenül alattuk."
+  },
+  "postcard_note_dallas": {
+    "message": "Dallasban tényleg minden hatalmas! Átrepültünk a Margaret Hunt Hill híd óriási fehér íve felett, és integettünk a város fölé magasodó, fénylő geodéziai gömbnek."
+  },
+  "postcard_note_easter_island": {
+    "message": "A Csendes-óceán déli részén, Rapa Nuin! Megemeltem a kalapomat öt ősi, moai kőszobor előtt, amelyek csendben álltak a tengerparti emelvényükön a csillagok alatt."
+  },
+  "postcard_note_calgary": {
+    "message": "Csípős téli éjszaka Calgary felett! A Bow folyót követtük, elhaladva az ívelt, piros Béke híd mellett, miközben a belváros fényei megvilágították a havas partokat."
+  },
+  "postcard_note_edmonton": {
+    "message": "Havas folyóvölgy Edmontonban ma este! Elsuhantunk a Muttart Conservatory négy üvegpiramisa mellett, amelyek arany, zöld és piros színekben ragyogtak a belvárosi toronyházak előtt."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Fagyos üdvözlet Saskatoonból, a hidak városából! Körberepültük a zöld réztornyos, kastélyszerű folyóparti szállodát, és átsuhantunk a jeges folyón átívelő Broadway híd felett."
+  },
+  "postcard_note_boise": {
+    "message": "Ma este megálltunk Boise-ban! A régi, 1925-ös vasútállomás csodálatosan néz ki a Platt Gardens befagyott tava felett, mögötte pedig havas dombok magasodnak. Itt minden kéménynek gondját viselik!"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Friss hó borítja a hegyeket Salt Lake Cityben! Átrepültünk a sípályák és egy csendes sífelvonó felett, és a rénszarvasok már majdnem kérték, hogy cseréljük el a patáikat sílécekre!"
+  },
+  "postcard_note_san_diego": {
+    "message": "San Diegóban nincs szükség hótaposóra! Meglazítottam a sálamat, miközben a Balboa Park felett repültünk. A botanikus kert épületének piros, zöld és arany fényei tükröződtek a Lily Pondban."
+  },
+  "postcard_note_tacoma": {
+    "message": "Tacoma felett le kellett lassítanom a szánt! A Foss Waterway felett a Murray Morgan híd a távolban lévő Rainier-hegyet keretezi. Micsoda látvány!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Boldog ünnepeket Vancouver vízpartjáról! A Burrard-öböl felett ujjongva üdvözöltük az öt vízparti vitorlát, amelyek ünnepi piros és zöld fényben ragyogtak a havas hegycsúcsok alatt."
+  },
+  "postcard_note_anchorage": {
+    "message": "Tűzijáték a jeges Cook-öböl felett Anchorage-ban! Elkerültük a belváros feletti fényes robbanásokat, és integettünk a havas Chugach-hegységen ragyogó nagy csillagnak!"
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha Waipahuból! Oahu meleg szellői igen kellemesek Alaszka után. A Hawaii Plantation Village-ben ünnepi fények szegélyezik a vörös csarnokot, a régi házikókat és a pálmafákat."
+  },
+  "postcard_note_maui": {
+    "message": "Ó, micsoda csobbanás Mauin! Hosszúszárnyú bálnák ugráltak ki az öböl vizéből, közvetlenül a szánunk alatt! A parton kivilágított pálmák és egy karácsonyfa álltak a Nyugat-Maui-hegység alatt. Mindjárt végzünk!"
+  },
+  "postcard_note_christchurch": {
+    "message": "Megérkezett a nyár Christchurchbe! A szán alatt egy régi villamos gördült át az Avon folyó hídján, miközben a parton fűzfák hajladoztak."
+  },
+  "postcard_note_queenstown": {
+    "message": "Ó, micsoda látvány Queenstownban! A Remarkables csipkézett csúcsai tisztán tükröződtek a Wakatipu-tó vizében. Majdnem megállítottam a szánt, csak hogy gyönyörködjek a látványban."
+  },
+  "postcard_note_gizo": {
+    "message": "Csendes trópusi megálló Gizóban! A lagúnára épült kis cölöpházak felett repültünk el, mögöttük a Kolombangara hatalmas vulkánkúpjával."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai Hagåtñából! Olyan meleg van itt, Guamon, hogy majdnem levettem az egyujjas kesztyűmet. Lent a pálmák között kiszúrtuk az éjszakára kivilágított ősi csamorro latte köveket."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day a trópusi Cairnsből! Még éjfélkor is meleg tengeri szellő susogott a vízparti sétány kókuszpálmái között, miközben csillagok ragyogtak a csendes öböl felett. Itt aztán nem kell kesztyű!"
+  },
+  "postcard_note_townsville": {
+    "message": "Langyos nyári szellő Townsville-ben! Közvetlenül a Castle Hill hatalmas, rózsaszín lejtői mellett repültünk el a Strand sétány felett, az öböl túloldalán a Magnetic-szigettel."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra fényesen ragyog ma este! Alacsonyan suhantunk el a Burley Griffin-tó felett, miközben a meleg parti fények és a kivilágított szökőkút megcsillantak a nyugodt nyári vízen!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Micsoda ünnepi látvány Adelaide-ben! Lent a Victoria téren az óriási feldíszített fa csillogott a történelmi posta óratornya mellett."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Az outback hatalmas csillagos ege alatt, Alice Springsben! A száraz, homokos Todd folyót követtük a Heavitree-szoros vörös sziklafalai között. Egyetlen felhő sincs az égen!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ az okinavai Nahából! Az ívelt kőfalak tetején álló vörös Suri-vár trópusi pálmákra és tiszta tengerre tekintett. Itt aztán enyhébb az idő, mint az Északi-sarkon!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Micsoda nyüzsgő éjszaka Fukuokában! Élénk neonfények világították meg Nakaszu látképét a Naka folyó menti, fénylő jatai tésztabódék sorai mögött. Mennyei illat szállt fel ide!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Micsoda békés látvány a havas Kiotóban! Meleg lampionfény és friss hó borította odalent a csendes fatetőket és a kivilágított kerti tavakat – szinte kedvem támadt megállni egy forró teára!"
+  },
+  "postcard_note_sendai": {
+    "message": "Csillogó éjszaka Szendai, a fák városa felett! A havas Dzsózendzsi-dóri sugárút több száz kivilágított gyertyánszilje szinte túlragyogta Rudolf piros orrát közvetlenül a szánunk alatt!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Látnád csak Hakodatét innen fentről! A szánunk alatt a havas Gorjókaku-erőd óriási aranycsillagként ragyog a Hakodate-hegy lábánál. A legkönnyebben megtalálható megálló a térképemen!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao Pekingből! Körberepültük az Ég templomának kerek kék tetejét a havas fehér márványteraszok felett. Micsoda fenséges látvány a téli éjszakában!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Mozgalmas este Jakartában! A Merdeka tér kivilágított szökőkútjai felett az egész város látképe melegen csillogott a trópusi éjszakában. Szerencse, hogy a rénszarvasok szeretik a szellőt!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Üdvözlet a széles Musi folyó mentéről, Palembangból! Ragyogó lámpások világították meg a hagyományos folyami fahajókat és a vízparti régi fehér erődfalakat. Rudolf folyton a fodrozódó vizet leste!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee Bangkokból! Átsuhantunk a fénylő Csaophraja folyó felett a régi, fehér Phra Szumen-erőd mellett, miközben lámpásokkal kivilágított folyami hajók siklottak odalent!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Mindenütt lámpások Hanoi szívében! Ívet írtunk le a Hoan Kiem-tó piros fahídja, a The Huc híd felett, mielőtt továbbsuhantunk az óváros sárga üzletházai és cseréptetői fölött."
+  },
+  "postcard_note_urumqi": {
+    "message": "Friss téli éjszaka Ürümcsiben! A Vörös-hegy havas szirtjéről a régi téglapagoda melegen világított a csillogó városi fények felett, mögöttünk a fehér Tien-san hegységgel!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar és szalám Dakkából! Leintegettünk egy kivilágított lapátkerekes gőzhajónak a Buriganga folyón, közvetlenül a rózsaszín kupolás Ahsan Manzil palota előtt."
+  },
+  "postcard_note_maldives": {
+    "message": "Meleg tengeri szellő a Maldív-szigeteken! Lágyan átsiklottunk a famóló menti nádtetős vízi villák felett, miközben alattunk egy dhoni csónak ringatózott. Majdnem elfelejtettem, hogy december van!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Esti üdvözlet Újdelhiből! A fákkal szegélyezett Kartavya Path sugárutat követtük az India-kapu kőívétől egészen a Rástrapati Bhavan hatalmas kupolájáig."
+  },
+  "postcard_note_baku": {
+    "message": "Szeles éjszaka a Kaszpi-tenger partján, Bakuban! A lámpásokkal kivilágított Baku sugárút mentén suhantunk el a régi, kőből épült Szűz-torony és az öböl felett tüzes fényben ragyogó Lángtornyok mellett. Fogd meg a sapkád!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev Jerevánból! Meleg ünnepi fények ragyogtak a város híres rózsaszín kőteraszain és boltívein, miközben a havas Ararát-hegy vigyázott ránk a tiszta éjszakai égbolt alatt!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba Kuvaitvárosból! Elsuhantunk a Kuvait-tornyok csillogó kék csempés gömbjei mellett, és integettünk a pálmákkal szegélyezett part mentén sikló hagyományos dhow fahajónak!"
+  },
+  "postcard_note_doha": {
+    "message": "Szellős éjszaka Doha felett! Hagyományos dhow fahajók siklottak el a vízparti múzeum lépcsőzetes mészkőfalai mellett, miközben a West Bay fénylő tornyai bevilágították az öblöt. Egy hópehely sincs a láthatáron!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo Zanzibárról! Dhow fahajók vitorlái felett suhantunk el közvetlenül a Csodák Házának tágas verandái és Kőváros korallkőből épült Régi Erődje mellett."
+  },
+  "postcard_note_bucharest": {
+    "message": "Igazi téli éjszaka Bukarestben! Körberepültük a havas kertjében álló Román Athenaeum kupoláját és magas oszlopait, mielőtt végigszáguldottunk a Calea Victoriein."
+  },
+  "postcard_note_sofia": {
+    "message": "Havas üdvözlet Szófiából! Miközben a hatalmas Vitosa-hegy magasodott a város mögött, elrepültünk az Ivan Vazov Nemzeti Színház és a Városi kert szökőkútja mellett."
+  },
+  "postcard_note_myra": {
+    "message": "Igazán különleges megálló nekem Demre, az ókori Müra! Itt indult útjára Szent Miklós titkos ajándékozásának legendája. Megemeltem a sapkámat a régi kőszínház és a sziklasírok előtt!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Már magasan az égből hallottuk a Viktória-vízesés morajlását! Egy ragyogó holdszivárvány ívelt át a Mosi-oa-Tunya páráján, közvetlenül a kivilágított Viktória-vízesés híd mellett."
+  },
+  "postcard_note_luanda": {
+    "message": "Meleg tengerparti levegő Luandában! A Fortaleza de São Miguel fehér falai fölül néztük, ahogy a pálmákkal szegélyezett Avenida Marginal körbeíveli a Luandai-öblöt."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema Tuniszból! Magasan Sidi Bou Saidban élénkkék erkélyes, hófehér házak tekintettek a Tuniszi-öbölre. Imádom azokat a kék ajtókat!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba Gozóról! Átrepültünk a dombtetőn álló Cittadella mézarany fényű falai felett, és néztük a Földközi-tenger felé lejtő teraszos földeket."
+  },
+  "postcard_note_encamp": {
+    "message": "Magasan a havas Pireneusokban, Encampban! A rénszarvasok imádták ezt a csípős hegyi levegőt, miközben palatetős kőházak és a folyó feletti régi, íves híd mellett repültünk el."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones festes Barcelonából! A Güell park színes mozaikteraszáról kiszúrtuk a Sagrada Família égbe törő arany tornyait, amint a tenger felé ragyogtak. Micsoda kilátás!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches a meleg Sevillából! Kört írtunk le a Plaza de España széles téglaárkádjai és kerámiadíszes gyaloghídjai felett. Egyetlen hópehely sincs errefelé!"
+  },
+  "postcard_note_kiffa": {
+    "message": "A Szahara csillagfényes ege alatt, Kiffában! Festett homokkő udvarok és a dűnék melletti csendes oázistavat körülölelő datolyapálmák felett repültünk át."
+  },
+  "postcard_note_divo": {
+    "message": "Édes kakaóillat a meleg szellőben Divo felett! Terrakotta verandák, kakaóligetek és a dombokon ünnepi fényekkel feldíszített magas pálmák mellett repültünk el."
+  },
+  "postcard_note_gbarnga": {
+    "message": "A zöld Bong-hegységen át Gbarngába! Kiszúrtunk egy kerek, nádtetős palava pavilont, hangulatos téglaverandákat és egy íves hidat a Jor folyó felett."
+  },
+  "postcard_note_bo": {
+    "message": "Meleg trópusi este a Sierra Leone-i Bóban! A pasztellszínű városi óratorony és a pálmás sugárút kivilágított üzletverandái vidáman fogadtak minket."
+  },
+  "postcard_note_labe": {
+    "message": "Fenn Guinea Fouta Djallon-felföldjén, Labéban! Lámpásokkal megvilágított, kerek, nádtetős porták mellett siklottunk el, közvetlenül homokkősziklák és egy zubogó vízesés szomszédságában."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches Santa Cruz de Teneriféből! Elsuhantunk a lendületes, hullám formájú fehér koncertterem és a régi, vulkáni kőből épült erőd mellett, miközben a pálmák mögött hatalmas hegyek magasodtak!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir Toulouse-ból, a rózsaszín városból! Meleg árnyalatú rózsaszín téglaépületek és a Pont Neuf régi kőívei ragyogták be nekünk a Garonne folyó partját."
+  },
+  "postcard_note_douglas": {
+    "message": "Sós tengeri permet a Man-szigeti Douglas-öböl felett! Elsüvítettünk a Conister-sziklán álló régi, kőből épült Menedéktorony mellett a színesen ragyogó tengerparti sétány felé."
+  },
+  "postcard_note_akureyri": {
+    "message": "Északi fény táncolt közvetlenül Akureyri felett! Színes, havas faházak és a fjord töltésútja fölött repültünk Izland lapos tetejű hegyei alatt. Igazán otthonos itt!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoj Georgetown partjairól! A piros-fehér csíkos világítótorony és az Atlanti-óceán partvédő gátja menti, fehér spalettás verandák könnyedén utat mutattak nekünk."
+  },
+  "postcard_note_kingstown": {
+    "message": "Suhanás Kingstown kőboltívei mellett! Felintegettünk a régi Fort Charlotte erőd felé, miközben vitorlások pihentek csendesen odalent Saint Vincent nyugodt öblében."
+  },
+  "postcard_note_nuuk": {
+    "message": "Újra igazi sarkvidéki hóban, Nuuk fölött! Zöld északi fény táncolt az égen, miközben elrepültünk a Gyarmati kikötő színes házai, az úszó jéghegyek és a havas Sermitsiaq-hegy felett."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Fagyos új-fundlandi fogadtatás Grand Falls-Windsorban! Havas lucfenyvesek és az Exploits folyó jegesen zubogó vízesései fölötti kivilágított híd felett száguldottunk át."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Öltözz fel melegen Labrador City felett! Lámpásokkal megvilágított sípályákat követtünk a befagyott Little Wabush-tó mentén, zöld északi fény alatt, hótól roskadozó lucfenyők között."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches Caracasból! Magasan a völgy felett elsuhantunk a Cerro El Ávila buja zöld lejtői mellett, letekintve a városi fények odalent csillogó tengerére!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Meleg ünnepi hangulat Guayaquilban! A nyüzsgő folyóparti Malecón mentén a hatalmas, fénylő óriáskerék csillogott a Cerro Santa Ana domboldalára kapaszkodó színes házak mellett!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Repülés Santo Domingo Zona Colonial negyede felett! Elrepültünk a pálmás tér fölé magasodó Alcázar de Colón régi mészkő boltívei és az Ozama folyó kivilágított hídja mellett."
+  },
+  "postcard_note_manchester": {
+    "message": "Havas üdvözlet a New Hampshire-i Manchesterből! Szánunk a jeges Merrimack folyó mentén siklott a fénylő, vörös téglás Amoskeag Millyard, a fényfüzérekkel díszített téli fák és a belváros zöld tetejű tornyai mellett."
+  },
+  "postcard_note_sandusky": {
+    "message": "Hű, az Erie-tó felől fújó csípős szél alaposan megtolt minket Sandusky felé! A havas, sziklás part felett fénylő régi, fehér Marblehead világítótorony meleg jelzőfényét követtük. Fogd meg a sapkád!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida a Costa Rica-i San Joséból! Meleg fények ragyogtak a Plaza de la Cultura sakktáblamintás kövezetén és kőszökőkútján, a kivilágított Nemzeti Színház előtt."
+  },
+  "postcard_note_fernandina": {
+    "message": "Csendes szigeti megálló a Galápagos-szigetekhez tartozó Fernandinán! Óriásteknősök és tengeri leguánok pihentek a lávasziklákon a La Cumbre vulkán alatt. Egészen halkra fogtam a szán csengőit!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Már mérföldekről kiszúrtuk Fayetteville-t! A Lights of the Ozarks fényei az egész főteret beborítják. Olyan világos van odalent, hogy alig kellett a térképemre pillantanom!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Egy sziget Cedar Rapids kellős közepén! A jeges folyó két hídján átkelve értük el a Mays-szigetet. A szán csengői gyönyörűen csilingeltek a hideg levegőben."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, fagyos az este Fargóban! Közvetlenül az Old Main piros tornya és az alatta sorakozó havas örökzöldek felett siklottunk át. Még szerencse, hogy a rénszarvasok imádják a hideget!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, a Sioux Falls-i Falls Park párája majdnem megfagyasztotta a bajszomat! A jeges vízesések zöldben és aranyban ragyognak a régi kőmalom mellett. Milyen jó, hogy repülünk!"
+  },
+  "postcard_note_laramie": {
+    "message": "Magasan a csípős wyomingi éjszakában, Laramie felett! Ünnepi fények csillogtak a történelmi, téglaépítésű vasútállomáson és a régi téli vonaton, miközben a síkságon a Vedauwoo hóval hintett gránitsziklái magasodtak."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Messze északon, a Nagy-Medve-tó melletti Echo Bay-nél! Csipkézett, havas sziklák, lucfenyőkkel borított szigetek és a tó végtelen kék jege terült el alattunk, miközben északi fény táncolt a fejünk felett."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Csendes yukoni éjszaka a történelmi Forty Mile felett! Lágyan repültünk el a hóborította klondike-i rönkházak mellett, ahol a befagyott Fortymile és a Yukon folyó találkozik a csillagok alatt."
+  },
+  "postcard_note_missoula": {
+    "message": "Hoppá, a rénszarvasok majdnem lefékezték a szánt Missoulában! Kiszúrták a kivilágított körhintát a Clark Fork folyó partján, és menni akartak egy kört. Inkább dupla adag répát ígértem nekik."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy a nevadai Elkóból! Itt kint, a havas Ruby-hegység alatt tele van az ég csillagokkal. Az impozáns, kőből épült bírósági épület és a kivilágított örökzöld ragyogott a téli éjszakában!"
+  },
+  "postcard_note_eugene": {
+    "message": "Pontosan menetrend szerint az oregoni Eugene felett! A régi, vörös téglás vasútállomás fénylett az esőtől csillogó sínek mentén, koszorúkkal az ajtóknál és szikrázó fenyőfával a téren."
+  },
+  "postcard_note_prince_george": {
+    "message": "Ott fent, ahol a Nechako a Fraser folyóba torkollik Prince George-ban! Átrepültünk a kivilágított Fort George vasúti híd és a havas lucfenyők felett, fejünk fölött a zöld északi fénnyel."
+  },
+  "postcard_note_sitka": {
+    "message": "Fel a part mentén az alaszkai Sitkába! Integettem a kikötőben sorakozó kivilágított halászhajóknak, miközben a havas Three Sisters csúcsok a magas szitka lucfenyők mögül figyeltek."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Új barátot szereztem az alaszkai McGrathban! Egy kis piros, sítalpas bozótrepülő parkolt egy rönkház mellett a befagyott Kuskokwim folyón. Jó látni egy másik téli repülőt!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Hajrá, fiúk, gyerünk! Most repültünk át a híres, lucfenyőből készült célkapu felett az alaszkai Nome-ban, miközben zöld északi fény táncolt az égen, a vízen pedig tengeri jég sodródott."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha Molokaʻiról! Rudolf piros orrával visszavillantott a Kalaupapa-félsziget magas, fehér világítótornyának, miközben elsuhantunk a zöld tengerparti sziklák mellett."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha Hilóból, az utolsó megállónkból! Ma este még a Mauna Kea csúcsán is van hó, közvetlenül a piros híd és a pálmafák mögött. Tedd fel a teavizet, drágám, indulok haza!"
+  }
 }

@@ -1,452 +1,1001 @@
 {
-	"postcard_note_provideniya": {
-		"message": "Det aller første stoppet i kveld i snøfylte Providenija. Reinsdyret løp rett over Emma Bay mens havnelysene blinket over isen."
-	},
-	"postcard_note_anadyr": {
-		"message": "Selv på den kalde vinternatten lyser de fargerike husene i Anadyr opp med juleglede. Dasher og Dancer er allerede i full gang."
-	},
-	"postcard_note_petropavlovsk-kamchatsky": {
-		"message": "For en majestetisk utsikt over Avatsjabukta. Vi gled forbi de snødekte vulkanene i Kamtsjatka under et teppe av glitrende stjerner."
-	},
-	"postcard_note_tarawa": {
-		"message": "Mauri fra Tarawa. Palmebladene rasler i den varme brisen ved ekvator, mens Rudolf leder sleden over de fargerike korallrevene."
-	},
-	"postcard_note_funafuti": {
-		"message": "Talofa fra lille Funafuti. Lagunen er så rolig i kveld at stjernene ser ut som de flyter på vannet."
-	},
-	"postcard_note_apia": {
-		"message": "Talofa fra Apia. Vi ble møtt av varm, tropisk luft og festlige øysanger da vi sirklet over Mount Vaea og havnen."
-	},
-	"postcard_note_brisbane": {
-		"message": "G'day fra stjerneklare Brisbane. Stålkonstruksjonen på Story Bridge lyste i julerødt og -grønt over elven da vi fløy forbi Kangaroo Point."
-	},
-	"postcard_note_sydney": {
-		"message": "For et klassisk julaftensyn over Sydney Harbour. De glødende hvite seilene på operahuset og den store buen på Harbour Bridge glitret under sleden vår."
-	},
-	"postcard_note_wollongong": {
-		"message": "Cruiser nedover Illawarra-kysten til Wollongong. Det finnes ikke noe som ligner på den feiende kurven til Sea Cliff Bridge, som klamrer seg til den bratte skråningen rett over havbølgene."
-	},
-	"postcard_note_hobart": {
-		"message": "Ned til koselige Hobart i Tasmania. Lagerbygningene i sandstein på Salamanca Place og seilyachtene i havnen glødet varmt under klippene på Mount Wellington."
-	},
-	"postcard_note_darwin": {
-		"message": "Varm bris over Darwin Harbour. Havnebåter duppet ved siden av de glødende skurene på Stokes Hill Wharf denne milde kvelden i Northern Territory."
-	},
-	"postcard_note_singapore": {
-		"message": "For en fantastisk utsikt over Singapore. Marina Bay Sands, det lotusformede ArtScience Museum og de glødende supertrærne lyste opp den rolige havnen i den tropiske natten."
-	},
-	"postcard_note_kuala_lumpur": {
-		"message": "God jul fra Kuala Lumpur. For en silhuett – Petronas Twin Towers, KL Tower på toppen av åsen og det elegante spiret til Merdeka Maybank Tower rager over de grønne byparkene."
-	},
-	"postcard_note_astana": {
-		"message": "Salem fra Astana. Den gylne kulen på toppen av det hvite Baiterek-tårnet og det store teltet Khan Shatyr glitrer over den frosne Ishim-elven i kveld."
-	},
-	"postcard_note_mumbai": {
-		"message": "Namaskar fra Mumbai. Rett ved Apollo Bunder-moloen ble vi ønsket velkommen fra Arabiahavet av den røde kuppelen på Taj Mahal Palace Hotel og den honningfargede steinen på Gateway of India."
-	},
-	"postcard_note_taj_mahal": {
-		"message": "For et fantastisk syn i Agra. De elfenbenshvite marmorkuplene på Taj Mahal gløder svakt under stjernene og reflekteres i det stille bassenget med sypresser nedenfor."
-	},
-	"postcard_note_tbilisi": {
-		"message": "Gamarjoba fra Tbilisi. De utskårne trebalkongene på klippene, de varme mursteinskuplene til svovelbadene og den glødende Fredsbroen ser magiske ut langs elven Mtkvari."
-	},
-	"postcard_note_tehran": {
-		"message": "Salam fra Teheran. Under de snødekte Alborz-fjellene lyser den feiende hvite buen til Azadi-tårnet, det høye Milad-tårnet og Tabiat Park-broen på bakketoppen opp vinterhimmelen."
-	},
-	"postcard_note_moscow": {
-		"message": "Privet fra snødekte Moskva. Gylne julelys rammet inn de glødende søylene på Bolsjojteateret – vi kunne nesten høre Nøtteknekkeren-balletten sveve ut i vinternatten."
-	},
-	"postcard_note_st_petersburg": {
-		"message": "Privet fra snøfylte St. Petersburg. Over den frosne Gribojedov-kanalen sto de fire gyllenvingede grifene på Bankbroen vakt ved siden av den gule Assignasjonsbanken – selv reinsdyret beundret vingene deres."
-	},
-	"postcard_note_thessaloniki": {
-		"message": "Kalispera fra Thessaloniki. En frisk bris fra Egeerhavet bar sleden vår langs den brede promenaden ved havet, forbi det opplyste Hvite tårnet og skulpturen Paraplyene ved Thermaikosbukten."
-	},
-	"postcard_note_istanbul": {
-		"message": "Merhaba fra Istanbul, der to kontinenter møtes. Vi svevde over Bosporos, forbi den koniske steintoppen på Galatatårnet, Jomfrutårnet på en øy, en klassisk grønn og hvit ferge og den opplyste broen."
-	},
-	"postcard_note_johannesburg": {
-		"message": "Sawubona fra Johannesburg. Frodige grønne sommertrær sto langs gatene i sentrum mens sleden vår gled over de to skråstagbroene på Nelson Mandela-broen og den lyse bysilhuetten."
-	},
-	"postcard_note_cape_town": {
-		"message": "Howzit fra Cape Town. Det flate Taffelberg reiste seg under sommerstjernene bak det røde, viktorianske klokketårnet, det opplyste Cape Wheel og havnebåtene ved V&A Waterfront."
-	},
-	"postcard_note_palermo": {
-		"message": "En storslått siciliansk kveld i Palermo. De nyklassisistiske søylene og kuppelen til Teatro Massimo skinte under gylne flomlys, med den steinete odden Monte Pellegrino som reiste seg ved havet."
-	},
-	"postcard_note_venice": {
-		"message": "Glir over Canal Grande i Venezia. Den hvite steinbuen på Rialtobroen og fargerike venetianske gotiske palasser glitret i vannet, mens gondoler opplyst av lykter fløt under."
-	},
-	"postcard_note_split": {
-		"message": "Langs Splits palmekantede Riva-promenade reflekteres de gamle hvite kalksteinsarkadene i Diokletians palass og trebåtene i havnen som gull i det rolige Adriaterhavet."
-	},
-	"postcard_note_szekesfehervar": {
-		"message": "Reinsdyret elsket å fly over Bory-slottet i Székesfehérvár. De romantiske steinarkadene og tårnene med terrakottatak glitret blant snøtunge eviggrønne trær denne frostfylte ungarske natten."
-	},
-	"postcard_note_bratislava": {
-		"message": "Svever over Donau i Bratislava. De fire hjørnetårnene på det hvitkalkede Bratislava-slottet skinte på den snødekte åsen rett ved siden av den futuristiske UFO-broen."
-	},
-	"postcard_note_prague": {
-		"message": "Prahas sjarm med hundre spir var i full ferieglød. Gamle, gylne gatelykter lyste opp sandsteinsbuene på Karlsbroen og det gotiske brotårnet i gamlebyen over den islagte Vltava."
-	},
-	"postcard_note_katowice": {
-		"message": "Se – en flyvende tallerken til på nattehimmelen. Katowices ikoniske, skråstilte Spodek-arena lyste i gull, blågrønt og fiolett ved siden av de snødekte torgene i kultursonen."
-	},
-	"postcard_note_berlin": {
-		"message": "Frohe Weihnachten fra Berlin. På snødekte Pariser Platz lyste varme flomlys opp de seks sandsteinssøylene og den grønne Kvadrigaen med fire hester på Brandenburger Tor, ved siden av lindetrær med julebelysning."
-	},
-	"postcard_note_hamburg": {
-		"message": "Moin fra Hamburg ved Elben. Den bølgeformede glasskronen på Elbphilharmonie og kanalene med lagerbygninger i rød murstein i Speicherstadt lyste opp den kalde vinternatten."
-	},
-	"postcard_note_copenhagen": {
-		"message": "God jul og ren vinterhygge i København. Fargerike byhus med gavler fra 1600-tallet og klassiske treskip langs Nyhavn-kanalen med varme julelys."
-	},
-	"postcard_note_netherlands": {
-		"message": "Vrolijk Kerstfeest fra Amsterdam. Sykler sto på rekke og rad på den mursteinsbelagte kanalbroen med lyslenker, mens smale hus med trappegavler og glødende kanalbåter glitret under sleden vår."
-	},
-	"postcard_note_paris": {
-		"message": "Joyeux Noel fra lysets by. Fra det gylne gitteret på Eiffeltårnet til en utsmykket steinbro over Seinen og varme Haussmann-tak – Paris var i full feriemodus."
-	},
-	"postcard_note_mont_saint_michel": {
-		"message": "Som et slott som stiger opp fra stjernene. Mont Saint-Michels middelalderske steinmurer og klynger av skifertak reflekteres i den speillignende tidevannsbukten i Normandie under sleden vår."
-	},
-	"postcard_note_london": {
-		"message": "God jul fra London. Selv Dasher senket farten for å beundre Tower Bridge, som var opplyst i blått og gull over Themsen, rett ved siden av de gamle steinmurene til Tower of London."
-	},
-	"postcard_note_belfast": {
-		"message": "God jul fra Belfast. Nede på de historiske slippene ved Belfast Lough skinte de vinklede sølvbaugene til Titanic Belfast i varmt gull og vinterblått."
-	},
-	"postcard_note_sao_paulo": {
-		"message": "Sao Paulo vet hvordan man lyser opp en sommerkveld. Den ikoniske X-formede pylonen og de kryssende dekkene på Estaiada-broen glitret i julefarger over Pinheiros-elven."
-	},
-	"postcard_note_rio_de_janeiro": {
-		"message": "Flyvende over den fantastiske byen Rio de Janeiro. Lysende taubanevogner gled opp til Sukkertoppen, mens hvite seilbåter og den palmekantede Botafogo-bukten glitret under stjernene."
-	},
-	"postcard_note_manaus": {
-		"message": "Midt i hjertet av Amazonas i Manaus. Det korallrosa Teatro Amazonas og den grønn- og gullflislagte kuppelen skinte over bølgende mosaikksteiner på plassen og gigantiske Victoria-vannliljer."
-	},
-	"postcard_note_machu_picchu": {
-		"message": "Høyt oppe i de peruanske Andesfjellene over Machu Picchu. De gamle steinterrassene fra inkatiden og den bratte, grønne toppen av Huayna Picchu så magiske ut under den stjerneklare fjellhimmelen."
-	},
-	"postcard_note_washington": {
-		"message": "En fredelig vinternatt over Tidal Basin i Washington, D.C. Den hvite marmorsøylen til Jefferson Memorial reflekteres i det rolige vannet ved siden av kirsebærtrær med lyslenker."
-	},
-	"postcard_note_asbury_park": {
-		"message": "En frisk bris på den snødekte Jersey Shore i Asbury Park. Klassiske globuslamper lyste opp trepromenaden som førte til Convention Hall-arkaden med kobbertak over Atlanterhavets brenninger."
-	},
-	"postcard_note_new_york": {
-		"message": "God jul fra New York City! Frihetsgudinnen løftet den glødende fakkelen sin over havnen, mens Empire State Building skinte i rødt og grønt bak Manhattans glitrende bysilhuett."
-	},
-	"postcard_note_newport": {
-		"message": "Bølger slo mot den snødekte Cliff Walk i Newport i Rhode Island. Høyt oppe på klippen ved havet skinte de store kalksteinsbuene på herskapshuset The Breakers med et varmt, gyllent lys."
-	},
-	"postcard_note_boston": {
-		"message": "Koselig julesjarm i Boston. Snødekte brostein på Acorn Street i Beacon Hill glødet under gasslamper i støpejern, rekkehus i rød murstein og festlige dørkranser."
-	},
-	"postcard_note_burlington": {
-		"message": "Ren vintermagi i Vermont i nærheten av Burlington. En klassisk, rød, overbygd trebro glødet med varmt lyktelys over en frossen bekk under de snødekte Green Mountains."
-	},
-	"postcard_note_maine": {
-		"message": "Vi styrer sleden langs den kuperte kysten i Portland i Maine. Det historiske fyrtårnet Portland Head Light og fyrvokterboligen med rødt tak lyste fra snødekte granittklipper over bølgene i Atlanterhavet."
-	},
-	"postcard_note_quebec_city": {
-		"message": "Joyeux Noel fra snøfylte Quebec City. De grønne kobbertårnene på Chateau Frontenac og den opplyste akebakken i tre på Dufferin Terrace skinte høyt over den islagte St. Lawrence-elven."
-	},
-	"postcard_note_montreal": {
-		"message": "Joyeux Noel fra Montreal. Ute på Parc Jean-Drapeau glødet den gigantiske stålgitterkulen til Biosphere i smaragd og gull ved siden av en frossen skøytedam og Jacques Cartier-broen."
-	},
-	"postcard_note_iqaluit": {
-		"message": "Tilbake i det høye Arktis over Iqaluit. En inukshuk av stein sto vakt på en snødekt åsrygg under grønne bånd av nordlys over fargerike hus og havisen i Frobisher Bay."
-	},
-	"postcard_note_kingston": {
-		"message": "En kald natt der Lake Ontario møter St. Lawrence i Kingston. De runde kalksteinsveggene til det historiske Murney Tower skinte på den snødekte haugen ved den islagte innsjøen."
-	},
-	"postcard_note_roswell": {
-		"message": "Er vi de eneste som flyr over Roswell i kveld? Den sølvfargede, tallerkenformede museumsrotunden og de grønne gatelyktene som ser ut som romvesenøyne, ga reinsdyret vårt et muntert blunk."
-	},
-	"postcard_note_seattle": {
-		"message": "Søvnløs og glitrende i Seattle. Den glødende tallerkenen til Space Needle, de hvite buene til Science Center og en grønn og hvit ferge skinte over Elliott Bay."
-	},
-	"postcard_note_bikini": {
-		"message": "Bytter ut snødrev med varme, turkise laguner! Stjernelyset skinte mykt over den stille korallringen og de palmekledde strendene under sleden."
-	},
-	"postcard_note_majuro": {
-		"message": "Yokwe fra Majuro! Følger lysbåndet langs den smale korallatollen mellom den rolige lagunen og det store Stillehavet."
-	},
-	"postcard_note_atafu": {
-		"message": "Mālō ni fra lille Atafu! Denne korallringen av kokospalmer omgir den roligste lagunen i Tokelau – reinsdyret sirklet rundt hele landsbyen i én luftig sløyfe."
-	},
-	"postcard_note_auckland": {
-		"message": "Kia ora fra Tāmaki Makaurau! Vi styrte sleden forbi Sky Tower, som var opplyst i rødt og grønt, bysilhuetten og den travle Waitematā Harbour, med yachter fortøyd over hele bukten."
-	},
-	"postcard_note_vladivostok": {
-		"message": "Frisk sjøluft i Vladivostok! Det lille, hvite Tokarevsky-fyrtårnet lyste på tuppen av den snødekte odden, mens de fjerne tårnene på Russky-broen blinket langt borte over sundet."
-	},
-	"postcard_note_chichi-jima_island": {
-		"message": "Konbanwa fra subtropiske Chichi-jima! Comet fikk øye på et par knølhvaler som hoppet i Futami-bukten nedenfor utkikkspunktet i tre på toppen av åsen."
-	},
-	"postcard_note_melbourne": {
-		"message": "På tur langs Yarra-elven i Melbourne! En grønn, gammeldags trikk skranglet over Princes Bridge fra Flinders Street Station mot det glødende spiret på Arts Centre."
-	},
-	"postcard_note_ambon": {
-		"message": "Selamat malam fra krydderøya Ambon! De knallrøde tårnene på Merah Putih-broen lyste over Ambon-bukten, rett over utliggerkanoene av tre."
-	},
-	"postcard_note_fuji": {
-		"message": "For en fantastisk vinternatt over Fuji-fjellet! Den snødekte toppen speiles rent som Sakasa-Fuji opp ned i det stille vannet i Kawaguchiko-sjøen ved siden av varme vertshus ved innsjøen."
-	},
-	"postcard_note_yokohama": {
-		"message": "Svever over Minato Mirai-havneområdet i Yokohama! Det gigantiske pariserhjulet, Red Brick Warehouse og det seilformede hotellet lyste opp vinterbukten."
-	},
-	"postcard_note_pyongyang": {
-		"message": "En klar og bitende kald natt idet vi gled over Pyongyang! Langs den frosne Taedong-elven sto de buede takene på den historiske Taedong-porten og lampene på Okryu-broen stille i vintersnøen."
-	},
-	"postcard_note_yakutsk": {
-		"message": "Brrr – selv reinsdyrene kjente den sibirske frosten på minus førti i Yakutsk. Rimkledde trær, gamlebyens tretårn og det strålende opplyste TV-tårnet glitret over de snødekte bykvartalene."
-	},
-	"postcard_note_irkutsk": {
-		"message": "For en koselig vinternatt i Irkutsk! De hvite trelemmene på de historiske tømmerhusene i 130. kvartal glødet varmt langs den snødekte gaten som var opplyst av lykter."
-	},
-	"postcard_note_chongqing": {
-		"message": "For en blendende fjellby i Chongqing! De lagdelte trehusene på påler i Hongya-grotten, som er bygget rett inn i den bratte klippen langs Jialing-elven, skinte ved siden av den røde Qiansimen-broen da vi fløy forbi."
-	},
-	"postcard_note_shanghai": {
-		"message": "Svever høyt over Huangpu-elven i Shanghai! De historiske steinfasadene i The Bund og de futuristiske tårnene i Pudong glitret over vannet."
-	},
-	"postcard_note_changsha": {
-		"message": "Flyr over Xiang-elven i Changsha på en kald vinternatt. Nedenfor gløder den gyllenbelyste Du Fu-paviljongen og Wangjiang-paviljongen på Orange Isle om kapp med festfyrverkeri og Yuelu-fjellet."
-	},
-	"postcard_note_kowloon": {
-		"message": "Syng Daan Faai Lok fra Kowloon! En tradisjonell djunke med røde seil gled over Victoria Harbour, rett forbi det historiske klokketårnet i murstein ved vannkanten."
-	},
-	"postcard_note_taipei": {
-		"message": "Varme julehilsener fra Taipei! Vi klatret over de frodige trebregnene på Elephant Mountain og beundret alle de åtte glødende bambuslagene i Taipei 101 som reiste seg over byen."
-	},
-	"postcard_note_denpasar": {
-		"message": "Selamat Hari Natal fra Bali! Varme steinlykter lyste opp en utskåret, delt Candi Bentar-port som rammet inn den fredelige toppen av Mount Agung under den stjerneklare øyhimmelen."
-	},
-	"postcard_note_broome": {
-		"message": "For et magisk syn over Roebuck Bay i Broome! Staircase to the Moon glitret som en gyllen stige over vannet ved siden av de røde klippene og perlebåtene."
-	},
-	"postcard_note_the_settlement": {
-		"message": "Vi måtte selvfølgelig besøke Christmasøya! Knallrøde krabber kravlet langs den lyktbelyste stien over Flying Fish Cove."
-	},
-	"postcard_note_ho_chi_minh_city": {
-		"message": "Chuc Mung Giang Sinh fra Ho Chi Minh-byen! Vi fløy lavt langs den luftige elvebredden i Saigon for å beundre det skulpturerte Bitexco Financial Tower og den berømte helikopterplattformen som lyste opp i nattemørket."
-	},
-	"postcard_note_lhasa": {
-		"message": "Høyt oppe i de stjerneklare Himalaya-fjellene over Lhasa. De skrå, hvit- og rødmalte veggene til Potalapalasset reiste seg over den snødekte Potala Square og fjerne fjelltopper."
-	},
-	"postcard_note_bishkek": {
-		"message": "Salam fra Bisjkek! Vi fløy over det snødekte Ala-Too-torget, der det opplyste Manas-monumentet og museet i hvit marmor lå under de ruvende Kyrgyz Ala-Too-toppene."
-	},
-	"postcard_note_dushanbe": {
-		"message": "Salom fra Dusjanbe! Vi fløy forbi Navruz-palassets store rotunde med søyler og den brede, ribbete turkise kuppelen som skinner ved siden av lysthusene ved innsjøen og de snødekte Hissar-åsene."
-	},
-	"postcard_note_mount_everest": {
-		"message": "Namaste fra verdens tak! Selv Prancer måtte klatre ekstra høyt for å komme seg over snødekte Mount Everest, over de små gule ekspedisjonsteltene i Base Camp."
-	},
-	"postcard_note_chiang_mai": {
-		"message": "Sawasdee fra Chiang Mai! Papirlanterner svevde oppover mot åsene i nord, mens små lotuslys fløt forbi Tha Phae-porten i rød murstein."
-	},
-	"postcard_note_karachi": {
-		"message": "Adaab fra Karachi! Varme hagelykter lyser opp de rosa og gule steinkuplene på Mohatta-palasset, som ligger blant palmealleer og rolige plener i Clifton."
-	},
-	"postcard_note_islamabad": {
-		"message": "Adaab fra Islamabad! Under de grønne Margalla-åsene ligger Pakistan-monumentet med sine blomstrende granittblader og utsikt over den rolige Rawal-innsjøen."
-	},
-	"postcard_note_zarafshan": {
-		"message": "Salom fra Zarafshan! Ute i Kysylkum-ørkenen sto en turkisbelyset buegang fra Silkeveien ved siden av gylne sanddyner og en stille oase opplyst av lykter."
-	},
-	"postcard_note_abu_dhabi": {
-		"message": "Marhaba fra Abu Dhabi! Mens vi gled over West Corniche-bukten, så vi de gylne kuplene på Emirates Palace som glitret ved siden av de høye, blå Etihad Towers."
-	},
-	"postcard_note_saint-denis": {
-		"message": "Hilsen fra Saint-Denis! Pastellfargede kreolske verandaer langs den palmekantede Barachois-promenaden glødet varmt under de bratte vulkanklippene i La Montagne ved Det indiske hav."
-	},
-	"postcard_note_prince_edward_islands": {
-		"message": "Hei fra de subantarktiske Prince Edwardøyene! Sterkt oransje forskningshytter forbundet med gangbroer av tre sto varme og lune under snødekte Mascarin Peak."
-	},
-	"postcard_note_taolagnaro": {
-		"message": "Salama fra Taolagnaro! Vifteformede ravenala-palmer og et hvitt fyrtårn på en odde rammer inn piroger av tre under grønne Pic Saint Louis."
-	},
-	"postcard_note_antananarivo": {
-		"message": "Manahoana fra Antananarivo! Høyt oppe på åsen lå det firetårnede steinslottet Rova med utsikt over mursteinshusene i åssiden og jakarandatrærne ved Anosy-innsjøen."
-	},
-	"postcard_note_nairobi": {
-		"message": "Jambo fra Nairobi! På savannens gress i Nairobi nasjonalpark stoppet to sjiraffer under akasietrærne med det terrakottafargede KICC-tårnet og bysilhuetten rett bak seg."
-	},
-	"postcard_note_rovaniemi": {
-		"message": "Hjem, kjære polarsirkel! Grønt nordlys lyste over den snødekte skogen i Lappland mens Dasher ledet oss forbi de bratte, kjegleformede tretakene, de varme tømmerhyttene og lyktesøylene på landsbytorget i Rovaniemi."
-	},
-	"postcard_note_helsinki": {
-		"message": "Søndre havn i Helsingfors glitret av julestemning! De glødende bodene og det festlige grantreet på markedsplassen skinte ved siden av det opplyste SkyWheel og den gule finske isbryteren som lå fortøyd i den iskalde bukten."
-	},
-	"postcard_note_tartu": {
-		"message": "For en koselig vinternatt på snødekte Raekoja plats i Tartu. Det lakserosa rådhuset og klokketårnet lyste varmt over gamlebyens festlige markedsboder i tre og den opplyste julegranen."
-	},
-	"postcard_note_riga": {
-		"message": "Ziemassvētku-hilsener fra Riga! Rådhusplassen så ut som en julefortelling, med de trappeformede terrakottagavlene på Svarthodenes hus opplyst ved siden av et muntert grantre i snøen."
-	},
-	"postcard_note_kaunas": {
-		"message": "Der elvene Nemunas og Neris møtes, glødet det runde tårnet i rød murstein på Kaunas slott og de snødekte gavlene i gamlebyen som varme glør i den litauiske vinternatten."
-	},
-	"postcard_note_gomel": {
-		"message": "Høyt over den frosne Sozj-elven skinte det gylne, nyklassisistiske Rumjantsev-Paskevitsj-palasset og klokketårnet over de snødekte parkterrassene og den buede elvebroen i Homjel."
-	},
-	"postcard_note_odessa": {
-		"message": "Vinterhilsen fra Odesa! Vi gled stille over Teatralna-plassen mens knasende snø dekket buene og den grønne kobberkuppelen til operahuset."
-	},
-	"postcard_note_beirut": {
-		"message": "Vintermagi like utenfor Beirut! Vi krysset Libanons snødekte topper og svevde over Baalbek, der seks ruvende romerske søyler og Bacchus-tempelet reiste seg høyt over de tette, snødekte hustakene nedenfor."
-	},
-	"postcard_note_damascus": {
-		"message": "Marhaba fra Damaskus! Duften av appelsiner drev opp fra en tradisjonell stripete ablaq-stein gårdsplass og dens åttekantede fontene, med tusenvis av varme huslys som prikker på Jabal Qasioun bak."
-	},
-	"postcard_note_jerusalem": {
-		"message": "Når man ser over dalen fra Montefiore-vindmøllen i hvit stein og de rødmalte hyttene i Mishkenot Sha'ananim, skinner de gamle gyldne kalksteinsvollene og de firkantede tårnene i citadellet i natten."
-	},
-	"postcard_note_alexandria": {
-		"message": "For et syn langs Alexandrias østlige havn! Den glødende, skråstilte skiven til Bibliotheca Alexandrina og det gylne Qaitbay-citadellet skinte over bukten forbi duppende fiskebåter av tre."
-	},
-	"postcard_note_lagos": {
-		"message": "Ẹ kú ọdún fra Lagos! Luften var fylt av julestemning mens sleden vår gled over de gylne kablene på Lekki-Ikoyi Link Bridge, som forbinder Ikoyi og Lekki, mot den lyse horisonten på Victoria Island."
-	},
-	"postcard_note_abuja": {
-		"message": "Aso Rocks massive granittkuppel tårnet under stjernene mens vi svevde over den elegante, hvite, H-formede Abuja City Gate og de glødende fontenene i Millennium Park."
-	},
-	"postcard_note_tirana": {
-		"message": "Gezuar Krishtlindjet fra Tirana! Festlysene klatret opp trappene til Tirana-pyramiden ved siden av lyktebelyste boulevarder og det snødekte fjellet Dajti."
-	},
-	"postcard_note_belgrade": {
-		"message": "Snøfylte hilsener fra Beograd! Vi fløy forbi det opplyste barokke klokketårnet og murvollene til Kalemegdan-festningen med utsikt over Sava-elven og det glødende spiret på Ada-broen."
-	},
-	"postcard_note_salzburg": {
-		"message": "Glade jul, snøfylte jul i Salzburg! Høyt over de pastellfargede fasadene ved elven Salzach glimtet de hvitkalkede murene til Hohensalzburg festning mot alpetoppene."
-	},
-	"postcard_note_stockholm": {
-		"message": "Glir over det iskalde vannet i Stockholm! De gylne tre kronene på toppen av det røde mursteinstårnet på Stockholms rådhus skinte over steinbroen mot de varme gavlene i Gamla Stan."
-	},
-	"postcard_note_luxembourg": {
-		"message": "For en eventyrlig dal i Luxembourg by! Steinbuene i Casemates du Bock lyste høyt oppe på den snødekte klippen over husene med skifertak i Grund langs elven Alzette."
-	},
-	"postcard_note_monte_carlo": {
-		"message": "Glir over den glitrende middelhavskysten i Monte Carlo! Belle Epoque-kuplene på kasinoet skinte på den terrasserte åssiden over en havn full av glødende yachter i Port Hercule."
-	},
-	"postcard_note_essaouira": {
-		"message": "Essaouira levde virkelig opp til kallenavnet «Windy City» i kveld – de atlantiske vindkastene sørget for en livlig landing. Under sleden vår skinte den gylne Sqala du Port ved siden av rader med knallblå fiskebåter av tre."
-	},
-	"postcard_note_koudougou": {
-		"message": "En varm Sahel-natt i Koudougou! Gårdsplasser med jordhus dekorert med geometriske burkinske mønstre og gamle baobabtrær med brede stammer glødet langs lyktebelyste avenyer av rød leire."
-	},
-	"postcard_note_accra": {
-		"message": "Afehyia Pa fra Accra! På Black Star Square lyste den feiende hvite buen til Independence Arch sterkt under gyldne flomlys ved siden av palmealleer og malte fiskekanoer."
-	},
-	"postcard_note_dakar": {
-		"message": "For en varm atlanterhavskveld i Dakar! De pastellfargede og terrakottafargede husene langs den buede havnen på øya Gorée lyste ved siden av fargerike senegalesiske piroger av tre på det rolige havet."
-	},
-	"postcard_note_lisbon": {
-		"message": "Boa noite fra Lisboa! De utskårne kalksteinsbalkongene og vakttårnene i Belem-tårnet glødet i varmt gyllent lys på bredden av elven Tagus, med 25. april-broen skinnende i bakgrunnen."
-	},
-	"postcard_note_bilbao": {
-		"message": "Eguberri on fra Bilbao! Langs Nervion-elven suste vi forbi den dristige røde porten til La Salve-broen og de glitrende titan-seilene til Guggenheim-museet."
-	},
-	"postcard_note_swansea": {
-		"message": "Nadolig Llawen fra Wales! Ytterst i Swansea Bay ledet det hvitkalkede, åttekantede fyrtårnet Mumbles Lighthouse og den viktorianske piren sleden vår langs den buede promenaden."
-	},
-	"postcard_note_liverpool": {
-		"message": "Liverpools havneområde glødet ved elven Mersey! Søylegangene i rød murstein ved Royal Albert Dock og de storslåtte steinfasadene ved Pier Head reflekteres varmt i vannet."
-	},
-	"postcard_note_edinburgh": {
-		"message": "En kald skotsk natt i Edinburgh! Høyt oppe på den vulkanske Castle Rock holdt de opplyste steinmurene på Edinburgh Castle vakt over de eventyrlig opplyste trærne i Princes Street Gardens."
-	},
-	"postcard_note_dublin": {
-		"message": "God jul fra Dublin! Tre gammeldagse lykter prydet den hvite støpejernsbruen Ha'penny Bridge, som knyttet de historiske gatene i Temple Bar direkte over elven Liffey."
-	},
-	"postcard_note_grytviken": {
-		"message": "Nede i subantarktiske Sør-Georgia glødet den rødmalte polarstasjonen i Grytviken og et forskningsskip i King Edward Cove under taggete, isbrekledde fjelltopper."
-	},
-	"postcard_note_punta_arenas": {
-		"message": "I utkanten av Patagonia i Punta Arenas! Fargerike hus med blikktak i åssiden og de værbitte trepålene på den gamle Loreto-bryggen lyste opp langs Magellanstredet."
-	},
-	"postcard_note_buenos_aires": {
-		"message": "Buenas noches fra Buenos Aires! Nede ved mursteinsbryggene i Puerto Madero strakte den elegante, hvite masten på Puente de la Mujer seg grasiøst over det rolige havnevannet."
-	},
-	"postcard_note_cordoba": {
-		"message": "Parque Sarmiento i Cordoba skinte sterkt i kveld! Faro del Bicentenario ruvet som et gigantisk, glitrende juletre ved siden av jakarandatrær, den hvite buebroen og den rolige lagunen."
-	},
-	"postcard_note_bogota": {
-		"message": "Høyt oppe i Andesfjellene over Bogotá! Vi gled over de fargerike balkongene og de blinkende julelysene i La Candelaria mens taubanen i Monserrate klatret opp til den opplyste helligdommen på bakketoppen."
-	},
-	"postcard_note_coco_solo": {
-		"message": "Ser på skip som passerer gjennom Panamakanalen ved Coco Solo! Sterke, gylne lys lyste opp de massive slusekamrene, med den elegante Atlanterhavsbroen over kanalen i bakgrunnen."
-	},
-	"postcard_note_charleston": {
-		"message": "En lun kveld i Charleston! De pastellfargede georgianske byhusene i Rainbow Row lyste bak palmetrær og vintage gatelykter langs den historiske brosteinsgaten."
-	},
-	"postcard_note_ottawa": {
-		"message": "God jul fra Canadas hovedstad! Fredstårnet og de grønne kobbertakene på Parliament Hill glødet høyt over den frosne Ottawa-elven. På tide med en varm BeaverTail før vi flyr videre."
-	},
-	"postcard_note_toronto": {
-		"message": "God jul fra Toronto! Over det mørke vannet i Ontariosjøen ønsket det ruvende CN Tower og den glødende blå kuppelen på Rogers Centre sleden vår velkommen inn i vinternatten."
-	},
-	"postcard_note_sault_ste_marie": {
-		"message": "Der Lake Superior møter Lake Huron ved Sault Ste. Marie! Den historiske kanalbygningen i rød sandstein og de opplyste stålbuene på International Bridge lyste over den isete elven."
-	},
-	"postcard_note_nashville": {
-		"message": "En harmonisk kveld over Centennial Park i Nashville! De gyllenbelyste klassiske søylene i Parthenon reflekteres i den rolige innsjøen Watauga ved siden av parktrær med lyslenker."
-	},
-	"postcard_note_new_orleans": {
-		"message": "Jazz og juleglede strømmet opp fra French Quarter i New Orleans! Sirlige smijernsbalkonger med bregner og gasslamper skinte mens en gammeldags trikk gled forbi."
-	},
-	"postcard_note_chicago": {
-		"message": "God jul fra Windy City! Selv Rudolf så sitt eget speilbilde i den polerte sølvbuen til Cloud Gate i snødekte Millennium Park under den lyse horisonten i Chicago."
-	},
-	"postcard_note_monterrey": {
-		"message": "Feliz Navidad fra Monterrey! Varme gatelykter fulgte den svingete Paseo Santa Lucia-kanalen forbi den historiske masovnen i Parque Fundidora under Cerro de la Silla."
-	},
-	"postcard_note_guadalajara": {
-		"message": "Varme mariachi-melodier fløt opp fra Guadalajara! De okerfargede buene i Hospicio Cabañas og et utsmykket lysthus i smijern lyste ved siden av rader med blå agave."
-	},
-	"postcard_note_mexico_city": {
-		"message": "Feliz Navidad fra Mexico by! Palacio de Bellas Artes i hvit marmor og den flislagte kuppelen i ringblomst- og smaragdfarger skinte ved siden av julestjerner og lyktbelyste Alameda Central."
-	},
-	"postcard_note_cabo_san_lucas": {
-		"message": "Buenas noches der Stillehavet møter Californiabukta! I Cabo San Lucas førte den gylne sandkurven på Lover's Beach ut til El Arco og kaktuser på klippene."
-	},
-	"postcard_note_el_paso": {
-		"message": "Se på Star on the Mountain som skinner over El Paso! Varme papirlykter lyste opp adobeveggene i ørkenen under den kuperte fjellryggen i Franklin Mountains."
-	},
-	"postcard_note_colorado_springs": {
-		"message": "En kjølig kveld i Rocky Mountains over Colorado Springs! De snødekte røde sandsteinsformasjonene i Garden of the Gods glødet varmt foran majestetiske Pikes Peak."
-	},
-	"postcard_note_boulder": {
-		"message": "Frisk fjelluft over Boulder i Colorado! Julelysene prydet den omsluttende treverandaen til den historiske Chautauqua Dining Hall, rett under de snødekte Flatirons."
-	},
-	"postcard_note_phoenix": {
-		"message": "Vi ble møtt av varme ørkenbriser i Phoenix i Arizona! Gylne papirlykter og høye saguarokaktuser lyste langs hagestiene ved siden av Papago Park med de røde klippene."
-	},
-	"postcard_note_tucson": {
-		"message": "Stjernekikking over Sonoraørkenen i Tucson! Kjempehøye saguarokaktuser med mange armer sto på de steinete skråningene under de glødende hvite teleskopkuplene på åskammen."
-	},
-	"postcard_note_los_angeles": {
-		"message": "Glidende over Hollywood Hills i Los Angeles! Selv Rudolfs røde nese ble med på nattens glød over det ikoniske hvite Hollywood-skiltet, høye palmer og glitrende bylykter."
-	},
-	"postcard_note_las_vegas": {
-		"message": "For et fantastisk show i Las Vegas! Gullbelyste, dansende vannfontener steg opp fra lagunen ved siden av ørkenpalmer med lyslenker og det glødende pariserhjulet."
-	},
-	"postcard_note_yosemite": {
-		"message": "For en fantastisk utsikt over Yosemite Valley! Månebelyste El Capitan, snødekte Half Dome og sølvfargede Bridalveil Fall ruvet over den glødende hytten og Merced-elven."
-	},
-	"postcard_note_san_francisco": {
-		"message": "Klar himmel i kveld over Golden Gate i San Francisco! Vi svevde over Golden Gate-broen mot Alcatraz Island, Coit Tower og den glitrende bysilhuetten over den mørke bukten."
-	},
-	"postcard_note_redding": {
-		"message": "God jul over Sacramento-elven i Redding! Det elegante, hvite spiret og det turkise glassdekket på Sundial Bridge glødet under snødekte Mount Shasta."
-	},
-	"postcard_note_portland": {
-		"message": "Utsikt fra West Hills i Portland i Oregon. Lykter ved månebroen i den japanske hagen og de grønne buene på St. Johns Bridge skinte under Mount Hood."
-	},
-	"postcard_note_lihue": {
-		"message": "Mele Kalikimaka fra Lihue på Kauai! De to hvite båndene til Wailua Falls stupte ned i et jungelbasseng, mens Ninini Point Lighthouse ledet sleden vår langs den palmekledde kysten."
-	}
+  "postcard_mailbox_label": {
+    "message": "Julenissens postkort"
+  },
+  "postcard_flip": {
+    "message": "Snu"
+  },
+  "postcard_flip_to_back": {
+    "message": "Snu for å lese hilsenen"
+  },
+  "postcard_flip_to_front": {
+    "message": "Snu til forsiden"
+  },
+  "postcard_download": {
+    "message": "Last ned postkort"
+  },
+  "postcard_share": {
+    "message": "Del postkort"
+  },
+  "postcard_recipient_name": {
+    "message": "Nissemor"
+  },
+  "postcard_recipient_street": {
+    "message": "Alveveien 123"
+  },
+  "postcard_santa_signature": {
+    "message": "Julenissen"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Ingen postkort ennå! Kom tilbake etter hvert som julenissen besøker steder i verden."
+  },
+  "postcard_note_provideniya": {
+    "message": "Det aller første stoppet i kveld i snøfylte Providenija. Reinsdyret løp rett over Emma Bay mens havnelysene blinket over isen."
+  },
+  "postcard_note_anadyr": {
+    "message": "Selv på den kalde vinternatten lyser de fargerike husene i Anadyr opp med juleglede. Dasher og Dancer er allerede i full gang."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "For en majestetisk utsikt over Avatsjabukta. Vi gled forbi de snødekte vulkanene i Kamtsjatka under et teppe av glitrende stjerner."
+  },
+  "postcard_note_bikini": {
+    "message": "Bytter ut snødrev med varme, turkise laguner! Stjernelyset skinte mykt over den stille korallringen og de palmekledde strendene under sleden."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe fra Majuro! Følger lysbåndet langs den smale korallatollen mellom den rolige lagunen og det store Stillehavet."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri fra Tarawa. Palmebladene rasler i den varme brisen ved ekvator, mens Rudolf leder sleden over de fargerike korallrevene."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa fra lille Funafuti. Lagunen er så rolig i kveld at stjernene ser ut som de flyter på vannet."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni fra lille Atafu! Denne korallringen av kokospalmer omgir den roligste lagunen i Tokelau – reinsdyret sirklet rundt hele landsbyen i én luftig sløyfe."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa fra Apia. Vi ble møtt av varm, tropisk luft og festlige øysanger da vi sirklet over Mount Vaea og havnen."
+  },
+  "postcard_note_suva": {
+    "message": "Bula fra Suva! De frodige, grønne åsene og havnelysene på Fiji så helt magiske ut mens vi delte ut gaver over hele øya."
+  },
+  "postcard_previous": {
+    "message": "Forrige postkort"
+  },
+  "postcard_next": {
+    "message": "Neste postkort"
+  },
+  "postcard_view_all": {
+    "message": "Se alle postkortene"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Tilbake til postkortet"
+  },
+  "postcard_close_mailbox": {
+    "message": "Lukk postkassen"
+  },
+  "postcard_recipient_city": {
+    "message": "8888 Nordpolen"
+  },
+  "postcard_journal_title": {
+    "message": "Julenissens reisedagbok"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Laget med Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Neste stopp er {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} var et så hyggelig stopp! Jeg leverte alle gavene, men ble så distrahert av de deilige godbitene at jeg glemte å ta et postkortbilde. Neste år tar jeg bildet før jeg forsyner meg av kakene!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city} var så fredelig i kveld! Jeg listet meg inn med alle gavene og måtte være så stille at jeg ikke torde å bruke kameraet. Ikke bekymre deg – det står øverst på postkortlisten for neste år!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city} var kjempegøy! Vi elsket å gli over hustakene med gaver, men Rudolf ble så ivrig at han hoppet rett inn i postkortbildet! Bedre lykke med bildet neste år!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} føk forbi i en lystig fei! Reinsdyrene fløy i full fart for å levere alle gavene i tide, så jeg fikk ikke et sekund til å sende postkort. Jeg sparer et ekstra fint frimerke til neste år!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "Jeg hadde så mange gaver på listen for {city} at kameraet ble begravd helt nederst i sleden! Alle gavene kom trygt frem, og neste år skal jeg ha kameraet rett i frakkelommen!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day fra stjerneklare Brisbane! Stålkonstruksjonene på Story Bridge glødet i festlig rødt og grønt over elven da vi fløy forbi Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day fra solfylte – vel, stjerneklare – Sydney! Reinsdyrene prøvde å fly om kapp med en ferge rett under den store Harbour Bridge mens de berømte hvite takseilene lyste opp bukten. Det slår snøfonner glatt!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Cruiser nedover Illawarra-kysten til Wollongong. Det finnes ikke noe som ligner på den feiende kurven til Sea Cliff Bridge, som klamrer seg til den bratte skråningen rett over havbølgene."
+  },
+  "postcard_note_hobart": {
+    "message": "Ned til koselige Hobart i Tasmania. Lagerbygningene i sandstein på Salamanca Place og seilyachtene i havnen glødet varmt under klippene på Mount Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "Varm bris over Darwin Harbour. Havnebåter duppet ved siden av de glødende skurene på Stokes Hill Wharf denne milde kvelden i Northern Territory."
+  },
+  "postcard_note_singapore": {
+    "message": "For et varmt, tropisk stopp i Singapore! Reinsdyrene klarte ikke å ta øynene fra de gigantiske tårnene med skip på toppen og de glødende, treformede tårnene nede ved bukten. Glemte nesten at det er vinter hjemme!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "God høytid fra Kuala Lumpur! For en bysilhuett – de ikoniske tvillingtårnene, utsiktstårnet på høyden og det slanke, skyhøye spiret reiste seg over de grønne byparkene."
+  },
+  "postcard_note_astana": {
+    "message": "Salem fra Astana. Den gylne kulen på toppen av det hvite Baiterek-tårnet og det store teltet Khan Shatyr glitrer over den frosne Ishim-elven i kveld."
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar fra varme Mumbai! Vi suste rett forbi den store steinbuen Gateway of India mens trebåter drev rolig over bukten. Byttet nesten ut den tykke røde frakken min med en sommerskjorte!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "For et fantastisk syn i Agra. De elfenbenshvite marmorkuplene på Taj Mahal gløder svakt under stjernene og reflekteres i det stille bassenget med sypresser nedenfor."
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba fra Tbilisi. De utskårne trebalkongene på klippene, de varme mursteinskuplene til svovelbadene og den glødende Fredsbroen ser magiske ut langs elven Mtkvari."
+  },
+  "postcard_note_tehran": {
+    "message": "Salam fra Teheran. Under de snødekte Alborz-fjellene lyser den feiende hvite buen til Azadi-tårnet, det høye Milad-tårnet og Tabiat Park-broen på bakketoppen opp vinterhimmelen."
+  },
+  "postcard_note_moscow": {
+    "message": "Privet fra snødekte Moskva. Gylne julelys rammet inn de glødende søylene på Bolsjojteateret – vi kunne nesten høre Nøtteknekkeren-balletten sveve ut i vinternatten."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privet fra snøfylte St. Petersburg. Over den frosne Gribojedov-kanalen sto de fire gyllenvingede grifene på Bankbroen vakt ved siden av den gule Assignasjonsbanken – selv reinsdyret beundret vingene deres."
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera fra Thessaloniki! Vi suste langs strandpromenaden forbi det gamle hvite steintårnet og fikk øye på en trebåt pyntet med festlys ute på bukten. Elsker den greske tradisjonen!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba fra Istanbul, der to kontinenter møtes. Vi svevde over Bosporos, forbi den koniske steintoppen på Galatatårnet, Jomfrutårnet på en øy, en klassisk grønn og hvit ferge og den opplyste broen."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona fra Johannesburg. Frodige grønne sommertrær sto langs gatene i sentrum mens sleden vår gled over de to skråstagbroene på Nelson Mandela-broen og den lyse bysilhuetten."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit fra Cape Town! Det flate Taffelfjellet reiste seg stolt under sommerstjernene bak det røde viktorianske klokketårnet, det opplyste pariserhjulet og båtene langs den yrende havnepromenaden."
+  },
+  "postcard_note_palermo": {
+    "message": "En storslått siciliansk kveld i Palermo. De nyklassisistiske søylene og kuppelen til Teatro Massimo skinte under gylne flomlys, med den steinete odden Monte Pellegrino som reiste seg ved havet."
+  },
+  "postcard_note_venice": {
+    "message": "Glir over Canal Grande i Venezia. Den hvite steinbuen på Rialtobroen og fargerike venetianske gotiske palasser glitret i vannet, mens gondoler opplyst av lykter fløt under."
+  },
+  "postcard_note_split": {
+    "message": "Langs Splits palmekantede Riva-promenade reflekteres de gamle hvite kalksteinsarkadene i Diokletians palass og trebåtene i havnen som gull i det rolige Adriaterhavet."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Reinsdyret elsket å fly over Bory-slottet i Székesfehérvár. De romantiske steinarkadene og tårnene med terrakottatak glitret blant snøtunge eviggrønne trær denne frostfylte ungarske natten."
+  },
+  "postcard_note_bratislava": {
+    "message": "Svever over Donau i Bratislava. De fire hjørnetårnene på det hvitkalkede Bratislava-slottet skinte på den snødekte åsen rett ved siden av den futuristiske UFO-broen."
+  },
+  "postcard_note_prague": {
+    "message": "Prahas sjarm med hundre spir var i full ferieglød. Gamle, gylne gatelykter lyste opp sandsteinsbuene på Karlsbroen og det gotiske brotårnet i gamlebyen over den islagte Vltava."
+  },
+  "postcard_note_katowice": {
+    "message": "Se – en flyvende tallerken til på nattehimmelen. Katowices ikoniske, skråstilte Spodek-arena lyste i gull, blågrønt og fiolett ved siden av de snødekte torgene i kultursonen."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten fra Berlin. På snødekte Pariser Platz lyste varme flomlys opp de seks sandsteinssøylene og den grønne Kvadrigaen med fire hester på Brandenburger Tor, ved siden av lindetrær med julebelysning."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin fra Hamburg ved Elben. Den bølgeformede glasskronen på Elbphilharmonie og kanalene med lagerbygninger i rød murstein i Speicherstadt lyste opp den kalde vinternatten."
+  },
+  "postcard_note_copenhagen": {
+    "message": "God jul og ren vinterhygge i København. Fargerike byhus med gavler fra 1600-tallet og klassiske treskip langs Nyhavn-kanalen med varme julelys."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk Kerstfeest fra Amsterdam. Sykler sto på rekke og rad på den mursteinsbelagte kanalbroen med lyslenker, mens smale hus med trappegavler og glødende kanalbåter glitret under sleden vår."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir fra Paris! Vi strøk over steinbroene over Seinen, smatt forbi det høye, mørke Eiffeltårnet og kjente duften av varmt bakverk stige opp fra hustakene. Ikke si til alvene at jeg kikket!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Som et slott som stiger opp fra stjernene. Mont Saint-Michels middelalderske steinmurer og klynger av skifertak reflekteres i den speillignende tidevannsbukten i Normandie under sleden vår."
+  },
+  "postcard_note_london": {
+    "message": "God høytid fra London! Selv Dasher sakket farten for å beundre Tower Bridge, opplyst i blått og gull over Themsen rett ved de gamle steinmurene til Tower of London."
+  },
+  "postcard_note_belfast": {
+    "message": "God høytid fra Belfast! Nede på de historiske beddingene ved Belfast Lough glimtet de skarpe sølvbaugene langs vannkanten i varmt gull og vinterblått."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "Sao Paulo vet hvordan man lyser opp en sommerkveld. Den ikoniske X-formede pylonen og de kryssende dekkene på Estaiada-broen glitret i julefarger over Pinheiros-elven."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Flyvende over den fantastiske byen Rio de Janeiro. Lysende taubanevogner gled opp til Sukkertoppen, mens hvite seilbåter og den palmekantede Botafogo-bukten glitret under stjernene."
+  },
+  "postcard_note_manaus": {
+    "message": "Midt i hjertet av Amazonas i Manaus. Det korallrosa Teatro Amazonas og den grønn- og gullflislagte kuppelen skinte over bølgende mosaikksteiner på plassen og gigantiske Victoria-vannliljer."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Høyt oppe i de peruanske Andesfjellene over Machu Picchu. De gamle steinterrassene fra inkatiden og den bratte, grønne toppen av Huayna Picchu så magiske ut under den stjerneklare fjellhimmelen."
+  },
+  "postcard_note_washington": {
+    "message": "En fredelig vinternatt over Tidal Basin i Washington, D.C. Den hvite marmorsøylen til Jefferson Memorial reflekteres i det rolige vannet ved siden av kirsebærtrær med lyslenker."
+  },
+  "postcard_note_asbury_park": {
+    "message": "En frisk bris på den snødekte Jersey Shore i Asbury Park. Klassiske globuslamper lyste opp trepromenaden som førte til Convention Hall-arkaden med kobbertak over Atlanterhavets brenninger."
+  },
+  "postcard_note_new_york": {
+    "message": "Hei fra New York! Jeg lettet på luen til Frihetsgudinnens lysende fakkel i havnen idet hele Manhattans silhuett lyste opp i rødt og grønt foran oss. Travel natt i storbyen!"
+  },
+  "postcard_note_newport": {
+    "message": "Bølger slo mot den snødekte Cliff Walk i Newport i Rhode Island. Høyt oppe på klippen ved havet skinte de store kalksteinsbuene på herskapshuset The Breakers med et varmt, gyllent lys."
+  },
+  "postcard_note_boston": {
+    "message": "Koselig julesjarm i Boston. Snødekte brostein på Acorn Street i Beacon Hill glødet under gasslamper i støpejern, rekkehus i rød murstein og festlige dørkranser."
+  },
+  "postcard_note_burlington": {
+    "message": "Ren vintermagi i Vermont i nærheten av Burlington. En klassisk, rød, overbygd trebro glødet med varmt lyktelys over en frossen bekk under de snødekte Green Mountains."
+  },
+  "postcard_note_maine": {
+    "message": "Vi styrer sleden langs den kuperte kysten i Portland i Maine. Det historiske fyrtårnet Portland Head Light og fyrvokterboligen med rødt tak lyste fra snødekte granittklipper over bølgene i Atlanterhavet."
+  },
+  "postcard_note_quebec_city": {
+    "message": "God høytid fra snødekte Québec by! De storslåtte grønne kobbertårnene over gamlebyen og den opplyste akebakken i tre på Dufferin Terrace skinte høyt over den islagte St. Lawrence-elven."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel fra Montreal. Ute på Parc Jean-Drapeau glødet den gigantiske stålgitterkulen til Biosphere i smaragd og gull ved siden av en frossen skøytedam og Jacques Cartier-broen."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Tilbake i det høye Arktis over Iqaluit. En inukshuk av stein sto vakt på en snødekt åsrygg under grønne bånd av nordlys over fargerike hus og havisen i Frobisher Bay."
+  },
+  "postcard_note_kingston": {
+    "message": "En kald natt der Lake Ontario møter St. Lawrence i Kingston. De runde kalksteinsveggene til det historiske Murney Tower skinte på den snødekte haugen ved den islagte innsjøen."
+  },
+  "postcard_note_roswell": {
+    "message": "Er vi de eneste som flyr over Roswell i kveld? Reinsdyrene fniste av bygningen som ser ut som en flygende tallerken, og de grønne gatelyktene som ser ut som romvesener, der nede. Det er best å holde seg i bevegelse!"
+  },
+  "postcard_note_seattle": {
+    "message": "Søvnløs og glitrende i Seattle! Det glødende tårnet med tallerken på toppen, de elegante hvite buene og en grønn og hvit ferge skinte over Elliott Bay."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora fra Tāmaki Makaurau! Vi styrte sleden forbi det høye byspiret opplyst i rødt og grønt, den glitrende bysilhuetten og travle Waitematā Harbour, med seilbåter fortøyd utover bukten."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Frisk sjøluft i Vladivostok! Det lille, hvite Tokarevsky-fyrtårnet lyste på tuppen av den snødekte odden, mens de fjerne tårnene på Russky-broen blinket langt borte over sundet."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa fra subtropiske Chichi-jima! Comet fikk øye på et par knølhvaler som hoppet i Futami-bukten nedenfor utkikkspunktet i tre på toppen av åsen."
+  },
+  "postcard_note_melbourne": {
+    "message": "På tur langs Yarra-elven i Melbourne! En grønn, gammeldags trikk skranglet over Princes Bridge fra Flinders Street Station mot det glødende spiret på Arts Centre."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam fra krydderøya Ambon! De knallrøde tårnene på Merah Putih-broen lyste over Ambon-bukten, rett over utliggerkanoene av tre."
+  },
+  "postcard_note_fuji": {
+    "message": "For en fantastisk vinternatt over Fuji-fjellet! Den snødekte toppen speiles rent som Sakasa-Fuji opp ned i det stille vannet i Kawaguchiko-sjøen ved siden av varme vertshus ved innsjøen."
+  },
+  "postcard_note_yokohama": {
+    "message": "Svever over Minato Mirai-havneområdet i Yokohama! Det gigantiske pariserhjulet, Red Brick Warehouse og det seilformede hotellet lyste opp vinterbukten."
+  },
+  "postcard_note_pyongyang": {
+    "message": "En klar og bitende kald natt idet vi gled over Pyongyang! Langs den frosne Taedong-elven sto de buede takene på den historiske Taedong-porten og lampene på Okryu-broen stille i vintersnøen."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr – selv reinsdyrene kjente den sibirske frosten på minus førti i Yakutsk. Rimkledde trær, gamlebyens tretårn og det strålende opplyste TV-tårnet glitret over de snødekte bykvartalene."
+  },
+  "postcard_note_irkutsk": {
+    "message": "For en koselig vinternatt i Irkutsk! De hvite trelemmene på de historiske tømmerhusene i 130. kvartal glødet varmt langs den snødekte gaten som var opplyst av lykter."
+  },
+  "postcard_note_chongqing": {
+    "message": "For en blendende fjellby i Chongqing! De lagdelte trehusene på påler i Hongya-grotten, som er bygget rett inn i den bratte klippen langs Jialing-elven, skinte ved siden av den røde Qiansimen-broen da vi fløy forbi."
+  },
+  "postcard_note_shanghai": {
+    "message": "Svever høyt over Huangpu-elven i Shanghai! De historiske steinfasadene i The Bund og de futuristiske tårnene i Pudong glitret over vannet."
+  },
+  "postcard_note_changsha": {
+    "message": "Flyr over Xiang-elven i Changsha på en kald vinternatt. Nedenfor gløder den gyllenbelyste Du Fu-paviljongen og Wangjiang-paviljongen på Orange Isle om kapp med festfyrverkeri og Yuelu-fjellet."
+  },
+  "postcard_note_kowloon": {
+    "message": "Syng Daan Faai Lok fra Kowloon! En tradisjonell djunke med røde seil gled over Victoria Harbour, rett forbi det historiske klokketårnet i murstein ved vannkanten."
+  },
+  "postcard_note_taipei": {
+    "message": "Varme julehilsener fra Taipei! Vi klatret over de frodige trebregnene på Elephant Mountain og beundret alle de åtte glødende bambuslagene i Taipei 101 som reiste seg over byen."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal fra Bali! Varme steinlykter lyste opp en utskåret, delt Candi Bentar-port som rammet inn den fredelige toppen av Mount Agung under den stjerneklare øyhimmelen."
+  },
+  "postcard_note_broome": {
+    "message": "For et magisk syn over Roebuck Bay i Broome! Staircase to the Moon glitret som en gyllen stige over vannet ved siden av de røde klippene og perlebåtene."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Vi måtte selvfølgelig besøke Christmasøya! Knallrøde krabber kravlet langs den lyktbelyste stien over Flying Fish Cove."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Varme hilsener fra Ho Chi Minh-byen! Vi la oss lavt langs den luftige bredden av Saigon-elven for å beundre det lotusformede tårnet og den skyhøye, lysende helikopterplattformen over bysilhuetten."
+  },
+  "postcard_note_lhasa": {
+    "message": "Høyt oppe i de stjerneklare Himalaya-fjellene over Lhasa. De skrå, hvit- og rødmalte veggene til Potalapalasset reiste seg over den snødekte Potala Square og fjerne fjelltopper."
+  },
+  "postcard_note_bishkek": {
+    "message": "Salam fra Bisjkek! Vi fløy over det snødekte Ala-Too-torget, der det opplyste Manas-monumentet og museet i hvit marmor lå under de ruvende Kyrgyz Ala-Too-toppene."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom fra Dusjanbe! Vi fløy forbi Navruz-palassets store rotunde med søyler og den brede, ribbete turkise kuppelen som skinner ved siden av lysthusene ved innsjøen og de snødekte Hissar-åsene."
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste fra verdens tak! Selv Prancer måtte klatre ekstra høyt for å komme seg over snødekte Mount Everest, over de små gule ekspedisjonsteltene i Base Camp."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee fra Chiang Mai! Papirlanterner svevde oppover mot åsene i nord, mens små lotuslys fløt forbi Tha Phae-porten i rød murstein."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab fra Karachi! Varme hagelykter lyser opp de rosa og gule steinkuplene på Mohatta-palasset, som ligger blant palmealleer og rolige plener i Clifton."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab fra Islamabad! Under de grønne Margalla-åsene ligger Pakistan-monumentet med sine blomstrende granittblader og utsikt over den rolige Rawal-innsjøen."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom fra Samarkand! De turkise mosaikkuplene og de høyreiste, flislagte buene på Registan-plassen glitret som juveler langs den gamle Silkeveien. Selv Rudolf stoppet opp for å ta inn synet!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba fra Abu Dhabi! Ikke et snøfnugg i sikte – bare varm bris fra bukten, storslåtte gylne kupler og høye blå glasstårn langs vannkanten. Reinsdyrene elsket pausen fra snøen!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Hilsen fra Saint-Denis! Pastellfargede kreolske verandaer langs den palmekantede Barachois-promenaden glødet varmt under de bratte vulkanklippene i La Montagne ved Det indiske hav."
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Hei fra de subantarktiske Prince Edwardøyene! Sterkt oransje forskningshytter forbundet med gangbroer av tre sto varme og lune under snødekte Mascarin Peak."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama fra Taolagnaro! Vifteformede ravenala-palmer og et hvitt fyrtårn på en odde rammer inn piroger av tre under grønne Pic Saint Louis."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana fra Antananarivo! Høyt oppe på åsen lå det firetårnede steinslottet Rova med utsikt over mursteinshusene i åssiden og jakarandatrærne ved Anosy-innsjøen."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo fra Nairobi! På savannens gress i Nairobi nasjonalpark stoppet to sjiraffer under akasietrærne med det terrakottafargede KICC-tårnet og bysilhuetten rett bak seg."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Hjem, kjære polarsirkel! Grønt nordlys lyste over den snødekte skogen i Lappland mens Dasher ledet oss forbi de bratte, kjegleformede tretakene, de varme tømmerhyttene og lyktesøylene på landsbytorget i Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Sørhavnen i Helsinki glitret av høytidsstemning! De lysende bodene på Salutorget og det festpyntede grantreet skinte ved siden av det opplyste pariserhjulet og en gul finsk isbryter i den islagte bukten."
+  },
+  "postcard_note_tartu": {
+    "message": "For en koselig vinternatt på snødekte Raekoja plats i Tartu! Det lakserosa rådhuset og klokketårnet glødet varmt over gamlebyens festpyntede markedspaviljonger i tre og et opplyst grantre."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku-hilsener fra Riga! Rådhusplassen så ut som en julefortelling, med de trappeformede terrakottagavlene på Svarthodenes hus opplyst ved siden av et muntert grantre i snøen."
+  },
+  "postcard_note_kaunas": {
+    "message": "Der elvene Nemunas og Neris møtes, glødet det runde tårnet i rød murstein på Kaunas slott og de snødekte gavlene i gamlebyen som varme glør i den litauiske vinternatten."
+  },
+  "postcard_note_gomel": {
+    "message": "Høyt over den frosne Sozj-elven skinte det gylne, nyklassisistiske Rumjantsev-Paskevitsj-palasset og klokketårnet over de snødekte parkterrassene og den buede elvebroen i Homjel."
+  },
+  "postcard_note_odessa": {
+    "message": "Vinterhilsen fra Odesa! Vi gled stille over Teatralna-plassen mens knasende snø dekket buene og den grønne kobberkuppelen til operahuset."
+  },
+  "postcard_note_beirut": {
+    "message": "Vintermagi like utenfor Beirut! Vi krysset Libanons snødekte topper og svevde over Baalbek, der seks ruvende romerske søyler og Bacchus-tempelet reiste seg høyt over de tette, snødekte hustakene nedenfor."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba fra Damaskus! Duften av appelsiner drev opp fra en tradisjonell stripete ablaq-stein gårdsplass og dens åttekantede fontene, med tusenvis av varme huslys som prikker på Jabal Qasioun bak."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Når man ser over dalen fra Montefiore-vindmøllen i hvit stein og de rødmalte hyttene i Mishkenot Sha'ananim, skinner de gamle gyldne kalksteinsvollene og de firkantede tårnene i citadellet i natten."
+  },
+  "postcard_note_alexandria": {
+    "message": "For et syn langs Alexandrias østlige havn! Den glødende, skråstilte skiven til Bibliotheca Alexandrina og det gylne Qaitbay-citadellet skinte over bukten forbi duppende fiskebåter av tre."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún fra Lagos! Luften var fylt av julestemning mens sleden vår gled over de gylne kablene på Lekki-Ikoyi Link Bridge, som forbinder Ikoyi og Lekki, mot den lyse horisonten på Victoria Island."
+  },
+  "postcard_note_abuja": {
+    "message": "Aso Rocks massive granittkuppel tårnet under stjernene mens vi svevde over den elegante, hvite, H-formede Abuja City Gate og de glødende fontenene i Millennium Park."
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet fra Tirana! Festlysene klatret opp trappene til Tirana-pyramiden ved siden av lyktebelyste boulevarder og det snødekte fjellet Dajti."
+  },
+  "postcard_note_belgrade": {
+    "message": "Snøfylte hilsener fra Beograd! Vi fløy forbi det opplyste barokke klokketårnet og murvollene til Kalemegdan-festningen med utsikt over Sava-elven og det glødende spiret på Ada-broen."
+  },
+  "postcard_note_salzburg": {
+    "message": "Glade jul, snøfylte jul i Salzburg! Høyt over de pastellfargede fasadene ved elven Salzach glimtet de hvitkalkede murene til Hohensalzburg festning mot alpetoppene."
+  },
+  "postcard_note_stockholm": {
+    "message": "Glir over det iskalde vannet i Stockholm! De gylne tre kronene på toppen av det røde mursteinstårnet på Stockholms rådhus skinte over steinbroen mot de varme gavlene i Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "For en eventyrlig dal i Luxembourg by! Steinbuene i Casemates du Bock lyste høyt oppe på den snødekte klippen over husene med skifertak i Grund langs elven Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir fra Monte Carlo! Vi gled rett over det gamle palasset oppe på den store klippen og talte dusinvis av hvite båter som duvet nede i Port Hercule. Ikke en eneste istapp i sikte!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira levde virkelig opp til kallenavnet «Windy City» i kveld – de atlantiske vindkastene sørget for en livlig landing. Under sleden vår skinte den gylne Sqala du Port ved siden av rader med knallblå fiskebåter av tre."
+  },
+  "postcard_note_koudougou": {
+    "message": "En varm Sahel-natt i Koudougou! Gårdsplasser med jordhus dekorert med geometriske burkinske mønstre og gamle baobabtrær med brede stammer glødet langs lyktebelyste avenyer av rød leire."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa fra Accra! På Black Star Square lyste den feiende hvite buen til Independence Arch sterkt under gyldne flomlys ved siden av palmealleer og malte fiskekanoer."
+  },
+  "postcard_note_dakar": {
+    "message": "For en varm atlanterhavskveld i Dakar! De pastellfargede og terrakottafargede husene langs den buede havnen på øya Gorée lyste ved siden av fargerike senegalesiske piroger av tre på det rolige havet."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite fra Lisboa! De utskårne kalksteinsbalkongene og vakttårnene i Belem-tårnet glødet i varmt gyllent lys på bredden av elven Tagus, med 25. april-broen skinnende i bakgrunnen."
+  },
+  "postcard_note_bilbao": {
+    "message": "God høytid fra Bilbao! Langs Nervión-elven suste vi forbi den dristige røde portalen til La Salve-broen og de skimrende titankurvene som glimtet langs vannkanten."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen fra Wales! Ytterst i Swansea Bay ledet det hvitkalkede, åttekantede fyrtårnet Mumbles Lighthouse og den viktorianske piren sleden vår langs den buede promenaden."
+  },
+  "postcard_note_liverpool": {
+    "message": "Liverpools havneområde glødet ved elven Mersey! Søylegangene i rød murstein ved Royal Albert Dock og de storslåtte steinfasadene ved Pier Head reflekteres varmt i vannet."
+  },
+  "postcard_note_edinburgh": {
+    "message": "En kald skotsk natt i Edinburgh! Høyt oppe på den vulkanske Castle Rock holdt de opplyste steinmurene på Edinburgh Castle vakt over de eventyrlig opplyste trærne i Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "God høytid fra Dublin! Tre gammeldagse lykter kronet den hvite støpejernsbuen på Ha'penny Bridge, som fører rett fra de historiske gatene i Temple Bar over elven Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "Nede i subantarktiske Sør-Georgia glødet den rødmalte polarstasjonen i Grytviken og et forskningsskip i King Edward Cove under taggete, isbrekledde fjelltopper."
+  },
+  "postcard_note_punta_arenas": {
+    "message": "I utkanten av Patagonia i Punta Arenas! Fargerike hus med blikktak i åssiden og de værbitte trepålene på den gamle Loreto-bryggen lyste opp langs Magellanstredet."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches fra Buenos Aires! Nede ved mursteinsbryggene i Puerto Madero strakte den elegante, hvite masten på Puente de la Mujer seg grasiøst over det rolige havnevannet."
+  },
+  "postcard_note_cordoba": {
+    "message": "Parque Sarmiento i Córdoba skinte sterkt i kveld! Faro del Bicentenario ruvet som et gigantisk, glitrende høytidstre ved siden av jakarandatrærne, den hvite buebroen og den stille lagunen."
+  },
+  "postcard_note_bogota": {
+    "message": "Høyt oppe i Andesfjellene over Bogotá! Vi gled over de fargerike balkongene og blinkende alumbrados i La Candelaria mens taubanen til Monserrate klatret opp mot den opplyste toppen."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Ser på skip som passerer gjennom Panamakanalen ved Coco Solo! Sterke, gylne lys lyste opp de massive slusekamrene, med den elegante Atlanterhavsbroen over kanalen i bakgrunnen."
+  },
+  "postcard_note_charleston": {
+    "message": "En lun kveld i Charleston! De pastellfargede georgianske byhusene i Rainbow Row lyste bak palmetrær og vintage gatelykter langs den historiske brosteinsgaten."
+  },
+  "postcard_note_ottawa": {
+    "message": "God høytid fra Canadas hovedstad! Fredstårnet og de grønne kobbertakene på Parliament Hill glødet høyt over den frosne Ottawa-elven. På tide med et varmt vinterbakverk før vi flyr videre!"
+  },
+  "postcard_note_toronto": {
+    "message": "Kjølig natt over Toronto! Vi fulgte det høye nåletårnet og den lysende blå stadionkuppelen rett inn fra Ontariosjøen. Hvert eneste tak har et dryss av snø – mitt favorittvær!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Der Lake Superior møter Lake Huron ved Sault Ste. Marie! Den historiske kanalbygningen i rød sandstein og de opplyste stålbuene på International Bridge lyste over den isete elven."
+  },
+  "postcard_note_nashville": {
+    "message": "En harmonisk kveld over Centennial Park i Nashville! De gyllenbelyste klassiske søylene i Parthenon reflekteres i den rolige innsjøen Watauga ved siden av parktrær med lyslenker."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Jazz og juleglede strømmet opp fra French Quarter i New Orleans! Sirlige smijernsbalkonger med bregner og gasslamper skinte mens en gammeldags trikk gled forbi."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, de tuller ikke når de kaller byen «Vindbyen»! Vi fløy lavt over broene på den islagte Chicago-elven mens jeg holdt fast i luen med begge hender. Godt Rudolf ikke bryr seg om litt vind!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad fra Monterrey! Varme gatelykter fulgte den svingete Paseo Santa Lucia-kanalen forbi den historiske masovnen i Parque Fundidora under Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Varme mariachi-melodier fløt opp fra Guadalajara! De okerfargede buene i Hospicio Cabañas og et utsmykket lysthus i smijern lyste ved siden av rader med blå agave."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad fra Mexico by! Palacio de Bellas Artes i hvit marmor og den flislagte kuppelen i ringblomst- og smaragdfarger skinte ved siden av julestjerner og lyktbelyste Alameda Central."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches der Stillehavet møter Californiabukta! I Cabo San Lucas førte den gylne sandkurven på Lover's Beach ut til El Arco og kaktuser på klippene."
+  },
+  "postcard_note_el_paso": {
+    "message": "Se på Star on the Mountain som skinner over El Paso! Varme papirlykter lyste opp adobeveggene i ørkenen under den kuperte fjellryggen i Franklin Mountains."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "En kjølig kveld i Rocky Mountains over Colorado Springs! De snødekte røde sandsteinsformasjonene i Garden of the Gods glødet varmt foran majestetiske Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Frisk fjelluft over Boulder i Colorado! Julelysene prydet den omsluttende treverandaen til den historiske Chautauqua Dining Hall, rett under de snødekte Flatirons."
+  },
+  "postcard_note_phoenix": {
+    "message": "Vi ble møtt av varme ørkenbriser i Phoenix i Arizona! Gylne papirlykter og høye saguarokaktuser lyste langs hagestiene ved siden av Papago Park med de røde klippene."
+  },
+  "postcard_note_tucson": {
+    "message": "Stjernekikking over Sonoraørkenen i Tucson! Kjempehøye saguarokaktuser med mange armer sto på de steinete skråningene under de glødende hvite teleskopkuplene på åskammen."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Hei fra Los Angeles! Jeg vinket til det store observatoriet med grønn kuppel oppe i de palmekledde åsene – håper ingen så sleden vår gjennom teleskopet! Bylysene strekker seg uendelig langt der nede."
+  },
+  "postcard_note_las_vegas": {
+    "message": "For et fantastisk show i Las Vegas! Gullbelyste, dansende vannfontener steg opp fra lagunen ved siden av ørkenpalmer med lyslenker og det glødende pariserhjulet."
+  },
+  "postcard_note_yosemite": {
+    "message": "For en fantastisk utsikt over Yosemite Valley! Månebelyste El Capitan, snødekte Half Dome og sølvfargede Bridalveil Fall ruvet over den glødende hytten og Merced-elven."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Klar himmel i kveld over Golden Gate i San Francisco! Vi svevde over Golden Gate-broen mot Alcatraz Island, Coit Tower og den glitrende bysilhuetten over den mørke bukten."
+  },
+  "postcard_note_redding": {
+    "message": "God jul over Sacramento-elven i Redding! Det elegante, hvite spiret og det turkise glassdekket på Sundial Bridge glødet under snødekte Mount Shasta."
+  },
+  "postcard_note_portland": {
+    "message": "Utsikt fra West Hills i Portland i Oregon. Lykter ved månebroen i den japanske hagen og de grønne buene på St. Johns Bridge skinte under Mount Hood."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha fra Lihue på Kauai! Rudolf bremset helt ned for å se tvillingfossene i Wailua Falls plaske ned i en jungelkulp omgitt av palmer. Kanskje jeg trenger en liten strandlur etter denne ruten!"
+  },
+  "postcard_note_wellington": {
+    "message": "Ikke engang vind i kveld i Wellington! Reinsdyrene løp om kapp med den lille røde kabelbanen rett opp de grønne åsene over havnen. Vi vant med en neselengde!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Nå føles det akkurat som hjemme i Antarktis! Vi leverte varme julegodbiter på McMurdo-stasjonen mens reinsdyrene stirret på de gigantiske isfjellene."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir fra Nouméa! De høye trepaviljongene på Tjibaou Cultural Centre så ut som gigantiske vevde lykter. Selv reinsdyrene la hodet på skakke!"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Over snødekte Sakhalin nå. Rett ved kanten av Juzjno-Sakhalinsk klatret skigondoler opp fjellet over bykvartalene. Ser ut som en flott akebakke!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Vinket hei til Port Moresby! Omgitt av høye palmer i Waigani så det buede taket på Parliament Haus storslått ut mot nattehimmelen."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo fra Busan! Den enorme Gwangan-broen med to dekk lyste opp hele bukten for oss, helt fra Gwangalli-stranden til tårnene i Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa fra Tokyo! Det høye oransjerøde tårnet lyste opp hele bysilhuetten som et gigantisk høytidslys rett over parktrærne. Millioner av hustak her – godt reinsdyrene er raske!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo fra snødekte Seoul! Vi fløy forbi det glødende utsiktstårnet på høyden og fulgte den gamle festningsmuren i stein som slynget seg langs det furukledde Namsan-fjellet over byen."
+  },
+  "postcard_note_hohhot": {
+    "message": "Kald nordavind i Hohhot! Vi passerte runde, hvite jurter og det vingeformede Inner Mongolia Museum under snødekte topper, og vi skulle ønske vi hadde tid til varm melkete og shaomai."
+  },
+  "postcard_note_xian": {
+    "message": "Røde papirlanterner overalt i det gamle Xi'an! Vi fløy rett langs den gigantiske bymuren av stein og over til klokketårnet. Vanskelig å overse fra luften!"
+  },
+  "postcard_note_baguio": {
+    "message": "Fin og kjølig fjelluft i Baguio! Furutrærne rundt Burnham Park Lagoon er alle pakket inn i julelys, og reinsdyret stirret på de små svanebåtene."
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko fra Manila! Store stjerneformede parol-lykter lyste opp veien over Intramuros, mens en fargerik jeepney rullet nedover brosteinene nedenfor."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko fra Cebu! Vi så stjerneformede parol-lykter som hang i de store akasietrærne på Plaza Independencia, rett utenfor det gamle fortet San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Godt og varmt i kveld i nærheten av Muara i Brunei! Vi kjørte langs den enorme Sultan Haji Omar 'Ali Saifuddien-broen over Brunei-bukten. Reinsdyrene elsket å fly ved siden av alle brolysene."
+  },
+  "postcard_note_perth": {
+    "message": "Nydelig sommerkveld i Perth! Vi svingte forbi de buede, hvite buene på Elizabeth Quay-broen, rett foran den lyse bysilhuetten."
+  },
+  "postcard_note_siem_reap": {
+    "message": "En varm tropisk natt i Siem Reap! Vi fløy rett over de fem steintårnene i Angkor Wat og så dem reflektert i den rolige vollgraven nedenfor. For et syn!"
+  },
+  "postcard_note_kunming": {
+    "message": "Hilsen fra Kunming, byen med evig vår! Selv i desember føles det mildt her nede mens vi flyr over de utskårne Golden Horse- og Jade Rooster-buegangene."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar fra Kolkata! Den enorme Howrah-broen i stål lyste opp under oss da vi krysset Hooghly-elven forbi Prinsep Ghat og elvebåter av tre."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba fra Yangon! Jeg fikk øye på den gylne kongelige lekteren til Karaweik Hall ute på Kandawgyi-sjøen, mens varme lykter sto på rekke og rad langs trepromenaden nedenfor."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Rolig havbris over Diego Garcia! Reinsdyrene nøt en fredelig strekning over den turkise korallagunen og de svaiende kokospalmene."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan fra Galle! Det hvite fyrtårnet på toppen av de gamle steinmurene i Galle Fort ledet sleden vår langs de varme terrakottatakene ved kysten."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Oppe i de kjølige åsene i Mussoorie! Koselige hytter i åssiden og en taubane lå rett under de snødekte Garhwal-Himalayafjellene. Det minner meg om landsbyen vår i nord!"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Forbi eldgamle dinosaurspor og legendarisk hesteland til Asjkhabad! Vi fløy over boulevarder i hvit marmor, gullfontener og et stjerneinnrammet pariserhjul ved Kopet Dag-fjellene."
+  },
+  "postcard_note_samara": {
+    "message": "Jeg har nettopp feid langs den snødekte Volga i Samara! Det høye, hvite Ladya-seilbåtmonumentet sto opplyst av varme lykter overfor de frostige Zhiguli-åsene."
+  },
+  "postcard_note_baghdad": {
+    "message": "Klar ørkenhimmel over Bagdad! Vi fløy over de opplyste mursteinsbuene og det høye klokketårnet i Al-Qishla, med palmehager og en lys bro over elven Tigris."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Snøfylt natt langs Don i Rostov-na-Donu! Reinsdyrene så to ganger på den hvite, skipsformede elvestasjonen rett ved siden av den høye Voroshilovsky-broen!"
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut fra snøfylte Cluj-Napoca. Jeg trakk skjerfet tett rundt meg da vi fløy over Cetățuia-åsen. Nede på Unirii-plassen pekte det høye spiret på St. Michael-kirken rett opp mot sleden vår."
+  },
+  "postcard_note_sorrento": {
+    "message": "Jeg kunne lukte ferske sitroner som drev rett opp fra Sorrentos klipper! Nede i den lille viken Marina Grande ble vi ønsket velkommen av pastellfargede hus og fiskebåter."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale fra Roma! Vi suste rett mellom Konstantinbuen og de store steinbuene i Colosseum. Reinsdyrene følte seg som romerske keisere i kveld!"
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste fra Vatikanstaten! Vi fløy forsiktig over Peterskirken og det store torget og fikk øye på det høye juletreet som sto rett ved siden av obelisken."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike fra Ljubljana! Snøen dekket alle de tre buede steinbroene på Triple Bridge over elven Ljubljanica, og førte oss rett inn på Prešeren-plassen."
+  },
+  "postcard_note_lucerne": {
+    "message": "Frisk sveitsisk luft i Luzern! Med det snødekte fjellet Pilatus bak oss fløy vi rett over den opplyste kapellbroen i tre og det åttekantede vanntårnet ved elven Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, krydret pepperkake fylte den snøfylte luften i Nürnberg! Vi suste forbi keiserslottet og rett til de rød-hvite bodene på Christkindlesmarkt. Stoppet nesten for en matbit!"
+  },
+  "postcard_note_trondheim": {
+    "message": "Snøfylt natt i Trondheim! Vi suste over den røde trebuen på Gamle Bybro og beundret de fargerike bryggene langs Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "For et koselig marked i Antwerpen! Nede på Grote Markt lyste treboder og et gigantisk tre opp torget under laugshusene og katedralspiret. Stoppet nesten for å spise vafler!"
+  },
+  "postcard_note_madrid": {
+    "message": "Nattlig under i Retiro-parken i Madrid! Det store Palacio de Cristal i glass så ut som en gigantisk gyllen lykt som ble reflektert i dammen under sleden vår."
+  },
+  "postcard_note_shannon": {
+    "message": "Nær Shannon-elvemunningen i Irland! Vi sirklet rundt de fire steintårnene på Bunratty Castle og de hvitkalkede stråtekkede hyttene ved den buede elvebroen."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Over São Filipe på øya Fogo. Varme lys ønsket oss velkommen over de pastellfargede husene på klippetoppen over havbølgene, med den store vulkanen Pico do Fogo i bakgrunnen."
+  },
+  "postcard_note_montevideo": {
+    "message": "Varm sommerbris fra Río de la Plata i Montevideo! Vi fulgte de grønne plenene på Ramblaen helt ut til Punta Brava-fyrtårnet på den steinete odden."
+  },
+  "postcard_note_castries": {
+    "message": "God jul fra Saint Lucia! Vi fløy forbi fargerike hytter med veranda langs den palmekledde bukten, med de enorme tvillingtoppene Pitons som reiste seg opp av havet."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad fra Old San Juan! Jeg elsker denne varme brisen. Vi fløy rett ned Calle de la Fortaleza, forbi alle de fargerike balkongene og et gigantisk juletre."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Fløy nettopp ned snødekte Victoria Row i Charlottetown. Butikkfasader i murstein, den opplyste buegangen og et lyst juletre gjorde at denne lille øygaten føltes så innbydende."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Hei fra Dartmouth i Nova Scotia! Reinsdyrene prøvde å kappkjøre med havnefergen rett under den grønne Macdonald-broen. Sleden vår vant, og kapteinen vinket til oss!"
+  },
+  "postcard_note_st_john": {
+    "message": "Musikk i den snøfylte luften over Saint John's King's Square! Vi gikk rundt den toetasjes musikkpaviljongen med en liten kornett på toppen, som lå mellom vintertrær og grønne, treformede lyktestolper."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas fra Mato Grosso nær Cuiabá! Røde sandsteinsklipper rammet inn det høye, hvite båndet til Véu de Noiva-fossen, og til og med reinsdyrene lente seg over for å se."
+  },
+  "postcard_note_lima": {
+    "message": "Havbris langs de høye, grønne klippene i Miraflores i Lima. Vi fløy forbi de fargerike mosaikkveggene i Parque del Amor og det stripete fyrtårnet over bølgene."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Tropisk stoppested nær Montego Bay! Vi suste over kalksteinstrappene i Dunn's River Falls, som faller rett ned i en rolig, månebelyst bukt."
+  },
+  "postcard_note_orlando": {
+    "message": "Store smil over Lake Eola i Orlando! Vi fløy forbi den fargerike fontenen, et gigantisk juletre ved innsjøen og hvite svanebåter med små røde luer akkurat som min."
+  },
+  "postcard_note_atlanta": {
+    "message": "Nå skjønner jeg hvorfor Atlanta kalles «byen i skogen»! Selv om natten er det så grønt der nede. Vi fløy over glasskuppelen i Piedmont Park før vi satte kursen mot sentrum."
+  },
+  "postcard_note_raleigh": {
+    "message": "Reinsdyrene elsket Pullen Park i Raleigh. Det er et lite juletog der nede, og de ville stoppe for å ta en tur på karusellen. Kanskje neste år, gutter!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Over åsene og inn i Charleston i West Virginia! Gullkuppelen på State Capitol er så lys at jeg så den fra flere kilometer unna. Alle julestrømpene her er fylt!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Hei fra Newport News! Noen har satt store julekranser med røde sløyfer på steinløvene på Lions Bridge. Jeg fikk meg en god latter. Skulle ønske du kunne se dem!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ohoi fra Inner Harbor i Baltimore! Vi fløy forbi et høyt, gammelt seilskip dekket av festlys og det glødende akvariet med glasspyramide ved vannet. Jeg holdt bjellene stille så blåkrabbene fikk sove!"
+  },
+  "postcard_note_wilmington": {
+    "message": "For et storslått syn i Wilmington! Seks store, glødende høytidstrær sto på rekke mellom marmorsøylene i den historiske hagekolonnaden. Alvene hadde nok elsket å pynte verandaen vår sånn!"
+  },
+  "postcard_note_hershey": {
+    "message": "Du kan faktisk lukte sjokolade i luften her i Hershey! Vi passerte et lite juletog som snodde seg gjennom skogen, og nå er jeg definitivt klar for melk og småkaker."
+  },
+  "postcard_note_new_haven": {
+    "message": "Snøen faller mykt i Hartford! Jeg vinket til Mark Twains gamle hus da vi fløy forbi. Visste du at han en gang skrev et julebrev og lot som om han var meg? Han gjorde en ganske god jobb!"
+  },
+  "postcard_note_detroit": {
+    "message": "Hei fra Detroit! Juletreet i Campus Martius Park er enormt, og skøytebanen ser så gøy ut at jeg nesten byttet ut støvlene med skøyter. Tilbake til leveringene!"
+  },
+  "postcard_note_columbus": {
+    "message": "For en varm velkomst i Columbus! Store, glødende kuler ligger langs Scioto Mile, og brobuen skinner rett over elven. Gjorde det veldig enkelt å finne frem!"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Tærne mine fryser over Indianapolis! Vi krysset White River over Washington Street Bridge og så kuppelen på Statehouse foran oss. Tid for varm kakao!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho, ho, ho fra min helt egen by, Santa Claus i Indiana! Reinsdyrene insisterer alltid på en ekstra runde over det eventyrlige høytidsslottet i byen. Jeg skjønner dem godt!"
+  },
+  "postcard_note_louisville": {
+    "message": "Tut-tut fra Louisville! Elvebåten Belle of Louisville er pyntet med kranser i kveld, og Big Four Bridge er opplyst i rødt og grønt til jul."
+  },
+  "postcard_note_st_louis": {
+    "message": "Jeg er fremme i St. Louis! Reinsdyrene tryglet om å få fly rett gjennom Gateway Arch, så vi tok en rask runde rundt den. Ikke vær redd, kjære, jeg holdt på hatten!"
+  },
+  "postcard_note_montgomery": {
+    "message": "God kveld fra Montgomery! Vi fulgte Alabama-elven forbi den glødende elvebåten med skovlhjul, det hvite amfiteateret og Union Station. Godt å tine skjegget litt!"
+  },
+  "postcard_note_jackson": {
+    "message": "Varm desembernatt i Jackson i Mississippi! Kongeørnen på den grønne og gylne Capitol-kuppelen skinte klart ved siden av det glødende røde juleklokketårnet i sentrum. Alle julestrømpene er fylt!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Se ned ved Lake Michigan i Milwaukee! Kunstmuseet ser ut som om det har gigantiske, hvite vinger. Reinsdyret trodde kanskje det kunne ta av og fly rett ved siden av oss!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Kle deg godt, det er iskaldt her i Minneapolis! Vi krysset den isete Mississippi-elven rett over Stone Arch Bridge. Nesen min er nesten like rød som kåpen min i kveld!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, det er kaldt i Winnipeg! Varme lykter lyste opp den frosne elvebanen ved The Forks, rett under det høye, hvite spiret på Esplanade Riel. Jeg er glad jeg pakket de varmeste vottene mine!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Vi er ferdige med stoppene i Lincoln i Nebraska. Vi vinket til den gylne Capitol-kuppelen og kikket på det gamle damptoget og den røde godsvognen som sto parkert på Haymarket, alt dekket av lys."
+  },
+  "postcard_note_lawrence": {
+    "message": "Nede på Massachusetts Street i Lawrence er hundrevis av trær pakket inn i røde, grønne og hvite lys! Det føltes som å fly rett ned en rullebane i ferien."
+  },
+  "postcard_note_tulsa": {
+    "message": "Sjekker inn fra Tulsa sentrum! De høye art deco-tårnene er opplyst i grønt og gull i kveld, og det står et stort juletre midt på torget nedenfor."
+  },
+  "postcard_note_dallas": {
+    "message": "Alt er virkelig stort i Dallas! Vi fløy over den enorme hvite buen på Margaret Hunt Hill Bridge og vinket til den glødende geodetiske kulen som rager over bysilhuetten."
+  },
+  "postcard_note_easter_island": {
+    "message": "Langt ute i det sørlige Stillehavet på Rapa Nui! Jeg hilste på fem gamle moai-statuer som sto stille på kystplattformen sin under stjernene."
+  },
+  "postcard_note_calgary": {
+    "message": "Klar vinternatt over Calgary! Vi fulgte Bow River rett forbi den buede, røde Peace Bridge, med den lyse bysilhuetten som lyste opp de snødekte breddene."
+  },
+  "postcard_note_edmonton": {
+    "message": "Snøfylt elvedal i Edmonton i kveld! Vi suste forbi de fire glasspyramidene i Muttart Conservatory, som var opplyst i gull, grønt og rødt foran tårnene i sentrum."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Frostig hilsen fra Saskatoon, broenes by! Vi sirklet rundt det slottslignende elvehotellet med det grønne kobberspiret og krysset buebroen Broadway Bridge over den islagte elven."
+  },
+  "postcard_note_boise": {
+    "message": "Stoppet i Boise i kveld! Den gamle togstasjonen fra 1925 ser flott ut over den frosne dammen i Platt Gardens, med snødekte åser i bakgrunnen. Alle skorsteinene her er tatt hånd om!"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Nysnø over hele fjellene i Salt Lake City! Vi fløy over skibakkene og en stille stolheis, og reinsdyrene ba nesten om å få bytte ut hovene med ski."
+  },
+  "postcard_note_san_diego": {
+    "message": "Du trenger ikke snøstøvler i San Diego! Jeg løsnet skjerfet da vi fløy over Balboa Park. Alle de røde, grønne og gylne lysene på Botanical Building reflekteres i Lily Pond."
+  },
+  "postcard_note_tacoma": {
+    "message": "Jeg måtte senke farten på sleden over Tacoma! Fra Foss Waterway rammer Murray Morgan Bridge inn Mount Rainier i det fjerne. For en utsikt!"
+  },
+  "postcard_note_vancouver": {
+    "message": "God høytid fra havnepromenaden i Vancouver! Over Burrard Inlet jublet vi for de fem glødende seilene langs vannet, opplyst i festlig rødt og grønt under snødekte fjelltopper."
+  },
+  "postcard_note_anchorage": {
+    "message": "Fyrverkeri over isete Cook Inlet i Anchorage! Vi styrte unna de lyse utbruddene over sentrum og vinket til den store stjernen som skinte på de snødekte Chugach-fjellene."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha fra Waipahu! Den varme brisen på Oahu føles så deilig etter Alaska. Nede i Hawaii's Plantation Village er julelysene på linje med den røde hallen, de gamle hyttene og palmetrærne."
+  },
+  "postcard_note_maui": {
+    "message": "Oi, for et plask på Maui! Knølhvaler hoppet rett ut av bukten under sleden vår! På land sto opplyste palmer og et juletre under West Maui-fjellene. Nesten ferdig!"
+  },
+  "postcard_note_christchurch": {
+    "message": "Sommeren har kommet til Christchurch! Nede under sleden krysset en gammel trikk broen over Avon-elven mens piletrærne svaiet langs bredden."
+  },
+  "postcard_note_queenstown": {
+    "message": "Oi, for et syn i Queenstown! De taggete toppene på The Remarkables speilet seg rett i Lake Wakatipu. Jeg stanset nesten sleden bare for å stirre."
+  },
+  "postcard_note_gizo": {
+    "message": "Et rolig tropisk stopp i Gizo! Vi fløy over små pålehus på lagunen, med den store vulkankjeglen på Kolombangara ragende bak dem."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai fra Hagåtña! Det er så varmt her ute på Guam at jeg nesten tok av meg vottene. Nede ved palmene fikk vi øye på de eldgamle chamorro-lattesteinene, opplyst for kvelden."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day fra tropiske Cairns! Selv ved midnatt strøk den varme havbrisen gjennom kokospalmene langs strandpromenaden mens stjernene glitret over den stille bukten. Her trengs ingen votter!"
+  },
+  "postcard_note_townsville": {
+    "message": "Lun sommerbris i Townsville! Vi fløy rett forbi de store rosa skråningene på Castle Hill over The Strand, med Magnetic Island ute i bukten."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra skinner sterkt i kveld! Vi suste lavt over Lake Burley Griffin mens varme lys langs bredden og den opplyste fontenen glitret i det stille sommervannet!"
+  },
+  "postcard_note_adelaide": {
+    "message": "For et festlig syn i Adelaide! Nede på Victoria Square glitret det gigantiske, pyntede treet rett ved siden av klokketårnet på det historiske postkontoret."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Ute under den store Outback-stjernehimmelen i Alice Springs! Vi fulgte den tørre, sandete Todd-elven rett mellom de røde klippeveggene i Heavitree Gap. Ikke en sky i sikte!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ fra Naha på Okinawa! Høyt oppe på sine buede steinmurer skuet det røde Shuri-slottet ut over tropiske palmer og klart øyvann. Det er jammen mildere her enn på Nordpolen!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "For en livlig kveld i Fukuoka! Sterke neonlys lyste opp bysilhuetten i Nakasu rett bak rekker av glødende yatai-nudelboder langs Naka-elven. Det luktet himmelsk helt hit opp!"
+  },
+  "postcard_note_kyoto": {
+    "message": "For et fredelig syn i snødekte Kyoto! Varme lykter og et dryss av nysnø prydet de stille tretakene og de lysende damhagene der nede – jeg fikk nesten lyst til å stoppe for en kopp varm te!"
+  },
+  "postcard_note_sendai": {
+    "message": "Glitrende natt over Sendai, trærnes by! Hundrevis av lysende zelkova-trær langs snødekte Jozenji-dori overstrålte nesten Rudolfs røde nese rett under sleden vår!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Vent til du ser Hakodate her oppefra! Nede under sleden vår gløder det snødekte Goryokaku-fortet som en gigantisk, gyllen stjerne rett under Hakodate-fjellet. Det letteste stoppet på kartet mitt!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao fra Beijing! Vi sirklet rundt det runde blå taket på Himmelens tempel høyt oppe på de snødekte, hvite marmorterrassene. For et mektig syn i vinternatten!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Travel kveld i Jakarta! Over de lysende fontenene på Merdeka-plassen glitret hele bysilhuetten varmt i den tropiske natteluften. Godt reinsdyrene liker litt bris!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Varme hilsener langs den brede Musi-elven i Palembang! Glødende lykter lyste opp tradisjonelle elvebåter i tre og de gamle hvite festningsmurene langs vannkanten. Rudolf kikket stadig ned på krusningene!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee fra Bangkok! Vi suste over den lysende Chao Phraya-elven rett forbi det gamle, hvite Phra Sumen-fortet mens travle, lykteopplyste elvebåter drev av sted der nede!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Lykter overalt i hjertet av Hanoi! Vi svingte over den røde trebroen The Huc på Hoan Kiem-sjøen før vi svippet over de gule handelshusene og tegltakene i gamlebyen."
+  },
+  "postcard_note_urumqi": {
+    "message": "Klar og kald vinternatt i Ürümqi! Fra den snødekte høyden Red Hill glødet den gamle mursteinspagoden varmt over de glitrende bylysene med de hvite Tianshan-fjellene bak oss!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar og salam fra Dhaka! Vi vinket ned til en opplyst hjuldamper på Buriganga-elven rett foran Ahsan Manzil med den rosa kuppelen."
+  },
+  "postcard_note_maldives": {
+    "message": "Varm havbris over Maldivene! Vi fløy stille over vannvillaer med stråtak langs en trebrygge mens en dhoni-båt drev rolig forbi der nede. Glemte nesten at det er desember!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Kveldshilsen fra New Delhi! Vi fulgte treomkransede Kartavya Path rett fra steinbuen India Gate til den store kuppelen på Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Vindfull natt ved Det kaspiske hav i Baku! Vi suste langs lykteopplyste Baku Boulevard forbi det gamle Jomfrutårnet i stein og de ildglødende Flame Towers over bukten. Hold på hatten!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev fra Jerevan! Varme høytidslys glødet over byens berømte rosa steinterrasser og buer, med det snødekte fjellet Ararat som våket over oss mot den klare nattehimmelen!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba fra Kuwait by! Vi suste forbi de skimrende, blåflislagte kulene på Kuwait Towers og vinket til en tradisjonell dhow i tre som gled langs den palmekantede strandpromenaden!"
+  },
+  "postcard_note_doha": {
+    "message": "Frisk bris over Doha i kveld! Tradisjonelle dhower i tre gled forbi de trappeformede kalksteinsveggene på museet ved vannet mens de glødende tårnene i West Bay lyste opp bukten. Ikke et snøfnugg i sikte!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo fra Zanzibar! Vi suste over seilene på dhower i tre rett forbi de brede verandaene på House of Wonders og det gamle korallsteinsfortet i Stone Town."
+  },
+  "postcard_note_bucharest": {
+    "message": "Storslått vinternatt i București! Vi sirklet rundt kuppelen og de høye søylene til Det rumenske ateneum i den snødekte hagen før vi suste nedover Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Snørik hilsen fra Sofia! Med det store Vitosja-fjellet ragende bak byen fløy vi rett forbi nasjonalteatret Ivan Vazov og fontenen i Byparken."
+  },
+  "postcard_note_myra": {
+    "message": "Et helt spesielt stopp for meg i Demre, gamle Myra! Det var her Sankt Nikolas startet legenden om hemmelige gaver. Jeg lettet på luen til det gamle steinteatret og klippegravene!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Vi hørte brølet fra Victoriafallene høyt oppe på himmelen! En glødende måneregnbue buet seg gjennom disen fra Mosi-oa-Tunya rett ved den opplyste Victoria Falls Bridge."
+  },
+  "postcard_note_luanda": {
+    "message": "Varm kystluft i Luanda! Høyt over de hvite murene til Fortaleza de São Miguel så vi palmekantede Avenida Marginal svinge seg rundt hele Luanda-bukten."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema fra Tunis! Høyt oppe i Sidi Bou Said så kritthvite hus med knallblå balkonger ut over Tunisbukten. Jeg elsker de blå dørene!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba fra Gozo! Vi fløy over de glødende honninggylne murene på Cittadella oppe på høyden og så terrasseåkrene skråne ned mot Middelhavet."
+  },
+  "postcard_note_encamp": {
+    "message": "Høyt oppe i de snødekte Pyreneene ved Encamp! Reinsdyrene elsket den friske fjelluften da vi passerte hus i stein og skifer og en gammel buebro over elven."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes fra Barcelona! Fra den fargerike mosaikkterrassen i Park Güell fikk vi øye på de høye gylne spirene på Sagrada Família som glødet ned mot havet. For en utsikt!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches fra varme Sevilla! Vi sirklet over de brede mursteinsarkadene og gangbroene i keramikk på Plaza de España. Ikke et snøfnugg her nede!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Under et teppe av Sahara-stjerner i Kiffa! Vi fløy over malte gårdsrom i sandstein og daddelpalmer samlet rundt en stille oasekulp ved sanddynene."
+  },
+  "postcard_note_divo": {
+    "message": "Duft av søt kakao i den varme brisen over Divo! Vi fløy forbi terrakottaverandaer, kakaolunder og høye palmer pyntet med festlys over åsene."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Over den grønne Bong-fjellkjeden inn mot Gbarnga! Vi fikk øye på en rund stråtekt palava-paviljong, varme mursteinsverandaer og en buebro over Jor-elven."
+  },
+  "postcard_note_bo": {
+    "message": "Varm tropisk kveld i Bo i Sierra Leone! Det pastellfargede klokketårnet og de opplyste butikkverandaene langs palmebulevarden ga oss en munter velkomst."
+  },
+  "postcard_note_labe": {
+    "message": "Oppe i Fouta Djallon-høylandet i Guinea ved Labé! Vi fløy lavt forbi runde stråtekte gårdstun opplyst av lykter rett ved sandsteinsklipper og en brusende foss."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches fra Santa Cruz de Tenerife! Vi suste forbi det svungne, hvite, bølgeformede konserthuset og det gamle fortet i vulkanstein med ruvende fjell bak palmene!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir fra Toulouse, den rosa byen! Varme rosenrøde mursteinsbygninger og de gamle steinbuene på Pont Neuf lyste opp breddene av Garonne-elven for oss."
+  },
+  "postcard_note_douglas": {
+    "message": "Salt sjøsprøyt over Douglas Bay på Isle of Man! Vi suste forbi det gamle steintårnet Tower of Refuge på Conister Rock mot den fargerike, lysende strandpromenaden."
+  },
+  "postcard_note_akureyri": {
+    "message": "Nordlyset danset rett over Akureyri! Vi fløy over fargerike, snødekte trehus og fjordveien under Islands flate fjell. Her er det koselig!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ohoi langs kysten i Georgetown! Det rød- og hvitstripede fyrtårnet og hvite verandaer med skodder langs moloen mot Atlanterhavet gjorde det lett å finne veien."
+  },
+  "postcard_note_kingstown": {
+    "message": "Rett forbi steinbuene i Kingstown! Vi vinket opp til gamle Fort Charlotte mens seilbåtene hvilte stille i den rolige bukten på Saint Vincent der nede."
+  },
+  "postcard_note_nuuk": {
+    "message": "Tilbake i ekte arktisk snø over Nuuk! Grønt nordlys danset over oss mens vi fløy over de fargerike husene i Kolonihavnen, drivende isfjell og snødekte Sermitsiaq."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Frostig Newfoundland-velkomst i Grand Falls-Windsor! Vi suste over snødekte granskoger og den opplyste broen over de iskalde, brusende fossene i Exploits-elven."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Pakk deg godt inn over Labrador City! Vi fulgte lykteopplyste skiløyper ved frosne Little Wabush Lake under grønt nordlys og snøtunge grantrær."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches fra Caracas! Høyt over dalen strøk vi forbi de frodige, grønne skråningene på Cerro El Ávila med utsikt over et blinkende hav av bylys der nede!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Varm høytidsstemning i Guayaquil! Langs den livlige elvepromenaden Malecón glitret det gigantiske, lysende pariserhjulet rett ved de fargerike husene som klatrer opp Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "På vingene over Zona Colonial i Santo Domingo! Vi passerte de gamle kalksteinsbuene på Alcázar de Colón over palmeplassen og den opplyste broen over Ozama-elven."
+  },
+  "postcard_note_manchester": {
+    "message": "Snørike hilsener fra Manchester i New Hampshire! Sleden vår gled langs den islagte Merrimack-elven forbi glødende rød murstein i Amoskeag Millyard, lysende vintertrær og de grønnkronede tårnene i sentrum."
+  },
+  "postcard_note_sandusky": {
+    "message": "Puh, den friske vinden fra Eriesjøen ga oss skikkelig fart inn mot Sandusky! Vi fulgte det varme lyset fra gamle, hvite Marblehead Lighthouse som glødet over den snødekte steinstranden. Hold på hatten!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida fra San José i Costa Rica! Varme lys skinte over de rutete flisene og steinfontenen på Plaza de la Cultura foran det glødende nasjonalteatret."
+  },
+  "postcard_note_fernandina": {
+    "message": "Et stille øystopp ved Fernandina på Galápagos! Kjempeskilpadder og havleguaner hvilte på lavasteinene under vulkanen La Cumbre. Jeg holdt sledebjellene ekstra stille!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Vi fikk øye på Fayetteville på mils avstand! Lights of the Ozarks dekker hele bytorget i lys. Det er så lyst der nede at jeg knapt trengte å se på kartet!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "En øy midt i Cedar Rapids! Vi krysset de to broene over den islagte elven for å nå Mays Island. Sledebjellene klang nydelig i den kalde luften."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, det er kaldt i Fargo i kveld! Vi gled rett over det røde tårnet på Old Main og alle de snødekte bartrærne der nede. Godt reinsdyrene elsker kulden!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, disen ved Falls Park i Sioux Falls frøs nesten skjegget mitt til is! De islagte fossene er opplyst i grønt og gull ved den gamle steinmøllen. Jammen glad vi flyr!"
+  },
+  "postcard_note_laramie": {
+    "message": "Høyt oppe i den klare Wyoming-natten over Laramie! Høytidslys blinket langs den historiske togstasjonen i murstein og det gamle snøtoget, med de snøpudrede granittblokkene i Vedauwoo ute på sletten."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Helt oppe i nord ved Echo Bay på Store Bjørnesjø! Forrevne, snødekte klipper, grankledde øyer og vidstrakt, blå innsjøis bredte seg ut under oss mens nordlyset danset på himmelen."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Stille Yukon-natt over historiske Forty Mile! Vi fløy varsomt forbi snødekte Klondike-tømmerbygninger der de frosne elvene Fortymile og Yukon møtes under stjernene."
+  },
+  "postcard_note_missoula": {
+    "message": "Hold an, reinsdyrene stanset nesten sleden i Missoula! De fikk øye på den glødende karusellen nede ved Clark Fork-elven og ville ha en tur. Jeg lovet dem ekstra gulrøtter i stedet."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy fra Elko i Nevada! Her ute under de snødekte Ruby Mountains er himmelen full av stjerner. Det storslåtte tinghuset i stein og det opplyste bartreet glødet i vinternatten!"
+  },
+  "postcard_note_eugene": {
+    "message": "Rett i rute over Eugene i Oregon! Den gamle togstasjonen i rød murstein glødet langs de regnvåte skinnene med kranser ved dørene og et glitrende grantre på plassen."
+  },
+  "postcard_note_prince_george": {
+    "message": "Oppe der Nechako møter Fraser-elven i Prince George! Vi krysset den opplyste Fort George Railway Bridge over snødekte grantrær med grønt nordlys på himmelen."
+  },
+  "postcard_note_sitka": {
+    "message": "Opp langs kysten til Sitka i Alaska! Jeg vinket til de opplyste fiskebåtene som lå tett i tett i havnen, mens de snødekte Three Sisters-toppene våket bak de høye sitkagranene."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Fikk en ny venn ute i McGrath i Alaska! Et lite rødt bushfly på ski sto parkert rett ved en tømmerhytte langs den frosne Kuskokwim-elven. Hyggelig å se en annen vinterflyger!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Fremad, gutter, fremad! Vi fløy nettopp over den berømte målbuen i gran i Nome i Alaska, med grønt nordlys dansende over oss og drivis ute på vannet."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha fra Molokaʻi! Rudolf lot den røde nesen sin lyse rett tilbake mot det høye, hvite fyrtårnet på Kalaupapa-halvøya idet vi svevde forbi de grønne kystklippene."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha fra Hilo, vårt aller siste stopp! Selv Mauna Kea har snø på toppen i kveld, rett bak den røde broen og palmetrærne. Sett på tekjelen, kjære – nå er jeg på vei hjem!"
+  }
 }
