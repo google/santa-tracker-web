@@ -50,29 +50,21 @@ export function formatDuration(ms) {
 }
 
 
-const msPerDay = 24 * 60 * 60 * 1000;
-
-
 /**
- * Splits a countdown (in ms) into days, hours, minutes, and seconds. Does not return -ve numbers.
+ * Splits a countdown (in ms) into days, hours, minutes, and seconds, rounding up to whole seconds
+ * so the final second stays shown until zero. Does not return -ve numbers.
  *
  * @param {number} ms countdown in milliseconds
  * @return {{days: number, hours: number, minutes: number, seconds: number, count: number}}
  */
 export function countdownSplit(ms) {
-  ms = Math.max(0, ms || 0);
-
-  const daysX = ms / msPerDay;
-  const days = Math.floor(daysX);
-
-  const hoursX = (daysX - days) * 24;
-  const hours = Math.floor(hoursX);
-
-  const minutesX = (hoursX - hours) * 60;
-  const minutes = Math.floor(minutesX);
-
-  const secondsX = (minutesX - minutes) * 60;
-  const seconds = Math.floor(secondsX);
+  const totalSeconds = Math.ceil(Math.max(0, ms || 0) / 1000);
+  const seconds = totalSeconds % 60;
+  const totalMinutes = (totalSeconds - seconds) / 60;
+  const minutes = totalMinutes % 60;
+  const totalHours = (totalMinutes - minutes) / 60;
+  const hours = totalHours % 24;
+  const days = (totalHours - hours) / 24;
 
   let count = 0;
   if (days) {
