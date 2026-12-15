@@ -36,6 +36,8 @@ common.preload.images(
 );
 
 
+const year = new Date().getFullYear();
+const countdownTo = +Date.UTC(year, 11, 24, 10, 0, 0);  // 24th Dec at 10:00 UTC
 const focusTimeoutDelay = 20 * 1000;  // refocus on Santa after this much inactivity
 
 
@@ -281,7 +283,7 @@ class ModvilTrackerElement extends LitElement {
 
   _onMarkerClick(id) {
     gtag('event', 'tracker', {action: 'click', label: 'marker'});
-    if (this._mailboxNode) {
+    if (this._mailboxNode && !this._countdownShown) {
       this._mailboxNode.openForStop(id);
     }
     if (this._width <= 600) {
@@ -300,6 +302,12 @@ class ModvilTrackerElement extends LitElement {
     this._focusOnSanta = false;
     this._temporaryDestination = cand;
     this._setLocation(this._temporaryDestination.location, 2);
+  }
+
+  get _countdownShown() {
+    // Matches <santa-countdown> in the host frame (without route jitter); stays true until
+    // countdownTo so the mailbox does not flash while <santa-countdown> finishes its final tick.
+    return window.top !== window && (+new Date() + (this.trackerOffset || 0)) < countdownTo;
   }
 
   get details() {
@@ -381,6 +389,7 @@ class ModvilTrackerElement extends LitElement {
 
   render() {
     const destination = this._temporaryDestination || this._details && this._details.raw || null;
+    const countdownShown = this._countdownShown;
     return html`
 <div class="outer">
   <div class="top">
@@ -399,8 +408,8 @@ class ModvilTrackerElement extends LitElement {
       <modvil-tracker-photos .destination=${destination}></modvil-tracker-photos>
     </div>
   </div>
-  <div class="buttons">
-    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops} .fullscreen=${this.fullscreen}></modvil-tracker-mailbox>
+  <div class="buttons ${countdownShown ? 'countdown-shown' : ''}">
+    <modvil-tracker-mailbox ?hidden=${countdownShown} .destinations=${this.destinations} .stops=${this._stops} .fullscreen=${this.fullscreen}></modvil-tracker-mailbox>
     <santa-button
       class="fullscreen-btn"
       color="green"
@@ -432,6 +441,9 @@ class ModvilTrackerElement extends LitElement {
     super.updated(changedProperties);
     if (changedProperties.has('fullscreen') && changedProperties.get('fullscreen') !== undefined) {
       this._recenterAfterLayout();
+    }
+    if (this._countdownShown && this._mailboxNode && this._mailboxNode.open) {
+      this._mailboxNode.close();
     }
   }
 

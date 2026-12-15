@@ -203,6 +203,12 @@ export class ModvilTrackerMailbox extends LitElement {
     }
   }
 
+  close() {
+    if (this.open) {
+      this._toggleOpen();
+    }
+  }
+
   _toggleOpen() {
     this.open = !this.open;
     this._fallbackNote = null;
