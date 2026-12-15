@@ -22,23 +22,6 @@
   padding-bottom: 72px;
 }
 
-:host([fullscreen]),
-:host(:fullscreen) {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  max-height: 100vh;
-  padding-bottom: 0;
-  z-index: 999999;
-  background: #8ee0dd;
-
-  #top-divider,
-  .explore {
-    display: none;
-  }
-}
-
 .map {
   width: 100%;
   height: 100%;
@@ -81,13 +64,6 @@
   box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.125);
   max-width: $module-max-width;
   margin: 0 auto;
-}
-
-.fullscreen-mute-btn {
-  position: absolute;
-  left: 16px;
-  top: 16px;
-  z-index: 200;
 }
 
 .buttons {
