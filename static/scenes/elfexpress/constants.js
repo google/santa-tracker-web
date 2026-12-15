@@ -308,6 +308,18 @@ export const PROPS = {
   sleigh: { w: 125.9, h: 103, file: 'img/sleigh-empty.svg' },
   rudolph: { w: 260.65, h: 365.5, file: 'img/rudolph.svg' },
   snowball: { w: 128, h: 128, file: 'img/snowball.svg' },
+  padlock: { w: 24, h: 24, file: 'img/padlock.svg' },
+  takeoffBg: { w: 912, h: 700, file: 'img/takeoff-bg.svg' },
+};
+
+// Static Rudolph gear overlays in Rudolph's art coordinate space (260.65 x 365.5).
+export const RUDOLPH_GEAR_ART = {
+  hooves: { src: 'img/rudolph-hooves.svg', y: 0, h: 372 },
+  sneakers: { src: 'img/rudolph-sneakers.svg', y: 0, h: 372 },
+  blanket: { src: 'img/rudolph-blanket.svg', y: 0, h: 365.5 },
+  goggles: { src: 'img/rudolph-goggles.svg', y: 0, h: 365.5 },
+  lights: { src: 'img/rudolph-lights.svg', y: -30, h: 395.5 },
+  hat: { src: 'img/rudolph-hat.svg', y: 0, h: 365.5 },
 };
 
 export const PRESENTS = ['img/present-a.svg', 'img/present-b.svg'];
@@ -464,80 +476,7 @@ export const HILLS_BG = [
 ];
 
 export const PXS = 3, CWS = 300, CHS = 233, GYS = 206;
-export const PXC = {
-  R: '#FF3333', r: '#D92626', q: '#9C0F0A', W: '#FFFFFF', S: '#FADCBC',
-  G: '#FFE14D', K: '#1D1D1D', P: '#FF7373', T: '#03B4C9', N: '#32A658',
-  D: '#E0BB95', d: '#BF8F68', A: '#74797E',
-};
-
-export const SPR_SLEIGH = [
-  '........................',
-  '........................',
-  '........................',
-  '........................',
-  '........................',
-  '.......................G',
-  '......................GG',
-  '.....................GG.',
-  '......TTTT..GGGG....RR..',
-  '......TTTT.GGGGGG..RR...',
-  '..NNNNTTTT.GGGGGG.RR....',
-  'T.NNNNTTTT.GGGGG..RR....',
-  'TTNNNNTTTTRRRRRRRRR.....',
-  'TTNN.RRRRRRRRRRRRRR.....',
-  'RRRRRRRRRRRRRRRRRRR.....',
-  'RRRRRRRRRRRRRRRRRRR.....',
-  'rRRRRRRRRRRRRRRRRr......',
-  '.rrrrrrrrrrrrrrrr.......',
-  'GGGGGGGGGGGGGGGGGG......',
-  '.G...............G......',
-];
-
-export const SPR_DEER_A = [
-  '.........A..A...',
-  '.........A.AA...',
-  '..........AAA...',
-  '..........DDD...',
-  '.........DKDDD..',
-  '..DDDDDDDDDDDR..',
-  '.DDDDDDDDDDDW...',
-  '.DDDDDDDDDDD....',
-  '.DDDDDDDDDDD....',
-  '.dD.....DD.d....',
-  '.d......dD.d....',
-  '.d......d..d....',
-  '.d......d..d....',
-];
-
-export const SPR_DEER_B = [
-  '.........A..A...',
-  '.........A.AA...',
-  '..........AAA...',
-  '..........DDD...',
-  '.........DKDDD..',
-  '..DDDDDDDDDDDR..',
-  '.DDDDDDDDDDDW...',
-  '.DDDDDDDDDDD....',
-  '.DDDDDDDDDDD....',
-  '..dD....DDd.d...',
-  'd.......d.D..d..',
-  'd.......d....d..',
-  'd.......d....d..',
-];
-
-export const CITY_FAR = [
-  [0,20,26],[24,16,18],[44,24,34],[72,18,22],[96,22,30],[122,16,20],
-  [142,26,38],[172,18,24],[194,22,28],[220,16,18],[240,24,32],
-  [268,20,24],[292,12,20],
-];
-export const CITY = [
-  [2,18,44,'#046C76'],[22,14,30,'#7A037E'],[38,24,62,'#B71C1C'],
-  [64,16,34,'#1B69C1'],[82,20,48,'#148B59'],[104,14,28,'#4802B8'],
-  [120,26,66,'#048490'],[148,16,36,'#9C0F0A'],[166,18,46,'#7A037E'],
-  [186,14,30,'#1B69C1'],[202,22,54,'#148B59'],[226,16,34,'#B71C1C'],
-  [244,20,46,'#046C76'],[266,16,32,'#4802B8'],[284,16,42,'#048490'],
-];
-export const MOON_X = 206, MOON_Y = 58, MOON_R = 13;
+export const MOON_X = 206, MOON_Y = 58;
 
 export function takeoffPath(k) {
   const e = 1 - Math.pow(1 - Math.min(Math.max(k, 0), 1), 2.2);
