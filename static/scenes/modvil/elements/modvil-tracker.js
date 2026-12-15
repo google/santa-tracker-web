@@ -64,6 +64,7 @@ class ModvilTrackerElement extends LitElement {
       _temporaryDestination: {type: Object},
       fullscreen: {type: Boolean, reflect: true},
       trackerOffset: {type: Number, attribute: 'tracker-offset'},
+      routeJitter: {type: Number},
       // nb. _details isn't here as it changes only based on now/destinations
     };
   }
@@ -112,12 +113,9 @@ class ModvilTrackerElement extends LitElement {
     });
     common.preload.wait(this._preparePromise);
 
-    const updateNow = () => {
-      const jitter = routeJitterRatio * this.routeJitter * 1000;  // adjust to ms
-      this.now = +new Date() + this.trackerOffset + jitter;
-    };
-    updateNow();
-    window.setInterval(updateNow, 1000);
+    this._launchTimeout = 0;
+    this._updateNow();
+    window.setInterval(() => this._updateNow(), 1000);
 
     this._onWindowResize = this._onWindowResize.bind(this);
   }
@@ -139,11 +137,7 @@ class ModvilTrackerElement extends LitElement {
           this._infoOffsetNode.style.height = `${bounds.height}px`;
         }
         if (this._ready && this._focusOnSanta && this._santaOverlay && this._details) {
-          let offset = this._details.stop ? 1 : 0;
-          if (this._details.home) {
-            offset = -10;
-          }
-          this._setLocation(this._santaOverlay.position, offset);
+          this._setLocation(this._santaOverlay.position, this._zoomOffset(this._details));
         }
       });
     });
@@ -157,11 +151,57 @@ class ModvilTrackerElement extends LitElement {
   connectedCallback() {
     super.connectedCallback();
     window.addEventListener('resize', this._onWindowResize);
+    this._scheduleLaunchUpdate();
   }
 
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('resize', this._onWindowResize);
+    window.clearTimeout(this._launchTimeout);
+    this._launchTimeout = 0;
+  }
+
+  _computeNow() {
+    const jitter = routeJitterRatio * (this.routeJitter || 0) * 1000;  // adjust to ms
+    return +new Date() + (this.trackerOffset || 0) + jitter;
+  }
+
+  _updateNow() {
+    this.now = this._computeNow();
+  }
+
+  get _hasLaunched() {
+    return (+new Date() + (this.trackerOffset || 0)) >= countdownTo;
+  }
+
+  _isWaitingAtNorthPole(details, launched = this._hasLaunched) {
+    return Boolean(launched && details && details.home && details.visibleTo === 0);
+  }
+
+  _zoomOffset(details, launched = this._hasLaunched) {
+    const waitingAtNorthPole = this._isWaitingAtNorthPole(details, launched);
+    if (details.home && !waitingAtNorthPole) {
+      return -10;  // zoom as far out as possible here
+    }
+    return (details.stop && !waitingAtNorthPole) ? 1 : 0;
+  }
+
+  _scheduleLaunchUpdate() {
+    window.clearTimeout(this._launchTimeout);
+    this._launchTimeout = 0;
+    const remaining = countdownTo - (+new Date() + (this.trackerOffset || 0));
+    if (remaining > 0) {
+      // Clamp below setTimeout's 32-bit signed int limit (~24.8 days) and re-check on wakeup.
+      this._launchTimeout = window.setTimeout(() => {
+        this._launchTimeout = 0;
+        const prevNow = this.now;
+        this._updateNow();
+        if (this.now === prevNow) {
+          this.requestUpdate('now', prevNow);
+        }
+        this._scheduleLaunchUpdate();
+      }, Math.min(remaining, 0x7fffffff));
+    }
   }
 
   focusOnSanta() {
@@ -169,6 +209,13 @@ class ModvilTrackerElement extends LitElement {
   }
 
   shouldUpdate(changedProperties) {
+    if (changedProperties.has('trackerOffset') || changedProperties.has('routeJitter')) {
+      this.now = this._computeNow();
+      if (changedProperties.has('trackerOffset')) {
+        this._scheduleLaunchUpdate();
+      }
+    }
+
     if (!this._ready) {
       return true;
     }
@@ -203,19 +250,24 @@ class ModvilTrackerElement extends LitElement {
       }
     }
 
+    const launched = this._hasLaunched;
+    // Before launch, don't let positive routeJitter advance the route/trail ahead of countdownTo.
+    const routeNow = launched ? this.now : Math.min(this.now, countdownTo);
+
     if (changedProperties.has('_ready') || changedProperties.has('destinations')) {
       this._stopManager.destroy();  // clear previous stop data
 
       this._dataManager = new DataManager(this.destinations || []);
-      this._dataManager.now = this.now;
+      this._dataManager.now = routeNow;
       this._stopManager = new StopManager(this._map, this._dataManager, this._onMarkerClick.bind(this));
       this._stopManager.update();
 
       // Find the nearest stop to the user.
       this._closestArrival = this._dataManager.closestArrival(this._userLocation);
 
-    } else if (changedProperties.has('_ready') || changedProperties.has('now')) {
-      this._dataManager.now = this.now;
+    } else if (changedProperties.has('now') || changedProperties.has('trackerOffset') ||
+        changedProperties.has('routeJitter')) {
+      this._dataManager.now = routeNow;
       this._stopManager.update();
     } else if (changedProperties.has('_focusOnSanta') && this._focusOnSanta) {
       // ok
@@ -224,10 +276,11 @@ class ModvilTrackerElement extends LitElement {
     }
 
     const details = this._dataManager.details;
+    const waitingAtNorthPole = this._isWaitingAtNorthPole(details, launched);
     this._santaOverlay.position = new google.maps.LatLng(details.location.lat, details.location.lng);
     this._santaNode.heading = details.heading;
-    this._santaNode.stop = details.stop;
-    this._santaNode.hidden = details.home;
+    this._santaNode.stop = waitingAtNorthPole ? false : details.stop;
+    this._santaNode.hidden = !launched || (details.home && !waitingAtNorthPole);
     this._details = details;
 
     // Optionally update stops, for feed images. Check if length is unexpected and run.
@@ -236,11 +289,7 @@ class ModvilTrackerElement extends LitElement {
     }
 
     if (this._focusOnSanta) {
-      let offset = details.stop ? 1 : 0;
-      if (details.home) {
-        offset = -10;  // zoom as far out as possible here
-      }
-      this._setLocation(this._santaOverlay.position, offset);
+      this._setLocation(this._santaOverlay.position, this._zoomOffset(details, launched));
     }
     return true;
   }
