@@ -614,6 +614,13 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_bishkek`,
   },
+  samarkand: {
+    id: 'samarkand',
+    frontUrl: _static`img/postcards/samarkand.webp`,
+    frontSmallUrl: _static`img/postcards/samarkand_1200.webp`,
+    postmarkDay: 24,
+    getMessage: () => _msg`postcard_note_samarkand`,
+  },
   dushanbe: {
     id: 'dushanbe',
     frontUrl: _static`img/postcards/dushanbe.webp`,
@@ -725,13 +732,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/ashgabat_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_ashgabat`,
-  },
-  zarafshan: {
-    id: 'zarafshan',
-    frontUrl: _static`img/postcards/zarafshan.webp`,
-    frontSmallUrl: _static`img/postcards/zarafshan_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_zarafshan`,
   },
   samara: {
     id: 'samara',
