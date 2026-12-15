@@ -22,7 +22,6 @@ import loadMaps from '../../../src/deps/maps.js';
 import mapstyles from '../../../src/deps/mapstyles.json';
 import '../../../src/elements/santa-santa.js';
 import '../../../src/elements/santa-button.js';
-import isAndroid from '../../../src/core/android.js';
 import {localStorage} from '../../../src/storage.js';
 import './modvil-tracker-feed.js';
 import './modvil-tracker-stats.js';
@@ -38,11 +37,6 @@ common.preload.images(
 
 
 const focusTimeoutDelay = 20 * 1000;  // refocus on Santa after this much inactivity
-
-const mutePaths = {
-  unmute: 'M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z',
-  mute: 'M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z',
-};
 
 
 // The jitter ratio is stored for the current browser window, so if users reload, they'll see Santa
@@ -67,7 +61,6 @@ class ModvilTrackerElement extends LitElement {
       _stops: {type: Array},
       _temporaryDestination: {type: Object},
       fullscreen: {type: Boolean, reflect: true},
-      muted: {type: Boolean},
       trackerOffset: {type: Number, attribute: 'tracker-offset'},
       // nb. _details isn't here as it changes only based on now/destinations
     };
@@ -91,8 +84,6 @@ class ModvilTrackerElement extends LitElement {
     this._duringResize = false;
     this._width = 0;
     this.fullscreen = false;
-    this._nativeFullscreen = false;
-    this.muted = false;
 
     this._mapNode = document.createElement('div');
     this._mapNode.classList.add('map');
@@ -127,8 +118,6 @@ class ModvilTrackerElement extends LitElement {
     window.setInterval(updateNow, 1000);
 
     this._onWindowResize = this._onWindowResize.bind(this);
-    this._onFullscreenChange = this._onFullscreenChange.bind(this);
-    this._onKeyDown = this._onKeyDown.bind(this);
   }
 
   _onWindowResize() {
@@ -138,24 +127,6 @@ class ModvilTrackerElement extends LitElement {
       this._duringResize = false;
       this._width = window.innerWidth;
     });
-  }
-
-  _onFullscreenChange() {
-    const activeEl = document.fullscreenElement || document.webkitFullscreenElement;
-    const isNative = activeEl === this;
-    this._nativeFullscreen = isNative;
-    this.fullscreen = isNative;
-    this._recenterAfterLayout();
-  }
-
-  _onKeyDown(ev) {
-    if (ev.key === 'Escape' && this.fullscreen && !this._nativeFullscreen) {
-      if (this._mailboxNode && this._mailboxNode.open) {
-        return;  // let the mailbox modal close first
-      }
-      this.fullscreen = false;
-      this._recenterAfterLayout();
-    }
   }
 
   _recenterAfterLayout() {
@@ -176,59 +147,19 @@ class ModvilTrackerElement extends LitElement {
     });
   }
 
-  async _onFullscreenClick() {
+  _onFullscreenClick() {
     gtag('event', 'tracker', {action: 'click', label: this.fullscreen ? 'exitFullscreen' : 'enterFullscreen'});
-    if (this.fullscreen) {
-      if (this._nativeFullscreen) {
-        const exit = document.exitFullscreen || document.webkitExitFullscreen;
-        if (exit) {
-          try {
-            await exit.call(document);
-            return;
-          } catch (err) {
-            // Fall through to CSS fallback exit.
-          }
-        }
-      }
-      this._nativeFullscreen = false;
-      this.fullscreen = false;
-      this._recenterAfterLayout();
-      return;
-    }
-
-    const request = this.requestFullscreen || this.webkitRequestFullscreen;
-    if (request) {
-      try {
-        await request.call(this);
-        return;
-      } catch (err) {
-        // Browser or embed disallowed native Fullscreen API; fall back to viewport overlay.
-      }
-    }
-    this._nativeFullscreen = false;
-    this.fullscreen = true;
-    this._recenterAfterLayout();
-  }
-
-  _onMuteClick() {
-    gtag('event', 'nav', {action: this.muted ? 'unmute' : 'mute'});
-    this.dispatchEvent(new CustomEvent('toggle-mute'));
+    this.dispatchEvent(new CustomEvent('toggle-fullscreen'));
   }
 
   connectedCallback() {
     super.connectedCallback();
     window.addEventListener('resize', this._onWindowResize);
-    window.addEventListener('keydown', this._onKeyDown);
-    document.addEventListener('fullscreenchange', this._onFullscreenChange);
-    document.addEventListener('webkitfullscreenchange', this._onFullscreenChange);
   }
 
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('resize', this._onWindowResize);
-    window.removeEventListener('keydown', this._onKeyDown);
-    document.removeEventListener('fullscreenchange', this._onFullscreenChange);
-    document.removeEventListener('webkitfullscreenchange', this._onFullscreenChange);
   }
 
   focusOnSanta() {
@@ -455,15 +386,6 @@ class ModvilTrackerElement extends LitElement {
   <div class="top">
     <h1>${_msg`santatracker`}</h1>
   </div>
-  ${this.fullscreen && !isAndroid()
-    ? html`<santa-button
-        class="fullscreen-mute-btn"
-        aria-label=${this.muted ? _msg`unmute` : _msg`mute`}
-        color=${this.muted ? 'purple' : ''}
-        path=${this.muted ? mutePaths.unmute : mutePaths.mute}
-        @click=${this._onMuteClick}
-      ></santa-button>`
-    : ''}
   ${this._mapNode}
   <div class="overflow">
     <div class="info">
@@ -504,6 +426,13 @@ class ModvilTrackerElement extends LitElement {
     this._infoNode = this.renderRoot.querySelector('.info') || this._infoOffsetNode;
     this._photosNode = this.renderRoot.querySelector('modvil-tracker-photos') || this._photosNode;
     this._mailboxNode = this.renderRoot.querySelector('modvil-tracker-mailbox');
+  }
+
+  updated(changedProperties) {
+    super.updated(changedProperties);
+    if (changedProperties.has('fullscreen') && changedProperties.get('fullscreen') !== undefined) {
+      this._recenterAfterLayout();
+    }
   }
 
   _onFocusSantaClick() {

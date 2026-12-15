@@ -87,17 +87,52 @@ if (window.top == window) {
   mainElement.prepend(trackerElement);
 }
 
-api.addEventListener('muted', () => {
-  trackerElement.muted = true;
+const fullscreenMedia = window.matchMedia && window.matchMedia('(display-mode: fullscreen)');
+let hostFullscreen = false;
+const getLocalFullscreenElement = () =>
+  document.fullscreenElement || document.webkitFullscreenElement || null;
+const isLocalFullscreen = () => Boolean(
+  getLocalFullscreenElement() || (fullscreenMedia && fullscreenMedia.matches)
+);
+const updateFullscreen = (scrollOnEnter) => {
+  const next = hostFullscreen || isLocalFullscreen();
+  const entered = next && !trackerElement.fullscreen;
+  trackerElement.fullscreen = next;
+  if (entered && scrollOnEnter && trackerElement.isConnected) {
+    window.scrollTo(0, 0);
+    window.requestAnimationFrame(() => window.scrollTo(0, 0));
+  }
+};
+updateFullscreen(false);
+document.addEventListener('fullscreenchange', () => updateFullscreen(true));
+document.addEventListener('webkitfullscreenchange', () => updateFullscreen(true));
+if (fullscreenMedia) {
+  fullscreenMedia.addEventListener('change', () => updateFullscreen(true));
+}
+api.addEventListener('fullscreen', (ev) => {
+  hostFullscreen = Boolean(ev.detail);
+  updateFullscreen(true);
 });
-api.addEventListener('unmuted', () => {
-  trackerElement.muted = false;
-});
-trackerElement.addEventListener('toggle-mute', () => {
+trackerElement.addEventListener('toggle-fullscreen', () => {
   if (window.top !== window) {
-    api.toggleMute();
-  } else {
-    trackerElement.muted = !trackerElement.muted;
+    api.toggleFullscreen();
+    return;
+  }
+  try {
+    if (getLocalFullscreenElement()) {
+      const exit = document.exitFullscreen || document.webkitExitFullscreen;
+      if (exit) {
+        Promise.resolve(exit.call(document)).catch(() => {});
+      }
+    } else if (!isLocalFullscreen()) {
+      const el = document.documentElement;
+      const request = el.requestFullscreen || el.webkitRequestFullscreen;
+      if (request) {
+        Promise.resolve(request.call(el)).catch(() => {});
+      }
+    }
+  } catch (err) {
+    // Ignore fullscreen API errors when disallowed.
   }
 });
 
@@ -120,8 +155,9 @@ api.addEventListener('data', (ev) => {
   }
   trackerElement.routeJitter = trackerFlags.routeJitter;
   trackerElement.trackerOffset = trackerOffset || 0;
-  if (typeof payload.muted === 'boolean') {
-    trackerElement.muted = payload.muted;
+  if (typeof payload.fullscreen === 'boolean') {
+    hostFullscreen = payload.fullscreen;
+    updateFullscreen(false);
   }
 
   loudCardElement.hidden = !payload.loudCard;

@@ -38,6 +38,18 @@ body {
 
 /** tracker */
 
+@mixin tracker-fullscreen {
+  height: 100vh;
+  max-height: none;
+
+  // Above $module-max-width, break out of the centered <main> column so the map spans
+  // the full viewport width instead of showing the decorative sidebars.
+  @media (min-width: $module-max-width + 1px) {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+}
+
 modvil-tracker {
   width: 100%;
   height: 720px;
@@ -48,6 +60,16 @@ modvil-tracker {
   }
   @media (max-width: 600px) {
     max-height: none;  // at 600px or below, it's the mobile design, so let it go forever
+  }
+
+  // Keep content-box height at 100vh so the map fills the screen while #top-divider sits in
+  // the 72px padding-bottom just below the fold.
+  &[fullscreen] {
+    @include tracker-fullscreen;
+  }
+
+  @media (display-mode: fullscreen) {
+    @include tracker-fullscreen;
   }
 }
 
