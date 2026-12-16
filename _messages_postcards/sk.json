@@ -1,0 +1,1001 @@
+{
+  "postcard_mailbox_label": {
+    "message": "Santove pohľadnice"
+  },
+  "postcard_flip": {
+    "message": "Otočiť"
+  },
+  "postcard_flip_to_back": {
+    "message": "Otočiť a prečítať odkaz"
+  },
+  "postcard_flip_to_front": {
+    "message": "Otočiť na prednú stranu"
+  },
+  "postcard_download": {
+    "message": "Stiahnuť pohľadnicu"
+  },
+  "postcard_share": {
+    "message": "Zdieľať pohľadnicu"
+  },
+  "postcard_recipient_name": {
+    "message": "Pani Clausová"
+  },
+  "postcard_recipient_street": {
+    "message": "Ulica škriatkov 123"
+  },
+  "postcard_santa_signature": {
+    "message": "Santa"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Zatiaľ žiadne pohľadnice! Vráťte sa neskôr, keď Santa navštívi zastávky po svete."
+  },
+  "postcard_note_provideniya": {
+    "message": "Naša prvá nočná zastávka v zasneženej Provideniji! Cez záliv Emma Bay prebehol sob, zatiaľ čo sa svetlá prístavu odrážali od ľadu."
+  },
+  "postcard_note_anadyr": {
+    "message": "Aj počas mrazivej zimnej noci žiaria pestro pomaľované domy v Anadyre sviatočnou náladou. Dasher a Dancer už naberajú tempo."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Aký majestátny výhľad na Avačský záliv! Pod prikrývkou trblietavých hviezd sme sa kĺzali okolo zasnežených sopiek Kamčatky."
+  },
+  "postcard_note_bikini": {
+    "message": "Vymeňte snehové záveje za teplé tyrkysové lagúny! Svit hviezd sa jemne trblietal nad pokojným koralovým prstencom a plážami lemovanými palmami hlboko pod saňami."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe z atolu Majuro! Letíme pozdĺž pásu svetiel vinúceho sa úzkym koralovým atolom medzi pokojnou lagúnou a šírym Tichým oceánom."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri z Tarawy! Palmové listy šuštia v teplom rovníkovom vánku, zatiaľ čo Rudolf vedie sane ponad jasné koralové útesy."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa z malého Funafuti! Lagúna je dnes v noci taká pokojná, že hviezdy na oblohe vyzerajú, akoby sa vznášali priamo na vode."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni z maličkého atolu Atafu! Tento koralový prstenec kokosových paliem obklopuje najpokojnejšiu lagúnu v Tokelau — soby obleteli celú dedinu jedným rezkým oblúkom."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa z Apie! Keď sme krúžili nad vrchom Vaea a prístavom, privítal nás teplý tropický vzduch a slávnostné ostrovné piesne."
+  },
+  "postcard_note_suva": {
+    "message": "Bula zo Suvy! Svieže zelené kopce a svetlá prístavu na Fidži vyzerali čarovne, keď sme rozdávali darčeky po celom ostrove."
+  },
+  "postcard_previous": {
+    "message": "Predchádzajúca pohľadnica"
+  },
+  "postcard_next": {
+    "message": "Ďalšia pohľadnica"
+  },
+  "postcard_view_all": {
+    "message": "Zobraziť všetky pohľadnice"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Späť na pohľadnicu"
+  },
+  "postcard_close_mailbox": {
+    "message": "Zavrieť schránku"
+  },
+  "postcard_recipient_city": {
+    "message": "888 88 Severný pól"
+  },
+  "postcard_journal_title": {
+    "message": "Santov cestovný denník"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Vytvorené s Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Ďalšia zastávka: {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "Mesto {city} bolo naozaj milou zastávkou! Rozdal som všetky darčeky a potom ma tak rozptýlili lahodné dobroty, že som zabudol spraviť fotku na pohľadnicu. O rok fotím skôr, než si vezmem koláčik!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "Mesto {city} bolo dnes večer také pokojné! S každým darčekom som kráčal po špičkách a musel som byť tak potichu, že som sa neodvážil cvaknúť foťákom. Neboj sa – o rok je prvé na zozname pohľadníc!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "Mesto {city} bolo úžasné! Veľmi sme si užili let nad strechami pri rozdávaní darčekov, no Rudolf sa tak rozbláznil, že nám skočil do záberu na pohľadnicu! O rok budeme mať s fotkou viac šťastia!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "Mesto {city} sa len tak radostne mihlo! Soby leteli plnou rýchlosťou, aby všetky darčeky dorazili načas, a tak som nemal ani chvíľku poslať pohľadnicu. Na budúci rok si odkladám špeciálnu známku!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "Pre mesto {city} som mal na zozname toľko darčekov, že mi foťák zapadol až na samé dno saní! Každý darček dorazil v poriadku a o rok si foťák nechám rovno vo vrecku kabáta!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day z hviezdneho Brisbane! Oceľové nosníky mosta Story Bridge žiarili nad riekou slávnostnou červenou a zelenou, keď sme prelietali okolo Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day zo slnečného – teda hviezdneho – Sydney! Soby sa pretekali s trajektom priamo pod veľkým mostom Harbour Bridge, zatiaľ čo tie slávne biele strešné plachty rozžiarili záliv. Rozhodne lepšie než snehové záveje!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Plavba pozdĺž pobrežia Illawarra do Wollongongu! Nič sa nevyrovná mostu Sea Cliff Bridge, ktorý sa tiahne pozdĺž strmého útesu priamo nad vlnami oceánu."
+  },
+  "postcard_note_hobart": {
+    "message": "Vyrážame do útulného Hobartu v Tasmánii! Sklady z pieskovca na námestí Salamanca Place a plachetnice v prístave sa v teplom svetle leskli pod útesmi hory Mount Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "Nad prístavom Darwin Harbour fúkal teplý vietor z Top Endu! Počas tejto príjemnej noci v Severnom teritóriu sa výletné lode v prístave pohojdávali vedľa žiariacich prístreškov prístaviska Stokes Hill Wharf."
+  },
+  "postcard_note_singapore": {
+    "message": "Aká teplá tropická zastávka v Singapure! Soby nevedeli odtrhnúť oči od obrovských veží s loďou na vrchole a žiariacich veží v tvare stromov pri zálive. Skoro som zabudol, že doma je zima!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Krásne sviatky z Kuala Lumpuru! Aká panoráma – slávne dvojičky, vyhliadková veža na kopci aj štíhla supervysoká veža sa týčili nad zelenými mestskými parkami."
+  },
+  "postcard_note_astana": {
+    "message": "Salem z Astany! Zlatá guľa na vrchole bielej veže Baiterek a rozľahlý stan Khan Shatyr sa dnes večer trblietajú nad zamrznutou riekou Išim!"
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar z teplého Bombaja! Prefrčali sme priamo okolo veľkého kamenného oblúka Brány Indie, zatiaľ čo po zálive plávali drevené prístavné člny. Skoro som vymenil ťažký červený kabát za letnú košeľu!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Aký úchvatný pohľad v Agre! Slonovinovo-biele mramorové kupoly Tádž Mahalu jemne žiaria pod hviezdami a odrážajú sa v tichom bazéne lemovanom cyprusmi!"
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba z Tbilisi! Vyrezávané drevené balkóny na útesoch, teplé tehlové kupoly sírnych kúpeľov a žiariaci Most mieru vyzerajú pozdĺž rieky Mtkvari naozaj čarovne!"
+  },
+  "postcard_note_tehran": {
+    "message": "Salam z Teheránu! Pod zasneženými vrcholkami pohoria Alborz sa v zimnej panoráme vyníma rozľahlý biely oblúk veže Azadi, vysoká veža Milad a osvetlený most Tabiat Park Bridge na kopci."
+  },
+  "postcard_note_moscow": {
+    "message": "Privet zo zasneženej Moskvy! Zlaté sviatočné svetelné oblúky rámovali žiariace stĺpy Veľkého divadla – takmer sme mohli počuť, ako sa balet Luskáčik nesie zimnou nocou."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privet zo zasneženého Petrohradu! Nad zamrznutým Gribojedovovým kanálom strážili štyri zlatokrídle gryfy Bankového mosta žltú budovu Asignačnej banky. Ich krídla obdivovali dokonca aj soby!"
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera zo Solúna! Preleteli sme popri nábrežnej promenáde okolo starej kamennej Bielej veže a v zálive sme zbadali drevenú loď celú vyzdobenú sviatočnými svetlami. Milujem túto grécku tradíciu!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba z Istanbulu, kde sa stretávajú dva kontinenty! Preleteli sme nad Bosporom okolo kužeľovitého kamenného vrcholu Galatskej veže, Panenskej veže na ostrove, klasického zeleno-bieleho trajektu a osvetleného mosta."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona z Johannesburgu! Ulice v centre mesta lemovali letné stromy so zelenými listami, keď naše sane preleteli ponad dvojicu lanových pilierov mosta Nelsona Mandelu a nad jasnou panorámou mesta."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit z Kapského Mesta! Plochá Stolová hora sa hrdo týčila pod letnými hviezdami za červenou viktoriánskou hodinovou vežou, rozsvieteným ruským kolesom a loďami pozdĺž rušného nábrežia."
+  },
+  "postcard_note_palermo": {
+    "message": "Veľkolepý sicílsky večer v Palerme! Neoklasicistické stĺpy a kupola divadla Teatro Massimo žiarili v zlatej žiari reflektorov, zatiaľ čo sa nad morom týčil skalnatý výbežok Monte Pellegrino."
+  },
+  "postcard_note_venice": {
+    "message": "Plavba po benátskom kanáli Canal Grande! Biely kamenný oblúk mosta Rialto a farebné paláce v štýle benátskej gotiky sa leskli na hladine, zatiaľ čo pod nimi plávali gondoly osvetlené lucernami."
+  },
+  "postcard_note_split": {
+    "message": "Pozdĺž splitskej promenády Riva lemovanej palmami sa v pokojnom Jadranskom mori odrážali starobylé biele vápencové arkády Diokleciánovho paláca a drevené prístavné člny ako zlato."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Sobom sa veľmi páčilo lietať nad hradom Bory v Székesfehérváre! Jeho romantické kamenné arkády a vežičky s terakotovými strechami sa počas tejto mrazivej maďarskej noci trblietali medzi vždyzelenými stromami pokrytými snehom."
+  },
+  "postcard_note_bratislava": {
+    "message": "Let nad Dunajom v Bratislave! Štyri rohové vežičky bieleho Bratislavského hradu žiarili na zasneženom kopci hneď vedľa futuristického pylónu Mosta SNP s vyhliadkovou plošinou mosta UFO."
+  },
+  "postcard_note_prague": {
+    "message": "Stovežatá Praha žiarila v plnej sviatočnej kráse! Klasické zlaté pouličné lampy osvetľujú pieskovcové oblúky Karlovho mosta a gotickú Staromestskú mostovú vežu nad zamrznutou Vltavou."
+  },
+  "postcard_note_katowice": {
+    "message": "Pozri, ďalší lietajúci tanier na nočnej oblohe! Ikonická naklonená aréna Spodek v Katoviciach žiarila v živých zlatých, modrozelených a fialových farbách vedľa zasnežených námestí kultúrnej zóny."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten z Berlína! Na zasneženom námestí Pariser Platz teplé reflektory osvetľovali šesť pieskovcových stĺpov a zelenú kvadrigu so štyrmi koňmi Brandenburskej brány vedľa sviatočne osvetlených líp."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin z Hamburgu na Labe! Sklenená strecha koncertnej siene Elbphilharmonie v tvare vlny a kanály s tehlovými skladmi v štvrti Speicherstadt osvetľovali mrazivú zimnú noc."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glaedelig Jul a pravé zimné hygge v Kodani! Farebné mestské domy so štítmi zo 17. storočia a klasické drevené lode lemovali kanál Nyhavn, ktorý bol osvetlený teplými sviatočnými svetlami."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk Kerstfeest z Amsterdamu! Na tehlovom moste cez kanál, ktorý bol osvetlený rozprávkovými svetielkami, boli zoradené bicykle, zatiaľ čo pod našimi saňami sa trblietali úzke domy so stupňovitými štítmi a žiariace lode na kanáli."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir z Paríža! Preleteli sme nízko nad kamennými mostami Seiny, mihli sme sa okolo vysokej tmavej Eiffelovej veže a zo striech k nám zaviala vôňa teplého pečiva. Nehovor škriatkom, že som nakukol!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Ako hrad, ktorý sa týči k hviezdam! Stredoveké kamenné hradby Mont Saint-Michel a zhluky bridlicových striech sa odrážali v zrkadlovom povrchu normandského prílivového zálivu pod našimi saňami."
+  },
+  "postcard_note_london": {
+    "message": "Krásne sviatky z Londýna! Dokonca aj Dasher spomalil, aby mohol obdivovať Tower Bridge rozžiarený namodro a nazlato nad Temžou, hneď vedľa starobylých kamenných múrov Londýnskeho Toweru."
+  },
+  "postcard_note_belfast": {
+    "message": "Krásne sviatky z Belfastu! Dolu na historických lodných sklzoch pri zálive Belfast Lough sa hranaté strieborné provy pozdĺž nábrežia leskli v teplej zlatej a zimnej modrej."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "Sao Paulo vie, ako rozžiariť letnú noc! Ikonický pylón v tvare písmena X a krížiace sa mostovky mosta Estaiada sa nad riekou Pinheiros trblietali vo sviatočných farbách."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Let nad nádherným mestom Rio de Janeiro! Žiariace lanovky sa kĺzali k vrchu Sugarloaf, zatiaľ čo biele plachetnice a palmová zátoka Botafogo sa trblietali pod hviezdami."
+  },
+  "postcard_note_manaus": {
+    "message": "Priamo v srdci Amazónie v meste Manaus! Koralovo-ružové divadlo Teatro Amazonas a jeho zeleno-zlatá kachličková kupola sa týčili nad dlažbou námestia s vlnitou mozaikou a obrovskými leknami Victoria."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Vysoko v peruánskych Andách nad Machu Picchu! Starobylé stupňovité kamenné terasy Inkov a strmý zelený vrchol Huayna Picchu vyzerali pod hviezdnou horskou oblohou magicky."
+  },
+  "postcard_note_washington": {
+    "message": "Pokojná zimná noc nad jazerom Tidal Basin vo Washingtone, D.C.! Biela mramorová kolonáda Jeffersonovho pamätníka odrážajúca sa v pokojnej vode vedľa čerešní s rozprávkovým osvetlením."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Zasnežené pobrežie Jersey Shore v Asbury Parku! Drevenú promenádu vedúcu k arkáde Convention Hall s medenou strechou nad vlnami Atlantiku osvetľujú starožitné guľové lampy."
+  },
+  "postcard_note_new_york": {
+    "message": "Ahoj z New Yorku! Nadvihol som čiapku na pozdrav žiariacej pochodni Sochy slobody v prístave, zatiaľ čo sa pred nami celá panoráma Manhattanu rozžiarila načerveno a nazeleno. Rušná noc vo Veľkom jablku!"
+  },
+  "postcard_note_newport": {
+    "message": "Vlny narážali na zasnežený chodník Cliff Walk v Newporte na Rhode Islande! Vysoko na útese nad oceánom sa v teplom zlatom svetle leskli veľkolepé vápencové oblúky sídla The Breakers."
+  },
+  "postcard_note_boston": {
+    "message": "Útulné sviatočné čaro v Bostone! Zasnežené dlažobné kocky na ulici Acorn Street v štvrti Beacon Hill žiarili pod liatinovými plynovými lampami, radovými domami z červených tehál a sviatočnými vencami na dverách."
+  },
+  "postcard_note_burlington": {
+    "message": "Čisté zimné čaro Vermontu neďaleko Burlingtonu! Klasický červený drevený krytý most patriaci k stodole žiaril teplým svetlom lampáša nad zamrznutým potokom pod zasneženými horami Green Mountains."
+  },
+  "postcard_note_maine": {
+    "message": "Ahoj zo zasneženej štvrte Old Port v Portlande v štáte Maine! Dole na dláždenom prístavnom nábreží naskladali skutočné pasce na homáre s farebnými bójami a trblietavými svetielkami do podoby obrovského sviatočného stromčeka – a na samom vrchole žiari červený homár!"
+  },
+  "postcard_note_quebec_city": {
+    "message": "Krásne sviatky zo zasneženého Quebecu! Veľkolepé zelené medené vežičky nad Starým Quebecom a osvetlená drevená sánkarská dráha na Dufferinovej terase žiarili vysoko nad zamrznutou Riekou svätého Vavrinca."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel z Montrealu! V parku Parc Jean-Drapeau sa vedľa zamrznutého korčuliarskeho rybníka a mosta Jacques Cartier Bridge rozžiarila smaragdová a zlatá obrovská oceľová mriežková guľa Biosphere."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Späť v Arktíde nad mestom Iqaluit! Kamenný inukšuk strážil zasnežený hrebeň pod zelenými pruhmi polárnej žiary, nad farebnými domami a morským ľadom v zátoke Frobisher Bay."
+  },
+  "postcard_note_kingston": {
+    "message": "Mrazivá noc v Kingstone, kde sa stretáva jazero Ontario s riekou svätého Vavrinca. Okrúhle vápencové múry historickej veže Murney Tower sa leskli na zasneženom kopci pri zamrznutom brehu jazera."
+  },
+  "postcard_note_roswell": {
+    "message": "Sme jediní, kto dnes letí nad Roswellom? Soby sa chichotali na budove v tvare lietajúceho taniera a zelených pouličných lampách v tvare mimozemšťanov. Tu sa teda nezdržíme!"
+  },
+  "postcard_note_seattle": {
+    "message": "Bezsenná a trblietavá noc v Seattli! Žiariaca veža s tanierom na vrchole, ladné biele oblúky aj zeleno-biely trajekt osvetľovali záliv Elliott Bay."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora z Tāmaki Makaurau! Viedli sme sane okolo vysokej mestskej veže rozsvietenej načerveno a nazeleno, trblietavej panorámy aj rušného prístavu Waitematā s jachtami zakotvenými v zálive."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Svieži morský vzduch vo Vladivostoku! Malý biely Tokarevský maják svietil na konci zasneženého výbežku, zatiaľ čo vzdialené veže Ruského mosta blikali ďaleko za prielivom."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa zo subtropického ostrova Čičidžima! Comet zbadal pár vráskavcov dlhoplutvých, ktoré sa vynárali v zátoke Futami pod drevenou vyhliadkou na vrchole kopca."
+  },
+  "postcard_note_melbourne": {
+    "message": "Fujazdenie popri rieke Yarra v Melbourne. Zelená historická električka hrkoce po moste Princes Bridge zo stanice Flinders Street Station smerom k žiariacej veži umeleckého centra Arts Centre."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam z ostrova korenia Ambon! Jasnočervené veže mosta Merah Putih sa týčili nad zálivom Ambon priamo nad drevenými kanoe s bočnými plavákmi."
+  },
+  "postcard_note_fuji": {
+    "message": "Úchvatná zimná noc nad horou Fudži. Jej zasnežený vrchol sa zrkadlí ako obrátená Fudži v pokojných vodách jazera Kawaguchiko vedľa útulných hostincov na brehu jazera."
+  },
+  "postcard_note_yokohama": {
+    "message": "Let nad nábrežím Minato Mirai v Jokohame. Obrovské ruské koleso, nákupné a spoločenské centrum Red Brick Warehouse a hotel v tvare plachty osvetľujú zimný záliv."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Svieža mrazivá noc, keď sme sa vznášali nad Pchjongjangom. Pozdĺž zamrznutej rieky Taedong sa v zimnom snehu ticho týčili zakrivené strechy historickej brány Taedong a lampy mosta Okryu."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr, dokonca aj soby cítili v Jakutsku sibírsky mráz mínus štyridsať stupňov! Zasnežené stromy, drevené veže Starého mesta a jasne osvetlená televízna veža sa trblietali nad zasneženými mestskými blokmi."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Aká útulná zimná noc v Irkutsku! Čipkované biele drevené okenice na historických zruboch v štvrti 130. kvartal hrejivo žiarili do zasneženej uličky osvetlenej lampášmi."
+  },
+  "postcard_note_chongqing": {
+    "message": "Aké oslnivé horské mesto v Čchung-čchingu! Keď sme leteli okolo, videli sme, ako sa vedľa červeného mosta Čchiensimen vynímajú stupňovité drevené domy na koloch v jaskyni Chung-ja, ktoré sú postavené priamo v strmom útese pozdĺž rieky Ťia Ling."
+  },
+  "postcard_note_shanghai": {
+    "message": "Plachtenie vysoko nad riekou Chuang-pchu v Šanghaji. Na hladine rieky sa odrážali historické kamenné fasády nábrežia Bund a futuristické veže štvrte Pudong."
+  },
+  "postcard_note_changsha": {
+    "message": "Let nad riekou Siang v meste Čchang-ša počas sviežej zimnej noci. Nižšie sa pod slávnostným ohňostrojom a horou Jüe-lu rozprestiera v zlatistom osvetlení pavilón Tu Fu a pavilón Wang-ťiang na ostrove Orange Isle."
+  },
+  "postcard_note_kowloon": {
+    "message": "Sing Daan Faai Lok z Kowloonu! Tradičná džunka s červenými plachtami sa ladne kĺzala po prístave Victoria Harbour priamo popri historickej tehlovej veži s hodinami na nábreží."
+  },
+  "postcard_note_taipei": {
+    "message": "Srdečné pozdravy z Tchaj-peja! Pri výstupe nad bujné stromové paprade na Slonej hore sme obdivovali všetkých osem žiariacich bambusových poschodí mrakodrapu Tchaj-pej 101 týčiaceho sa nad mestom."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal z Bali! Teplé kamenné lampáše osvetľujú vyrezávanú bránu Candi Bentar, ktorá rámuje pokojný vrchol hory Agung pod hviezdnou ostrovnou oblohou."
+  },
+  "postcard_note_broome": {
+    "message": "Nádherný pohľad na záliv Roebuck Bay v meste Broome. Schodisko na Mesiac sa trblietalo ako zlatý rebrík na hladine vedľa červených útesov a lodí lovcov perál."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Samozrejme, že sme museli navštíviť aj Vianočný ostrov. Jasnočervené kraby sa ponáhľali po chodníku osvetlenom lampášmi nad zátokou Flying Fish Cove."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Srdečné pozdravy z Hočiminovho Mesta! Naklonili sme sane nízko nad svieže nábrežie rieky Saigon, aby sme obdivovali ladnú vežu v tvare lotosu a jej žiariaci heliport vysoko nad nočnou panorámou."
+  },
+  "postcard_note_lhasa": {
+    "message": "Vysoko v hviezdnych Himalájach nad Lhasou! Šikmé biele a červené steny paláca Potala sa týčili nad zasneženým námestím Potala a horskými štítmi v diaľke."
+  },
+  "postcard_note_bishkek": {
+    "message": "Salam z Biškeku! Preleteli sme nad zasneženým námestím Ala-Too, kde sa pod týčiacimi sa vrcholmi pohoria Kyrgyz Ala-Too nachádza osvetlený pamätník Manas a múzeum z bieleho mramoru."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom z Dušanbe! Preleteli sme okolo veľkej stĺpovej rotundy paláca Navruz a širokej rebrovanej tyrkysovej kupoly, ktorá sa leskne vedľa altánkov pri jazere a zasnežených kopcov Hissar."
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste zo strechy sveta! Dokonca aj Prancer musel vyletieť mimoriadne vysoko, aby preletel ponad zasnežený Mount Everest nad malými žltými expedičnými stanmi v základnom tábore."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee z mesta Chiang Mai! Papierové lampióny šťastia stúpali k severným kopcom a malé lotosové sviečky plávali okolo tehlovej brány Tha Phae."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab z Karáči! Teplé záhradné lampáše osvetľujú ružové a žlté kamenné kupoly paláca Mohatta uprostred chodníkov lemovaných palmami a tichých trávnikov v Cliftone."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab z Islamabádu! Pod zelenými kopcami Margalla sa týči Pakistanský pamätník s rozkvitnutými žulovými okvetnými lístkami, ktorý sa vypína nad pokojným jazerom Rawal."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom zo Samarkandu! Tyrkysové mozaikové kupoly a vysoké oblúky zdobené kachličkami na námestí Registan sa trblietali ako drahokamy pozdĺž starej Hodvábnej cesty. Dokonca aj Rudolf na chvíľu zastal, aby si ten pohľad vychutnal!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba z Abú Zabí! Ani vločka na dohľad – len teplý vánok zo zálivu, veľkolepé zlaté kupoly a vysoké modré sklenené veže pozdĺž nábrežia. Sobom tá pauza od snehu prišla vhod!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le zo Saint-Denis! Pastelové kreolské verandy pozdĺž palmového nábrežia Barachois hrejivo žiarili pod strmými sopečnými útesmi La Montagne pri Indickom oceáne."
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Pozdravujeme zo subantarktických Ostrovov princa Eduarda! Jasnooranžové výskumnícke chatky prepojené drevenými mostíkmi boli teplé a útulné a stáli pod zasneženým vrcholom Mascarin Peak."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama z mesta Taolagnaro! Vejárovité palmy cestovateľov a biely maják na myse ohraničujú drevené kanoe pirogy pod zeleným vrchom Pic Saint Louis."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana z Antananariva! Vysoko na hrebeni sa týči kamenný palác Rova so štyrmi vežami, z ktorého je výhľad na kaskádovité tehlové domy na svahu a stromy žakarandy pri jazere Anosy."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo z Nairobi! V savane Nairobského národného parku sa pod akáciami zastavili dve žirafy. Za nimi sa týči terakotová veža KICC a silueta mesta."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Všade dobre, za polárnym kruhom najlepšie! Nad zasneženým laponským lesom žiarila zelená polárna žiara a sob Dasher nás viedol popri strmých kužeľovitých strechách, útulných zruboch a stĺpoch s lampášmi na námestí v dedinke Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Južný prístav v Helsinkách hýril sviatočnou náladou! Vysvietené stánky na Trhovom námestí a sviatočný smrek žiarili vedľa osvetleného ruského kolesa a žltého fínskeho ľadoborca zakotveného v ľadovom zálive."
+  },
+  "postcard_note_tartu": {
+    "message": "Aká útulná zimná noc na zasneženom námestí Raekoja plats v Tartu! Lososovoružová radnica s hodinovou vežou hrejivo žiarila nad drevenými sviatočnými stánkami starého mesta a rozsvieteným smrekom."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku z Rigy! Radničné námestie vyzeralo ako z rozprávkovej knihy. Stupňovité terakotové štíty Domu Čiernych hláv boli osvetlené vedľa zasneženého vianočného stromčeka."
+  },
+  "postcard_note_kaunas": {
+    "message": "Na sútoku riek Nemunas a Neris sa týči okrúhla červená tehlová veža Kaunaského hradu a zasnežené štíty Starého Mesta žiaria ako teplé uhlíky počas litovskej zimnej noci."
+  },
+  "postcard_note_gomel": {
+    "message": "Vysoko nad zamrznutou riekou Sož sa týči zlatý neoklasicistický palác Rumjancevovcov a Paskevičovcov. Jeho veža s hodinami sa jasne honosí nad zasneženými terasami parku a oblúkovým mostom cez rieku v Homele."
+  },
+  "postcard_note_odessa": {
+    "message": "Zimné pozdravy z Odesy! Ticho sme sa kĺzali ponad Divadelné námestie, zatiaľ čo čerstvý sneh pokrýval oblúky a zelenú medenú kupolu opery."
+  },
+  "postcard_note_beirut": {
+    "message": "Zimné čaro neďaleko Bejrútu! Preleteli sme ponad zasnežené libanonské vrchy a Baalbek, kde sa nad husto zastavanými zasneženými strechami týčilo šesť vysokých rímskych stĺpov a Bakchov chrám."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba z Damasku! Z tradičného pruhovaného kamenného nádvoria ablaq s osemhrannou fontánou sa šírila vôňa pomarančov a za ním sa týčila hora Qasioun posiata tisíckami teplých svetiel domov."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Pri pohľade cez údolie od bieleho kamenného mlyna Montefiore a domčekov s červenými strechami v štvrti Miškenot Ša'ananim sa v noci jasne vynímali starobylé hradby zo zlatého vápenca a štvorcové veže Citadely!"
+  },
+  "postcard_note_alexandria": {
+    "message": "To je ale úchvatný pohľad na východný prístav v Alexandrii! Žiariaci naklonený disk Alexandrijskej knižnice a zlatá pevnosť Qaitbay sa vynímajú nad zálivom, v ktorom sa pohojdávajú drevené rybárske člny."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún z Lagosu! Vo vzduchu bolo cítiť sviatočnú atmosféru, keď naše sane kĺzali po zlatých lanách mosta Lekki-Ikoyi Link Bridge spájajúceho Ikoyi a Lekki smerom k jasnému horizontu ostrova Victoria."
+  },
+  "postcard_note_abuja": {
+    "message": "Masívna žulová kupola Aso Rock sa týčila pod hviezdami, keď sme sa vznášali nad elegantnou bielou mestskou bránou Abuja v tvare písmena H a žiariacimi fontánami parku Millennium Park."
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet z Tirany! Sviatočné svetlá sa šplhali po stupňovitých schodiskách pyramídy v Tirane vedľa bulvárov osvetlených lampami a snehom pokrytej hory Dajti."
+  },
+  "postcard_note_belgrade": {
+    "message": "Zasnežené pozdravy z Belehradu! Preleteli sme okolo osvetlenej barokovej hodinovej veže a tehlových hradieb pevnosti Kalemegdan s výhľadom na rieku Sáva a žiariacu vežu mosta Ada."
+  },
+  "postcard_note_salzburg": {
+    "message": "Tichá noc, zasnežená noc v Salzburgu! Vysoko nad pastelovými fasádami na nábreží rieky Salzach sa na pozadí alpských vrcholov leskli biele múry pevnosti Hohensalzburg."
+  },
+  "postcard_note_stockholm": {
+    "message": "Kĺzanie po ľadových vodách Štokholmu! Zlaté tri koruny na vrchole veže z červených tehál stockholmskej radnice sa leskli ponad kamenný most smerom k teplým štítom Gamla Stanu."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Aké rozprávkové údolie v Luxemburgu! Kamenné oblúky pevnosti Casemates du Bock žiarili vysoko na zasneženom útese nad domami s bridlicovými strechami v štvrti Grund pozdĺž rieky Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir z Monte Carla! Preplachtili sme priamo ponad starý palác týčiaci sa na veľkom skalnom útese a napočítali desiatky bielych lodí pohupujúcich sa dolu v prístave Port Hercule. Ani jediný cencúľ!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira dnes večer naozaj potvrdila svoju povesť „veterného mesta“ – atlantické poryvy sa postarali o poriadne divoké pristátie! Pod našimi saňami žiarila zlatistá pevnosť Sqala du Port, obklopená radmi jasnomodrých drevených rybárskych člnov."
+  },
+  "postcard_note_koudougou": {
+    "message": "Teplá sahelská noc v Koudougou. Hlinené domčeky s nádvoriami zdobené geometrickými burkinabskými vzormi a starobylé baobaby s hrubými kmeňmi žiarili pozdĺž červených hlinených ciest osvetlených lampášmi."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa z Akkry! Na Námestí Čiernej hviezdy jasne žiaril biely oblúk Nezávislosti, zaliaty zlatým svetlom reflektorov uprostred alejí lemovaných palmami a pomaľovaných rybárskych kanoe."
+  },
+  "postcard_note_dakar": {
+    "message": "To je ale hrejivá atlantická noc v Dakare! Domy v odtieňoch pastelového okru a terakoty lemujúce oblúk prístavu na ostrove Gorée žiarili na pokojnom mori hneď vedľa pestrofarebných drevených senegalských pirog."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite z Lisabonu! Vyrezávané vápencové balkóny a strážne veže Belémskej veže žiaria v teplom zlatom svetle na brehu rieky Tajo a v pozadí sa vyníma Most 25. apríla."
+  },
+  "postcard_note_bilbao": {
+    "message": "Krásne sviatky z Bilbaa! Pozdĺž rieky Nervión sme preleteli okolo výraznej červenej brány mosta La Salve a trblietavých titánových kriviek lesknúcich sa na nábreží."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen z Walesu! Na úplnom okraji zálivu Swansea Bay viedol naše sane po kľukatej promenáde nabielo natretý osemhranný maják Mumbles spolu s viktoriánskym mólom."
+  },
+  "postcard_note_liverpool": {
+    "message": "Nábrežie Liverpoolu na rieke Mersey celé žiarilo! Tehlovočervené kolonády dokov Royal Albert Dock a vznešené kamenné fasády nábrežia Pier Head sa hrejivo zrkadlili na hladine prístavu."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Mrazivá škótska noc v Edinburghu. Vysoko na sopečnom brale Castle Rock bdeli osvetlené kamenné hradby Edinburského hradu nad rozprávkovo rozžiarenými stromami v záhradách Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Krásne sviatky z Dublinu! Tri klasické lampy zdobili biely liatinový oblúk mosta Ha'penny Bridge, ktorý vedie z historických uličiek štvrte Temple Bar priamo ponad rieku Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "Dolu v subantarktickej Južnej Georgii sa pod ostrými horskými štítmi zahalenými do ľadovcov rozžiarila polárna stanica s červenou strechou v Grytvikene a výskumná loď v zátoke King Edward Cove."
+  },
+  "postcard_note_punta_arenas": {
+    "message": "Na okraji Patagónie v meste Punta Arenas. Pestrofarebné domčeky s plechovými strechami roztrúsené po svahu a zvetrané drevené koly starého móla Loreto žiarili pozdĺž hviezdami zaliateho Magalhaesovho prielivu."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches z Buenos Aires! Elegantný biely stožiar mosta Puente de la Mujer sa ladne týči nad pokojnou vodou prístavu pri tehlových dokoch štvrte Puerto Madero."
+  },
+  "postcard_note_cordoba": {
+    "message": "Parque Sarmiento v Córdobe dnes večer jasne žiaril! Veža Faro del Bicentenario sa týčila ako obrovský trblietavý sviatočný stromček vedľa jakaránd, bieleho oblúkového mosta a pokojnej lagúny."
+  },
+  "postcard_note_bogota": {
+    "message": "Vysoko v Andách nad Bogotou! Plachtili sme nad farebnými balkónmi štvrte La Candelaria a trblietavými svetlami alumbrados, zatiaľ čo lanovka na Monserrate stúpala k rozsvietenému vrcholu."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Sledovanie lodí plaviacich sa cez Panamský prieplav v meste Coco Solo. Jasné zlaté svetlá lemujú masívne plavebné komory a v pozadí sa nad kanálom týči elegantný most Puente Atlántico."
+  },
+  "postcard_note_charleston": {
+    "message": "Príjemný večer v Charlestone v regióne Lowcountry. Pastelové georgiánske domy Rainbow Row hrejivo žiarili spoza paliem a retro pouličných lámp pozdĺž historickej dláždenej ulice."
+  },
+  "postcard_note_ottawa": {
+    "message": "Krásne sviatky z hlavného mesta Kanady! Veža mieru a zelené medené strechy na Parliament Hill žiarili vysoko nad zamrznutou riekou Ottawa. Čas na teplé zimné pečivo, než poletíme ďalej!"
+  },
+  "postcard_note_toronto": {
+    "message": "Mrazivá noc nad Torontom! Sledovali sme vysokú štíhlu vežu a namodro žiariacu kupolu štadióna priamo od jazera Ontário. Každá strecha je poprášená snehom – presne moje počasie!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Tam, kde sa Horné jazero vlieva do Hurónskeho v Sault Ste. Marie! Historická budova prieplavu z červeného pieskovca a rozžiarené oceľové oblúky mosta International Bridge sa vynímajú nad hladinou ľadovej rieky."
+  },
+  "postcard_note_nashville": {
+    "message": "Harmonická noc nad parkom Centennial Park v Nashville. Klasické stĺpy Partenónu zaliate zlatistým svetlom sa odrážali na pokojnej hladine jazera Watauga popri stromoch v parku rozžiarených rozprávkovými svetielkami."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Z Francúzskej štvrte v New Orleans sa k nám niesli tóny jazzu a pravá vianočná nálada! Zdobené kované balkóny ovešané papraďami a plynovými lampami žiarili do noci, zatiaľ čo popri nich ladne prechádzala historická električka."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, s tým Veterným mestom naozaj nežartujú! Preleteli sme nízko nad mostami ľadovej rieky Chicago, zatiaľ čo som si oboma rukami držal čiapku. Ešteže Rudolfovi vetrík neprekáža!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad z Monterrey! Hrejivé lampy na promenáde lemovali kľukatý kanál Paseo Santa Lucia a viedli nás popri historickej tehlovej vysokej peci v parku Fundidora priamo pod majestátnym vrchom Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Z Guadalajary sa k nám niesli hrejivé melódie mariachi! Okrové oblúky budovy Hospicio Cabañas a zdobený kovaný altánok na námestí hrejivo žiarili vedľa radov modrej agávy."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad z Mexico City! Palacio de Bellas Artes z bieleho mramoru so svojou kupolou z nechtíkovo-smaragdových dlaždíc žiaril vedľa vianočných hviezd a lampášmi osvetleného parku Alameda Central."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches z miesta, kde sa Tichý oceán stretáva s Kalifornskym zálivom. V Cabo San Lucas sa zlatistý oblúk pláže Lover's Beach vlní až k skalnému útvaru El Arco a kaktusom cardon na útesoch."
+  },
+  "postcard_note_el_paso": {
+    "message": "Pozrite sa na hviezdu na vrchole, ktorá svieti nad mestom El Paso. Hrejivé papierové lampióny lemovali púštne hlinené múry pod členitým hrebeňom pohoria Franklin Mountains."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Mrazivá noc v Skalnatých vrchoch nad mestom Colorado Springs. Zasnežené červené pieskovcové veže v parku Garden of the Gods hrejivo žiarili pred majestátnym štítom Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Svieži horský vzduch nad mestom Boulder v Colorade. Sviatočné svetielka zdobili dookola celú drevenú verandu historickej reštaurácie Chautauqua Dining Hall priamo pod zasneženými štítmi Flatirons."
+  },
+  "postcard_note_phoenix": {
+    "message": "V meste Phoenix v Arizone nás privítal teplý púštny vánok. Zlatisté papierové lampióny a vysokánske kaktusy saguaro hrejivo žiarili pozdĺž záhradných chodníkov pri červených skalách parku Papago."
+  },
+  "postcard_note_tucson": {
+    "message": "Pozorovanie hviezd nad Sonorskou púšťou v Tucsone. Na skalnatých svahoch sa hrdo týčili obrovské rozvetvené kaktusy saguaro, priamo pod žiariacimi bielymi kupolami teleskopov na hrebeni."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Ahoj z Los Angeles! Zamával som veľkému observatóriu so zelenou kupolou na kopcoch porastených palmami – dúfam, že naše sane nikto nezbadal v ďalekohľade! Svetlá mesta tam dolu nemajú konca."
+  },
+  "postcard_note_las_vegas": {
+    "message": "To bola ale oslnivá šou v Las Vegas! Z lagúny sa k oblohe vznášali zlatisto ožiarené tancujúce fontány, obklopené púštnymi palmami s rozprávkovými svetielkami a žiariacim vyhliadkovým kolesom."
+  },
+  "postcard_note_yosemite": {
+    "message": "Aký úchvatný výhľad na Yosemitské údolie! Mesiacom zaliaty El Capitan, zasnežený Half Dome a striebristý vodopád Bridalveil Fall sa majestátne vypínali nad žiariacou chatou a riekou Merced."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Dnes večer je nad mostom Golden Gate v San Franciscu jasná obloha. Preleteli sme ponad Golden Gate k ostrovu Alcatraz, veži Coit Tower a trblietavej panoráme mesta nad tmavým zálivom."
+  },
+  "postcard_note_redding": {
+    "message": "Sviatočné pozdravy sponad rieky Sacramento v meste Redding. Elegantná biela klenutá veža a tyrkysový sklenený povrch mosta Sundial Bridge žiarili pod zasneženým štítom Mount Shasta."
+  },
+  "postcard_note_portland": {
+    "message": "Výhľad z West Hills v Portlande v Oregone. Pod horou Mount Hood sa rozžiarili lampy pri mesačnom moste v japonskej záhrade aj zelené oblúky mosta St. Johns Bridge."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha z Lihue na Kauai! Rudolf hneď spomalil, aby sledoval dvojité vodopády Wailua padajúce do jazierka v džungli obklopeného palmami. Po tejto trase si asi doprajem krátky šlofík na pláži!"
+  },
+  "postcard_note_wellington": {
+    "message": "Dnes večer vo Wellingtone ani nefúka! Soby sa pretekali s malou červenou lanovkou až hore na zelené kopce nad prístavom. Vyhrali sme iba o chlp!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Cítim sa tu úplne ako doma v Antarktíde! Na stanici McMurdo sme vyložili voňavé sviatočné dobroty, zatiaľ čo soby s úžasom hľadeli na obrovské ľadovce."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir z mesta Nouméa! Vysoké drevené pavilóny v kultúrnom centre Tjibaou pripomínali obrovské pletené lampáše. Aj soby nakláňali hlavy."
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Práve letíme nad zasneženým ostrovom Sachalin. Na okraji Južno-Sachalinska sa nad mestskými štvrťami vysoko na horu šplhali lyžiarske lanovky. Vyzerá to na skvelú sánkovačku!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Zamávali sme na pozdrav mestu Port Moresby. Budova parlamentu obklopená vysokými palmami vo Waigani s rozľahlou strechou vyzerala na nočnej oblohe veľkolepo."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo z Busanu! Obrovský dvojposchodový most Gwangan nám osvetľoval celý záliv, od pláže Gwangalli až po veže Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa z Tokia! Tá vysoká oranžovo-červená veža rozžiarila celú panorámu ako obrovská sviatočná sviečka priamo nad stromami v parku. Sú tu milióny striech – ešteže sú soby také rýchle!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo zo zasneženého Soulu! Preleteli sme okolo žiariacej vyhliadkovej veže na kopci a sledovali starú kamennú pevnosť vinúcu sa po borovicami porastenej hore Namsan nad mestom."
+  },
+  "postcard_note_hohhot": {
+    "message": "V Chöch chote duje mrazivý severák! Preleteli sme okolo bielych okrúhlych júrt a Múzea Vnútorného Mongolska v tvare krídla pod zasneženými štítmi hôr a v duchu sme si priali, aby sme mali čas na horúci mliečny čaj a šaomaj."
+  },
+  "postcard_note_xian": {
+    "message": "Červené papierové lampióny všade v starovekom meste Xi'an! Leteli sme pozdĺž obrovského kamenného mestského múru k Zvonici. Z výšky je nepriehliadnuteľná!"
+  },
+  "postcard_note_baguio": {
+    "message": "Príjemný chladný horský vzduch v Baguio. Borovice okolo lagúny v parku Burnham Park sú celé ovešané vianočnými svetielkami a soby s údivom hľadia na malé labutie člny!"
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko z Manily! Veľké lampáše v tvare hviezd nám osvetľovali cestu nad štvrťou Intramuros, zatiaľ čo po dlažobných kockách uháňal svetlý jeepney."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko z Cebu! Videli sme lampióny v tvare hviezd visiace na obrovských akáciách na námestí Plaza Independencia hneď vedľa starej pevnosti Fort San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Dnes večer je v okolí mesta Muara v Bruneji príjemne teplo. Preleteli sme ponad obrovský most sultána Hajiho Omara Aliho Saifuddiena, ktorý sa tiahne ponad Brunejský záliv. Sobom sa veľmi páčilo preletieť sa popri svetielkach na moste."
+  },
+  "postcard_note_perth": {
+    "message": "Krásny letný večer v Perthe! Preleteli sme okolo zakrivených bielych oblúkov mosta Elizabeth Quay Bridge priamo pred jasnou panorámou centra mesta."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Teplá tropická noc v Siem Reape! Preleteli sme priamo nad piatimi kamennými vežami Angkor Vatu a videli sme ich odraz v pokojnej priekope pod nimi. To je pohľad!"
+  },
+  "postcard_note_kunming": {
+    "message": "Pozdravujeme z Kchun-mingu, mesta večnej jari! Aj v decembri je tu dole príjemne teplo, kým prelietame ponad vyrezávané brány Zlatého koňa a Nefritového kohúta."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar z Kalkaty! Pod nami sa rozžiaril mohutný oceľový Howrah Bridge, kým sme ponad rieku Hooghly leteli okolo Prinsep Ghat a drevených riečnych člnov."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba z Rangúnu! Na jazere Kandawgyi som si všimol zlatú kráľovskú loď Karaweik Hall, zatiaľ čo teplé lampáše lemovali drevenú promenádu pod ním."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Tichý oceánsky vánok nad ostrovom Diego Garcia. Soby si užili pokojný let nad tyrkysovou koralovou lagúnou a hojdajúcimi sa kokosovými palmami."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan z Galle! Biely maják na vrchole starých kamenných hradieb pevnosti Galle viedol naše sane priamo pozdĺž teplých terakotových striech na pobreží."
+  },
+  "postcard_note_mussoorie": {
+    "message": "V chladných kopcoch Mussoorie. Útulné domčeky na úbočí a lanovka sa nachádzali priamo pod zasneženými Garhwalskými Himalájami. Pripomína mi to našu dedinu na severe."
+  },
+  "postcard_note_ashgabat": {
+    "message": "Popri prastarých stopách dinosaurov a legendárnom kraji koní rovno do Ašchabadu! Leteli sme ponad bulváry z bieleho mramoru, zlaté fontány a ruské koleso v tvare hviezdy pri pohorí Kopet Dag."
+  },
+  "postcard_note_samara": {
+    "message": "Práve sme sa preleteli nad zasneženou Volgou v Samare! Vysoký biely pamätník v podobe plachetnice Ladya osvetlený teplým svetlom lámp oproti mrazivým Žigulovským vrchom."
+  },
+  "postcard_note_baghdad": {
+    "message": "Jasná púštna obloha nad Bagdadom. Preleteli sme nad osvetlenými tehlovými oblúkmi a vysokou hodinovou vežou Al-Qishla s palmovými záhradami a žiariacim mostom ponad rieku Tigris."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Zasnežená noc pri Done v Rostove nad Donom. Soby si šli oči vyočiť nad bielou riečnou stanicou v tvare lode hneď vedľa vysokého Vorošilovského mosta."
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut zo zasneženého mesta Kluž! Keď sme leteli nad kopcom Cetățuia, pevne som si utiahol šál. Dole na námestí Unirii mierila vysoká veža Kostola sv. Michala priamo na naše sane!"
+  },
+  "postcard_note_sorrento": {
+    "message": "Cítil som vôňu čerstvých citrónov, ktorá sa šírila priamo z útesov Sorrenta. V malej zátoke Marina Grande nás privítali pastelové domy a rybárske člny."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale z Ríma! Preleteli sme priamo medzi Konštantínovým oblúkom a veľkými kamennými oblúkmi Kolosea. Soby sa dnes večer cítili ako rímski cisári."
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste z Vatikánu! Preleteli sme ponad Baziliku svätého Petra a veľké námestie, kde sme si všimli vysoký vianočný stromček stojaci hneď vedľa obelisku."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike z Ľubľany! Sneh pokrýval všetky tri oblúkové kamenné mosty Trojmostia nad riekou Ľubľanicou, ktoré nás priviedli priamo na Prešerenovo námestie."
+  },
+  "postcard_note_lucerne": {
+    "message": "Svieži švajčiarsky vzduch v Luzerne! So zasneženou horou Pilatus za nami sme preleteli priamo nad osvetleným dreveným Kaplnkovým mostom a osemhrannou vodnou vežou na rieke Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Hmm, zasneženým vzduchom v Norimbergu sa niesla vôňa korenistých perníkov! Preleteli sme okolo cisárskeho hradu priamo k červeno-bielym stánkom vianočného trhu Christkindlesmarkt. Takmer som sa zastavil si niečo zahryznúť."
+  },
+  "postcard_note_trondheim": {
+    "message": "Zasnežená noc v Trondheime. Preleteli sme ponad červený drevený oblúk mosta Starého mesta a obdivovali sme farebné nábrežie Bryggene na koloch pozdĺž rieky Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "Aký útulný trh v Antverpách! Na námestí Grote Markt osvetľovali drevené stánky a obrovský strom priestor pod cechovými domami a vežou katedrály. Skoro som sa zastavil na vafle!"
+  },
+  "postcard_note_madrid": {
+    "message": "Nočný zázrak v madridskom parku Retiro! Veľký sklenený palác Palacio de Cristal vyzeral ako obrovský zlatý lampáš, ktorý sa odrážal priamo v jazierku pod našimi saňami."
+  },
+  "postcard_note_shannon": {
+    "message": "Neďaleko ústia rieky Shannon v Írsku. Krúžili sme okolo štyroch kamenných veží hradu Bunratty a bielych domčekov so slamenou strechou pri oblúkovom moste ponad rieku."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Nad mestom São Filipe na ostrove Fogo. Vítali nás teplé svetlá pastelových domov na útese nad vlnobitím oceánu a za mestom sa týčila veľká sopka Pico do Fogo."
+  },
+  "postcard_note_montevideo": {
+    "message": "Teplý letný vánok od rieky Río de la Plata v Montevideu! Sledovali sme zelené trávniky ulice Rambla až k majáku Punta Brava na skalnatom výbežku."
+  },
+  "postcard_note_castries": {
+    "message": "Sviatočné pozdravy zo Svätej Lucie! Preleteli sme okolo farebných domčekov s verandami pozdĺž zálivu lemovaného palmami, pričom z mora sa týčili obrovské dvojité vrcholy Pitons."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad zo starého San Juanu! Milujem tento teplý vánok. Preleteli sme priamo nad ulicou Calle de la Fortaleza okolo všetkých farebných balkónov a obrovského vianočného stromčeka."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Práve sme preleteli nad zasneženou ulicou Victoria Row v Charlottetowne! Tehlové priečelia obchodov, osvetlený oblúk a jasný vianočný stromček dodávajú tejto malej ostrovnej uličke príjemnú atmosféru."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Pozdravujem z Dartmouthu v Novom Škótsku. Sob sa pokúsil pretekať s prístavným trajektom priamo pod zeleným mostom Macdonald Bridge. Sane vyhrali a kapitán nám poriadne zamával."
+  },
+  "postcard_note_st_john": {
+    "message": "Hudba v zasneženom vzduchu nad námestím King's Square v meste Saint John. Obišli sme dvojposchodový altánok s malou mosadznou trúbkou na vrchu, ktorý sa nachádza medzi zasneženými stromami a zelenými lampami v tvare stromov."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas z brazílskeho štátu Mato Grosso neďaleko mesta Cuiabá! Útesy z červeného pieskovca lemovali vysoký biely prúd vodopádu Véu de Noiva a dokonca aj soby sa nakláňali, aby ho videli!"
+  },
+  "postcard_note_lima": {
+    "message": "Oceánsky vánok pozdĺž vysokých zelených útesov Miraflores v Lime. Preleteli sme okolo jasných mozaikových stien parku Parque del Amor a pruhovaného majáka nad vlnami."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Tropická zastávka pri Montego Bay. Preleteli sme nad vápencovými stupňami vodopádov na rieke Dunn, ktoré za svitu mesiaca padajú priamo do pokojného zálivu."
+  },
+  "postcard_note_orlando": {
+    "message": "Široké úsmevy nad jazerom Eola v Orlande. Preleteli sme okolo farebnej fontány, obrovského vianočného stromčeka pri jazere a bielych člnov v tvare labutí s malými červenými čiapkami, ako je tá moja."
+  },
+  "postcard_note_atlanta": {
+    "message": "Už chápem, prečo sa Atlante hovorí mesto v lese. Aj v noci je tam dole všetko také zelené. Preleteli sme ponad sklenú kupolu v parku Piedmont Park a potom sme zamierili do centra."
+  },
+  "postcard_note_raleigh": {
+    "message": "Sobom sa veľmi páčil park Pullen v Raleigh! Je tam malý vianočný vláčik a chceli sa zastaviť a zajazdiť si na kolotoči. Chalani, možno nabudúce."
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Cez kopce do Charlestonu v Západnej Virgínii. Zlatá kupola na budove State Capitol je taká jasná, že ju bolo vidno z diaľky niekoľkých kilometrov. Všetky pančuchy sú plné."
+  },
+  "postcard_note_newport_news": {
+    "message": "Pozdravujeme z Newport News! Niekto dal na kamenné levy na Levom moste veľké vianočné vence s červenými mašľami. Dobre som sa na tom zasmial. Kiežby ste ich mohli vidieť!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoj z Inner Harbor v Baltimore! Preleteli sme okolo vysokej starej plachetnice plnej sviatočných svetiel a žiariacej sklenenej pyramídy akvária pri vode. Stíšil som zvončeky, aby modré kraby mohli spať!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Aký veľkolepý pohľad vo Wilmingtone! Medzi mramorovými stĺpmi historickej záhradnej kolonády stálo šesť veľkých žiariacich sviatočných stromčekov. Škriatkovia by takto určite radi vyzdobili našu verandu!"
+  },
+  "postcard_note_hershey": {
+    "message": "V meste Hershey je vo vzduchu skutočne cítiť čokoládu. Minuli sme malý vianočný vláčik, ktorý sa vinie lesom. Teraz som už definitívne pripravený na mlieko a koláčiky."
+  },
+  "postcard_note_new_haven": {
+    "message": "V Hartforde jemne sneží. Keď sme leteli okolo, zamával som starému domu Marka Twaina. Vedeli ste, že raz napísal vianočný list, v ktorom sa za mňa vydával? Celkom sa mu to podarilo."
+  },
+  "postcard_note_detroit": {
+    "message": "Pozdravujeme z Detroitu! Vianočný stromček v parku Campus Martius je obrovský a klzisko vyzerá tak lákavo, že som sa takmer prezul do korčúľ. Späť k doručovaniu!"
+  },
+  "postcard_note_columbus": {
+    "message": "V Columbuse nás privítali veľmi srdečne. Veľké žiariace gule lemujú park Scioto Mile a oblúk mosta sa vyníma priamo nad riekou. Vďaka tomu sme sa ľahko zorientovali."
+  },
+  "postcard_note_indianapolis": {
+    "message": "Nad Indianapolisom mi mrznú prsty na nohách. Preleteli sme ponad rieku White River cez most Washington Street Bridge a pred sebou sme zbadali kupolu budovy Statehouse. Čas na teplé kakao!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho ho ho z môjho vlastného mesta Santa Claus v Indiane! Soby vždy trvajú na tom, že si dajú ešte jedno koliesko nad rozprávkovým sviatočným zámkom v meste. A vôbec sa im nečudujem!"
+  },
+  "postcard_note_louisville": {
+    "message": "Tú, tú z Louisville! Riečny parník Belle of Louisville je dnes večer vyzdobený vencami a most Big Four Bridge osvetľuje tá pravá vianočná červená a zelená farba."
+  },
+  "postcard_note_st_louis": {
+    "message": "Dorazili sme do St. Louis! Soby ma prosili, aby sme preleteli priamo cez Gateway Arch, tak sme okolo neho urobili jednu rýchlu slučku. Neboj sa, drahá, klobúk mi neuletel!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Dobrý večer z Montgomery! Sledovali sme rieku Alabama okolo žiariaceho kolesového parníka, bieleho amfiteátra a stanice Union Station. Je príjemné, že mi trocha odmrzla brada."
+  },
+  "postcard_note_jackson": {
+    "message": "Teplá decembrová noc v Jacksone v Mississippi! Zlatý orol na zeleno-zlatej kupole Kapitolu jasne žiaril hneď vedľa načerveno osvetlenej vianočnej hodinovej veže v centre mesta. Všetky pančuchy sú plné."
+  },
+  "postcard_note_milwaukee": {
+    "message": "Pozrite sa na jazero Michigan v Milwaukee! Múzeum umenia vyzerá, akoby malo obrovské biele krídla. Soby si mysleli, že by mohlo vzlietnuť a letieť hneď vedľa nás."
+  },
+  "postcard_note_minneapolis": {
+    "message": "Teplo sa oblečte, pretože tu v Minneapolise mrzne! Prešli sme cez zamrznutú rieku Mississippi po moste Stone Arch Bridge. Dnes večer mám nos skoro taký červený, ako kabát."
+  },
+  "postcard_note_winnipeg": {
+    "message": "Bŕŕŕ, vo Winnipegu je sviežo! Teplé lampáše lemovali zamrznutú riečnu korčuliarsku dráhu v parku The Forks priamo pod vysokou bielou vežou mosta Esplanade Riel. Som rád, že som si zbalil najteplejšie rukavice."
+  },
+  "postcard_note_lincoln": {
+    "message": "Dokončili sme zastávky v Lincolne v Nebraske. Mávali sme na zlatú kupolu Kapitolu a pozreli sme sa na starý parný vlak a červený nákladný vozeň zaparkovaný na trhu Haymarket, všetko pokryté svetlami."
+  },
+  "postcard_note_lawrence": {
+    "message": "Dole na ulici Massachusetts Street v Lawrence sú stovky stromov obalené červenými, zelenými a bielymi svetlami. Bolo to, akoby som letel priamo po vianočnej pristávacej dráhe."
+  },
+  "postcard_note_tulsa": {
+    "message": "Pozdravujem z centra Tulsy! Vysoké veže v štýle art deco sú dnes večer osvetlené zelenou a zlatou farbou a priamo na námestí pod nimi stojí veľký vianočný stromček."
+  },
+  "postcard_note_dallas": {
+    "message": "V Dallase je naozaj všetko veľké! Preleteli sme nad obrovským bielym oblúkom mosta Margaret Hunt Hill Bridge a zamávali žiariacej geodetickej guli týčiacej sa nad panorámou mesta."
+  },
+  "postcard_note_easter_island": {
+    "message": "Ďaleko v Južnom Pacifiku na ostrove Rapa Nui! Sňal som klobúk pred piatimi starobylými vyrezávanými kamennými sochami moai, ktoré pod hviezdami ticho stáli na svojej pobrežnej plošine."
+  },
+  "postcard_note_calgary": {
+    "message": "Svieža zimná noc nad Calgary. Leteli sme pozdĺž rieky Bow popri zakrivenom červenom moste Peace Bridge, pričom zasnežené brehy osvetľovala jasná panoráma centra mesta."
+  },
+  "postcard_note_edmonton": {
+    "message": "Zasnežené údolie rieky v Edmontone dnes večer. Preleteli sme okolo štyroch sklenených pyramíd Muttart Conservatory, ktoré sa pred vežami v centre mesta rozžiarili dozlata, nazeleno a načerveno."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Mrazivý pozdrav zo Saskatoonu, Mesta mostov! Obkrúžili sme zámocký hotel na brehu rieky so zelenou medenou vežičkou a preleteli ponad oblúkový most Broadway Bridge nad zamrznutou riekou."
+  },
+  "postcard_note_boise": {
+    "message": "Dnes večer som sa zastavil v Boise. Staré vlakové depo z roku 1925 vyzerá nádherne nad zamrznutým rybníkom v záhradách Platt Gardens so zasneženými kopcami v pozadí. O každý komín je tu postarané."
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Čerstvý sneh na všetkých horách v Salt Lake City. Preleteli sme nad lyžiarskymi svahmi a tichou sedačkovou lanovkou a soby takmer požiadali o prezutie kopýt za lyže."
+  },
+  "postcard_note_san_diego": {
+    "message": "V San Diegu snehule nepotrebujete. Pri prelete ponad park Balboa som si uvoľnil šál. Všetky červené, zelené a zlaté svetlá na budove Botanical Building sa odrážali v jazierku Lily Pond."
+  },
+  "postcard_note_tacoma": {
+    "message": "Nad mestom Tacoma som musel sane spomaliť. Most Murray Morgan Bridge nad vodnou cestou Foss Waterway rámuje horu Mount Rainier v diaľke. Nádherný pohľad!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Krásne sviatky z nábrežia vo Vancouveri! Nad zálivom Burrard Inlet sme nadšene obdivovali päť žiariacich plachiet rozsvietených slávnostnou červenou a zelenou pod zasneženými vrcholmi hôr."
+  },
+  "postcard_note_anchorage": {
+    "message": "Ohňostroj nad zamrznutým zálivom Cook Inlet v Anchorage. Vyhli sme sa jasným výbuchom nad centrom mesta a zamávali sme veľkej hviezde žiariacej na zasnežených horách Chugach."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha z Waipahu! Teplý vánok na Oahu je po Aljaške veľmi príjemný. V múzeu Hawaii's Plantation Village lemujú sviatočné svetlá červenú halu, staré chaty a palmy."
+  },
+  "postcard_note_maui": {
+    "message": "To je ale šplechot na Maui! Priamo pod našimi saňami vyskakovali zo zálivu obrovské vráskavce! Na brehu sa pod pohorím West Maui vynímali rozžiarené palmy a vianočný stromček. Takmer hotovo!"
+  },
+  "postcard_note_christchurch": {
+    "message": "Do Christchurchu dorazilo leto! Dolu pod saňami po moste ponad rieku Avon prechádzala stará električka, zatiaľ čo sa popri brehoch kolísali vŕby."
+  },
+  "postcard_note_queenstown": {
+    "message": "Ach, aký nádherný pohľad v Queenstowne! Ostré štíty pohoria The Remarkables sa zrkadlili priamo na hladine jazera Wakatipu. Skoro som zastavil sane, len aby som sa pokochal."
+  },
+  "postcard_note_gizo": {
+    "message": "Pokojná tropická zastávka v meste Gizo! Preleteli sme ponad malé domčeky na koloch v lagúne, za ktorými sa dvíhal mohutný sopečný kužeľ ostrova Kolombangara."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai z Hagåtñe! Tu na Guame je tak teplo, že som si skoro dal dole palčiaky. Dolu pri palmách sme zbadali starobylé čamorské kamene latte, krásne nasvietené na noc."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day z tropického Cairns! Aj o polnoci vial teplý morský vánok pomedzi kokosové palmy pozdĺž drevenej promenády, zatiaľ čo sa nad pokojným zálivom trblietali hviezdy. Palčiaky tu veru netreba!"
+  },
+  "postcard_note_townsville": {
+    "message": "Príjemný letný vánok v Townsville! Preleteli sme priamo okolo veľkých ružových svahov vrchu Castle Hill nad promenádou The Strand, s ostrovom Magnetic Island v diaľke za zálivom."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra dnes večer jasne žiari! Zleteli sme nízko nad jazero Burley Griffin, kde sa teplé svetlá nábrežia a rozsvietená fontána trblietali na pokojnej letnej hladine!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Aký slávnostný pohľad v Adelaide! Dolu na námestí Victoria Square sa obrovský vyzdobený stromček trblietal priamo vedľa historickej hodinovej veže pošty."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Pod šírou hviezdnou oblohou outbacku v Alice Springs! Sledovali sme vyschnutú piesočnatú rieku Todd priamo medzi červenými skalami priesmyku Heavitree Gap. Ani mráčik!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ z Nahy na Okinave! Červený hrad Šuri sa zo svojich vysokých zaoblených kamenných hradieb díval na tropické palmy a priezračné vody ostrova. Je tu veru miernejšie než na severnom póle!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Aká živá noc vo Fukuoke! Jasné neóny osvetľovali panorámu štvrte Nakasu priamo za radmi žiariacich stánkov jatai s rezancami pozdĺž rieky Naka. Až sem hore to nádherne voňalo!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Aký pokojný pohľad v zasneženom Kjóte! Teplé svetlo lampášov a čerstvý sneh zdobili tiché drevené strechy a žiariace záhrady s jazierkami dolu – skoro som dostal chuť zastaviť sa na horúci čaj!"
+  },
+  "postcard_note_sendai": {
+    "message": "Trblietavá noc nad Sendai, Mestom stromov! Stovky rozsvietených stromov zelkovy pozdĺž zasneženej triedy Jozenji-dori priamo pod našimi saňami takmer zatienili Rudolfov červený nos!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Počkaj, keď uvidíš Hakodate odtiaľto zhora! Dolu pod našimi saňami žiari zasnežená pevnosť Gorjókaku ako obrovská zlatá hviezda priamo pod horou Hakodate. Najľahšia zastávka na mojej mape!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao z Pekingu! Obleteli sme okrúhlu modrú strechu Chrámu nebies týčiacu sa na zasnežených bielych mramorových terasách. Aký veľkolepý pohľad v zimnej noci!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Rušný večer v Jakarte! Nad žiariacimi fontánami na námestí Merdeka sa celá panoráma mesta hrejivo trblietala v tropickom nočnom vzduchu. Ešteže soby milujú vánok!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Srdečné pozdravy od širokej rieky Musi v Palembangu! Žiariace lampáše osvetľovali tradičné drevené riečne člny a staré biele hradby pozdĺž brehu. Rudolf nevedel odtrhnúť oči od vlniek!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee z Bangkoku! Zleteli sme nad žiariacu rieku Chao Phraya priamo okolo starej bielej pevnosti Phra Sumen, zatiaľ čo dolu plávali rušné riečne lode osvetlené lampášmi!"
+  },
+  "postcard_note_hanoi": {
+    "message": "V srdci Hanoja sú všade lampáše! Oblúkom sme preleteli nad červeným dreveným mostom The Huc na jazere Hoan Kiem a potom sme preskočili ponad žlté domy s obchodíkmi a škridlové strechy Starej štvrte."
+  },
+  "postcard_note_urumqi": {
+    "message": "Svieža zimná noc v Urumči! Zo zasneženého zrázu Červeného vrchu hrejivo žiarila stará tehlová pagoda nad trblietavými svetlami mesta a za nami sa dvíhalo biele pohorie Ťanšan!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar a salam z Dháky! Zamávali sme dolu vysvietenému kolesovému parníku na rieke Buriganga priamo pred palácom Ahsan Manzil s ružovou kupolou."
+  },
+  "postcard_note_maldives": {
+    "message": "Teplý morský vánok nad Maldivami! Zľahka sme preleteli nad vodnými vilami so slamenými strechami pozdĺž dreveného móla, zatiaľ čo dolu plávala loďka dhoni. Skoro som zabudol, že je december!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Večerné pozdravy z Naí Dillí! Sledovali sme stromami lemovanú triedu Kartavya Path rovno od kamenného oblúka Brány Indie až k veľkej kupole paláca Ráštrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Veterná noc pri Kaspickom mori v Baku! Preleteli sme pozdĺž lampášmi osvetleného Bakuského bulváru okolo starej kamennej Dievčenskej veže a ohnivo žiariacich Ohnivých veží nad zálivom. Drž si klobúk!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev z Jerevanu! Teplé sviatočné svetlá žiarili po slávnych mestských terasách a oblúkoch z ružového kameňa, zatiaľ čo nad nami na pozadí sviežej nočnej oblohy bdela zasnežená hora Ararat!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba z Kuvajtu! Preleteli sme okolo trblietavých gúľ Kuvajtských veží s modrým obkladom a zamávali tradičnej drevenej plachetnici dau kĺzajúcej sa popri palmovom nábreží!"
+  },
+  "postcard_note_doha": {
+    "message": "Veterná noc nad Dauhou! Tradičné drevené plachetnice dau plávali okolo stupňovitých vápencových múrov nábrežného múzea, zatiaľ čo žiariace veže štvrte West Bay rozjasnili záliv. Ani vločka na dohľad!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo zo Zanzibaru! Preleteli sme nad plachtami drevených lodí dau priamo okolo širokých veránd Domu zázrakov a Starej pevnosti z koralového kameňa v Stone Towne."
+  },
+  "postcard_note_bucharest": {
+    "message": "Skvelá zimná noc v Bukurešti! Zakrúžili sme okolo kupoly a vysokých stĺpov Rumunského atenea v zasneženej záhrade a potom sme prefrčali po bulvári Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Zasnežený pozdrav zo Sofie! Zatiaľ čo sa za mestom dvíhalo mohutné pohorie Vitoša, preleteli sme priamo okolo Národného divadla Ivana Vazova a fontány v Mestskej záhrade."
+  },
+  "postcard_note_myra": {
+    "message": "Pre mňa veľmi výnimočná zastávka v Demre, starovekej Myre! Práve tu dal svätý Mikuláš vzniknúť legende o tajnom obdarúvaní. Nadvihol som čiapku na pozdrav starému kamennému divadlu aj skalným hrobkám!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Burácanie Viktóriiných vodopádov sme počuli už vysoko na oblohe! Cez hmlu vodopádov Mosi-oa-Tunya sa klenula žiariaca mesačná dúha priamo vedľa osvetleného Mosta Viktóriiných vodopádov."
+  },
+  "postcard_note_luanda": {
+    "message": "Teplý pobrežný vzduch v Luande! Z výšky nad bielymi múrmi pevnosti Fortaleza de São Miguel sme sledovali, ako sa palmami lemovaná Avenida Marginal vinie okolo celého zálivu Luanda."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema z Tunisu! Vysoko v Sidi Bou Said sa žiarivo biele domy s jasnomodrými balkónmi dívali na Tuniský záliv. Milujem tie modré dvere!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba z Goza! Preleteli sme ponad žiariace medovozlaté hradby pevnosti Cittadella na kopci a sledovali terasovité políčka klesajúce k Stredozemnému moru."
+  },
+  "postcard_note_encamp": {
+    "message": "Vysoko v zasnežených Pyrenejach v Encampe! Sobom sa tento svieži horský vzduch veľmi páčil, keď sme míňali chaty z kameňa a bridlice aj starý oblúkový most cez rieku."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes z Barcelony! Z pestrofarebnej mozaikovej terasy Parku Güell sme zbadali vysoké zlaté veže Sagrady Famílie žiariace smerom k moru. Aký výhľad!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches z teplej Sevilly! Zakrúžili sme ponad široké tehlové arkády a keramické lávky námestia Plaza de España. Tu dolu niet ani vločky snehu!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Pod prikrývkou saharských hviezd v Kiffe! Preleteli sme ponad maľované pieskovcové dvory a datľové palmy zoskupené okolo tichého jazierka v oáze pri dunách."
+  },
+  "postcard_note_divo": {
+    "message": "Sladká vôňa kakaa v teplom vánku nad Divom! Preleteli sme okolo terakotových veránd, kakaovníkových hájov a vysokých paliem ovenčených sviatočnými svetlami na kopcoch."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Cez zelené pohorie Bong do Gbarngy! Zbadali sme okrúhly slamený pavilón palava, hrejivé tehlové verandy a oblúkový most ponad rieku Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Teplý tropický večer v Bo v Sierre Leone! Pastelová mestská hodinová veža a osvetlené verandy obchodov pozdĺž palmového bulváru nás veselo privítali."
+  },
+  "postcard_note_labe": {
+    "message": "Hore na guinejskej vysočine Fouta Djallon v Labé! Zleteli sme okolo okrúhlych slamených príbytkov osvetlených lampášmi priamo vedľa pieskovcových útesov a hučiaceho vodopádu."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches zo Santa Cruz de Tenerife! Preleteli sme okolo ladnej bielej koncertnej sály v tvare vlny a starej pevnosti zo sopečného kameňa, pričom za palmami sa týčili mohutné hory!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir z Toulouse, Ružového mesta! Hrejivé budovy z ružových tehál a staré kamenné oblúky mosta Pont Neuf nám rozžiarili brehy rieky Garonny."
+  },
+  "postcard_note_douglas": {
+    "message": "Slaná morská spŕška nad zálivom Douglas Bay na ostrove Man! Prefrčali sme okolo starej kamennej veže Tower of Refuge na skale Conister Rock smerom k farebnej žiariacej prímorskej promenáde."
+  },
+  "postcard_note_akureyri": {
+    "message": "Priamo nad Akureyri tancovala polárna žiara! Leteli sme ponad farebné zasnežené drevené domy a hrádzu cez fjord pod islandskými stolovými horami. Je tu tak útulne!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoj z pobrežia Georgetownu! Červeno-biely pruhovaný maják a biele verandy s okenicami pozdĺž atlantického ochranného múru nám krásne ukázali cestu."
+  },
+  "postcard_note_kingstown": {
+    "message": "Letíme okolo kamenných oblúkov Kingstownu! Zamávali sme hore starej pevnosti Fort Charlotte, zatiaľ čo dolu v pokojnom zálive Svätého Vincenta ticho odpočívali plachetnice."
+  },
+  "postcard_note_nuuk": {
+    "message": "Späť v pravom arktickom snehu nad Nuukom! Nad hlavami nám tancovala zelená polárna žiara, keď sme prelietali ponad farebné domy Koloniálneho prístavu, plávajúce ľadovce a zasneženú horu Sermitsiaq."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Mrazivé newfoundlandské privítanie v Grand Falls-Windsor! Prefrčali sme ponad zasnežené smrekové lesy a vysvietený most nad ľadovými dravými vodopádmi rieky Exploits."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Nad Labrador City sa treba dobre zababušiť! Sledovali sme lampášmi osvetlené lyžiarske trate pri zamrznutom jazere Little Wabush pod zelenou polárnou žiarou a zasneženými smrekmi."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches z Caracasu! Vysoko nad údolím sme preleteli tesne popri sviežich zelených svahoch vrchu Cerro El Ávila s výhľadom na trblietavé more mestských svetiel dolu!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Hrejivá sviatočná atmosféra v Guayaquile! Pozdĺž živého riečneho nábrežia Malecón sa obrovské žiariace ruské koleso trblietalo priamo vedľa farebných domčekov šplhajúcich sa po kopci Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Letíme nad štvrťou Zona Colonial v Santo Domingu! Minuli sme staré vápencové oblúky paláca Alcázar de Colón nad palmovým námestím aj osvetlený most cez rieku Ozama."
+  },
+  "postcard_note_manchester": {
+    "message": "Zasnežené pozdravy z Manchestru v New Hampshire! Naše sane sa kĺzali popri ľadovej rieke Merrimack okolo žiariacej štvrte Amoskeag Millyard z červených tehál, vysvietených zimných stromov a veží v centre so zelenými strechami."
+  },
+  "postcard_note_sandusky": {
+    "message": "Aké slávnostné zimné privítanie v Sandusky v štáte Ohio! Obrovský trblietavý sviatočný stromček a útulné trhové stánky s červenými strechami rozžiarili zasnežené námestie v centre mesta priamo pri móle Erijského jazera!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida zo San José v Kostarike! Teplé svetlá ožarovali šachovnicovú dlažbu a kamennú fontánu na námestí Plaza de la Cultura pred žiariacim Národným divadlom."
+  },
+  "postcard_note_fernandina": {
+    "message": "Tichá ostrovná zastávka na Fernandine na Galapágoch! Obrie korytnačky a morské leguány odpočívali na lávových skalách pod sopkou La Cumbre. Zvončeky na saniach som nechal zvoniť len úplne potichučky!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Fayetteville sme zbadali už na míle ďaleko! Svetelná výzdoba Lights of the Ozarks pokrýva celé mestské námestie. Tam dolu je tak jasno, že som skoro ani nemusel pozerať do mapy!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Ostrov priamo uprostred Cedar Rapids! Preleteli sme ponad dva mosty cez ľadovú rieku, aby sme sa dostali na ostrov Mays Island. Zvončeky na saniach zneli v mrazivom vzduchu nádherne."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, dnes večer je vo Fargu poriadny mráz! Preplachtili sme priamo ponad červenú vežičku budovy Old Main a všetky zasnežené ihličnany dolu. Ešteže soby milujú zimu!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, hmla v parku Falls Park v Sioux Falls mi skoro zmrazila fúzy! Ľadové vodopády pri starom kamennom mlyne sú nasvietené nazeleno a nazlato. Som naozaj rád, že letíme!"
+  },
+  "postcard_note_laramie": {
+    "message": "Vysoko v sviežej wyomingskej noci nad Laramie! Sviatočné svetlá sa trblietali pozdĺž historickej tehlovej stanice a starého snežného vlaku, zatiaľ čo na pláňach sa týčili snehom poprášené žulové balvany Vedauwoo."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Až ďaleko na severe v Echo Bay na Veľkom medveďom jazere! Dolu sa rozprestierali drsné zasnežené útesy, ostrovy porastené smrekmi a šíry modrý ľad jazera, zatiaľ čo nad hlavami tancovala polárna žiara."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Tichá yukonská noc nad historickým Forty Mile! Zľahka sme preleteli okolo zasnežených zrubov z Klondiku tam, kde sa pod hviezdami stretávajú zamrznuté rieky Fortymile a Yukon."
+  },
+  "postcard_note_missoula": {
+    "message": "Počkať, soby v Missoule skoro zastavili sane! Zbadali dolu pri rieke Clark Fork žiariaci kolotoč a chceli sa previezť. Namiesto toho som im sľúbil mrkvu navyše."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy z Elka v Nevade! Tu pod zasneženým pohorím Ruby Mountains je obloha posiata hviezdami. Veľkolepá kamenná budova súdu a rozsvietený ihličnan žiarili do zimnej noci!"
+  },
+  "postcard_note_eugene": {
+    "message": "Presne podľa plánu nad Eugene v Oregone! Stará železničná stanica z červených tehál žiarila pozdĺž dažďom zmáčaných koľají s vencami pri dverách a trblietavou jedľou na námestí."
+  },
+  "postcard_note_prince_george": {
+    "message": "Tam, kde sa rieka Nechako vlieva do rieky Fraser v Prince George! Preleteli sme ponad osvetlený železničný most Fort George týčiaci sa nad zasneženými smrekmi, so zelenou polárnou žiarou na oblohe."
+  },
+  "postcard_note_sitka": {
+    "message": "Pozdĺž pobrežia až do Sitky na Aljaške! Zamával som vysvieteným rybárskym lodiam natlačeným v prístave, zatiaľ čo spoza vysokých smrekov sitkanských na nás dohliadali zasnežené štíty Three Sisters."
+  },
+  "postcard_note_mcgrath": {
+    "message": "V McGrathe na Aljaške som si našiel kamaráta! Malé červené lietadlo na lyžiach stálo zaparkované priamo pri zrubovej chate na zamrznutej rieke Kuskokwim. Je fajn stretnúť ďalšieho zimného letca!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Hybaj, chlapci, hybaj! Práve sme preleteli ponad slávny smrekový cieľový oblúk v Nome na Aljaške, nad hlavou nám tancovala zelená polárna žiara a po vode plávali morské ľadové kryhy."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha z Molokaʻi! Rudolf rozsvietil svoj červený nos na pozdrav vysokému bielemu majáku na polostrove Kalaupapa, keď sme sa vznášali okolo zelených morských útesov."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha z Hila, našej úplne poslednej zastávky! Dnes večer má sneh na vrchole dokonca aj Mauna Kea, hneď za červeným mostom a palmami. Postav vodu na čaj, drahá, už letím domov!"
+  }
+}

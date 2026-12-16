@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Vyberte telo škriatka"
 	},
+	"elfexpress_cat_books": {
+		"message": "Knihy"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plyšiaky"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Šport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Sladkosti"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vozidlá"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Škriatok v modrom"
+	},
+	"elfexpress_elf_green": {
+		"message": "Škriatok v zelenom"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Škriatok v oranžovom"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf vo fialovom"
+	},
+	"elfexpress_elf_red": {
+		"message": "Škriatok v červenom"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Škriatok v žltom"
+	},
+	"elfexpress_phew": {
+		"message": "Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Vyberte si škriatka"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Preskočiť návod"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{current}. sane z {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Fúha, vonku je riadna fujavica!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Posledné sane. Vonku husto sneží."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Odchod saní. {done} z {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Blahoželáme! Pomohli ste zabaliť všetky darčeky."
+	},
+	"elfexpress_start": {
+		"message": "Pustiť sa do práce"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Chyťte hračky a klepnutím na príslušný žľab ich pošlite na zabalenie.\nNaraz môžete zobrať dve hračky."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Klepnite kamkoľvek a pokračujte"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Niekedy to nestihnete včas alebo hračku vložíte do nesprávneho žľabu. Zabudnuté hračky končia v recyklátore."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Pozor na snehové gule! Spomalia vás."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Ďakujeme, že pomáhate škriatkom s balením darčekov."
+	},
+	"elfexpress_win_big": {
+		"message": "VESELÉ VIANOCE"
+	},
+	"elfexpress_win_small": {
+		"message": "Všetky darčeky sú pripravené."
+	},
 	"elves": {
 		"message": "Elfovia"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pomôžte tučniakovi"
 	},
+	"scene_elfexpress": {
+		"message": "Škriatkovský expres"
+	},
 	"scene_elfmaker": {
 		"message": "Tvorca škriatkov"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Raketový batoh škriatka"
+	},
+	"scene_jollyobby": {
+		"message": "Vianočné obby"
 	},
 	"scene_latlong": {
 		"message": "Doručovanie darčekov"

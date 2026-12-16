@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Selecciona un cos d'elf"
 	},
+	"elfexpress_cat_books": {
+		"message": "Llibres"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluixos"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Esports"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Llaminadures"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehicles"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf de blau"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf de verd"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf de taronja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf de lila"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf de vermell"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf de groc"
+	},
+	"elfexpress_phew": {
+		"message": "Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Tria el teu elf"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Omet el tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Trineu {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Bufa, quina tempesta que hi ha a fora!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Darrer trineu. Està nevant moltíssim."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "El trineu se'n va. {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Enhorabona! Has ajudat a embolicar tots els regals!"
+	},
+	"elfexpress_start": {
+		"message": "Inicia el torn"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Agafa les joguines i, a continuació, toca el conducte corresponent per enviar-les a embolicar.\nPots portar dues joguines alhora!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Toca qualsevol lloc per continuar"
+	},
+	"elfexpress_tut_miss": {
+		"message": "De vegades no arribaràs a temps, o posaràs una joguina al conducte equivocat. Les joguines perdudes van al reciclatge."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Compte amb les boles de neu! Et fan anar més a poc a poc."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Gràcies per ajudar els elfs a embolicar regals!"
+	},
+	"elfexpress_win_big": {
+		"message": "BONES FESTES"
+	},
+	"elfexpress_win_small": {
+		"message": "Tots els regals estan a punt!"
+	},
 	"elves": {
 		"message": "Elfs"
 	},
@@ -1596,7 +1677,7 @@
 		"message": "Els nens russos guarneixen l'arbre de l'any nou en lloc de l'arbre de Nadal. La mainada espera amb il·lusió l'arribada de l'Avi de Gel, que viatja amb la seva néta, la Nena de Neu, per portar regals a la quitxalla de tot el país. L'Avi de Gel viu al mig del bosc a Veliki Ustiug, al nord de Rússia."
 	},
 	"sa_country_name": {
-		"message": "Aràbia Saudita"
+		"message": "Aràbia Saudí"
 	},
 	"santa-app": {
 		"message": "Pare Noel"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Carrera de pingüins"
 	},
+	"scene_elfexpress": {
+		"message": "Elf Exprés"
+	},
 	"scene_elfmaker": {
 		"message": "Creador d'elfs"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf amb motxilla propulsora"
+	},
+	"scene_jollyobby": {
+		"message": "Cursa d'obstacles jovial"
 	},
 	"scene_latlong": {
 		"message": "Entrega de regals"
@@ -4110,7 +4197,7 @@
 		"message": "Nova Delhi"
 	},
 	"trivia_beginner_043": {
-		"message": "La mesquita d'al-Haram és la seu de la Ka'ba, l'indret més sagrat de l'Islam. A quina ciutat d'Aràbia Saudita està situada?"
+		"message": "La mesquita d'al-Haram és la seu de la Ka'ba, l'indret més sagrat de l'Islam. A quina ciutat d'Aràbia Saudí està situada?"
 	},
 	"trivia_beginner_043_answer0": {
 		"message": "La Meca"
@@ -4869,7 +4956,7 @@
 		"message": "Quin d'aquests països limita amb més països?"
 	},
 	"trivia_hard_009_answer0": {
-		"message": "Aràbia Saudita"
+		"message": "Aràbia Saudí"
 	},
 	"trivia_hard_009_answer1": {
 		"message": "Marroc"
@@ -6024,7 +6111,7 @@
 		"message": "Xina"
 	},
 	"trivia_hard_105_answer1": {
-		"message": "Aràbia Saudita"
+		"message": "Aràbia Saudí"
 	},
 	"trivia_hard_105_answer2": {
 		"message": "Corea del Sud"
@@ -6945,7 +7032,7 @@
 		"message": "A quin país està situada Al-Riyad, una ciutat amb més de 4.000 mesquites?"
 	},
 	"trivia_medium_077_answer0": {
-		"message": "Aràbia Saudita"
+		"message": "Aràbia Saudí"
 	},
 	"trivia_medium_077_answer1": {
 		"message": "Albània"

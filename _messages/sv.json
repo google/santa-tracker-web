@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Välj kropp"
 	},
+	"elfexpress_cat_books": {
+		"message": "Böcker"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Gosedjur"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Godis"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Fordon"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Tomtenisse i blått"
+	},
+	"elfexpress_elf_green": {
+		"message": "Tomtenisse i grönt"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Tomtenisse i orange"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Tomtenisse i lila"
+	},
+	"elfexpress_elf_red": {
+		"message": "Tomtenisse i rött"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Tomtenisse i gult"
+	},
+	"elfexpress_phew": {
+		"message": "Puh!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Välj din tomtenisse"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Hoppa över guiden"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Släde {current} av {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Oj, vilken storm det är där ute!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Sista släden. Det snöar kraftigt där ute."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Släden är iväg. {done} av {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Grattis! Du har hjälpt till att slå in alla presenter!"
+	},
+	"elfexpress_start": {
+		"message": "Starta skiftet"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Fånga leksakerna och tryck sedan på matchande ränna för att skicka iväg dem för att slås in.\nDu kan bära två leksaker samtidigt."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tryck var som helst för att fortsätta"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Ibland hinner du inte i tid eller så lägger du en leksak i fel ränna. Leksaker som du missar hamnar i återvinningsbehållaren."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Se upp för snöbollar! De saktar ned dig."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Tack för att du hjälper tomtens nissar att slå in paket!"
+	},
+	"elfexpress_win_big": {
+		"message": "GOD JUL"
+	},
+	"elfexpress_win_small": {
+		"message": "Alla presenter är redo att levereras."
+	},
 	"elves": {
 		"message": "Tomtenissar"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvinloppet"
 	},
+	"scene_elfexpress": {
+		"message": "Tomtenisseexpressen"
+	},
 	"scene_elfmaker": {
 		"message": "Skapa en tomtenisse"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Nissejetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Julhinderbana"
 	},
 	"scene_latlong": {
 		"message": "Hitta rätt"

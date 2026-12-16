@@ -89,7 +89,12 @@ function buildLangPlugin(id, lang) {
     return null;
   }
 
-  const messages = require(`./_messages/${lang}.json`);
+  const messages = Object.assign({}, require(`./_messages/${lang}.json`));
+  try {
+    Object.assign(messages, require(`./_messages_postcards/${lang}.json`));
+  } catch (e) {
+    // Optional per-locale postcard translations overlay.
+  }
   const fallback = require('./en_src_messages.json');
 
   // Include untranslated strings from the English source.

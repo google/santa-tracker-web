@@ -1,0 +1,1001 @@
+{
+  "postcard_mailbox_label": {
+    "message": "Ansichtkaarten van de Kerstman"
+  },
+  "postcard_flip": {
+    "message": "Omdraaien"
+  },
+  "postcard_flip_to_back": {
+    "message": "Omdraaien voor het bericht"
+  },
+  "postcard_flip_to_front": {
+    "message": "Omdraaien naar de voorkant"
+  },
+  "postcard_download": {
+    "message": "Ansichtkaart downloaden"
+  },
+  "postcard_share": {
+    "message": "Ansichtkaart delen"
+  },
+  "postcard_recipient_name": {
+    "message": "Mevrouw Kerstman"
+  },
+  "postcard_recipient_street": {
+    "message": "Elfenweg 123"
+  },
+  "postcard_santa_signature": {
+    "message": "De Kerstman"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Nog geen ansichtkaarten! Kom later terug als de Kerstman overal ter wereld langskomt."
+  },
+  "postcard_note_provideniya": {
+    "message": "Onze allereerste tussenstop van de avond in het besneeuwde Providenia. Het rendier rende over de Baai van Komsomolsk, terwijl de havenlichten over het ijs flikkerden."
+  },
+  "postcard_note_anadyr": {
+    "message": "Zelfs in de ijskoude winternacht straalden de vrolijk geschilderde huizen van Anadyr feestvreugde uit. Dasher en Dancer waren al fijn op dreef."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Wat een majestueus uitzicht over de Avatsjabaai! We gleden langs de besneeuwde vulkanen van Kamtsjatka onder een deken van fonkelende sterren."
+  },
+  "postcard_note_bikini": {
+    "message": "We ruilden sneeuwduinen in voor warme blauwgroene lagunes! Het sterrenlicht glinsterde zachtjes op de stille koraalring en de met palmbomen omringde stranden onder de slee."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe vanuit Majuro! We volgden het lint van lichtjes langs de smalle koraal-atol tussen de kalme lagune en de uitgestrekte Stille Oceaan."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri vanuit Tarawa! De palmbladeren ritselden in de warme bries van de evenaar terwijl Rudolph de slee over de heldere koraalriffen leidde."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa vanuit het kleine Funafuti! De lagune was vanavond zo kalm dat het leek alsof de sterren op het water dreven."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni vanuit het kleine Atafu! Deze koraalring van kokospalmen omringt de rustigste lagune van Tokelau. De rendieren cirkelden in één luchtige lus om het hele dorp."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa vanuit Apia! Warme tropische lucht en feestelijke eilandliedjes begroetten ons terwijl we boven Mount Vaea en de haven cirkelden."
+  },
+  "postcard_note_suva": {
+    "message": "Bula vanuit Suva! De weelderige groene heuvels en havenlichtjes van Fiji zagen er magisch uit terwijl we overal op het eiland cadeautjes bezorgden."
+  },
+  "postcard_previous": {
+    "message": "Vorige ansichtkaart"
+  },
+  "postcard_next": {
+    "message": "Volgende ansichtkaart"
+  },
+  "postcard_view_all": {
+    "message": "Alle ansichtkaarten bekijken"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Terug naar de ansichtkaart"
+  },
+  "postcard_close_mailbox": {
+    "message": "Brievenbus sluiten"
+  },
+  "postcard_recipient_city": {
+    "message": "8888 NP Noordpool"
+  },
+  "postcard_journal_title": {
+    "message": "Reisdagboek van de Kerstman"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Gemaakt met Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Nu op naar {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} was zo'n heerlijke stop! Ik heb elk cadeautje bezorgd, maar raakte zo afgeleid door al het lekkers dat ik vergat een kaart te maken. Volgend jaar eerst de foto, dan pas een koekje!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city} was vanavond zo vredig! Ik sloop op mijn tenen naar binnen met elk cadeau en was zo stil dat ik geen foto durfde te maken. Geen zorgen, het staat bovenaan mijn kaartenlijst voor volgend jaar!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city} was geweldig! We genoten ervan om met cadeautjes over de daken te zweven, maar Rudolf was zo enthousiast dat hij dwars door de foto sprong! Volgend jaar meer geluk met de ansichtkaart!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} flitste in een vrolijke waas voorbij! De rendieren vlogen op topsnelheid om alle cadeaus op tijd te bezorgen, dus ik had geen tijd voor een kaart. Ik bewaar een speciale postzegel voor volgend jaar!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "Voor {city} stonden er zoveel cadeaus op mijn lijst dat mijn camera helemaal onder in de slee begraven lag! Elk cadeau is veilig aangekomen en volgend jaar houd ik mijn camera gewoon in mijn jaszak!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day onder de sterren van Brisbane! Het stalen vakwerk van de Story Bridge gloeide feestelijk rood en groen boven de rivier toen we langs Kangaroo Point vlogen."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day vanuit zonnig Sydney — nou ja, onder de sterren dan! De rendieren probeerden een wedstrijdje te doen met een veerboot onder de grote Harbour Bridge, terwijl die beroemde witte dakzeilen de baai verlichtten. Stukken beter dan sneeuwduinen!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Langs de kust van Illawarra naar Wollongong! Er gaat niets boven de weidse bocht van de Sea Cliff Bridge, die vlak boven de branding van de oceaan langs de steile helling slingert."
+  },
+  "postcard_note_hobart": {
+    "message": "Op naar het gezellige Hobart in Tasmanië! De zandstenen pakhuizen van Salamanca Place en de zeiljachten in de haven gloeiden warm onder de kliffen van Mount Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "Warme briesjes uit het Top End over Darwin Harbour! Rondvaartboten dobberden naast de verlichte loodsen van Stokes Hill Wharf op deze zwoele avond in het Noordelijk Territorium."
+  },
+  "postcard_note_singapore": {
+    "message": "Wat een warme, tropische stop in Singapore! De rendieren bleven maar staren naar de reusachtige torens met het schip erbovenop en de gloeiende boomvormige torens bij de baai. Ik vergat bijna dat het thuis winter is!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Fijne feestdagen vanuit Kuala Lumpur! Wat een skyline: de iconische tweelingtorens, de uitkijktoren op de heuvel en de slanke, torenhoge spits staken allemaal boven de groene stadsparken uit."
+  },
+  "postcard_note_astana": {
+    "message": "Salem vanuit Astana! De gouden bol boven op de witte Bajterek-toren en de enorme tent van Khan Shatyr schitterden vanavond over de bevroren rivier de Isjim."
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar vanuit het warme Mumbai! We suisden rakelings langs de grote stenen boog van de Gateway of India terwijl houten havenboten over de baai dobberden. Ik had mijn dikke rode jas bijna ingeruild voor een zomershirt!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Wat een adembenemend uitzicht in Agra! De ivoorwitte marmeren koepels van de Taj Mahal gloeiden zachtjes onder de sterren en weerspiegelen in het rustige zwembad met cipressen eronder."
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba vanuit Tbilisi! De uitgesneden houten balkons op de kliffen, de warme bakstenen koepels van de zwavelbaden en de gloeiende Vredesbrug zagen er magisch uit langs de rivier de Koera."
+  },
+  "postcard_note_tehran": {
+    "message": "Salam vanuit Teheran! Onder de met sneeuw bedekte Alborz-bergen werd de winterse skyline verlicht door de weidse witte boog van de Azadi-toren, de hoge Milad-toren en de Tabiat-parkbrug op de heuveltop."
+  },
+  "postcard_note_moscow": {
+    "message": "Privjet vanuit het besneeuwde Moskou! Gouden feestverlichting omlijstte de verlichte zuilen van het Bolsjojtheater. We konden het ballet van De Notenkraker bijna horen weerklinken in de winternacht."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privjet vanuit het besneeuwde Sint-Petersburg! Boven het bevroren Gribojedovkanaal hielden de 4 griffioenen met gouden vleugels van de Bankbrug de wacht naast de gele Assignatiebank. Zelfs de rendieren bewonderden hun vleugels."
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera vanuit Thessaloniki! We scheerden langs de boulevard voorbij de oude stenen Witte Toren en zagen op de baai een houten boot vol feestelijke lichtjes. Wat een prachtige Griekse traditie!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba vanuit Istanbul, waar 2 continenten elkaar ontmoeten! We vlogen over de Bosporus langs de kegelvormige stenen top van de Galatatoren, de Maagdentoren op een eiland, een klassieke groen-witte veerboot en de verlichte brug."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona vanuit Johannesburg! De straten van de binnenstad waren omzoomd met groene zomerbomen terwijl onze slee over de 2 tuipylonen van de Nelson Mandela-brug en de heldere skyline van de stad gleed."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit vanuit Kaapstad! De Tafelberg met zijn platte top rees statig op onder de zomersterren, achter de rode Victoriaanse klokkentoren, het verlichte reuzenrad en de boten langs de levendige haven."
+  },
+  "postcard_note_palermo": {
+    "message": "Een geweldige Siciliaanse avond in Palermo! De neoklassieke zuilen en koepel van Teatro Massimo schitterden onder gouden schijnwerpers, met de rotsachtige kaap van Monte Pellegrino die oprees uit de zee."
+  },
+  "postcard_note_venice": {
+    "message": "Glijdend over het Canal Grande in Venetië! De witte stenen boog van de Rialtobrug en de kleurrijke Venetiaanse gotische palazzi glinsterden in het water, terwijl gondels met lantaarns eronderdoor voeren."
+  },
+  "postcard_note_split": {
+    "message": "Langs de met palmbomen omzoomde Riva-promenade van Split weerspiegelden de oude witte kalkstenen arcades van het paleis van Diocletianus en de houten havenboten als goud in de kalme Adriatische Zee."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "De rendieren vonden het geweldig om over het kasteel van Bory in Székesfehérvár te vliegen. De romantische stenen arcades en torentjes met terracotta daken schitterden tussen de met sneeuw bedekte groenblijvende bomen op deze ijskoude Hongaarse nacht."
+  },
+  "postcard_note_bratislava": {
+    "message": "Zwevend over de Donau in Bratislava! De 4 hoektorens van het witgekalkte kasteel van Bratislava schitterden op de besneeuwde heuvel, vlak naast de futuristische vliegende schotel van de UFO-brug."
+  },
+  "postcard_note_prague": {
+    "message": "De charme van de honderd torenspitsen van Praag was in volle feestdagenpracht! Vintage gouden straatlantaarns verlichtten de zandstenen bogen van de Karelsbrug en de gotische Oudestadtoren over de ijskoude Moldau."
+  },
+  "postcard_note_katowice": {
+    "message": "Kijk, nog een vliegende schotel in de nachtelijke hemel! De iconische, schuine Spodek-arena van Katowice gloeide in levendig goud, groenblauw en violet naast de met sneeuw bedekte pleinen van de Culture Zone."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten vanuit Berlijn! Op de besneeuwde Pariser Platz verlichtten warme schijnwerpers de 6 zandstenen zuilen en de groene Quadriga met 4 paarden van de Brandenburger Tor, naast lindebomen met feestverlichting."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin vanuit Hamburg aan de Elbe! De golfvormige glazen kroon van de Elbphilharmonie en de rode bakstenen pakhuizen langs de grachten van de Speicherstadt verlichtten de frisse winternacht."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glaedelig Jul en pure winterhygge in Kopenhagen! Kleurrijke 17e-eeuwse herenhuizen met puntgevels en klassieke houten schepen langs het Nyhavn-kanaal met warme feestverlichting."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk kerstfeest vanuit Amsterdam! Fietsen stonden langs de met lichtjes versierde bakstenen kanaalbrug, terwijl smalle trapgevelhuizen en gloeiende rondvaartboten onder onze slee glinsterden."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir vanuit Parijs! We scheerden over de stenen bruggen van de Seine, doken langs de hoge, donkere Eiffeltoren en roken de geur van warm gebak boven de daken. Niet tegen de elfen zeggen dat ik even heb gespiekt!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Als een kasteel dat uit de sterren oprijst! De middeleeuwse stenen vestingmuren en de daken van leisteen van Mont Saint-Michel werden weerspiegeld in de spiegelgladde Normandische getijdenbaai onder onze slee."
+  },
+  "postcard_note_london": {
+    "message": "Fijne feestdagen vanuit Londen! Zelfs Dasher remde af om de blauw en goud verlichte Tower Bridge over de Theems te bewonderen, vlak naast de eeuwenoude stenen muren van de Tower of London."
+  },
+  "postcard_note_belfast": {
+    "message": "Fijne feestdagen vanuit Belfast! Op de historische scheepshellingen bij Belfast Lough glinsterden de hoekige, zilverkleurige boegen langs het water in warm goud en winterblauw."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "São Paulo weet hoe een zomeravond moet worden verlicht! De iconische X-vormige pyloon en de kruisende dekken van de Estaiada-brug schitterden in feestelijke kleuren boven de Pinheiros-rivier."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Vliegend over de prachtige stad Rio de Janeiro! Verlichte kabelbanen gleden omhoog naar de Suikerbroodberg, terwijl witte zeilboten en de met palmbomen omzoomde Botafogo-baai glinsterden onder de sterren."
+  },
+  "postcard_note_manaus": {
+    "message": "Midden in het hart van de Amazone bij Manaus! Het koraalroze Teatro Amazonas en de groen-gouden koepel met tegels schitterden boven de golvende mozaïekstenen van het plein en de gigantische Victoria-waterlelies."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Hoog in de Peruaanse Andes boven Machu Picchu! De oude, trapsgewijze stenen terrassen van de Inca's en de steile groene top van Huayna Picchu zagen er magisch uit onder de sterrenhemel."
+  },
+  "postcard_note_washington": {
+    "message": "Een vredige winternacht boven het Tidal Basin in Washington, D.C.! De witte marmeren zuilengalerij van het Jefferson Memorial weerspiegelde in het kalme water naast kersenbomen met sfeerverlichting."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Lekker uitwaaien op de besneeuwde Jersey Shore in Asbury Park! Vintage bollampen verlichtten de houten promenade die naar de arcade van de Convention Hall met koperen dak boven de Atlantische branding leidde."
+  },
+  "postcard_note_new_york": {
+    "message": "Hallo vanuit New York! Ik nam mijn muts even af voor het Vrijheidsbeeld en haar gloeiende fakkel in de haven, terwijl de hele skyline van Manhattan rood en groen voor ons oplichtte. Drukke avond in de Big Apple!"
+  },
+  "postcard_note_newport": {
+    "message": "Golven sloegen tegen de besneeuwde Cliff Walk van Newport in Rhode Island. Hoog op de klif aan de oceaan schitterden de grote kalkstenen bogen van het landhuis The Breakers in een warm gouden licht."
+  },
+  "postcard_note_boston": {
+    "message": "Gezellige feestdagencharme in Boston! Met sneeuw bedekte kasseien op Acorn Street in Beacon Hill gloeiden onder gietijzeren gaslampen, rijtjeshuizen van rode baksteen en feestelijke deurkransen."
+  },
+  "postcard_note_burlington": {
+    "message": "Pure wintermagie in Vermont, vlakbij Burlington! Een klassieke, rood geverfde houten overdekte brug gloeide met warm lantaarnlicht over een bevroren beek onder de besneeuwde Green Mountains."
+  },
+  "postcard_note_maine": {
+    "message": "Ahoi vanuit het besneeuwde Old Port in Portland, Maine! Beneden op de kade met kasseien hebben ze echte kreeftenkooien met kleurrijke boeien en twinkelende lichtjes opgestapeld tot een gigantische feestboom — met bovenop een lichtgevende rode kreeft!"
+  },
+  "postcard_note_quebec_city": {
+    "message": "Fijne feestdagen vanuit het besneeuwde Quebec! De statige, groene koperen torentjes boven Oud-Quebec en de verlichte houten rodelbaan op het Dufferin-terras straalden hoog boven de ijzige Sint-Laurensrivier."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel vanuit Montreal! In Parc Jean-Drapeau gloeide de gigantische stalen bol van de Biosphere smaragdgroen en goud naast een bevroren schaatsvijver en de Jacques Cartier-brug."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Weer terug in het hoge noorden boven Iqaluit! Een stenen inukshuk hield de wacht op een besneeuwde bergkam onder groene linten van het noorderlicht boven kleurrijke huizen en zee-ijs in Frobisher Bay."
+  },
+  "postcard_note_kingston": {
+    "message": "Een ijskoude nacht waar Lake Ontario en de St. Lawrence samenkomen in Kingston! De ronde kalkstenen muren van de historische Murney Tower schitterden op de besneeuwde heuvel naast de ijzige oever van het meer."
+  },
+  "postcard_note_roswell": {
+    "message": "Zijn wij de enigen die vanavond over Roswell vliegen? De rendieren giechelden om het gebouw in de vorm van een vliegende schotel en de groene lantaarnpalen in de vorm van alienogen. Ik moet snel verder!"
+  },
+  "postcard_note_seattle": {
+    "message": "Slapeloos en stralend in Seattle! De verlichte toren met schotel bovenop, de sierlijke witte bogen en een groen-witte veerboot schitterden over Elliott Bay."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora vanuit Tāmaki Makaurau! We stuurden de slee langs de hoge, rood-groen verlichte stadstoren, de fonkelende skyline en de drukke Waitematā Harbour vol jachten in de baai."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Frisse zeelucht in Vladivostok! De kleine witte Tokarevsky-vuurtoren scheen op het puntje van de besneeuwde landtong, terwijl de verre torens van de Russky-brug aan de overkant van de zeestraat flonkerden."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa vanuit het subtropische Chichi-jima! Comet zag een paar bultruggen uit het water springen in de Futami-ga-ura, onder het houten uitkijkpunt op de heuvel."
+  },
+  "postcard_note_melbourne": {
+    "message": "Langs de rivier de Yarra in Melbourne! Een groene historische tram rammelde over de Princes Bridge van Flinders Street Station naar de gloeiende torenspits van het Arts Centre."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam vanaf het specerijeneiland Ambon! De felrode torens van de Merah Putih-brug schitterden over de baai van Ambon, vlak boven de houten kano's met zijsteunen."
+  },
+  "postcard_note_fuji": {
+    "message": "Wat een adembenemende winternacht boven de berg Fuji! De besneeuwde top werd weerspiegeld als een omgekeerde Sakasa-Fuji in het stille water van het Kawaguchimeer, naast knusse herbergen aan het meer."
+  },
+  "postcard_note_yokohama": {
+    "message": "We zweefden over de waterkant van Minato Mirai in Yokohama! Het reuzenrad, het Red Brick Warehouse en het zeilvormige hotel verlichtten de winterse baai."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Een heldere, ijskoude nacht terwijl we boven Pyongyang zweefden! Langs de bevroren Taedong-rivier stonden de gebogen daken van de historische Taedong-poort en de lampen van de Okryu-brug stil in de wintersneeuw."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr, zelfs de rendieren hadden het koud bij -40 °C in Jakoetsk, Siberië. Bevroren bomen, houten torens in de oude stad en de helder verlichte tv-toren schitterden over de besneeuwde stadsdelen."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Wat een gezellige winteravond in Irkoetsk! De witte luiken met sierlijk houtsnijwerk van de historische blokhutten in het 130e District gloeiden warm op langs de besneeuwde, door lantaarns verlichte laan."
+  },
+  "postcard_note_chongqing": {
+    "message": "Wat een schitterende bergstad in Chongqing! De houten paalwoningen van de Hongya-grot zijn gebouwd in de steile klif langs de Jialing-rivier en schitterden naast de rode Qiansimen-brug toen we erlangs vlogen."
+  },
+  "postcard_note_shanghai": {
+    "message": "We zweefden hoog boven de Huangpu-rivier in Shanghai! De historische stenen gevels van de Bund en de futuristische torens van Pudong schitterden aan de overkant van het water."
+  },
+  "postcard_note_changsha": {
+    "message": "We vlogen over de Xiang-rivier in Changsha op een frisse winteravond! Onderaan gloeiden het goudverlichte Du Fu-paviljoen en het Wangjiang-paviljoen van het Oranje-eiland onder feestelijk vuurwerk en de Yuelu-berg."
+  },
+  "postcard_note_kowloon": {
+    "message": "Sing Daan Faai Lok vanuit Kowloon! Een traditionele jonk met rode zeilen voer door de Victoria-haven, vlak langs de historische bakstenen klokkentoren aan het water."
+  },
+  "postcard_note_taipei": {
+    "message": "Hartelijke groeten uit Taipei! We klommen boven de weelderige boomvarens op de Olifantenberg en bewonderden de 8 gloeiende bamboelagen van Taipei 101 die boven de stad uitsteken."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal vanuit Bali! Warme stenen lantaarns verlichtten een uitgesneden gespleten Candi Bentar-poort die de vredige top van de berg Agung omlijstte onder de sterrenhemel van het eiland."
+  },
+  "postcard_note_broome": {
+    "message": "Wat een magisch uitzicht over Roebuck-baai in Broome! De 'Staircase to the Moon' glinsterde als een gouden ladder over het water naast de rode kliffen en parelboten."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Natuurlijk moesten we ook naar Christmaseiland! Felrode krabben scharrelden over het door lantaarns verlichte pad boven Flying Fish Cove."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Hartelijke groeten uit Ho Chi Minhstad! We maakten een lage bocht langs de winderige oever van de Saigonrivier om de lotusvormige toren en zijn verlichte helikopterplatform hoog boven de nachtelijke skyline te bewonderen."
+  },
+  "postcard_note_lhasa": {
+    "message": "Hoog in de sterrenhemel van de Himalaya boven Lhasa! De schuine wit-rode muren van het Potalapaleis rezen op boven het met sneeuw bedekte Potalaplein en de verre bergtoppen."
+  },
+  "postcard_note_bishkek": {
+    "message": "Salam vanuit Bisjkek! We vlogen over het met sneeuw bedekte Ala-Too-plein, waar het verlichte Manas-monument en het witte marmeren museum onder de torenhoge Kyrgyz Ala-Too-toppen stonden."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom vanuit Doesjanbe! We vlogen langs de grote rotonde met zuilen van het Navruz-paleis en de brede, geribbelde turquoise koepel die schittert naast de prieeltjes aan het meer en de met sneeuw bedekte Hisar-heuvel."
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste vanaf het dak van de wereld! Zelfs Prancer moest extra hoog klimmen om over de besneeuwde Mount Everest te komen, boven de kleine gele expeditietenten van het basiskamp."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee vanuit Chiang Mai! Papieren lantaarns dreven omhoog naar de noordelijke heuvels, terwijl kleine lotuskaarsen langs de Tha Phae-poort van rode baksteen dreven."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab vanuit Karachi! Warme tuinlantaarns verlichten de roze en gele stenen koepels van het Mohatta-paleis, dat tussen met palmen omzoomde paden en rustige gazons in Clifton ligt."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab vanuit Islamabad! Het Pakistan-monument ligt aan de voet van de groene Margalla-heuvels en kijkt met zijn bloeiende granieten bloemblaadjes uit over het kalme Rawal-meer."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom vanuit Samarkand! De turquoise mozaïekkoepels en hoog oprijzende betegelde bogen van het Registanplein schitterden als juwelen langs de oude Zijderoute. Zelfs Rudolph stopte even om het in zich op te nemen!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba vanuit Abu Dhabi! Geen sneeuwvlok te bekennen — alleen een warme bries vanaf de baai, imposante gouden koepels en hoge torens van blauw glas langs het water. De rendieren vonden het heerlijk om even uit de sneeuw te zijn!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le vanuit Saint-Denis! De pastelkleurige Creoolse veranda's langs de met palmbomen omzoomde waterkant van Barachois gloeiden warm onder de steile vulkanische kliffen van La Montagne naast de Indische Oceaan."
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Hallo vanuit de sub-Antarctische Prins Edwardeilanden! Felgekleurde oranje onderzoekshutten, verbonden door houten loopbruggen, stonden warm en knus onder de besneeuwde Mascarin-bergtop."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama vanuit Taolagnaro! Waaiervormige reizigersbomen en een witte vuurtoren op een landtong omlijstten houten pirogue-kano's onder de groene Pic Saint Louis."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana vanuit Antananarivo! Hoog op de heuvelrug keek het stenen Rova-paleis met 4 torens uit over de trapsgewijs gebouwde bakstenen huizen op de heuvel en de jacarandabomen bij het Anosymeer."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo vanuit Nairobi! Op de savanne van het Nairobi National Park stonden 2 giraffen onder de acacia's, met de terracotta KICC-toren en de skyline op de achtergrond."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Weer thuis op de Poolcirkel! Het noorderlicht gloeide boven het besneeuwde bos van Lapland terwijl Dasher ons langs de steile houten daken, warme blokhutten en lantaarnpalen van het dorpsplein van Rovaniemi leidde."
+  },
+  "postcard_note_helsinki": {
+    "message": "De Zuidhaven van Helsinki fonkelde van feestelijke gezelligheid! De gloeiende kraampjes en feestelijke spar op het Marktplein straalden naast het verlichte reuzenrad en de gele Finse ijsbreker in de ijzige baai."
+  },
+  "postcard_note_tartu": {
+    "message": "Wat een knusse winteravond op het besneeuwde Raekoja plats in Tartu! Het zalmroze stadhuis en zijn klokkentoren gloeiden warm boven de feestelijke houten marktpaviljoens en de feestelijk verlichte spar in de oude stad."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku-groeten vanuit Riga! Het Stadhuisplein leek wel een sprookje, met de trapgevels van het Zwarthoofdenhuis die naast een feestelijke spar in de sneeuw werden verlicht."
+  },
+  "postcard_note_kaunas": {
+    "message": "Bij de samenvloeiing van de rivieren Nemunas en Neris gloeiden de ronde rode bakstenen donjon van het kasteel van Kaunas en de met sneeuw bedekte gevels van de oude stad als warme kooltjes in de Litouwse winternacht."
+  },
+  "postcard_note_gomel": {
+    "message": "Het gouden neoclassicistische Roemjantsev-Paskevitsj-paleis en de klokkentoren torenden hoog boven de bevroren rivier de Sozh uit en schitterden over de besneeuwde parkterrassen en de boogbrug boven de rivier in Gomel."
+  },
+  "postcard_note_odessa": {
+    "message": "Winterse groeten vanuit Odessa! We gleden stilletjes over het Teatralna-plein, terwijl de knisperende sneeuw de bogen en de groene koperen koepel van het operagebouw bedekte."
+  },
+  "postcard_note_beirut": {
+    "message": "Wintermagie net buiten Beiroet! We vlogen over de besneeuwde toppen van Libanon en over Baalbek, waar 6 torenhoge Romeinse zuilen en de Tempel van Bacchus hoog boven de dichte, met sneeuw bedekte daken uitstaken."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba vanuit Damascus! De geur van sinaasappels steeg op uit een traditionele binnenplaats van gestreepte ablaqsteen en de achthoekige fontein, met daarachter duizenden warme lichtjes van huizen op de berg Qasioun."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Uitkijkend vanaf de witte stenen Montefiore-windmolen en de huisjes met rode daken van Mishkenot Sha'ananim over de vallei schitterden de oude gouden kalkstenen muren en vierkante torens van de Citadel in de nacht."
+  },
+  "postcard_note_alexandria": {
+    "message": "Wat een uitzicht over de oostelijke haven van Alexandrië! De gloeiende, gekantelde schijf van de Bibliotheek van Alexandrië en de gouden Citadel van Qaitbay schitterden over de baai, langs dobberende houten vissersboten."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún vanuit Lagos! De feestdagensfeer was te voelen toen onze slee over de gouden kabels van de Lekki-Ikoyi Link-brug gleed, die Ikoyi en Lekki verbindt met de heldere skyline van Victoria Island."
+  },
+  "postcard_note_abuja": {
+    "message": "De enorme granieten koepel van Aso Rock torende onder de sterren uit terwijl we over de gestroomlijnde witte H-vormige Stadspoort van Abuja en de gloeiende fonteinen van Millennium Park vlogen!"
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet vanuit Tirana! Feestelijke lichtjes klommen omhoog langs de trappen van de Piramide van Tirana, naast door lantaarns verlichte boulevards en de met sneeuw bedekte berg Dajti."
+  },
+  "postcard_note_belgrade": {
+    "message": "Besneeuwde groeten vanuit Belgrado! We vlogen langs de verlichte barokke klokkentoren en de bakstenen muren van het fort Kalemegdan, met uitzicht op de rivier de Sava en de gloeiende spits van de Ada-brug."
+  },
+  "postcard_note_salzburg": {
+    "message": "Stille nacht, besneeuwde nacht in Salzburg! Hoog boven de pastelkleurige gevels aan de rivier de Salzach glinsterden de witgekalkte muren van de vesting Hohensalzburg tegen de achtergrond van de Alpentoppen."
+  },
+  "postcard_note_stockholm": {
+    "message": "We gleden over het ijzige water van Stockholm! De gouden Tre Kronor op de rode bakstenen toren van het stadhuis van Stockholm schitterden over de stenen brug naar de warme gevels van Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Wat een sprookjesachtige vallei in Luxemburg! De stenen bogen van de Bock-kazematten gloeiden hoog op de besneeuwde klif boven de huizen met leistenen daken van de Grund langs de rivier de Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir vanuit Monte Carlo! We zweefden recht over het oude paleis hoog op de grote rotsklif en telden tientallen witte boten die dobberden in Port Hercule. Geen ijspegel te bekennen!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira heeft vanavond echt de bijnaam Windy City verdiend: die Atlantische windstoten zorgden voor een levendige landing! Onder onze slee schitterde de gouden Sqala du Port naast rijen felblauwe houten vissersboten."
+  },
+  "postcard_note_koudougou": {
+    "message": "Een warme Sahel-nacht in Koudougou! Lemen huizen rond een centrale plaats, versierd met geometrische Burkinabé-patronen en oude baobabbomen met brede stammen gloeiden langs de met lantaarns verlichte lanen van rode klei."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa vanuit Accra! Op het Onafhankelijkheidsplein stond de grote witte Onafhankelijkheidsboog helder verlicht onder gouden schijnwerpers, naast lanen met palmbomen en beschilderde visserskano's."
+  },
+  "postcard_note_dakar": {
+    "message": "Wat een warme Atlantische nacht in Dakar! De pastelgele en terracottakleurige huizen langs de gebogen haven van het eiland Gorée gloeiden naast kleurrijke houten Senegalese pirogues op de kalme zee."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite vanuit Lissabon! De gebeeldhouwde kalkstenen balkons en wachttorens van de Toren van Belém gloeiden in warm gouden licht op de oever van de Taag, met de 25 de Abril-brug die erachter schitterde."
+  },
+  "postcard_note_bilbao": {
+    "message": "Fijne feestdagen vanuit Bilbao! Langs de rivier de Nervión scheerden we voorbij de opvallende rode poort van de La Salve-brug en de glanzende titanium rondingen aan het water."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen vanuit Wales! Aan het einde van de baai van Swansea leidden de witgekalkte achthoekige vuurtoren van Mumbles en de Victoriaanse pier onze slee langs de kronkelende promenade."
+  },
+  "postcard_note_liverpool": {
+    "message": "De waterkant van Liverpool schitterde aan de rivier de Mersey! De rode bakstenen zuilengalerijen van het Royal Albert Dock en de statige stenen gevels van de havendam weerspiegelen warm in het water."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Een ijskoude Schotse nacht in Edinburgh! Hoog op de vulkanische Castle Rock hielden de verlichte stenen muren van het kasteel van Edinburgh de wacht over de sprookjesachtig verlichte bomen van Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Fijne feestdagen vanuit Dublin! Drie nostalgische lantaarns bekroonden de witte gietijzeren boog van de Ha'penny Bridge, die de historische straten van Temple Bar rechtstreeks over de rivier de Liffey met de andere oever verbindt."
+  },
+  "postcard_note_grytviken": {
+    "message": "In het sub-Antarctische Zuid-Georgia gloeiden het poolstation met het rode dak in Grytviken en een onderzoeksschip in King Edward Cove onder de grillige, met gletsjers bedekte bergtoppen."
+  },
+  "postcard_note_punta_arenas": {
+    "message": "Aan de rand van Patagonië in Punta Arenas! Kleurrijke huizen met tinnen daken op de heuvels en de verweerde houten palen van de oude Loreto Pier gloeiden langs de sterrenhemel van de Straat van Magellaan."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches vanuit Buenos Aires! Langs de bakstenen dokken van Puerto Madero stak de slanke witte mast van de Puente de la Mujer sierlijk schuin over het kalme water van de haven."
+  },
+  "postcard_note_cordoba": {
+    "message": "Het Parque Sarmiento in Córdoba straalde vanavond! De Faro del Bicentenario rees op als een reusachtige, fonkelende feestboom naast jacarandabomen, de witte boogbrug en de kalme lagune."
+  },
+  "postcard_note_bogota": {
+    "message": "Hoog in de Andes boven Bogotá! We zweefden over de kleurrijke balkons en fonkelende alumbrados van La Candelaria terwijl de kabelbaan van Monserrate omhoog klom naar de verlichte bergtop."
+  },
+  "postcard_note_coco_solo": {
+    "message": "We keken naar schepen die door het Panamakanaal varen bij Coco Solo! Heldere gouden lichten verlichtten de enorme sluiskamers met de slanke Atlantische brug die het kanaal erachter overspant."
+  },
+  "postcard_note_charleston": {
+    "message": "Een zwoele avond in Charleston! De pastelkleurige Georgiaanse herenhuizen van Rainbow Row gloeiden achter palmbomen en vintage straatlantaarns langs de historische kasseienstraat."
+  },
+  "postcard_note_ottawa": {
+    "message": "Fijne feestdagen vanuit de hoofdstad van Canada! De Peace Tower en de groene koperen daken van Parliament Hill gloeiden hoog boven de bevroren Ottawarivier. Tijd voor een warm wintergebakje voordat we verdervliegen!"
+  },
+  "postcard_note_toronto": {
+    "message": "Frisse avond boven Toronto! We volgden de grote naaldtoren en de blauw gloeiende stadionkoepel vanaf het Ontariomeer. Elk dak heeft een laagje sneeuw — precies mijn soort weer!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Waar het Bovenmeer en het Huronmeer samenkomen bij Sault Ste. Marie! Het historische kanaalgebouw van rode zandsteen en de verlichte stalen bogen van de internationale brug gloeiden over de ijzige rivier."
+  },
+  "postcard_note_nashville": {
+    "message": "Een harmonieuze nacht boven Centennial Park in Nashville! De goudverlichte klassieke zuilen van het Parthenon weerspiegelen in het kalme Wataugameer naast de met lichtjes versierde bomen in het park."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Jazz en feestvreugde kwamen vanuit de French Quarter in New Orleans! Smeedijzeren balkons met varens en gaslampen schitterden terwijl een vintage tram voorbijreed."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, de Windy City doet zijn naam eer aan! We scheerden laag over de bruggen van de ijzige Chicago River terwijl ik met beide handen mijn muts vasthield. Gelukkig vindt Rudolf een briesje niet erg!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad vanuit Monterrey! Warme promenadelampen volgden het kronkelende Paseo Santa Lucia-kanaal langs de historische bakstenen hoogoven van Parque Fundidora onder Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Warme mariachimelodieën zweefden omhoog vanuit Guadalajara! De okerkleurige bogen van Hospicio Cabañas en een sierlijk smeedijzeren prieel op een plein gloeiden naast rijen blauwe agave."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad vanuit Mexico-Stad! Het Palacio de Bellas Artes van wit marmer en de koepel met goudsbloem- en smaragdgroene tegels schitterden naast kerststerren en het door lantaarns verlichte Alameda Central."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches, waar de Stille Oceaan en de Golf van Californië elkaar ontmoeten! Bij Cabo San Lucas leidde de gouden zandbocht van het Playa del Amor naar El Arco en cardoncactussen op de kliffen."
+  },
+  "postcard_note_el_paso": {
+    "message": "Kijk naar de Ster op de Berg die over El Paso schijnt! Warme papieren lantaarns stonden langs de adobemuren in de woestijn, onder de ruige bergkam van het Franklin-gebergte."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Een frisse nacht in de Rocky Mountains boven Colorado Springs! De met sneeuw bedekte rode zandstenen rotsen van Tuin der Goden gloeiden warm voor de majestueuze Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Frisse berglucht boven Boulder, Colorado! Feestelijke lichtsnoeren versierden de houten veranda van het historische Chautauqua-restaurant, vlak onder de met sneeuw bedekte Flatirons."
+  },
+  "postcard_note_phoenix": {
+    "message": "In Phoenix, Arizona werden we begroet door een warme woestijnbries. Gouden papieren lantaarns en hoge saguaro-cactussen gloeiden langs de tuinpaden naast het rode rotsenpark Papago Park."
+  },
+  "postcard_note_tucson": {
+    "message": "Staren naar de sterren boven de Sonorawoestijn in Tucson! Reusachtige saguarocactussen met meerdere armen stonden hoog op de rotsachtige hellingen onder de gloeiende witte telescoopkoepels op de bergkam."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Hallo vanuit Los Angeles! Ik zwaaide naar de sterrenwacht met de grote groene koepel op de heuvels vol palmen — hopelijk zag niemand onze slee door een telescoop! De stadslichtjes gaan daar beneden eindeloos door."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Wat een spectaculaire show in Las Vegas! Goudverlichte dansende waterfonteinen rezen op vanuit de lagune, naast met sprookjeslichtjes versierde woestijnpalmen en het gloeiende reuzenrad."
+  },
+  "postcard_note_yosemite": {
+    "message": "Wat een adembenemend uitzicht over de Yosemitevallei! De door de maan verlichte El Capitan, de besneeuwde Half Dome en de zilverachtige Bridalveil-waterval torenden boven de gloeiende lodge en de rivier de Merced uit."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Vanavond een heldere hemel boven de Golden Gate-brug in San Francisco! We vlogen over de Golden Gate Bridge naar Alcatraz, de Coit Tower en de schitterende skyline van de stad boven de donkere baai."
+  },
+  "postcard_note_redding": {
+    "message": "Fijne feestdagen vanaf de rivier de Sacramento in Redding! De slanke witte vrijdragende spits en het blauwgroene glazen dek van de Sundial Bridge gloeiden onder de met sneeuw bedekte Mount Shasta."
+  },
+  "postcard_note_portland": {
+    "message": "Uitzicht vanaf de West Hills in Portland, Oregon. Lantaarns bij de maanbrug van de Japanse tuin en de groene bogen van de St. Johns Bridge schitterden onder Mount Hood."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha vanuit Lihue op Kauai! Rudolf vloog extra langzaam om te kijken hoe de dubbele Wailua-watervallen in een junglepoel omringd door palmbomen stortten. Na deze route ben ik wel toe aan een dutje op het strand!"
+  },
+  "postcard_note_wellington": {
+    "message": "Het was vanavond niet eens winderig in Wellington. De rendieren namen het op tegen het rode kabelbaantje dat de groene heuvels boven de haven opging. We hebben op het nippertje gewonnen!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Het voelt net als thuis op Antarctica. We leverden warme feestdagtraktaties af bij Station McMurdo terwijl de rendieren naar de enorme ijsbergen staarden."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir vanuit Nouméa! De hoge houten paviljoens van het Centre culturel Tjibaou leken wel gigantische geweven lantaarns. Zelfs de rendieren hielden hun hoofd schuin."
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "We vlogen verder over het besneeuwde eiland Sachalin. Aan de rand van Joezjno-Sachalinsk klommen de gondels de berg op, boven de flatgebouwen in de stad. Het zag eruit als een geweldige plek om te sleeën."
+  },
+  "postcard_note_port_moresby": {
+    "message": "We zwaaiden hallo naar Port Moresby. Het grote dak van het Parliament Haus, omringd door hoge palmbomen in Waigani, zag er indrukwekkend uit tegen de sterrenhemel."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo vanuit Busan! De enorme Gwanganbrug met 2 verdiepingen verlichtte de hele baai voor ons, van het strand van Gwangalli tot de torens van Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa vanuit Tokio! Die hoge oranjerode toren verlichtte de hele skyline als een reusachtige feestkaars boven de parkbomen. Miljoenen daken hier — gelukkig zijn de rendieren snel!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo vanuit het besneeuwde Seoel! We vlogen langs de verlichte uitkijktoren op de heuveltop en volgden de oude stenen vestingmuur over de met dennen begroeide berg Namsan boven de stad."
+  },
+  "postcard_note_hohhot": {
+    "message": "Er staat een koude noordenwind in Hohhot. We kwamen langs ronde witte joerten en het vleugelvormige Binnen-Mongolië Museum onder besneeuwde toppen en wilden dat we tijd hadden voor warme melkthee en shaomai."
+  },
+  "postcard_note_xian": {
+    "message": "Er zijn overal rode papieren lantaarns in het oude Xi'an. We vlogen vlak langs de enorme stenen stadsmuur naar de klokkentoren. Vanuit de lucht is die niet te missen."
+  },
+  "postcard_note_baguio": {
+    "message": "Heerlijk koele berglucht in Baguio. De dennenbomen rond de Burnham Park-lagune zijn allemaal versierd met kerstverlichting en de rendieren staarden naar de kleine zwanenbootjes."
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko vanuit Manilla! Grote, stervormige parol-lantaarns verlichtten onze weg over Intramuros, terwijl een kleurrijke jeepney over de kasseien beneden rolde."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko vanuit Cebu! We zagen stervormige parol-lantaarns hangen in de enorme acaciabomen op Plaza Independencia, net buiten het oude Fort San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Lekker warm vanavond in de buurt van Muara in Brunei. We zoefden langs de enorme Sultan Haji Omar 'Ali Saifuddien-brug over de Baai van Brunei. De rendieren vonden het geweldig om langs al die bruglampjes te vliegen."
+  },
+  "postcard_note_perth": {
+    "message": "Heerlijke zomeravond in Perth! We vlogen langs de witte bogen van de Elizabeth Quay Bridge, vlak voor de helder verlichte skyline van het stadscentrum."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Een warme tropische nacht in Siem Reap. We vlogen recht over de 5 stenen torens van Angkor Wat en zagen ze weerspiegeld in het kalme water eronder. Wat een plaatje!"
+  },
+  "postcard_note_kunming": {
+    "message": "Groeten uit Kunming, de stad van de eeuwige lente. Zelfs in december voelde het hier mild aan terwijl we over de gebeeldhouwde Gouden Paard-boog en de Jade Haan-boog vlogen."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar vanuit Kolkata! De enorme stalen Howrah-brug lichtte onder ons op toen we de rivier de Hooghly overstaken, langs Prinsep Ghat en houten rivierboten."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba vanuit Yangon! Ik zag de gouden koninklijke boot van het Karaweik-paleis op het Kandawgyi-meer, terwijl warme lantaarns de houten promenade eronder verlichtten."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Een rustige zeebries over Diego Garcia. De rendieren genoten van een kalme vlucht over de blauwgroene koraallagune en de wuivende kokospalmen."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan vanuit Galle! De witte vuurtoren bovenop de oude stenen muren van het fort van Galle leidde onze slee langs de warme terracotta daken aan de kust."
+  },
+  "postcard_note_mussoorie": {
+    "message": "We zijn in de frisse heuvels van Mussoorie. Gezellige huisjes op de heuvel en een kabelbaan lagen vlak onder de besneeuwde Garhwal Himalaya. Doet me denken aan ons dorp in het noorden!"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Langs oude dinosaurussporen en legendarisch paardenland naar Asjchabad. We vlogen over boulevards van wit marmer, gouden fonteinen en een reuzenrad met een sterrenframe bij het Kopet Dag-gebergte."
+  },
+  "postcard_note_samara": {
+    "message": "We zijn net langs de besneeuwde Wolga in Samara gekomen. Het hoge witte Ladya-zeilbootmonument werd verlicht door warme lantaarns tegenover de ijzige Zhiguli-heuvels."
+  },
+  "postcard_note_baghdad": {
+    "message": "Een heldere woestijnhemel boven Bagdad. We vlogen boven de verlichte bakstenen bogen en de hoge klokkentoren van Al-Qishla, met palmtuinen en een helder verlichte brug over de rivier de Tigris."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Een besneeuwde nacht langs de Don in Rostov aan de Don. De rendieren keken nog eens goed naar het witte, scheepsvormige rivierstation vlak naast de hoge Vorosjilovbrug."
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut vanuit het besneeuwde Cluj-Napoca! Ik trok mijn sjaal goed aan terwijl we over de Citadelheuvel vlogen. Beneden op het Unirii-plein wees de hoge torenspits van de Sint-Michielskerk recht naar onze slee."
+  },
+  "postcard_note_sorrento": {
+    "message": "Ik kon de geur van verse citroenen ruiken die van de kliffen van Sorrento opsteeg. In de kleine baai van Marina Grande werden we verwelkomd door pastelkleurige huizen en vissersboten."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale vanuit Rome! We vlogen precies tussen de Boog van Constantijn en de grote stenen bogen van het Colosseum door. De rendieren voelden zich vanavond vast net Romeinse keizers."
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste uit Vaticaanstad! We vlogen rustig over de Sint-Pietersbasiliek en het grote plein en zagen de hoge kerstboom die vlak naast de obelisk staat."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike vanuit Ljubljana! Sneeuw bedekte alle 3 de stenen bogen van de Drievoudige Brug over de rivier de Ljubljanica, die ons rechtstreeks naar het Prešerenplein leidde."
+  },
+  "postcard_note_lucerne": {
+    "message": "Frisse Zwitserse lucht in Luzern. Met de besneeuwde Pilatusberg achter ons vlogen we recht over de verlichte houten Kapelbrug en de achthoekige watertoren bij de rivier de Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, de besneeuwde lucht in Neurenberg was gevuld met de geur van kruidige peperkoek! We vlogen langs de Keizersburcht rechtstreeks naar de rood-witte kraampjes van de kerstmarkt. Ik was bijna gestopt voor wat lekkers."
+  },
+  "postcard_note_trondheim": {
+    "message": "Een besneeuwde nacht in Trondheim. We vlogen over de rode houten boog van de Oude Stadsbrug en bewonderden de kleurrijke kades op palen van Bryggene langs de rivier de Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "Wat een gezellige markt in Antwerpen! Beneden op de Grote Markt verlichtten houten kraampjes en een gigantische boom het plein onder de gildehuizen en de torenspits van de kathedraal. Ik was bijna gestopt voor wafels."
+  },
+  "postcard_note_madrid": {
+    "message": "Een nachtelijk wonder in het El Retiro-park in Madrid. Het grote glazen Palacio de Cristal zag eruit als een enorme gouden lantaarn die werd weerspiegeld in de vijver onder onze slee."
+  },
+  "postcard_note_shannon": {
+    "message": "Nu in de buurt van de Shannon-estuarium in Ierland. We cirkelden rond de 4 stenen torens van Bunratty Castle en de witgekalkte huisjes met rieten daken bij de boogbrug over de rivier."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Boven São Filipe op het eiland Fogo! Warme lampjes verwelkomden ons in de pastelkleurige huizen op de kliffen boven de oceaangolven, met de grote vulkanische Pico do Fogo die achter de stad oprees."
+  },
+  "postcard_note_montevideo": {
+    "message": "Een warme zomerbries vanaf de Río de la Plata in Montevideo! We volgden de groene gazons van de Rambla tot aan de vuurtoren van Punta Brava op de rotsachtige punt."
+  },
+  "postcard_note_castries": {
+    "message": "Fijne feestdagen vanuit Saint Lucia! We vlogen langs kleurrijke huisjes met veranda's langs de met palmen omringde baai, met de enorme tweelingtoppen van de Pitons die uit de zee oprijzen."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad vanuit Oud San Juan! Ik vind dit warme briesje heerlijk. We vlogen recht over de Calle de la Fortaleza, langs alle kleurrijke balkons en een gigantische kerstboom."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Ik ben net over de besneeuwde Victoria Row in Charlottetown gevlogen. De bakstenen gevels, de verlichte boog en een kleurige kerstboom gaven dit kleine eilandstraatje een heel gastvrije sfeer."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Ahoy uit Dartmouth, Nova Scotia! De rendieren probeerde de havenveerboot te verslaan, vlak onder de groene Macdonald-brug. Onze slee heeft gewonnen en de kapitein zwaaide naar ons."
+  },
+  "postcard_note_st_john": {
+    "message": "Muziek in de besneeuwde lucht boven King's Square in Saint John. We vlogen rond de muziektent met 2 verdiepingen en een kleine koperen cornet erbovenop, midden tussen winterbomen en groene boomvormige lantaarnpalen."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas uit Mato Grosso bij Cuiabá! Rode zandstenen kliffen omgaven het hoge witte lint van de Véu de Noiva-waterval en zelfs de rendieren bogen zich voorover om een kijkje te nemen."
+  },
+  "postcard_note_lima": {
+    "message": "Een zeebriesje langs de hoge groene kliffen van Miraflores in Lima. We vlogen langs de heldere mozaïekmuren van Parque del Amor en de gestreepte vuurtoren boven de golven."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Een tropische stop vol waterpret in de buurt van Montego Bay. We vlogen over de kalkstenen treden van Dunn's River Falls, die recht naar beneden stortten in een kalme baai die door de maan werd verlicht."
+  },
+  "postcard_note_orlando": {
+    "message": "Een grote glimlach boven Lake Eola in Orlando! We vlogen langs de kleurrijke fontein, een gigantische kerstboom aan het meer en witte zwanenboten met kleine rode mutsen, net als de mijne."
+  },
+  "postcard_note_atlanta": {
+    "message": "Nu snap ik waarom Atlanta de stad in een bos wordt genoemd. Zelfs 's nachts is het daar beneden zo groen. We vlogen over de glazen koepel in Piedmont Park voordat we naar het centrum gingen."
+  },
+  "postcard_note_raleigh": {
+    "message": "De rendieren vonden Pullen Park in Raleigh geweldig. Er is daar een klein kersttreintje en ze wilden even stoppen voor een ritje in de draaimolen. Misschien volgend jaar, jongens!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Over de heuvels en naar Charleston in West Virginia. De gouden koepel van het State Capitol is zo helder dat ik die al van kilometers afstand zag. Alle kerstsokken zijn gevuld!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Groetjes uit Newport News! Iemand heeft grote kerstkransen met rode strikken op de stenen leeuwen bij de Lions Bridge gezet. Ik moest er wel om lachen. Ik wou dat je ze kon zien!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoi vanuit de Inner Harbor van Baltimore! We vlogen langs een groot oud zeilschip vol feestelijke lichtjes en het verlichte aquarium met glazen piramide aan het water. Ik hield de bellen stil zodat de blauwe krabben konden slapen!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Wat een prachtig gezicht in Wilmington! Zes grote, verlichte feestbomen stonden keurig tussen de marmeren zuilen van de historische tuingalerij. De elfen zouden onze veranda vast ook zo willen versieren!"
+  },
+  "postcard_note_hershey": {
+    "message": "Je kon hier in Hershey de chocolade echt ruiken. We kwamen een klein kersttreintje tegen dat door de bossen reed en nu heb ik superveel zin in melk en koekjes."
+  },
+  "postcard_note_new_haven": {
+    "message": "In Hartford sneeuwde het zachtjes. Ik zwaaide naar het oude huis van Mark Twain toen we erlangs vlogen. Wist je dat hij ooit een kerstbrief schreef waarin hij deed alsof hij mij was? Hij heeft het best goed gedaan!"
+  },
+  "postcard_note_detroit": {
+    "message": "Hallo vanuit Detroit! De kerstboom in Campus Martius Park is enorm en de ijsbaan zag er zo leuk uit dat ik bijna mijn laarzen had ingeruild voor schaatsen. Terug naar de bezorgingen!"
+  },
+  "postcard_note_columbus": {
+    "message": "Wat een warm welkom in Columbus! Grote gloeiende bollen sieren de Scioto Mile en de boog van de brug schijnt over de rivier. We konden de weg heel makkelijk vinden."
+  },
+  "postcard_note_indianapolis": {
+    "message": "Mijn tenen zijn best koud boven Indianapolis. We staken de White River over via de Washington Street Bridge en zagen de koepel van het Statehouse voor ons. Tijd voor warme chocolademelk!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho ho ho vanuit mijn eigen stadje, Santa Claus in Indiana! De rendieren willen altijd een extra rondje vliegen over het sprookjesachtige feestkasteel daar. Ik geef ze groot gelijk!"
+  },
+  "postcard_note_louisville": {
+    "message": "Toet-toet vanuit Louisville! De rivierboot Belle of Louisville is vanavond versierd met kransen en de Big Four Bridge is speciaal voor Kerstmis rood en groen verlicht."
+  },
+  "postcard_note_st_louis": {
+    "message": "Ik ben in St. Louis. De rendieren smeekten om door de Gateway Arch te vliegen, dus we hebben er een rondje omheen gemaakt. Geen zorgen, ik heb mijn muts vastgehouden!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Goedenavond vanuit Montgomery. We volgden de rivier de Alabama langs de gloeiende raderboot, het witte amfitheater en Union Station. Het was fijn om mijn baard even te ontdooien."
+  },
+  "postcard_note_jackson": {
+    "message": "Een warme decembernacht in Jackson, Mississippi. De gouden adelaar op de groen-gouden koepel van het Capitool schitterde naast de gloeiende rode kerstklokkentoren in het centrum. Alle kerstsokken zijn gevuld!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Een prachtige blik op het Michiganmeer in Milwaukee. Het kunstmuseum lijkt wel enorme witte vleugels te hebben. De rendieren dachten dat het misschien zou opstijgen en naast ons zou vliegen!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Tijd voor warme kleren, het is ijskoud hier in Minneapolis. We staken de ijzige Mississippi over via de Stone Arch Bridge. Mijn neus is vanavond bijna net zo rood als mijn jas!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, het is fris in Winnipeg. Warm gloeiende lantaarns stonden langs de schaatsbaan op de rivier bij The Forks, vlak onder de hoge witte spits van Esplanade Riel. Ik ben blij dat ik mijn warmste wanten heb meegenomen!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Onze tussenstops in Lincoln, Nebraska zijn afgerond. We zwaaiden naar de koepel van het Capitool en wierpen een blik op de stoomtrein en de rode goederenwagon die op de Haymarket stonden, allemaal bedekt met lichtjes."
+  },
+  "postcard_note_lawrence": {
+    "message": "Op Massachusetts Street in Lawrence zijn honderden bomen versierd met rode, groene en witte lichtjes. Het voelde alsof ik over een feestelijke landingsbaan vloog."
+  },
+  "postcard_note_tulsa": {
+    "message": "Ik ben in het centrum van Tulsa. De hoge art-decotorens zijn vanavond groen en goud verlicht en op het plein eronder staat een grote kerstboom."
+  },
+  "postcard_note_dallas": {
+    "message": "Alles is echt groots in Dallas! We vlogen over de enorme witte boog van de Margaret Hunt Hill Bridge en zwaaiden naar de gloeiende geodetische bol boven de skyline."
+  },
+  "postcard_note_easter_island": {
+    "message": "Helemaal in de Stille Zuidzee, op Rapa Nui! Ik begroette 5 oude, uit steen gehouwen moai die rustig op hun platform aan de kust onder de sterren stonden."
+  },
+  "postcard_note_calgary": {
+    "message": "Het is een frisse winternacht boven Calgary. We volgden de rivier de Bow langs de gebogen rode Peace Bridge, terwijl de heldere skyline van het stadscentrum de besneeuwde oevers verlichtte."
+  },
+  "postcard_note_edmonton": {
+    "message": "Een besneeuwde riviervallei in Edmonton vanavond. We vlogen langs de 4 glazen piramides van het Muttart Conservatory, die goud, groen en rood verlicht waren voor de torens van het stadscentrum."
+  },
+  "postcard_note_saskatoon": {
+    "message": "IJzige groeten uit Saskatoon, de Bruggenstad! We cirkelden om het kasteelachtige hotel aan de oever met zijn groene koperen spits en vlogen over de bogen van de Broadway Bridge boven de ijzige rivier."
+  },
+  "postcard_note_boise": {
+    "message": "Vanavond ben ik in Boise. Het oude treindepot uit 1925 ziet er prachtig uit boven de bevroren vijver in Platt Gardens, met besneeuwde heuvels erachter. Elke schoorsteen hier is schoongemaakt."
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Verse sneeuw op de bergen in Salt Lake City. We vlogen over de skipistes en een stille stoeltjeslift, en de rendieren wilden bijna hun hoeven inruilen voor ski's!"
+  },
+  "postcard_note_san_diego": {
+    "message": "In San Diego heb je geen sneeuwlaarzen nodig. Ik maakte mijn sjaal los toen we over Balboa Park vlogen. Alle rode, groene en gouden lichtjes op het Botanisch Gebouw werden weerspiegeld in de lelievijver."
+  },
+  "postcard_note_tacoma": {
+    "message": "Ik moest de slee afremmen boven Tacoma. Vanaf de Foss Waterway omlijst de Murray Morgan Bridge de Mount Rainier in de verte. Wat een uitzicht!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Fijne feestdagen vanaf het water in Vancouver! Boven Burrard Inlet juichten we om de vijf verlichte zeilen aan de kade, die feestelijk rood en groen gloeiden onder besneeuwde bergtoppen."
+  },
+  "postcard_note_anchorage": {
+    "message": "Vuurwerk boven de ijzige Cook Inlet in Anchorage! We bleven uit de buurt van de felle lichtflitsen boven het centrum en zwaaiden naar de grote ster die op het besneeuwde Chugach-gebergte scheen."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha vanuit Waipahu! De warme bries van Oahu voelt zo lekker na Alaska. In Hawaii's Plantation Village hangen feestelijke lichtjes langs de rode hal, de oude huisjes en de palmbomen."
+  },
+  "postcard_note_maui": {
+    "message": "Maui is echt spetterend! Bultruggen sprongen recht uit de baai onder onze slee. Op de kust stonden verlichte palmbomen en een kerstboom onder de Westelijke Mauibergen. We zijn bijna klaar!"
+  },
+  "postcard_note_christchurch": {
+    "message": "De zomer is aangebroken in Christchurch! Onder onze slee reed een oude tram over de brug boven de rivier de Avon, terwijl wilgen langs de oevers wiegden."
+  },
+  "postcard_note_queenstown": {
+    "message": "Oh, wat een uitzicht in Queenstown! De grillige toppen van The Remarkables weerspiegelden prachtig in Lake Wakatipu. Ik had de slee bijna stilgezet om er gewoon even naar te staren."
+  },
+  "postcard_note_gizo": {
+    "message": "Een rustige tropische stop in Gizo! We vlogen over kleine paalwoningen in de lagune, met daarachter de grote vulkaankegel van Kolombangara."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai vanuit Hagåtña! Het is hier op Guam zo warm dat ik mijn wanten bijna had uitgetrokken. Bij de palmbomen zagen we de eeuwenoude Chamorro-lattestenen sfeervol verlicht in het donker."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day vanuit het tropische Cairns! Zelfs om middernacht waaide de warme zeebries door de kokospalmen langs de houten promenade terwijl sterren fonkelden boven de rustige baai. Hier heb je echt geen wanten nodig!"
+  },
+  "postcard_note_townsville": {
+    "message": "Zwoele zomerbriesjes in Townsville! We vlogen rakelings langs de grote roze hellingen van Castle Hill boven The Strand, met Magnetic Island verderop in de baai."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra straalt vanavond! We scheerden laag over Lake Burley Griffin terwijl warme lichtjes langs de oever en de verlichte fontein glinsterden over het kalme zomerwater!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Wat een feestelijk gezicht in Adelaide! Op Victoria Square schitterde de gigantische versierde boom vlak naast de historische klokkentoren van het postkantoor."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Onder de weidse sterrenhemel van de Outback in Alice Springs! We volgden de droge, zanderige Todd River precies tussen de rode rotswanden van Heavitree Gap door. Geen wolkje aan de lucht!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ vanuit Naha op Okinawa! Hoog op zijn gebogen stenen muren keek het rode kasteel Shuri uit over tropische palmbomen en helder zeewater. Een stuk zachter hier dan op de Noordpool!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Wat een bruisende avond in Fukuoka! Felle neonlichten verlichtten de skyline van Nakasu achter rijen gloeiende yatai-noedelkraampjes langs de Nakarivier. Het rook hierboven heerlijk!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Wat een vredig gezicht in het besneeuwde Kyoto! Warme lantaarns en een laagje verse sneeuw sierden de stille houten daken en verlichte vijvertuinen beneden — ik kreeg bijna zin om even te stoppen voor een kop warme thee!"
+  },
+  "postcard_note_sendai": {
+    "message": "Fonkelende avond boven Sendai, de Bomenstad! Honderden verlichte zelkovabomen langs de besneeuwde Jozenji-dori-laan straalden onder onze slee bijna feller dan Rudolfs rode neus!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Wacht maar tot je Hakodate van boven ziet! Onder onze slee gloeit het besneeuwde fort Goryokaku als een reusachtige gouden ster aan de voet van de berg Hakodate. De makkelijkste stop op mijn kaart!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao vanuit Peking! We cirkelden om het ronde blauwe dak van de Tempel van de Hemel, hoog op zijn besneeuwde witmarmeren terrassen. Wat een groots gezicht in de winternacht!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Drukke avond in Jakarta! Boven de verlichte fonteinen van het Merdekaplein fonkelde de hele skyline warm in de tropische nachtlucht. Gelukkig houden de rendieren van een briesje!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Hartelijke groeten vanaf de brede Musirivier in Palembang! Gloeiende lantaarns verlichtten traditionele houten rivierboten en de oude witte fortmuren langs de waterkant. Rudolf bleef maar naar de rimpelingen gluren!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee vanuit Bangkok! We scheerden over de verlichte Chao Phraya-rivier vlak langs het oude witte Phra Sumen-fort terwijl levendige rivierboten vol lantaarns onder ons voorbijgleden!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Overal lantaarns in het hart van Hanoi! We maakten een bocht over de rode houten The Huc-brug op het Hoan Kiem-meer voordat we over de gele winkelpandjes en pannendaken van de Oude Wijk hopten."
+  },
+  "postcard_note_urumqi": {
+    "message": "Frisse winternacht in Ürümqi! Vanaf de besneeuwde rots van Red Hill gloeide de oude bakstenen pagode warm boven de fonkelende stadslichten, met het witte Tiensjan-gebergte achter ons!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar en salam vanuit Dhaka! We zwaaiden naar een verlichte raderstoomboot beneden op de Burigangarivier, pal voor het roze koepelpaleis Ahsan Manzil."
+  },
+  "postcard_note_maldives": {
+    "message": "Warme zeewind over de Malediven! We vlogen zachtjes over watervilla's met rieten daken langs een houten steiger terwijl een dhoni-boot beneden dobberde. Ik vergat bijna dat het december is!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Avondgroeten uit New Delhi! We volgden de met bomen omzoomde Kartavya Path rechtstreeks van de stenen boog van de India Gate naar de grote koepel van Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Winderige avond aan de Kaspische Zee in Bakoe! We scheerden over de met lantaarns verlichte boulevard van Bakoe langs de oude stenen Maagdentoren en de vurig gloeiende Flame Towers boven de baai. Houd je hoed maar vast!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev vanuit Jerevan! Warme feestelijke lichtjes gloeiden over de beroemde roze stenen terrassen en bogen van de stad, terwijl de besneeuwde berg Ararat over ons waakte onder de heldere nachthemel!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba vanuit Koeweit-Stad! We scheerden langs de glinsterende, blauw betegelde bollen van de Koeweit-torens en zwaaiden naar een traditionele houten dhow langs de met palmen omzoomde kust!"
+  },
+  "postcard_note_doha": {
+    "message": "Winderige avond boven Doha! Traditionele houten dhows gleden langs de getrapte kalkstenen muren van het museum aan het water terwijl de gloeiende torens van West Bay de baai verlichtten. Geen sneeuwvlok te zien!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo vanuit Zanzibar! We scheerden over de zeilen van houten dhows, vlak langs de brede veranda's van het Huis der Wonderen en het koraalstenen Oude Fort van Stone Town."
+  },
+  "postcard_note_bucharest": {
+    "message": "Prachtige winternacht in Boekarest! We draaiden een rondje om de koepel en de hoge zuilen van het Roemeens Atheneum in zijn besneeuwde tuin voordat we over de Calea Victoriei suisden."
+  },
+  "postcard_note_sofia": {
+    "message": "Besneeuwde groeten uit Sofia! Met de grote berg Vitosja achter de stad vlogen we rakelings langs het Nationaal Theater Ivan Vazov en de fontein in de Stadstuin."
+  },
+  "postcard_note_myra": {
+    "message": "Een heel bijzondere stop voor mij in Demre, het oude Myra! Hier begon Sint-Nicolaas de legende van het stiekem cadeautjes geven. Ik nam mijn muts af voor het oude stenen theater en de rotsgraven!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "We hoorden het gebulder van de Victoriawatervallen al hoog in de lucht! Een gloeiende maanboog welfde zich door de nevel van Mosi-oa-Tunya, pal naast de verlichte Victoria Falls Bridge."
+  },
+  "postcard_note_luanda": {
+    "message": "Warme zeelucht in Luanda! Boven de witte muren van Fortaleza de São Miguel zagen we de met palmen omzoomde Avenida Marginal helemaal rond de Baai van Luanda buigen."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema vanuit Tunis! Hoog in Sidi Bou Said keken hagelwitte huisjes met felblauwe balkons uit over de Golf van Tunis. Ik ben dol op die blauwe deuren!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba vanuit Gozo! We vlogen over de gloeiende honinggouden muren van de Cittadella op de heuveltop en zagen de terrasvelden aflopen richting de Middellandse Zee."
+  },
+  "postcard_note_encamp": {
+    "message": "Hoog in de besneeuwde Pyreneeën bij Encamp! De rendieren genoten van deze frisse berglucht terwijl we langs chalets van steen en leisteen en een oude boogbrug over de rivier vlogen."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes vanuit Barcelona! Vanaf het kleurrijke mozaïekterras van Park Güell zagen we de hoge gouden torenspitsen van de Sagrada Família richting zee gloeien. Wat een uitzicht!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches vanuit het warme Sevilla! We vlogen een rondje boven de brede bakstenen galerijen en keramische loopbruggetjes van de Plaza de España. Geen sneeuwvlok te vinden hier!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Onder een deken van Saharasterren in Kiffa! We vlogen over beschilderde binnenplaatsen van zandsteen en dadelpalmen rond een stille oasepoel naast de duinen."
+  },
+  "postcard_note_divo": {
+    "message": "Zoete cacaogeur in de warme bries boven Divo! We vlogen langs terracotta veranda's, cacaoplantages en hoge palmbomen vol feestelijke lichtjes op de heuvels."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Over het groene Bong-gebergte naar Gbarnga! We zagen een rond, rietgedekt palava-paviljoen, warme bakstenen veranda's en een boogbrug over de rivier de Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Warme tropische avond in Bo, Sierra Leone! De pastelkleurige klokkentoren en verlichte winkelveranda's langs de palmenboulevard gaven ons een vrolijk welkom."
+  },
+  "postcard_note_labe": {
+    "message": "Hoog in het Fouta Djallon-gebergte van Guinee bij Labé! We doken langs ronde, rietgedekte huisjes verlicht door lantaarns, vlak naast zandstenen kliffen en een bruisende waterval."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches vanuit Santa Cruz de Tenerife! We scheerden langs de golvende witte concertzaal en het oude fort van vulkanisch gesteente, met hoge bergen achter de palmbomen!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir vanuit Toulouse, de Roze Stad! Warme rozerode bakstenen gebouwen en de oude stenen bogen van de Pont Neuf verlichtten voor ons de oevers van de Garonne."
+  },
+  "postcard_note_douglas": {
+    "message": "Zoute zeenevel boven Douglas Bay op het eiland Man! We suisden langs de oude stenen Tower of Refuge op Conister Rock richting de kleurrijk verlichte boulevard aan zee."
+  },
+  "postcard_note_akureyri": {
+    "message": "Het noorderlicht danste recht boven Akureyri! We vlogen over kleurrijke, besneeuwde houten huizen en de dam door de fjord onder de afgeplatte bergen van IJsland. Het voelt hier heerlijk knus!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoi langs de kust van Georgetown! Dankzij de rood-wit gestreepte vuurtoren en de witte veranda's met luiken langs de Atlantische zeedijk vonden we moeiteloos onze weg."
+  },
+  "postcard_note_kingstown": {
+    "message": "We scheerden langs de stenen bogen van Kingstown! Onderweg zwaaiden we omhoog naar het oude Fort Charlotte, terwijl zeilboten rustig dobberden in de kalme baai van Saint Vincent."
+  },
+  "postcard_note_nuuk": {
+    "message": "Weer terug in echte Arctische sneeuw boven Nuuk! Groen noorderlicht danste boven ons toen we over de kleurrijke huizen van de Koloniale Haven, drijvende ijsbergen en de besneeuwde Sermitsiaq vlogen."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "IJzig welkom op Newfoundland in Grand Falls-Windsor! We suisden over besneeuwde sparrenbossen en de verlichte brug boven de ijskoude, bruisende watervallen van de Exploits River."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Pak je warm in boven Labrador City! We volgden met lantaarns verlichte skipaden langs het bevroren Little Wabush Lake onder groen noorderlicht en met sneeuw beladen sparren."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches vanuit Caracas! Hoog boven de vallei scheerden we langs de weelderige groene hellingen van Cerro El Ávila en keken we uit op een fonkelende zee van stadslichtjes!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Warme feestvreugde in Guayaquil! Langs de levendige Malecón aan de rivier schitterde het gigantische verlichte reuzenrad vlak naast de kleurrijke huisjes op de helling van Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Vliegend over de Zona Colonial in Santo Domingo! We passeerden de oude kalkstenen bogen van het Alcázar de Colón boven het palmenplein en de verlichte brug over de Ozamarivier."
+  },
+  "postcard_note_manchester": {
+    "message": "Besneeuwde groeten uit Manchester, New Hampshire! Onze slee gleed langs de ijzige Merrimack River, voorbij de gloeiende rode bakstenen van Amoskeag Millyard, sprookjesachtig verlichte winterbomen en de torens met groene kronen in het centrum."
+  },
+  "postcard_note_sandusky": {
+    "message": "Wat een feestelijk winters welkom in Sandusky, Ohio! Een gigantische, fonkelende feestboom en gezellige marktkraampjes met rode daken verlichtten het besneeuwde stadsplein vlak bij de pier van het Eriemeer!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida vanuit San José, Costa Rica! Warme lichtjes straalden over de geblokte tegels en stenen fontein van Plaza de la Cultura voor het verlichte Nationaal Theater."
+  },
+  "postcard_note_fernandina": {
+    "message": "Stille eilandstop op Fernandina, een van de Galapagoseilanden! Reuzenschildpadden en zeeleguanen rustten op de lavarotsen onder de vulkaan La Cumbre. Ik liet de sleebellen extra zacht klinken!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "We zagen Fayetteville al van mijlenver! De Lights of the Ozarks verlichten het hele stadsplein. Het is daar beneden zo helder dat ik amper op mijn kaart hoefde te kijken!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Een eiland midden in Cedar Rapids! We staken via de twee bruggen de ijzige rivier over naar Mays Island. De sleebellen klonken prachtig in de koude lucht."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, het vriest vanavond flink in Fargo! We zweefden recht over het rode torentje van Old Main en alle besneeuwde naaldbomen beneden. Gelukkig zijn de rendieren gek op de kou!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, de nevel van Falls Park in Sioux Falls liet mijn baard bijna bevriezen! De ijzige watervallen zijn groen en goud verlicht bij de oude stenen molen. Wat ben ik blij dat we vliegen!"
+  },
+  "postcard_note_laramie": {
+    "message": "Hoog in de frisse nacht van Wyoming boven Laramie! Feestelijke lichtjes fonkelden langs het historische bakstenen station en de oude sneeuwtrein, terwijl de besneeuwde granietrotsen van Vedauwoo op de vlakte opdoemden."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Helemaal in het noorden bij Echo Bay aan het Great Bear Lake! Ruige besneeuwde kliffen, eilanden vol sparren en uitgestrekt blauw ijs strekten zich onder ons uit terwijl het noorderlicht boven ons danste."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Stille nacht in Yukon boven het historische Forty Mile! We vlogen zachtjes langs besneeuwde blokhutten uit de Klondike-tijd waar de bevroren rivieren Fortymile en Yukon onder de sterren samenkomen."
+  },
+  "postcard_note_missoula": {
+    "message": "Ho eens, de rendieren zetten de slee bijna stil in Missoula! Ze zagen de verlichte draaimolen bij de Clark Fork River en wilden een rondje maken. Ik heb ze in plaats daarvan extra wortels beloofd."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy vanuit Elko, Nevada! Hier onder de besneeuwde Ruby Mountains staat de hemel vol sterren. Het statige stenen gerechtsgebouw en de verlichte naaldboom gloeiden in de winternacht!"
+  },
+  "postcard_note_eugene": {
+    "message": "Precies op schema boven Eugene, Oregon! Het oude rode bakstenen station gloeide langs de natgeregende sporen, met kransen bij de deuren en een fonkelende zilverspar op het plein."
+  },
+  "postcard_note_prince_george": {
+    "message": "Daar waar de Nechako en de Fraser River samenkomen in Prince George! We vlogen over de verlichte Fort George Railway Bridge, hoog boven besneeuwde sparren en onder het groene noorderlicht."
+  },
+  "postcard_note_sitka": {
+    "message": "Langs de kust omhoog naar Sitka, Alaska! Ik zwaaide naar de verlichte vissersboten die dicht op elkaar in de haven lagen, terwijl de besneeuwde toppen van de Three Sisters achter de hoge sitkasparren toekeken."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Een nieuwe vriend gemaakt in McGrath, Alaska! Een klein rood vliegtuigje op ski's stond geparkeerd bij een blokhut aan de bevroren Kuskokwimrivier. Leuk om een andere wintervlieger te zien!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Vooruit, jongens, vooruit! We vlogen net over de beroemde sparrenhouten finishboog in Nome, Alaska, met dansend groen noorderlicht boven ons en drijvend zee-ijs op het water."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha vanuit Molokaʻi! Rudolf liet zijn rode neus meteen terugschijnen naar de hoge witte vuurtoren op het schiereiland Kalaupapa terwijl we langs de groene zeekliffen zweefden."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha vanuit Hilo, onze allerlaatste stop! Zelfs Mauna Kea heeft vanavond sneeuw op zijn top, vlak achter de rode brug en de palmbomen. Zet de waterkoker maar aan, schat, ik kom naar huis!"
+  }
+}

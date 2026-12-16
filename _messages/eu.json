@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Aukeratu iratxo-gorputz bat"
 	},
+	"elfexpress_cat_books": {
+		"message": "Liburuak"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluxea"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Kirolak"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Gozokiak"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Ibilgailuak"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Iratxo urdina"
+	},
+	"elfexpress_elf_green": {
+		"message": "Iratxo berdea"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Iratxo laranja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Iratxo morea"
+	},
+	"elfexpress_elf_red": {
+		"message": "Iratxo gorria"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Iratxo horia"
+	},
+	"elfexpress_phew": {
+		"message": "Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Hautatu iratxo bat"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Saltatu tutoriala"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{total} leratatik {current}garrena"
+	},
+	"elfexpress_sr_gust": {
+		"message": "A zer ekaitza!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Azken lera. Elur asko ari du kanpoan."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Lera joan egin da. {total} leratatik {done}garrena."
+	},
+	"elfexpress_sr_win": {
+		"message": "Zorionak! Opari guztiak biltzen lagundu duzu."
+	},
+	"elfexpress_start": {
+		"message": "Hasi txanda"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Hartu jostailuak eta sakatu dagokien hodia, biltzera bidaltzeko.\n2 jostailu eraman ditzakezu aldi berean."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Aurrera egiteko, sakatu pantaila"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Batzuetan ez zara garaiz iritsiko, edo jostailu bat okerreko hodian jarriko duzu. Oker sailkatutako jostailuak birziklatzeko ontzira doaz."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Kontuz elur-bolekin! Mantsotu egiten zaituzte."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Eskerrik asko iratxoei opariak biltzen laguntzeagatik!"
+	},
+	"elfexpress_win_big": {
+		"message": "JAI ZORIONTSUAK"
+	},
+	"elfexpress_win_small": {
+		"message": "Opari guztiak prest daude!"
+	},
 	"elves": {
 		"message": "Laguntzaileak"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pinguino-lasterketa"
 	},
+	"scene_elfexpress": {
+		"message": "Iratxo-lan espresa"
+	},
 	"scene_elfmaker": {
 		"message": "Sortu zure iratxoa"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Iratxo hegalaria"
+	},
+	"scene_jollyobby": {
+		"message": "Oztopo-ibilbide alaia"
 	},
 	"scene_latlong": {
 		"message": "Opari-entrega"

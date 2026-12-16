@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Scegli un corpo da elfo"
 	},
+	"elfexpress_cat_books": {
+		"message": "Libri"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluche"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Snack"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Veicoli"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Folletto in blu"
+	},
+	"elfexpress_elf_green": {
+		"message": "Folletto in verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Folletto in arancione"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Folletto in viola"
+	},
+	"elfexpress_elf_red": {
+		"message": "Folletto in rosso"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Folletto in giallo"
+	},
+	"elfexpress_phew": {
+		"message": "Fiuuu!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Scegli il tuo folletto"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Salta tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Slitta {current} di {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wow, che tempesta là fuori!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Ultima slitta. Sta nevicando forte là fuori."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Parti con la slitta. {done} di {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Complimenti! Hai aiutato a incartare tutti i regali!"
+	},
+	"elfexpress_start": {
+		"message": "Inizia il turno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Prendi i giocattoli, poi tocca lo scivolo corrispondente per mandarli a impacchettare.\nPuoi trasportare due giocattoli alla volta."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tocca un punto qualsiasi per continuare"
+	},
+	"elfexpress_tut_miss": {
+		"message": "A volte non farai in tempo o metterai un giocattolo nello scivolo sbagliato. I giocattoli persi vanno nel riciclatore."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Fai attenzione alle palle di neve! Ti rallentano."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Grazie per aver aiutato i folletti a incartare i regali."
+	},
+	"elfexpress_win_big": {
+		"message": "BUONE FESTE"
+	},
+	"elfexpress_win_small": {
+		"message": "Tutti i regali sono pronti per la consegna!"
+	},
 	"elves": {
 		"message": "Elfi"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Lo scatto del pinguino"
 	},
+	"scene_elfexpress": {
+		"message": "L'espresso dei folletti"
+	},
 	"scene_elfmaker": {
 		"message": "Crea un elfo"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "L'elfo volante"
+	},
+	"scene_jollyobby": {
+		"message": "Corsa a ostacoli"
 	},
 	"scene_latlong": {
 		"message": "Consegna i regali"

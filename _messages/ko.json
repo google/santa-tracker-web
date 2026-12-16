@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "엘프 모양 선택"
 	},
+	"elfexpress_cat_books": {
+		"message": "책"
+	},
+	"elfexpress_cat_plush": {
+		"message": "봉제 인형"
+	},
+	"elfexpress_cat_sports": {
+		"message": "스포츠"
+	},
+	"elfexpress_cat_treats": {
+		"message": "간식"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "탈것"
+	},
+	"elfexpress_elf_blue": {
+		"message": "파란색 옷을 입은 엘프"
+	},
+	"elfexpress_elf_green": {
+		"message": "초록색 옷을 입은 엘프"
+	},
+	"elfexpress_elf_orange": {
+		"message": "주황색 옷을 입은 엘프"
+	},
+	"elfexpress_elf_purple": {
+		"message": "보라색 옷을 입은 엘프"
+	},
+	"elfexpress_elf_red": {
+		"message": "빨간색 옷을 입은 엘프"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "노란색 옷을 입은 엘프"
+	},
+	"elfexpress_phew": {
+		"message": "휴!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "엘프를 선택하세요"
+	},
+	"elfexpress_skip_tut": {
+		"message": "튜토리얼 건너뛰기"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "썰매 {current}/{total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "와, 밖에 폭풍이 몰아치고 있어요!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "마지막 썰매입니다. 밖에 눈이 많이 내리고 있네요."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "썰매가 출발합니다. {total}대 중 {done}번째입니다."
+	},
+	"elfexpress_sr_win": {
+		"message": "축하합니다! 모든 선물을 포장했습니다."
+	},
+	"elfexpress_start": {
+		"message": "근무 시작"
+	},
+	"elfexpress_tut_catch": {
+		"message": "장난감을 잡은 다음 일치하는 슈트를 탭하여 보내면 포장됩니다.\n한 번에 장난감을 두 개까지 들 수 있습니다."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "계속하려면 아무 곳이나 탭하세요."
+	},
+	"elfexpress_tut_miss": {
+		"message": "시간 내에 장난감을 분류하지 못하거나 잘못된 슈트에 넣을 수도 있습니다. 놓친 장난감은 재활용 수거함으로 들어갑니다."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "눈덩이를 조심하세요! 눈덩이를 밟으면 속도가 느려집니다."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "엘프들의 선물 포장을 도와주셔서 감사합니다."
+	},
+	"elfexpress_win_big": {
+		"message": "즐거운 연말연시 보내세요"
+	},
+	"elfexpress_win_small": {
+		"message": "모든 선물이 준비되었습니다"
+	},
 	"elves": {
 		"message": "엘프"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "펭귄 질주"
 	},
+	"scene_elfexpress": {
+		"message": "엘프 특급"
+	},
 	"scene_elfmaker": {
 		"message": "엘프 만들기"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "제트 추진 엘프"
+	},
+	"scene_jollyobby": {
+		"message": "즐거운 장애물 코스"
 	},
 	"scene_latlong": {
 		"message": "선물 배달"

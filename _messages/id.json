@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Pilih badan kurcaci"
 	},
+	"elfexpress_cat_books": {
+		"message": "Buku"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Boneka"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Olahraga"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Camilan"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Kendaraan"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Kurcaci berbaju biru"
+	},
+	"elfexpress_elf_green": {
+		"message": "Kurcaci berbaju hijau"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Kurcaci berbaju oranye"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Kurcaci berbaju ungu"
+	},
+	"elfexpress_elf_red": {
+		"message": "Kurcaci berbaju merah"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Kurcaci berbaju kuning"
+	},
+	"elfexpress_phew": {
+		"message": "Fiuh!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Pilih kurcaci"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Lewati tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Kereta luncur {current} dari {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wah, badai di luar sana kencang sekali!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Kereta luncur terakhir. Salju turun lebat di luar sana."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Kereta luncur berangkat. {done} dari {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Selamat! Kamu sudah membantu membungkus semua kado!"
+	},
+	"elfexpress_start": {
+		"message": "Mulai bekerja"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Tangkap mainan, lalu ketuk saluran yang cocok untuk mengirimkan mainan agar dibungkus.\nKamu bisa membawa dua mainan sekaligus!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Ketuk di mana saja untuk melanjutkan"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Terkadang, kamu terlambat menangkap mainan atau memasukkannya ke saluran yang salah. Mainan yang terlewat akan masuk ke tempat daur ulang."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Awas bola salju! Bola salju memperlambat gerakanmu."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Terima kasih sudah membantu kurcaci membungkus kado!"
+	},
+	"elfexpress_win_big": {
+		"message": "SELAMAT LIBURAN"
+	},
+	"elfexpress_win_small": {
+		"message": "Semua kado siap dikirim!"
+	},
 	"elves": {
 		"message": "Elf"
 	},
@@ -1398,7 +1479,7 @@
 		"message": "Filipina"
 	},
 	"ph_tradition": {
-		"message": "Filipina dikenal memiliki musim Natal terpanjang di dunia. Ada empat bulan yang dianggap sebagai bulan Natal: September, Oktober, November, Desember. Lagu-lagu Natal seringkali terdengar sejak awal bulan September."
+		"message": "Filipina dikenal memiliki musim Natal terpanjang di dunia. Ada empat bulan yang dianggap sebagai bulan Natal: September, Oktober, November, Desember. Lagu-lagu Natal sering kali terdengar sejak awal bulan September."
 	},
 	"pl_country_name": {
 		"message": "Polandia"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Penguin Dash"
 	},
+	"scene_elfexpress": {
+		"message": "Kurcaci Ekspres"
+	},
 	"scene_elfmaker": {
 		"message": "Pembuat Kurcaci"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Jetpack Kurcaci"
+	},
+	"scene_jollyobby": {
+		"message": "Rintangan Ceria"
 	},
 	"scene_latlong": {
 		"message": "Present Delivery"
@@ -5049,7 +5136,7 @@
 		"message": "Pulau manakah yang merupakan bagian dari Antilles Kecil?"
 	},
 	"trivia_hard_024_answer0": {
-		"message": "St. Kitts"
+		"message": "Saint Kitts"
 	},
 	"trivia_hard_024_answer1": {
 		"message": "Bermuda"
@@ -6732,7 +6819,7 @@
 		"message": "Burundi"
 	},
 	"trivia_medium_059_answer1": {
-		"message": "Djibouti"
+		"message": "Jibuti"
 	},
 	"trivia_medium_059_answer2": {
 		"message": "Tunisia"

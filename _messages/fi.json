@@ -15,7 +15,7 @@
 		"message": "Tervetuloa Google Mapsin Joulupukin jäljittimeen!"
 	},
 	"ae_country_name": {
-		"message": "Arabiemiirikunnat"
+		"message": "Arabiemiraatit"
 	},
 	"af_country_name": {
 		"message": "Afganistan"
@@ -664,6 +664,87 @@
 	},
 	"elf_choose_body": {
 		"message": "Valitse tontun vartalo"
+	},
+	"elfexpress_cat_books": {
+		"message": "Kirjat"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pehmolelut"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Urheilu"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Makupalat"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Ajoneuvot"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Siniseen pukeutunut tonttu"
+	},
+	"elfexpress_elf_green": {
+		"message": "Vihreään pukeutunut tonttu"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Oranssiin pukeutunut tonttu"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Violettiin pukeutunut tonttu"
+	},
+	"elfexpress_elf_red": {
+		"message": "Punaiseen pukeutunut tonttu"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Keltaiseen pukeutunut tonttu"
+	},
+	"elfexpress_phew": {
+		"message": "Huh!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Valitse tonttu"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Ohita ohje"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Reki {current}/{total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Huh, mikä myrsky!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Viimeinen reki. Ulkona sataa paljon lunta."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Reet matkaan. {done}/{total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Onnittelut! Olet auttanut kaikkien lahjojen paketoinnissa."
+	},
+	"elfexpress_start": {
+		"message": "Aloita työvuoro"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Ota lelut kiinni ja lähetä ne paketoitavaksi napauttamalla oikeaa kourua.\nVoit kantaa kahta lelua kerrallaan!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Napauta mistä tahansa jatkaaksesi"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Joskus et ehdi ajoissa tai laitat lelun väärään kouruun. Vikaan menneet lelut menevät kierrätykseen."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Varo lumipalloja! Ne hidastavat sinua."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Kiitos, että autat tonttuja paketoimaan lahjoja!"
+	},
+	"elfexpress_win_big": {
+		"message": "HYVIÄ JUHLAPYHIÄ"
+	},
+	"elfexpress_win_small": {
+		"message": "Kaikki lahjat ovat valmiina!"
 	},
 	"elves": {
 		"message": "Tontut"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingviinikilpa"
 	},
+	"scene_elfexpress": {
+		"message": "Tonttujen pikajuna"
+	},
 	"scene_elfmaker": {
 		"message": "Tontuntekijä"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Tontturakettireppu"
+	},
+	"scene_jollyobby": {
+		"message": "Iloinen esterata"
 	},
 	"scene_latlong": {
 		"message": "Lahjatoimitus"

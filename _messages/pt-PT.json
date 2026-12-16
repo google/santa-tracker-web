@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Escolher um corpo de elfo"
 	},
+	"elfexpress_cat_books": {
+		"message": "Livros"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluches"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Desporto"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Guloseimas"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Veículos"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfo de azul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfo de verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfo de laranja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfo de roxo"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfo de vermelho"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfo de amarelo"
+	},
+	"elfexpress_phew": {
+		"message": "Ufa!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Escolhe o teu elfo"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Ignorar tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Trenó {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Uau, que tempestade lá fora!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Último trenó. Está a nevar muito lá fora."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "O trenó partiu. {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Parabéns! Ajudaste a embrulhar todos os presentes!"
+	},
+	"elfexpress_start": {
+		"message": "Iniciar turno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Apanha os brinquedos e toca na conduta certa para os enviares para serem embrulhados.\nPodes transportar dois brinquedos de cada vez!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Toca em qualquer lugar para continuares."
+	},
+	"elfexpress_tut_miss": {
+		"message": "Por vezes, não vais conseguir a tempo ou vais colocar um brinquedo na conduta errada. Os brinquedos perdidos vão para a reciclagem."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Tem cuidado com as bolas de neve! Fazem com que te movas mais lentamente."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Obrigado por ajudares os elfos a embrulhar presentes!"
+	},
+	"elfexpress_win_big": {
+		"message": "BOAS FESTAS"
+	},
+	"elfexpress_win_small": {
+		"message": "Todos os presentes estão prontos!"
+	},
 	"elves": {
 		"message": "Duendes"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Corrida do pinguim"
 	},
+	"scene_elfexpress": {
+		"message": "Expresso dos elfos"
+	},
 	"scene_elfmaker": {
 		"message": "Criador de elfos"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Aventura Natalícia"
 	},
 	"scene_latlong": {
 		"message": "Entrega de presentes"

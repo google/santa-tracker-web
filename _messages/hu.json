@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Válaszd ki a manó testét"
 	},
+	"elfexpress_cat_books": {
+		"message": "Könyvek"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plüssök"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Finomságok"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Járművek"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Kék ruhás manó"
+	},
+	"elfexpress_elf_green": {
+		"message": "Zöld ruhás manó"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Narancssárga ruhás manó"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Lila ruhás manó"
+	},
+	"elfexpress_elf_red": {
+		"message": "Piros ruhás manó"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Sárga ruhás manó"
+	},
+	"elfexpress_phew": {
+		"message": "Huhh!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Válassz egy manót"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Útmutató kihagyása"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{total}/{current}. szán"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Hűha, micsoda vihar van odakint!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Utolsó szán. Erősen havazik odakint."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "A szán elindult. {total}/{done}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Gratulálunk! Segítettél az összes ajándék becsomagolásában!"
+	},
+	"elfexpress_start": {
+		"message": "Műszak megkezdése"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Kapd el a játékokat, majd koppints a megfelelő csúszdára, hogy elküldd őket csomagolásra.\nEgyszerre két játékot tudsz vinni!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "A folytatáshoz koppints bárhová"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Előfordulhat, hogy nem érsz oda időben, vagy rossz csúszdára teszel egy játékot. Az eltévesztett játékok az újrahasznosítóba kerülnek."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Vigyázz a hógolyókkal! Lelassítanak."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Köszönjük, hogy segítettél a manóknak az ajándékok becsomagolásában!"
+	},
+	"elfexpress_win_big": {
+		"message": "KELLEMES ÜNNEPEKET!"
+	},
+	"elfexpress_win_small": {
+		"message": "Minden ajándék készen áll a szállításra!"
+	},
 	"elves": {
 		"message": "Manók"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvinvezérlés"
 	},
+	"scene_elfexpress": {
+		"message": "Manóexpressz"
+	},
 	"scene_elfmaker": {
 		"message": "Manókészítő"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Manó-hátirakéta"
+	},
+	"scene_jollyobby": {
+		"message": "Vidám akadálypálya"
 	},
 	"scene_latlong": {
 		"message": "Ajándékszállítás"
