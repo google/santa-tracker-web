@@ -73,6 +73,7 @@ app.Map.prototype.setMap = function(mapName, mapDimensions) {
 
   this.loadMap_(mapName, mapDimensions);
 
+  this.drawerElem.off('click.santasearch', '.hint', this.setHintTarget_);
   this.drawerElem.on('click.santasearch', '.hint', this.setHintTarget_);
   this.mapName = mapName;
 };
