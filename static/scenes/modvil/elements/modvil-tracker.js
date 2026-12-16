@@ -118,6 +118,7 @@ class ModvilTrackerElement extends LitElement {
     window.setInterval(updateNow, 1000);
 
     this._onWindowResize = this._onWindowResize.bind(this);
+    this._onKeyDown = this._onKeyDown.bind(this);
   }
 
   _onWindowResize() {
@@ -147,6 +148,15 @@ class ModvilTrackerElement extends LitElement {
     });
   }
 
+  _onKeyDown(ev) {
+    if (ev.key === 'Escape' && this.fullscreen) {
+      if (this._mailboxNode && this._mailboxNode.open) {
+        return;  // let the mailbox modal close first
+      }
+      this.dispatchEvent(new CustomEvent('toggle-fullscreen', {detail: false}));
+    }
+  }
+
   _onFullscreenClick() {
     gtag('event', 'tracker', {action: 'click', label: this.fullscreen ? 'exitFullscreen' : 'enterFullscreen'});
     this.dispatchEvent(new CustomEvent('toggle-fullscreen'));
@@ -155,11 +165,13 @@ class ModvilTrackerElement extends LitElement {
   connectedCallback() {
     super.connectedCallback();
     window.addEventListener('resize', this._onWindowResize);
+    window.addEventListener('keydown', this._onKeyDown);
   }
 
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('resize', this._onWindowResize);
+    window.removeEventListener('keydown', this._onKeyDown);
   }
 
   focusOnSanta() {

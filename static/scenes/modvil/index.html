@@ -87,14 +87,25 @@ if (window.top == window) {
   mainElement.prepend(trackerElement);
 }
 
-const fullscreenMedia = window.matchMedia && window.matchMedia('(display-mode: fullscreen)');
 let hostFullscreen = false;
+let localManualFullscreen = false;
+let localFallbackTimer = 0;
+const clearLocalFallbackTimer = () => {
+  if (localFallbackTimer) {
+    window.clearTimeout(localFallbackTimer);
+    localFallbackTimer = 0;
+  }
+};
 const getLocalFullscreenElement = () =>
   document.fullscreenElement || document.webkitFullscreenElement || null;
 const isLocalFullscreen = () => Boolean(
-  getLocalFullscreenElement() || (fullscreenMedia && fullscreenMedia.matches)
+  getLocalFullscreenElement() || localManualFullscreen
 );
 const updateFullscreen = (scrollOnEnter) => {
+  if (getLocalFullscreenElement()) {
+    clearLocalFallbackTimer();
+    localManualFullscreen = false;
+  }
   const next = hostFullscreen || isLocalFullscreen();
   const entered = next && !trackerElement.fullscreen;
   trackerElement.fullscreen = next;
@@ -106,33 +117,56 @@ const updateFullscreen = (scrollOnEnter) => {
 updateFullscreen(false);
 document.addEventListener('fullscreenchange', () => updateFullscreen(true));
 document.addEventListener('webkitfullscreenchange', () => updateFullscreen(true));
-if (fullscreenMedia) {
-  fullscreenMedia.addEventListener('change', () => updateFullscreen(true));
-}
 api.addEventListener('fullscreen', (ev) => {
   hostFullscreen = Boolean(ev.detail);
   updateFullscreen(true);
 });
-trackerElement.addEventListener('toggle-fullscreen', () => {
+trackerElement.addEventListener('toggle-fullscreen', (ev) => {
+  const exitOnly = ev.detail === false;
   if (window.top !== window) {
-    api.toggleFullscreen();
+    api.toggleFullscreen(exitOnly ? false : undefined);
     return;
   }
-  try {
-    if (getLocalFullscreenElement()) {
-      const exit = document.exitFullscreen || document.webkitExitFullscreen;
-      if (exit) {
-        Promise.resolve(exit.call(document)).catch(() => {});
-      }
-    } else if (!isLocalFullscreen()) {
-      const el = document.documentElement;
-      const request = el.requestFullscreen || el.webkitRequestFullscreen;
-      if (request) {
-        Promise.resolve(request.call(el)).catch(() => {});
+  clearLocalFallbackTimer();
+  if (getLocalFullscreenElement()) {
+    localManualFullscreen = false;
+    const exit = document.exitFullscreen || document.webkitExitFullscreen;
+    if (exit) {
+      try {
+        Promise.resolve(exit.call(document)).catch(() => {
+          updateFullscreen(false);
+        });
+      } catch (err) {
+        updateFullscreen(false);
       }
     }
-  } catch (err) {
-    // Ignore fullscreen API errors when disallowed.
+  } else if (localManualFullscreen) {
+    localManualFullscreen = false;
+    updateFullscreen(false);
+  } else if (!exitOnly) {
+    const enterFallback = () => {
+      localFallbackTimer = 0;
+      if (!getLocalFullscreenElement()) {
+        localManualFullscreen = true;
+        updateFullscreen(true);
+      }
+    };
+    const el = document.documentElement;
+    const request = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (request) {
+      try {
+        const result = request.call(el);
+        if (result && typeof result.catch === 'function') {
+          result.catch(enterFallback);
+        } else if (!getLocalFullscreenElement()) {
+          localFallbackTimer = window.setTimeout(enterFallback, 150);
+        }
+      } catch (err) {
+        enterFallback();
+      }
+    } else {
+      enterFallback();
+    }
   }
 });
 
