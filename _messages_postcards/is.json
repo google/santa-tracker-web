@@ -305,9 +305,6 @@
   "postcard_note_the_settlement": {
     "message": "Við urðum auðvitað að heimsækja Jólaey! Skærrauðir krabbar skriðu hratt eftir stígnum sem var lýstur upp með ljóskerum fyrir ofan Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Hlýjar kveðjur frá Ho Chi Minh-borg! Við sveigðum lágt meðfram bökkum Saigon-árinnar í golunni til að dást að lótuslagaða turninum og ljómandi þyrlupallinum hátt yfir borgarmyndinni."
-  },
   "postcard_note_lhasa": {
     "message": "Hátt uppi í Himalajafjöllunum yfir Lhasa, undir stjörnubjörtum himni! Hallandi hvítir og rauðir veggir Potala-hallarinnar risu yfir snævi stráðu Potala-torginu og fjallstindum í fjarska."
   },
@@ -331,9 +328,6 @@
   },
   "postcard_note_samarkand": {
     "message": "Salom frá Samarkand! Túrkísbláu mósaíkkúplarnir og háreistu, flísalögðu bogarnir á Registan-torgi glitruðu eins og gimsteinar meðfram gamla Silkiveginum. Jafnvel Rúdólf stansaði til að virða þetta fyrir sér!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba frá Abú Dabí! Ekki eitt einasta snjókorn í sjónmáli – bara hlýr blær af flóanum, tignarlegar gullnar hvelfingar og háir bláir glerturnar við sjávarsíðuna. Hreindýrin nutu þess að fá frí frá snjónum!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le frá Saint-Denis! Pastellitaðar kreólaverandir meðfram pálmaprýddri strönd Barachois glóðu í hlýjum bjarma undir bröttum eldfjallaklettum La Montagne við Indlandshaf!"
@@ -381,7 +375,7 @@
     "message": "Þegar horft var yfir dalinn frá Montefiore-vindmyllunni úr hvítum steini og bústöðunum með rauðu þökunum í Mishkenot Sha'ananim skinu fornu, gylltu kalksteinsmúrar virkisins og ferköntuðu turnar þess í næturmyrkrinu!"
   },
   "postcard_note_alexandria": {
-    "message": "Þvílík sjón við austurhöfn Alexandríu! Lýsandi og hallandi skífa Bibliotheca Alexandrina og gyllta virkið Citadel of Qaitbay skinu yfir flóann fram hjá fiskibátum úr tré sem vögguðu á öldunum."
+    "message": "Þvílík sjón við Austurhöfn Alexandríu! Gullnu steinveggir Qaitbay-virkisins ljómuðu út á nesinu handan ruggandi tréfiskibáta."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún frá Lagos! Hátíðarstemningin var allsráðandi þegar sleðinn okkar sveif yfir gyllta strengi Lekki-Ikoyi Link-brúarinnar, sem tengir Ikoyi og Lekki, í átt að upplýstum byggingum Viktoríueyjar sem báru við himin."
@@ -423,7 +417,7 @@
     "message": "Boa noite frá Lissabon! Útskornar kalksteinssvalir og varðturnar Belem-turnsins glóðu í hlýju, gylltu ljósi á bakka Tagus-árinnar og 25 de Abril-brúin skein í bakgrunni."
   },
   "postcard_note_bilbao": {
-    "message": "Gleðilega hátíð frá Bilbao! Meðfram Nervion-ánni svifum við fram hjá áberandi rauða hliði La Salve-brúarinnar og glitrandi títanbogunum sem ljómuðu við árbakkann."
+    "message": "Gleðilega hátíð frá Bilbao! Meðfram Nervión-ánni svifum við fram hjá upplýstum stórbogum Teatro Arriaga og glitrandi jólaljósum gamla bæjarins."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen frá Wales! Yst við Swansea-flóa vísuðu hvítkalkaði átthyrndi Mumbles-vitinn og viktoríanska bryggjan sleðanum okkar veginn eftir sveigðu göngugötunni."
@@ -444,7 +438,7 @@
     "message": "Á jaðri Patagóníu í Punta Arenas! Litrík hús með blikkþökum í hlíðinni og veðraðir viðarstólpar gömlu Loreto-bryggjunnar glóðu meðfram stjörnubjörtu Magellansundi."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches frá Buenos Aires! Niðri við múrsteinsbryggjurnar í Puerto Madero teygði slétt og hvítt mastur Puente de la Mujer sig tignarlega á ská yfir kyrrt vatnið í höfninni."
+    "message": "¡Feliz Navidad frá Buenos Aires! Við svifum yfir ljómandi túrkísbláa hvelfingu þinghússins þegar sumarflugeldar og fjólublá jakarandatré lýstu upp Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Parque Sarmiento í Córdoba ljómaði skært í kvöld! Faro del Bicentenario gnæfði eins og risastórt, glitrandi hátíðartré við hlið jakarandatrjáa, hvítu bogabrúarinnar og lygna lónsins."
@@ -507,7 +501,7 @@
     "message": "Hæ frá Los Angeles! Ég veifaði til stóru stjörnustöðvarinnar með grænu hvelfingunni uppi í pálmaklæddu hæðunum – vonandi sá enginn sleðann okkar í sjónauka! Borgarljósin teygja sig endalaust þarna niðri."
   },
   "postcard_note_las_vegas": {
-    "message": "Þvílík glæsileg sýning í Las Vegas! Dansandi gosbrunnar í gullnu ljósi sprautuðu vatni hátt upp úr lóninu við hliðina á eyðimerkurpálmum skreyttum ljósaseríum og glóandi útsýnishjólinu."
+    "message": "Þvílíkar glæsilegar móttökur í Las Vegas! Glóandi gamaldags neonskiltið glitraði undir eyðimerkurstjörnunum og upplýstum pálmatrjám – jafnvel hreindýrin vildu eina snögga mynd!"
   },
   "postcard_note_yosemite": {
     "message": "Þvílíkt útsýni yfir Yosemite-dalinn! El Capitan í tunglsljósi, snævi þakinn Half Dome og silfurlitaður Bridalveil Fall gnæfðu yfir bjart upplýsta skálanum og Merced-ánni."
@@ -531,7 +525,7 @@
     "message": "Nú líður mér eins og heima á Suðurskautslandinu! Við skildum eftir heitt hátíðarnammi á McMurdo-stöðinni á meðan hreindýrin störðu á risastóra borgarísjaka."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir frá Nouméa! Háir viðarskálar Tjibaou-menningarmiðstöðvarinnar líktust risastórum, ofnum ljóskerum. Jafnvel hreindýrin hölluðu undir flatt!"
+    "message": "Bonsoir frá Nouméa! Place des Cocotiers glitraði undir kókospálmunum, með ljósaseríum í kringum gamla tónlistarskálann og risastóru jólatré á torginu!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Yfir snævi þakinni Sakhalin-eyju núna! Við jaðar Yuzhno-Sakhalinsk klifu skíðakláfar upp fjallið fyrir ofan borgina. Þetta lítur út fyrir að vera frábært sleðafæri!"
@@ -615,7 +609,7 @@
     "message": "Buone Feste frá Vatíkaninu! Við flugum lágt yfir Péturskirkjuna og stóra torgið og sáum hátt jólatréð sem stendur við hliðina á einsteinungnum."
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike frá Ljubljana! Snjór þakti allar þrjár bogabrýrnar sem mynda Þreföldu brúna yfir Ljubljanica-ánni og leiða okkur beint inn á Prešeren-torgið."
+    "message": "Vesele praznike frá Ljubljana! Snjór þakti frægu grænu drekana á Drekabrúnni, rétt hjá hlýjum glóandi ljósastaurum og glitrandi jólatré í gamla bænum."
   },
   "postcard_note_lucerne": {
     "message": "Ferskt svissneskt loft í Lucerne! Með snævi þakið Pilatus-fjall að baki flugum við beint yfir upplýsta Chapel-viðarbrúna og átthyrnda vatnsturninn við Reuss-ána."

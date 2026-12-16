@@ -305,9 +305,6 @@
   "postcard_note_the_settlement": {
     "message": "Ovviamente non potevamo non visitare l'Isola di Natale! Granchi rosso vivo si muovevano lungo il sentiero illuminato dalle lanterne sopra Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Un caro saluto da Ho Chi Minh City! Abbiamo virato bassi lungo le rive ventilate del fiume Saigon per ammirare la torre scolpita a fiore di loto e il suo eliporto luminoso sospeso sullo skyline notturno."
-  },
   "postcard_note_lhasa": {
     "message": "Sull'Himalaya stellato sopra Lhasa! Le mura spioventi bianche e rosse del Palazzo del Potala si stagliavano sopra la piazza spolverata di neve e le cime delle montagne in lontananza."
   },
@@ -331,9 +328,6 @@
   },
   "postcard_note_samarkand": {
     "message": "Salom da Samarcanda! In piazza Registan, le cupole a mosaico turchese e gli slanciati archi rivestiti di piastrelle scintillavano come gioielli lungo l'antica Via della Seta. Persino Rudolph si è fermato un attimo ad ammirare lo spettacolo!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba da Abu Dhabi! Nemmeno un fiocco di neve in vista: solo brezza calda dalla baia, maestose cupole dorate e alte torri di vetro blu sul lungomare. Le renne hanno adorato la pausa dalla neve!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le da Saint-Denis! Le verande creole dai colori pastello affacciate sul lungomare di Barachois, orlato di palme, brillavano di luce calda sotto le ripide scogliere vulcaniche di La Montagne, accanto all'Oceano Indiano."
@@ -381,7 +375,7 @@
     "message": "Guardando la valle dal mulino a vento di Montefiore in pietra bianca e dai cottage dai tetti rossi di Mishkenot Sha'ananim, gli antichi bastioni di calcare dorato e le torri quadrate della Cittadella brillavano nella notte."
   },
   "postcard_note_alexandria": {
-    "message": "Che vista lungo il porto orientale di Alessandria d'Egitto! Il disco inclinato e luminoso della Bibliotheca Alexandrina e la dorata Cittadella di Qaitbay brillavano sulla baia, oltre le barche da pesca in legno che dondolavano sull'acqua."
+    "message": "Che spettacolo lungo il Porto Orientale di Alessandria! Le mura dorate della Cittadella di Qaitbay splendevano sul promontorio oltre le barche da pesca in legno che dondolavano."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún da Lagos! L'atmosfera festosa si respirava nell'aria mentre la nostra slitta scivolava sui cavi dorati del Lekki-Ikoyi Link Bridge che collega Ikoyi e Lekki verso lo skyline luminoso di Victoria Island."
@@ -423,7 +417,7 @@
     "message": "Boa noite da Lisbona! I balconi in pietra calcarea scolpita e le torrette di guardia della Torre di Belém brillavano di una calda luce dorata sulla riva del fiume Tago, con il Ponte 25 de Abril che splendeva sullo sfondo."
   },
   "postcard_note_bilbao": {
-    "message": "Buone feste da Bilbao! Lungo il fiume Nervión, siamo planati oltre l'audace portale rosso del ponte La Salve e le scintillanti curve in titanio che brillavano sul lungofiume."
+    "message": "Buone feste da Bilbao! Lungo il fiume Nervión, siamo planati davanti ai grandi archi illuminati del Teatro Arriaga e alle luci natalizie scintillanti del centro storico."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen dal Galles! Sulla punta della baia di Swansea, il faro ottagonale imbiancato di Mumbles e il molo vittoriano hanno guidato la nostra slitta lungo la curva della costa."
@@ -444,7 +438,7 @@
     "message": "Ai confini della Patagonia, a Punta Arenas! Le case colorate dai tetti in lamiera sulla collina e i pali di legno consumati dal tempo del vecchio molo Loreto brillavano sotto le stelle lungo lo Stretto di Magellano."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches da Buenos Aires! Lungo i moli in mattoni di Puerto Madero, l'elegante pilone bianco del Puente de la Mujer si stagliava con grazia sulle acque calme del porto."
+    "message": "¡Feliz Navidad da Buenos Aires! Abbiamo sorvolato la cupola turchese illuminata del Congresso Nazionale mentre i fuochi d'artificio estivi e le jacarande viola illuminavano Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Il Parque Sarmiento di Córdoba stasera splendeva! Il Faro del Bicentenario si ergeva come un gigantesco albero delle feste scintillante accanto alle jacarande, al ponte ad arco bianco e alla laguna calma."
@@ -507,7 +501,7 @@
     "message": "Ciao da Los Angeles! Ho salutato il grande osservatorio dalla cupola verde sulle colline coperte di palme: spero che nessuno abbia visto la nostra slitta col telescopio! Laggiù le luci della città non finiscono mai."
   },
   "postcard_note_las_vegas": {
-    "message": "Che spettacolo abbagliante a Las Vegas! Fontane danzanti con luci dorate si innalzavano dalla laguna accanto a palme del deserto addobbate di lucine e alla ruota panoramica scintillante."
+    "message": "Che accoglienza scintillante a Las Vegas! La storica insegna al neon brillava sotto le stelle del deserto e le palme illuminate: persino le renne volevano una foto veloce!"
   },
   "postcard_note_yosemite": {
     "message": "Che vista mozzafiato sulla Yosemite Valley! El Capitan illuminato dalla luna, l'Half Dome innevato e la cascata argentata Bridalveil Fall si stagliavano sopra il lodge luminoso e il fiume Merced."
@@ -531,7 +525,7 @@
     "message": "Ora mi sento proprio come a casa in Antartide! Abbiamo lasciato dei dolcetti caldi alla stazione McMurdo mentre le renne restavano a bocca aperta davanti ai giganteschi iceberg."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir da Nouméa! Quegli alti padiglioni in legno del Centro culturale Tjibaou sembravano lanterne giganti intrecciate. Anche le renne hanno inclinato la testa!"
+    "message": "Bonsoir da Nouméa! Place des Cocotiers brillava sotto le palme da cocco, con fili di luci attorno allo storico chiosco della musica e un enorme albero di Natale in piazza!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Siamo sopra l'isola innevata di Sakhalin, adesso! Proprio alle porte di Južno-Sachalinsk, le cabine della funivia risalivano il fianco della montagna sorvolando i tetti della città. Sembra proprio una pista perfetta per gli slittini!"
@@ -615,7 +609,7 @@
     "message": "Buone feste dalla Città del Vaticano! Abbiamo sorvolato dolcemente la Basilica di San Pietro e l'immensa piazza, scorgendo l'alto albero di Natale che svetta proprio accanto all'obelisco."
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike da Lubiana! Un velo di neve imbiancava le tre arcate in pietra del Triplice Ponte sul fiume Ljubljanica, accompagnandoci fin nel cuore di Piazza Prešeren."
+    "message": "Vesele praznike da Lubiana! La neve imbiancava i celebri draghi verdi del Ponte dei Draghi, proprio accanto ai lampioni luminosi e a uno scintillante albero di Natale nel centro storico."
   },
   "postcard_note_lucerne": {
     "message": "Che bella aria frizzante a Lucerna! Con il monte Pilatus innevato alle nostre spalle, abbiamo sorvolato proprio il Ponte della Cappella in legno illuminato e l'ottagonale Torre dell'Acqua sul fiume Reuss."

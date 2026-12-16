@@ -305,9 +305,6 @@
   "postcard_note_the_settlement": {
     "message": "Desigur, a trebuit să vizităm Insula Crăciunului! Crabi roșii strălucitori mergeau de-a lungul căii luminate de felinare de deasupra Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Salutări calde din orașul Ho Chi Minh! Am zburat jos de-a lungul malului răcorit de briză al râului Saigon ca să admirăm turnul sculptat în formă de lotus și heliportul său luminos, sus pe cerul nopții."
-  },
   "postcard_note_lhasa": {
     "message": "Zburăm deasupra munților Himalaya și a orașului Lhasa! Zidurile înclinate albe și roșii ale Palatului Potala se ridicau deasupra Pieței Potala acoperite de zăpadă și a vârfurilor muntoase din depărtare."
   },
@@ -331,9 +328,6 @@
   },
   "postcard_note_samarkand": {
     "message": "Salom din Samarkand! Cupolele cu mozaic turcoaz și arcadele înalte cu plăci ceramice din Piața Registan străluceau ca niște bijuterii de-a lungul vechiului Drum al Mătăsii. Până și Rudolph s-a oprit o clipă să admire priveliștea!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba din Abu Dhabi! Nici urmă de fulg de zăpadă — doar brize calde dinspre golf, cupole aurii mărețe și turnuri înalte din sticlă albastră pe malul apei. Renilor le-a prins tare bine pauza de la zăpadă!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le din Saint-Denis! Verandele creole pastelate de-a lungul falezei Barachois, mărginită de palmieri, străluceau cald sub stâncile vulcanice abrupte ale La Montagne, lângă Oceanul Indian!"
@@ -381,7 +375,7 @@
     "message": "Cu priveliște peste vale de la Moara de vânt Montefiore din piatră albă și căsuțele cu acoperiș roșu din Mishkenot Sha'ananim, vechile ziduri de calcar auriu și turnurile pătrate ale Citadelei străluceau în noapte!"
   },
   "postcard_note_alexandria": {
-    "message": "Ce priveliște de-a lungul Portului de Est din Alexandria! Discul înclinat strălucitor al Bibliotecii Alexandrina și Cetatea de Aur din Qaitbay străluceau de-a lungul golfului, dincolo de bărcile de pescuit din lemn care se legănau."
+    "message": "Ce priveliște de-a lungul Portului de Est din Alexandria! Zidurile aurii de piatră ale Citadelei Qaitbay străluceau pe promontoriu, dincolo de bărcile pescărești din lemn care se legănau."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún din Lagos! Atmosfera de sărbătoare ne-a cuprins pe măsură ce sania noastră a alunecat peste cablurile aurii ale podului Lekki-Ikoyi, care leagă Ikoyi și Lekki de orizontul luminos al insulei Victoria."
@@ -423,7 +417,7 @@
     "message": "Boa noite din Lisabona! Balcoanele și turnurile de veghe din calcar sculptat ale Turnului Belem sclipeau în lumina aurie caldă de pe malul râului Tagus, cu Podul 25 de Abril strălucind în depărtare."
   },
   "postcard_note_bilbao": {
-    "message": "Sărbători fericite din Bilbao! De-a lungul râului Nervión, am trecut în zbor pe lângă arcul roșu îndrăzneț al Podului La Salve și curbele strălucitoare din titan de pe malul apei."
+    "message": "Sărbători fericite din Bilbao! De-a lungul râului Nervión, am plutit pe lângă arcadele mărețe și luminate ale Teatrului Arriaga și luminițele sclipitoare de Crăciun din Orașul Vechi."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen din Țara Galilor! La capătul golfului Swansea, farul octogonal Mumbles, văruit în alb, și debarcaderul victorian ne-au ghidat sania de-a lungul promenadei curbate."
@@ -444,7 +438,7 @@
     "message": "La marginea Patagoniei, în Punta Arenas! Casele colorate cu acoperiș de tablă de pe deal și pilonii tociți, din lemn, ai vechiului debarcader Loreto străluceau de-a lungul Strâmtorii Magellan, sub cerul înstelat."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches din Buenos Aires! De-a lungul docurilor din cărămidă din Puerto Madero, catargul alb elegant al Puente de la Mujer se întindea grațios peste apa liniștită a portului."
+    "message": "¡Feliz Navidad din Buenos Aires! Am zburat deasupra cupolei turcoaz iluminate a Congresului Național, în timp ce artificiile de vară și jacarandele mov luminau Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Parque Sarmiento din Córdoba strălucea puternic în seara asta! Faro del Bicentenario se înălța ca un brad uriaș și scânteietor de sărbători, lângă arborii de jacaranda, podul alb cu arc și laguna liniștită."
@@ -507,7 +501,7 @@
     "message": "Salutări din Los Angeles! Am făcut cu mâna marelui observator cu cupolă verde de pe dealurile cu palmieri — sper că nu ne-a zărit nimeni sania prin telescop! Luminile orașului se întind la nesfârșit acolo jos."
   },
   "postcard_note_las_vegas": {
-    "message": "Ce spectacol uimitor în Las Vegas! Fântâni arteziene cu lumini aurii se înălțau din lagună, lângă palmieri de deșert iluminați și roata de observație strălucitoare."
+    "message": "Ce primire orbitoare în Las Vegas! Semnul clasic de neon strălucea sub stelele deșertului și palmierii împodobiți cu luminițe — până și renii au vrut o poză rapidă!"
   },
   "postcard_note_yosemite": {
     "message": "Ce priveliște uluitoare asupra Văii Yosemite! El Capitan luminat de lună, Half Dome înzăpezit și Cascada Bridalveil argintie se înălțau deasupra cabanei strălucitoare și a râului Merced."
@@ -531,7 +525,7 @@
     "message": "Acum mă simt ca acasă în Antarctica! Am lăsat bunătăți calde de sărbători la stația McMurdo, în timp ce renii se uitau la aisbergurile uriașe."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir din Nouméa! Pavilioanele înalte din lemn de la Centrul Cultural Tjibaou arătau ca niște felinare uriașe împletite. Chiar și renii au înclinat capul!"
+    "message": "Bonsoir din Nouméa! Place des Cocotiers strălucea sub cocotieri, cu ghirlande luminoase în jurul vechiului foișor muzical și un brad uriaș de Crăciun în piață!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Zburăm deasupra insulei înzăpezite Sahalin! Chiar la marginea orașului Yuzhno-Sakhalinsk, gondolele de schi urcau pe munte deasupra blocurilor din oraș. Pare un loc grozav pentru săniuș!"
@@ -615,7 +609,7 @@
     "message": "Buone Feste din Vatican! Am zburat ușor deasupra Bazilicii Sf. Petru și a pieței mari și am văzut bradul de Crăciun înalt chiar lângă obelisc."
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike din Ljubljana! Zăpada acoperea toate cele trei deschideri curbate din piatră ale Podului Triplu peste râul Ljubljanica, ducându-ne direct în Piața Prešeren."
+    "message": "Vesele praznike din Ljubljana! Zăpada a pudrat faimoșii dragoni verzi de pe Podul Dragonilor, chiar lângă felinarele calde și un brad de Crăciun sclipitor din Orașul Vechi."
   },
   "postcard_note_lucerne": {
     "message": "Aerul proaspăt al Elveției în Lucerna! Cu muntele înzăpezit Pilatus în spatele nostru, am zburat chiar deasupra Podului Capelei din lemn luminat și a Turnului de apă octogonal de pe râul Reuss."
