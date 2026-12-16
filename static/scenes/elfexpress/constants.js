@@ -309,8 +309,14 @@ export const PROPS = {
   rudolph: { w: 260.65, h: 365.5, file: 'img/rudolph.svg' },
   snowball: { w: 128, h: 128, file: 'img/snowball.svg' },
   padlock: { w: 24, h: 24, file: 'img/padlock.svg' },
+  guideArrow: { x: -18, y: -32, w: 36, h: 34, file: 'img/guide-arrow.svg' },
   takeoffBg: { w: 912, h: 700, file: 'img/takeoff-bg.svg' },
 };
+
+// Chute funnel SVG viewBox relative to (CHUTE_BX, chuteY(f)).
+export const CHUTE_BOX = { x: -6, y: -34, w: 230, h: 63 };
+export const CHUTE_ART = ['sports', 'vehicles', 'treats', 'books', 'plush'].map(c => `img/chute-${c}.svg`);
+export const CHUTE_LOCKED_ART = 'img/chute-locked.svg';
 
 // Static Rudolph gear overlays in Rudolph's art coordinate space (260.65 x 365.5).
 export const RUDOLPH_GEAR_ART = {
