@@ -62,6 +62,11 @@ app.Controls = function(elem, sceneElem, viewportDimensions) {
  * Sets up event handlers for the controls.
  */
 app.Controls.prototype.start = function() {
+  this.elem.off('.santasearch');
+  this.scrollableElem.off('.santasearch');
+  this.elem.find('.zoom__in').off('.santasearch');
+  this.elem.find('.zoom__out').off('.santasearch');
+
   this.elem.on('touchstart.santasearch', this.onTouchstart_.bind(this));
   this.elem.on('touchmove.santasearch', this.onTouchmove_.bind(this));
   this.elem.on('touchend.santasearch', this.onTouchend_.bind(this));
@@ -73,8 +78,8 @@ app.Controls.prototype.start = function() {
 
   this.scrollableElem.on('scroll.santasearch', this.onScroll_.bind(this));
 
-  this.elem.find('.zoom__in').on('click', this.zoomIn_.bind(this));
-  this.elem.find('.zoom__out').on('click', this.zoomOut_.bind(this));
+  this.elem.find('.zoom__in').on('click.santasearch', this.zoomIn_.bind(this));
+  this.elem.find('.zoom__out').on('click.santasearch', this.zoomOut_.bind(this));
   this.scrollableElem.on('dblclick.santasearch', this.nextZoomLevel_.bind(this));
 
   this.enabled = true;

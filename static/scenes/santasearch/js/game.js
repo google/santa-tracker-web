@@ -261,6 +261,10 @@ app.Game.prototype.updatePan_ = function() {
  * Resets all game entities and restarts the game. Can be called at any time.
  */
 app.Game.prototype.restart = function() {
+  this.freezeGame();
+  this.map.allFound = false;
+  this.map.hintTarget = undefined;
+  this.controls.enabled = false;
   this.onResize_();
   this.chooseMap.show(this.startMap_);
 };
@@ -273,6 +277,7 @@ app.Game.prototype.restart = function() {
 app.Game.prototype.startMap_ = function(mapName) {
   this.controls.reset();
   this.scale_(1);
+  this.mapElem.css('transform', 'translate3d(0px, 0px, 0)');
   this.map.setMap(mapName, this.mapDimensions);
   this.controls.start();
 
@@ -329,6 +334,7 @@ app.Game.prototype.update = function(delta) {
  */
 app.Game.prototype.freezeGame = function() {
   this.isPlaying = false;
+  window.cancelAnimationFrame(this.requestId);
   this.elem.addClass('frozen');
 };
 
