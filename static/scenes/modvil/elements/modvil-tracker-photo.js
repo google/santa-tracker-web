@@ -57,12 +57,12 @@ class ModvilTrackerPhotoElement extends LitElement {
 
   render() {
     return html`
-<div class="inner">
+<a class="inner" aria-hidden="${this.disabled ? 'true' : 'false'}" tabindex="${this.disabled ? '-1' : '0'}" target="_blank" href=${ifDefined(this._href)} aria-label="${this._author}">
   <slot></slot>
   <div class="attribution ${this.brand ? 'brand' : ''}">
-    <a aria-hidden="${this.disabled ? 'true' : 'false'}" tabindex="${this.disabled ? '-1' : '0'}" target="_blank" href=${ifDefined(this._href)}>${this._author}</a>
+    <span>${this._author}</span>
   </div>
-</div>
+</a>
     `;
   }
 }
