@@ -1,0 +1,1001 @@
+{
+  "postcard_mailbox_label": {
+    "message": "Kartu Pos Sinterklas"
+  },
+  "postcard_flip": {
+    "message": "Balik"
+  },
+  "postcard_flip_to_back": {
+    "message": "Balik untuk baca catatan"
+  },
+  "postcard_flip_to_front": {
+    "message": "Balik ke sisi depan"
+  },
+  "postcard_download": {
+    "message": "Download kartu pos"
+  },
+  "postcard_share": {
+    "message": "Bagikan kartu pos"
+  },
+  "postcard_recipient_name": {
+    "message": "Ny. Claus"
+  },
+  "postcard_recipient_street": {
+    "message": "Jalan Peri No. 123"
+  },
+  "postcard_santa_signature": {
+    "message": "Sinterklas"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Belum ada kartu pos! Cek lagi saat Sinterklas singgah di berbagai tempat di dunia."
+  },
+  "postcard_note_provideniya": {
+    "message": "Perhentian pertama kami malam ini di Provideniya yang bersalju! Rusa kutub melesat tepat di atas Teluk Emma sementara lampu pelabuhan berkelap-kelip di atas es."
+  },
+  "postcard_note_anadyr": {
+    "message": "Bahkan di malam musim dingin yang membeku, rumah-rumah yang dicat cerah di Anadyr bersinar dengan keceriaan liburan! Dasher dan Dancer sudah mulai berlari kencang."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Pemandangan yang luar biasa di Teluk Avacha! Kami meluncur melewati gunung berapi Kamchatka yang tertutup salju di bawah langit malam yang bertabur bintang."
+  },
+  "postcard_note_bikini": {
+    "message": "Dari hamparan penuh salju ke laguna biru kehijauan yang hangat! Cahaya bintang berkilau lembut menyinari lingkaran pulau karang yang tenang dan pantai-pantai berhiaskan pohon kelapa tepat di bawah kereta luncur."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe dari Majuro! Menyusuri deretan lampu di sepanjang pulau karang yang sempit di antara laguna yang tenang dan Samudra Pasifik yang luas."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri dari Tarawa! Daun palem berdesir ditiup angin khatulistiwa yang hangat, sementara Rudolph memimpin kereta luncur melintasi terumbu karang yang cerah."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa dari Funafuti yang mungil! Malam ini Laguna sangat tenang, sehingga bintang-bintang di atas tampak seperti mengambang di atas air."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni dari Atafu yang mungil! Lingkaran pulau karang yang ditumbuhi pohon kelapa ini mengelilingi laguna paling tenang di Tokelau. Rusa-rusa kutub terbang mengitari seluruh desa sambil menikmati semilir angin."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa dari Apia! Udara tropis yang hangat dan lagu-lagu pulau yang meriah menyambut kami saat kami mengitari Gunung Vaea dan pelabuhan."
+  },
+  "postcard_note_suva": {
+    "message": "Bula dari Suva! Perbukitan hijau yang rimbun dan lampu pelabuhan Fiji tampak memukau saat kami mengantarkan hadiah ke seluruh pulau."
+  },
+  "postcard_previous": {
+    "message": "Kartu pos sebelumnya"
+  },
+  "postcard_next": {
+    "message": "Kartu pos berikutnya"
+  },
+  "postcard_view_all": {
+    "message": "Lihat semua kartu pos"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Kembali ke kartu pos"
+  },
+  "postcard_close_mailbox": {
+    "message": "Tutup kotak surat"
+  },
+  "postcard_recipient_city": {
+    "message": "Kutub Utara, 88888"
+  },
+  "postcard_journal_title": {
+    "message": "Jurnal Perjalanan Sinterklas"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Dibuat dengan Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Berikutnya menuju {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} sungguh perhentian yang manis! Semua hadiah sudah kuantar, lalu aku terlalu asyik menikmati kudapan lezat sampai lupa memotret untuk kartu pos. Tahun depan, aku memotret dulu sebelum mengambil kue!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city} begitu tenang malam ini! Aku berjingkat mengantar setiap hadiah dan harus sangat pelan sampai tak berani menjepret kamera. Jangan khawatir—kota ini di urutan teratas daftar kartu posku tahun depan!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city} seru sekali! Kami senang meluncur di atas atap mengantar hadiah, tapi Rudolph terlalu bersemangat sampai nyelonong masuk ke foto kartu pos! Semoga tahun depan fotonya berhasil!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} berlalu secepat kilat dengan penuh keceriaan! Rusa kutub terbang sekencang-kencangnya agar semua hadiah tiba tepat waktu, jadi aku tak sempat mengirim kartu pos. Kusimpan prangko khusus untuk tahun depan!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "{city} punya begitu banyak hadiah di daftarku sampai kameraku tertimbun di dasar kereta luncur! Semua hadiah tiba dengan selamat, dan tahun depan kameraku akan kusimpan di saku mantelku saja!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day dari Brisbane yang bertabur bintang! Rangka baja Jembatan Story berkilau merah dan hijau yang meriah di atas sungai saat kami terbang melewati Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day dari Sydney yang cerah—eh, bertabur bintang! Rusa kutub mencoba berlomba dengan kapal feri tepat di bawah Jembatan Harbour yang besar, sementara atap layar putih yang terkenal itu menerangi teluk. Jauh lebih asyik daripada tumpukan salju!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Menyusuri pantai Illawarra ke Wollongong! Tidak ada yang bisa menandingi keindahan lengkungan Sea Cliff Bridge yang memeluk tebing curam tepat di atas deburan ombak laut."
+  },
+  "postcard_note_hobart": {
+    "message": "Menuju Hobart yang nyaman di Tasmania! Gudang batu pasir di Salamanca Place dan kapal layar di pelabuhan bersinar hangat di bawah tebing Mount Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "Angin hangat Top End berembus di atas Darwin Harbour! Kapal pesiar pelabuhan terombang-ambing di samping gudang Stokes Hill Wharf yang bersinar pada malam yang hangat di Northern Territory ini."
+  },
+  "postcard_note_singapore": {
+    "message": "Sungguh perhentian tropis yang hangat di Singapura! Rusa kutub tak berhenti menatap menara beratap kapal raksasa dan menara berbentuk pohon yang bercahaya di tepi teluk. Hampir lupa kalau di rumah sedang musim dingin!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Selamat berlibur dari Kuala Lumpur! Cakrawala yang luar biasa—menara kembar ikonik, menara observasi di puncak bukit, dan menara ramping pencakar langit menjulang di atas taman-taman hijau kota."
+  },
+  "postcard_note_astana": {
+    "message": "Salem dari Astana! Bola emas di atas menara Baiterek putih dan tenda Khan Shatyr yang luas berkilauan di seberang Sungai Ishim yang membeku malam ini."
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar dari Mumbai yang hangat! Kami melesat melewati lengkungan batu besar Gateway of India sementara perahu kayu pelabuhan berlayar melintasi teluk. Hampir saja mantel merah tebalku kutukar dengan kemeja musim panas!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Pemandangan yang menakjubkan di Agra! Kubah marmer putih gading Taj Mahal bersinar lembut di bawah bintang-bintang dan terpantul di kolam tenang yang dikelilingi pohon cemara di bawahnya."
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba dari Tbilisi! Balkon kayu berukir di tebing, kubah pemandian air panas belerang dari batu bata yang hangat, dan Jembatan Perdamaian yang berkilau tampak ajaib di sepanjang Sungai Mtkvari."
+  },
+  "postcard_note_tehran": {
+    "message": "Salam dari Teheran! Di bawah Pegunungan Alborz yang tertutup salju, lengkungan putih Azadi Tower yang luas, Milad Tower yang tinggi, dan Tabiat Park Bridge di puncak bukit menerangi langit musim dingin."
+  },
+  "postcard_note_moscow": {
+    "message": "Privet dari Moskow yang bersalju! Lengkungan lampu liburan keemasan membingkai pilar-pilar Bolshoi Theatre yang bersinar. Kita seolah bisa mendengar balet The Nutcracker mengalun di malam musim dingin."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Privet dari St. Petersburg yang bersalju! Di atas Kanal Griboyedov yang beku, empat griffin bersayap emas di Jembatan Bank berjaga di samping Assignation Bank berwarna kuning. Bahkan rusa kutub pun mengagumi sayapnya."
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera dari Thessaloniki! Kami meluncur menyusuri jalan tepi laut melewati Menara Putih yang terbuat dari batu tua dan melihat perahu kayu berhiaskan lampu liburan di teluk. Aku suka sekali tradisi Yunani itu!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba dari Istanbul, titik temu dua benua! Kami melayang di atas Selat Bosporus melewati puncak batu Galata Tower, Maiden's Tower di pulau, feri klasik hijau-putih, serta jembatan yang bermandikan cahaya."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona dari Johannesburg! Pohon-pohon hijau musim panas yang rimbun berjejer di jalanan pusat kota saat kereta luncur kami meluncur di atas pilon kabel ganda Jembatan Nelson Mandela dan cakrawala kota yang cerah."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit dari Cape Town! Gunung Meja yang berpuncak datar menjulang gagah di bawah bintang musim panas di belakang Menara Jam Victoria berwarna merah, bianglala bercahaya, dan deretan perahu di tepi pelabuhan yang ramai."
+  },
+  "postcard_note_palermo": {
+    "message": "Malam Sisilia yang megah di Palermo! Kolom neoklasik dan kubah Teatro Massimo bersinar di bawah lampu sorot keemasan dengan tanjung berbatu Monte Pellegrino yang menjulang di tepi laut."
+  },
+  "postcard_note_venice": {
+    "message": "Meluncur di atas Grand Canal Venesia! Lengkungan batu putih Jembatan Rialto dan palazzi Gotik Venesia yang berwarna-warni berkilauan di air, sementara gondola yang diterangi lentera melayang di bawahnya."
+  },
+  "postcard_note_split": {
+    "message": "Di sepanjang kawasan pejalan kaki Riva yang dipenuhi pohon palem di Split, arcade batu kapur putih kuno Istana Diokletianus dan perahu kayu di pelabuhan terpantul seperti emas di Laut Adriatik yang tenang."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Rusa kutub suka terbang di atas Kastil Bory di Szekesfehervar! Arkade batu yang romantis dan menara beratap terakota berkilau di antara pepohonan hijau yang tertutup salju pada malam yang dingin di Hungaria ini."
+  },
+  "postcard_note_bratislava": {
+    "message": "Melayang di atas Danube di Bratislava! Empat menara sudut Kastil Bratislava yang bercat putih bersinar di bukit bersalju tepat di samping pilon piring terbang futuristik Jembatan UFO."
+  },
+  "postcard_note_prague": {
+    "message": "Pesona Praha dengan ratusan menaranya tampak bersinar pada musim liburan! Lampu jalan emas antik menerangi lengkungan batu pasir Jembatan Charles dan Menara Jembatan Kota Tua Gotik di seberang Vltava yang dingin."
+  },
+  "postcard_note_katowice": {
+    "message": "Lihat, ada piring terbang lain di langit malam! Arena Spodek yang ikonis di Katowice bersinar dalam warna emas, hijau kebiruan, dan ungu cerah di samping alun-alun Culture Zone yang tertutup salju."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten dari Berlin! Di Pariser Platz yang bersalju, lampu sorot hangat menerangi enam pilar batu pasir dan Quadriga hijau empat kuda di Gerbang Brandenburg di samping pohon linden berhias lampu liburan."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin dari Hamburg di Elbe! Mahkota kaca berbentuk gelombang di Elbphilharmonie dan kanal gudang bata merah di Speicherstadt menerangi malam musim dingin yang cerah."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glaedelig Jul dan hygge musim dingin yang murni di Kopenhagen! Rumah kota beratap pelana abad ke-17 yang penuh warna dan kapal kayu klasik berjejer di kanal Nyhavn dengan lampu liburan yang hangat."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk Kerstfeest dari Amsterdam! Sepeda berjejer di jembatan kanal bata berhias lampu peri, sementara rumah sempit beratap bertingkat dan perahu kanal yang bercahaya berkilauan di bawah kereta luncur kami."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir dari Paris! Kami melayang rendah di atas jembatan-jembatan batu Sungai Seine, menunduk melewati Menara Eiffel yang tinggi menjulang, dan mencium aroma kue panggang hangat yang menguar dari atap-atap rumah. Jangan bilang para peri kalau aku sempat mengintip!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Seperti kastil yang muncul dari bintang-bintang! Benteng batu abad pertengahan dan atap batu tulis Mont Saint-Michel yang berkelompok terpantul di teluk pasang surut Normandia bak cermin di bawah kereta luncur kami."
+  },
+  "postcard_note_london": {
+    "message": "Selamat berlibur dari London! Bahkan Dasher melambat untuk mengagumi Jembatan Tower yang bermandikan cahaya biru dan emas di atas Sungai Thames, tepat di samping dinding batu kuno Menara London."
+  },
+  "postcard_note_belfast": {
+    "message": "Selamat berlibur dari Belfast! Di galangan kapal bersejarah dekat Belfast Lough, bangunan berbentuk haluan perak bersudut di tepi air itu berkilau dalam cahaya emas hangat dan biru musim dingin."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "Sao Paulo tahu cara memeriahkan malam musim panas! Pilon berbentuk X yang ikonik dan dek penyeberangan Jembatan Estaiada berkilauan dalam warna-warni liburan di atas Sungai Pinheiros."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Terbang di atas Kota yang Menakjubkan di Rio de Janeiro! Kereta gantung bercahaya meluncur ke Gunung Sugarloaf, sementara perahu layar putih dan Teluk Botafogo berjajar pohon palem berkilauan di bawah bintang."
+  },
+  "postcard_note_manaus": {
+    "message": "Tepat di jantung Amazon di Manaus! Teatro Amazonas berwarna merah muda koral dan kubah ubinnya yang berwarna hijau dan emas bersinar di atas batu plaza mosaik bergelombang dan bunga teratai raksasa Victoria."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Di ketinggian Pegunungan Andes Peru di atas Machu Picchu! Teras batu Inca kuno yang berundak dan puncak hijau Huayna Picchu yang curam tampak magis di bawah langit pegunungan yang berbintang."
+  },
+  "postcard_note_washington": {
+    "message": "Malam musim dingin yang damai di Tidal Basin, Washington, D.C.! Kolom marmer putih Jefferson Memorial terpantul di air yang tenang di samping pohon sakura yang dihiasi lampu peri."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Menikmati angin sepoi-sepoi di Jersey Shore yang bersalju di Asbury Park! Lampu bola kaca antik menerangi jalan kayu yang mengarah ke arcade Convention Hall beratap tembaga di atas ombak Atlantik."
+  },
+  "postcard_note_new_york": {
+    "message": "Hai dari Kota New York! Aku mengangkat topi ke arah obor Patung Liberty yang bersinar di pelabuhan saat seluruh cakrawala Manhattan menyala merah dan hijau di depan kami. Malam yang sibuk di Big Apple!"
+  },
+  "postcard_note_newport": {
+    "message": "Ombak menerjang Cliff Walk yang bersalju di Newport, Rhode Island! Di atas tebing tepi laut, lengkungan batu kapur megah di mansion The Breakers bersinar dengan cahaya keemasan yang hangat."
+  },
+  "postcard_note_boston": {
+    "message": "Kehangatan liburan di Boston! Batu-batu bulat yang tertutup salju di Acorn Street, Beacon Hill, berkilau di bawah lampu gas besi cor, deretan rumah bata merah, dan hiasan pintu Natal yang meriah."
+  },
+  "postcard_note_burlington": {
+    "message": "Keajaiban musim dingin Vermont di dekat Burlington! Jembatan kayu beratap klasik berwarna merah lumbung bersinar dengan cahaya lampion hangat di atas sungai beku di bawah Green Mountains yang bersalju."
+  },
+  "postcard_note_maine": {
+    "message": "Ahoy dari Old Port yang bersalju di Portland, Maine! Di dermaga berbatu bulat, mereka menumpuk perangkap lobster asli bersama pelampung warna-warni dan lampu berkelap-kelip hingga membentuk pohon liburan raksasa—lengkap dengan lobster merah menyala di puncaknya!"
+  },
+  "postcard_note_quebec_city": {
+    "message": "Selamat berlibur dari Kota Quebec yang bersalju! Menara-menara tembaga hijau megah di atas Old Quebec dan seluncuran toboggan kayu bercahaya di Dufferin Terrace bersinar tinggi di atas Sungai St. Lawrence yang dingin."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noel dari Montreal! Di Parc Jean-Drapeau, bola kisi baja raksasa Biosphere bersinar zamrud dan emas di samping kolam seluncur es yang membeku dan Jembatan Jacques Cartier."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Kembali ke Arktik tinggi di atas Iqaluit! Inukshuk batu berdiri di atas punggung bukit bersalju di bawah pita hijau aurora borealis di atas rumah-rumah berwarna-warni dan es laut Teluk Frobisher."
+  },
+  "postcard_note_kingston": {
+    "message": "Malam yang dingin di tempat pertemuan Danau Ontario dan Sungai St. Lawrence di Kingston! Dinding batu kapur bundar Murney Tower yang bersejarah bersinar di gundukan salju di samping tepi danau yang membeku."
+  },
+  "postcard_note_roswell": {
+    "message": "Apakah cuma kami yang terbang di atas Roswell malam ini? Rusa kutub terkikik melihat bangunan berbentuk piring terbang dan lampu jalan hijau berbentuk alien di bawah sana. Sebaiknya kita terus melaju!"
+  },
+  "postcard_note_seattle": {
+    "message": "Masih terjaga dan berkilauan di Seattle! Menara bercahaya beratap piring terbang, lengkungan putih yang anggun, serta kapal feri hijau-putih bersinar di seberang Teluk Elliott."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora dari Tāmaki Makaurau! Kami mengarahkan kereta luncur melewati menara kota tinggi berlampu merah-hijau, cakrawala yang berkilauan, dan Pelabuhan Waitematā yang ramai, dengan deretan kapal layar yang tertambat di teluk."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Udara laut yang sejuk di Vladivostok! Mercusuar Tokarevsky yang kecil dan berwarna putih bersinar di ujung daratan sempit bersalju, sementara menara Jembatan Russky berkelap-kelip dari kejauhan di seberang selat."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa dari pulau subtropis Chichi-jima! Comet melihat dua ekor paus bungkuk melompat tinggi dari permukaan air Teluk Futami, tepat di bawah pondok kayu kecil di puncak bukit."
+  },
+  "postcard_note_melbourne": {
+    "message": "Meluncur cepat di sepanjang Sungai Yarra di Melbourne! Sebuah trem klasik berwarna hijau gemeretak melintasi Jembatan Princes dari Stasiun Flinders Street menuju menara runcing Arts Centre yang bersinar terang."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam dari Ambon, pulau yang kaya rempah-rempah! Menara merah Jembatan Merah Putih tampak bersinar terang di seberang Teluk Ambon, tepat di atas perahu-perahu kayu bercadik."
+  },
+  "postcard_note_fuji": {
+    "message": "Indahnya malam musim dingin di Gunung Fuji! Puncaknya yang tertutup salju terpantul jelas membentuk bayangan terbalik \"Sakasa-Fuji\" di Danau Kawaguchiko yang tenang. Di tepi danau, terdapat penginapan yang nyaman."
+  },
+  "postcard_note_yokohama": {
+    "message": "Terbang tinggi di atas tepi laut Minato Mirai di Yokohama! Bianglala raksasa, Gudang Bata Merah, dan hotel berbentuk layar kapal menerangi teluk di malam musim dingin."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Kami meluncur di atas kota Pyongyang dalam dinginnya malam! Di sepanjang Sungai Taedong yang membeku, atap melengkung Gerbang Taedong yang bersejarah dan lampu Jembatan Okryu tampak sunyi di tengah salju musim dingin."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr, bahkan rusa kutub merasakan dinginnya suhu minus empat puluh derajat di Yakutsk, Siberia! Pepohonan yang membeku, menara kayu di Kota Tua, dan menara TV yang menyala terang berkilauan di jalanan kota yang bersalju."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Hangatnya suasana malam musim dingin di Irkutsk! Jendela kayu putih dengan ukiran cantik pada rumah kayu bersejarah di 130th Quarter memancarkan cahaya hangat di sepanjang jalan bersalju yang diterangi lentera."
+  },
+  "postcard_note_chongqing": {
+    "message": "Kota pegunungan di Chongqing ini berkilauan! Rumah panggung kayu bertingkat di Gua Hongya dibangun di tebing curam Sungai Jialing. Saat kami terbang melintas, rumah-rumah itu bersinar di samping Jembatan Qiansimen merah."
+  },
+  "postcard_note_shanghai": {
+    "message": "Meluncur tinggi di atas Sungai Huangpu di Shanghai! Dinding batu pada deretan gedung bersejarah di The Bund dan menara-menara modern di Pudong berkilauan indah di seberang sungai."
+  },
+  "postcard_note_changsha": {
+    "message": "Terbang melintasi Sungai Xiang di Changsha pada malam musim dingin yang sejuk! Di sana, Paviliun Wangjiang di Orange Isle dan Paviliun Du Fu bersinar keemasan di bawah gemerlap kembang api dan Gunung Yuelu."
+  },
+  "postcard_note_kowloon": {
+    "message": "Sing Daan Faai Lok dari Kowloon! Sebuah kapal jung tradisional dengan layar merah meluncur melintasi Pelabuhan Victoria, tepat melewati menara jam bata bersejarah di tepi laut."
+  },
+  "postcard_note_taipei": {
+    "message": "Salam hangat dari Taipei! Kami terbang tinggi melewati rimbunnya pakis pohon di Gunung Gajah. Dari sana, kami mengagumi delapan tingkat menara Taipei 101 yang menyerupai ruas bambu dan berkilauan di atas kota."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal dari Bali! Cahaya hangat lentera batu menyinari gapura Candi Bentar dengan ukiran indah, seolah membingkai puncak Gunung Agung yang damai di bawah langit bertabur bintang."
+  },
+  "postcard_note_broome": {
+    "message": "Sungguh menakjubkan pemandangan di atas Teluk Roebuck di Broome! Pantulan cahaya Staircase to the Moon berkilauan seperti tangga emas di permukaan air, tepat di samping tebing merah dan perahu-perahu pencari mutiara."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Tentu saja kami harus mengunjungi Pulau Natal! Kepiting-kepiting merah cerah berlarian di jalan setapak yang diterangi lentera di atas Teluk Flying Fish."
+  },
+  "postcard_note_ho_chi_minh_city": {
+    "message": "Salam hangat dari Kota Ho Chi Minh! Kami terbang rendah menyusuri tepi Sungai Saigon yang berangin sepoi-sepoi untuk mengagumi menara berbentuk teratai dan helipad bercahaya tinggi di atas cakrawala malam."
+  },
+  "postcard_note_lhasa": {
+    "message": "Terbang tinggi di atas Lhasa, melintasi Himalaya yang bertabur bintang! Dinding putih-merah Istana Potala yang miring menjulang di atas Lapangan Potala yang tertutup salju tipis, dengan puncak gunung tampak di kejauhan."
+  },
+  "postcard_note_bishkek": {
+    "message": "Salam dari Bishkek! Kami terbang melintasi Alun-Alun Ala-Too yang bersalju tipis. Tampak Monumen Manas yang bercahaya serta museum marmer putih di bawah puncak Pegunungan Kyrgyz Ala-Too yang menjulang tinggi."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom dari Dushanbe! Kami terbang melewati Istana Navruz, dengan bangunan bundar berpilar serta kubah biru kehijauan yang megah dan berkilau. Di dekatnya, ada gazebo di tepi danau dan perbukitan Hissar yang bersalju tipis!"
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste dari puncak dunia! Bahkan Prancer pun harus terbang jauh lebih tinggi untuk melewati puncak Gunung Everest bersalju, tepat di atas tenda-tenda ekspedisi kecil berwarna kuning di Base Camp."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee dari Chiang Mai! Lampion kertas terbang melayang ke arah perbukitan di utara, sementara lilin-lilin kecil berbentuk bunga teratai mengapung melewati Gerbang Tha Phae yang terbuat dari bata merah."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab dari Karachi! Di Clifton, lentera-lentera taman menyinari kubah batu Istana Mohatta yang berwarna merah muda dan kuning. Di sekitarnya, ada jalan yang diapit deretan pohon palem dan halaman rumput yang sunyi."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab dari Islamabad! Di kaki Perbukitan Margalla yang hijau, Monumen Pakistan yang berbentuk seperti kelopak bunga mekar dari batu granit tampak menghadap ke arah Danau Rawal yang tenang."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom dari Samarkand! Kubah mosaik berwarna pirus dan lengkungan berubin yang menjulang tinggi di Lapangan Registan berkilauan bagai permata di sepanjang Jalur Sutra kuno. Bahkan Rudolph pun berhenti sejenak untuk mengaguminya!"
+  },
+  "postcard_note_abu_dhabi": {
+    "message": "Marhaba dari Abu Dhabi! Tak sebutir salju pun terlihat—hanya angin hangat dari teluk, kubah-kubah emas megah, dan menara kaca biru tinggi di tepi laut. Rusa kutub senang sekali rehat sejenak dari salju!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le dari Saint-Denis! Di tepi laut Barachois yang dihiasi pohon palem, teras-teras rumah Kreol berwarna pastel memancarkan cahaya hangat di bawah tebing vulkanik La Montagne yang curam di samping Samudra Hindia!"
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Halo dari Kepulauan Prince Edward di dekat Antartika! Di bawah Puncak Mascarin yang bersalju, kabin-kabin penelitian berwarna oranye cerah yang terhubung oleh jembatan kayu tampak hangat dan nyaman."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama dari Taolagnaro! Di bawah bukit hijau Pic Saint Louis, kano-kano kayu tradisional tampak dikelilingi oleh pohon pisang kipas dan mercusuar putih di ujung tanjung."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana dari Antananarivo! Di puncak bukit yang tinggi, berdiri istana batu Rova dengan empat menara. Istana ini menghadap ke rumah-rumah bata yang bertingkat di lereng bukit dan pohon jacaranda di tepi Danau Anosy."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo dari Nairobi! Di padang rumput sabana Nairobi National Park, dua ekor jerapah berhenti sejenak di bawah pohon akasia. Di belakang mereka, terlihat menara KICC berwarna merah bata dan gedung-gedung kota."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Senangnya kembali ke Lingkaran Arktik! Aurora hijau berkilauan di atas hutan Lapland yang bersalju. Dasher menuntun kami melewati atap yang mengerucut, kabin yang hangat, dan tiang lentera di alun-alun desa Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Pelabuhan Selatan Helsinki berkilauan dengan keceriaan liburan! Kios-kios bercahaya di Market Square dan pohon cemara yang meriah bersinar di samping bianglala berlampu serta kapal pemecah es Finlandia berwarna kuning yang tertambat di teluk yang membeku."
+  },
+  "postcard_note_tartu": {
+    "message": "Sungguh malam musim dingin yang nyaman di Raekoja plats Tartu yang bersalju! Balai Kota berwarna merah muda salmon dan menara jamnya bercahaya hangat menaungi paviliun pasar kayu yang meriah dan pohon cemara liburan berlampu di Kota Tua."
+  },
+  "postcard_note_riga": {
+    "message": "Salam Ziemassvētku dari Riga! Alun-Alun Balai Kota begitu indah, seperti di buku cerita liburan. Dinding merah bata House of the Blackheads bersinar terang di samping pohon Natal yang meriah di tengah salju."
+  },
+  "postcard_note_kaunas": {
+    "message": "Di pertemuan Sungai Nemunas dan Neris, benteng bundar Kastil Kaunas yang berbata merah serta atap rumah di Kota Tua yang berselimut salju bersinar seperti bara api yang hangat di malam musim dingin di Lituania!"
+  },
+  "postcard_note_gomel": {
+    "message": "Istana Rumyantsev-Paskevich dengan menara jamnya menjulang di atas Sungai Sozh yang membeku. Bangunan bergaya klasik dengan warna keemasan ini bersinar menerangi taman bersalju dan jembatan lengkung di kota Gomel!"
+  },
+  "postcard_note_odessa": {
+    "message": "Salam musim dingin dari Odesa! Kami terbang meluncur dengan tenang di atas Alun-Alun Teatralna. Salju tipis menyelimuti lengkungan atap dan kubah tembaga Gedung Opera yang berwarna hijau."
+  },
+  "postcard_note_beirut": {
+    "message": "Keajaiban musim dingin tak jauh dari Beirut! Setelah melewati puncak bersalju di Lebanon, kami terbang melintasi kota Baalbek. Di sana, enam pilar Romawi dan Kuil Bacchus tampak megah di atas atap rumah yang bersalju."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba dari Damaskus! Aroma jeruk tercium dari halaman rumah tradisional dengan dinding batu bergaris khas Ablaq dan air mancur berbentuk segi delapan. Di belakangnya, ribuan lampu rumah berkilauan di Gunung Qasioun."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Dari Kincir Angin Montefiore yang terbuat dari batu putih dan rumah-rumah beratap merah di Mishkenot Sha'ananim, kami melihat menara persegi dan benteng tua dari batu kapur keemasan di Citadel bersinar di malam hari!"
+  },
+  "postcard_note_alexandria": {
+    "message": "Indahnya Pelabuhan Timur Alexandria! Cakram miring Bibliotheca Alexandrina yang bercahaya dan Citadel of Qaitbay yang keemasan tampak bersinar di sepanjang teluk, dengan perahu-perahu nelayan yang terombang-ambing."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún dari Lagos! Suasana liburan terasa meriah saat kereta luncur kami terbang di atas kabel keemasan Lekki-Ikoyi Link Bridge yang menghubungkan Ikoyi dan Lekki, menuju gemerlap gedung tinggi di Pulau Victoria."
+  },
+  "postcard_note_abuja": {
+    "message": "Bukit batu raksasa Aso Rock menjulang tinggi di bawah bintang saat kami terbang melintasi Abuja City Gate yang putih dan berbentuk huruf H serta air mancur yang berkilau di Millennium Park!"
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet dari Tirana! Lampu-lampu meriah menghiasi tangga Piramida Tirana di samping jalan raya yang diterangi lentera dan Gunung Dajti yang berselimut salju tipis."
+  },
+  "postcard_note_belgrade": {
+    "message": "Salam bersalju dari Beograd! Kami terbang melewati Menara Jam bergaya barok yang terang benderang dan benteng bata Kalemegdan yang menghadap Sungai Sava dan puncak Jembatan Ada yang bercahaya."
+  },
+  "postcard_note_salzburg": {
+    "message": "Malam yang sunyi dan bersalju di Salzburg! Jauh di atas deretan bangunan berwarna pastel di tepi Sungai Salzach, dinding putih Benteng Hohensalzburg tampak berkilau dengan latar puncak Pegunungan Alpen."
+  },
+  "postcard_note_stockholm": {
+    "message": "Meluncur di atas perairan Stockholm yang membeku! Tiga Mahkota emas di puncak menara bata merah Balai Kota Stockholm bersinar hingga ke seberang jembatan batu, menyinari atap-atap bernuansa hangat di Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Lembah di Kota Luksemburg ini seperti di negeri dongeng! Lengkungan batu Casemates du Bock tampak berkilauan di tebing bersalju, menjulang di atas rumah-rumah beratap batu tulis di daerah Grund, di tepi Sungai Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir dari Monte Carlo! Kami meluncur tepat di atas istana tua yang bertengger di tebing batu besar dan menghitung puluhan perahu putih yang mengayun pelan di Port Hercule. Tak ada satu pun es gantung yang terlihat!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira pantas dijuluki Kota Angin malam ini. Embusan angin Atlantik membuat pendaratan kami jadi seru! Di bawah kereta luncur, Sqala du Port keemasan bersinar di samping deretan perahu nelayan berwarna biru cerah."
+  },
+  "postcard_note_koudougou": {
+    "message": "Malam hangat di Koudougou, Sahel! Rumah-rumah tanah liat dengan hiasan pola geometris khas Burkina Faso dan pohon baobab tua berbatang besar tampak bercahaya di sepanjang jalan tanah merah yang diterangi lentera."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa dari Accra! Di Black Star Square, lengkungan putih megah Independence Arch bersinar di bawah lampu sorot keemasan, di samping jalan-jalan yang ditumbuhi pohon palem dan perahu nelayan bercat warna-warni."
+  },
+  "postcard_note_dakar": {
+    "message": "Hangatnya malam di Dakar, di tepi Atlantik! Rumah-rumah berwarna kuning pastel dan merah bata di sepanjang pelabuhan Pulau Goree tampak bercahaya. Perahu kayu warna-warni khas Senegal berjejer di laut yang tenang."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite dari Lisbon! Menara Belem dengan balkon dan menara pengawas yang terbuat dari batu kapur berukir berkilau keemasan di tepi Sungai Tagus. Di kejauhan, Jembatan 25 de Abril tampak bersinar."
+  },
+  "postcard_note_bilbao": {
+    "message": "Selamat berlibur dari Bilbao! Menyusuri Sungai Nervion, kami meluncur melewati gerbang merah mencolok Jembatan La Salve dan lengkungan titanium berkilauan di tepi sungai."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen dari Wales! Di ujung Teluk Swansea, Mercusuar Mumbles yang berbentuk segi delapan dan berwarna putih serta dermaga bergaya Victoria memandu kereta luncur kami menyusuri jalan tepi laut yang melengkung."
+  },
+  "postcard_note_liverpool": {
+    "message": "Kawasan tepi Sungai Mersey di Liverpool tampak berkilauan! Deretan pilar bata merah di Royal Albert Dock dan bangunan megah berbatu di Pier Head memantulkan cahaya hangat ke permukaan air."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Dinginnya malam di Edinburgh, Skotlandia! Dari atas Castle Rock, tembok batu Kastil Edinburgh yang terang benderang seolah menjaga pepohonan yang dihiasi lampu berkelap-kelip di Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Selamat berlibur dari Dublin! Tiga lentera antik menghiasi lengkungan besi tuang putih Jembatan Ha'penny, yang menghubungkan jalanan bersejarah Temple Bar melintasi Sungai Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "Di Georgia Selatan yang berada di dekat Antarktika, stasiun kutub beratap merah di Grytviken dan kapal penelitian di King Edward Cove tampak bercahaya di bawah puncak-puncak gunung terjal yang tertutup gletser!"
+  },
+  "postcard_note_punta_arenas": {
+    "message": "Di ujung Patagonia, tepatnya di Punta Arenas! Rumah-rumah di lereng bukit dengan atap seng warna-warni dan tiang-tiang kayu tua di Dermaga Loreto tampak berkilau di tepi Selat Magellan yang bertabur bintang."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "Buenas noches dari Buenos Aires! Di sepanjang dermaga bata Puerto Madero, tiang putih ramping Jembatan Puente de la Mujer melengkung anggun di atas air pelabuhan yang tenang."
+  },
+  "postcard_note_cordoba": {
+    "message": "Parque Sarmiento di Cordoba bersinar terang malam ini! Faro del Bicentenario menjulang bagaikan pohon liburan raksasa yang berkilauan di samping pohon jakaranda, jembatan lengkung putih, dan laguna yang tenang."
+  },
+  "postcard_note_bogota": {
+    "message": "Di ketinggian Pegunungan Andes di atas Bogotá! Kami meluncur di atas balkon warna-warni La Candelaria dan lampu hias alumbrados yang berkelap-kelip saat kereta gantung Monserrate mendaki menuju puncak yang bercahaya."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Kami melihat kapal-kapal melintasi Terusan Panama di Coco Solo! Lampu-lampu keemasan yang terang berjejer di sepanjang pintu air raksasa, dengan Jembatan Atlantik yang megah membentang di belakangnya."
+  },
+  "postcard_note_charleston": {
+    "message": "Malam yang hangat di Lowcountry, Charleston! Rumah-rumah bergaya Georgian dan berwarna pastel di Rainbow Row tampak bersinar di balik pepohonan palmetto dan lampu jalan klasik, di sepanjang jalan berbatu yang bersejarah."
+  },
+  "postcard_note_ottawa": {
+    "message": "Selamat berlibur dari ibu kota Kanada! Menara Perdamaian dan atap tembaga hijau Parliament Hill bersinar tinggi di atas Sungai Ottawa yang membeku. Saatnya menikmati kue hangat musim dingin sebelum terbang lagi!"
+  },
+  "postcard_note_toronto": {
+    "message": "Malam yang dingin di atas Toronto! Kami mengikuti menara jarum raksasa dan kubah stadion biru bercahaya tepat di tepi Danau Ontario. Setiap atap berselimut salju—cuaca favoritku!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Di Sault Ste. Marie, Danau Superior bertemu dengan Danau Huron! Bangunan kanal bersejarah dari batu pasir merah dan lengkungan baja International Bridge yang bercahaya tampak berkilau di atas sungai yang membeku."
+  },
+  "postcard_note_nashville": {
+    "message": "Malam yang begitu harmonis di Centennial Park, Nashville! Pilar-pilar klasik Parthenon yang diterangi cahaya keemasan terpantul di Danau Watauga yang tenang di samping pepohonan taman yang dihiasi lampu-lampu kecil."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Alunan musik jazz dan keceriaan liburan terdengar dari French Quarter di New Orleans! Balkon besi dengan ukiran indah dihiasi tanaman pakis dan lampu gas yang bercahaya saat trem klasik melintas."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, julukan Kota Berangin ternyata bukan main-main! Kami terbang rendah di atas jembatan-jembatan Sungai Chicago yang dingin sementara aku memegangi topiku erat-erat dengan kedua tangan. Untung Rudolph tak keberatan kena angin!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad dari Monterrey! Lampu-lampu hangat menerangi kanal Paseo Santa Lucia yang berkelok-kelok, melewati tungku peleburan batu bata bersejarah di Parque Fundidora, tepat di bawah Gunung Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Alunan musik mariachi yang merdu terdengar dari Guadalajara! Lengkungan kuning kecokelatan Hospicio Cabanas dan gazebo besi berukir cantik di alun-alun tampak bercahaya di samping deretan tanaman agave biru."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad dari Mexico City! Palacio de Bellas Artes yang terbuat dari marmer putih dan kubah ubinnya yang berwarna jingga dan hijau zamrud bersinar di samping bunga kastuba dan Alameda Central yang diterangi lentera."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches dari tempat bertemunya Samudra Pasifik dan Laut Cortez! Di Cabo San Lucas, pasir keemasan di Lover's Beach membentuk lengkungan indah menuju El Arco dan kaktus cardon di tebing."
+  },
+  "postcard_note_el_paso": {
+    "message": "Lihat Star on the Mountain bersinar terang di atas El Paso! Lentera-lentera hangat yang terbuat dari kantong kertas berjejer di dinding tanah liat khas gurun di bawah punggung Pegunungan Franklin yang terjal."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Malam yang sejuk di Pegunungan Rocky di atas Colorado Springs! Tebing-tebing batu pasir merah yang tertutup salju tipis di Garden of the Gods tampak bersinar hangat di depan Pikes Peak yang megah."
+  },
+  "postcard_note_boulder": {
+    "message": "Udara pegunungan yang sejuk di Boulder, Colorado! Lampu-lampu Natal menghiasi beranda kayu Chautauqua Dining Hall yang bersejarah, tepat di bawah Pegunungan Flatirons yang berselimut salju."
+  },
+  "postcard_note_phoenix": {
+    "message": "Angin gurun yang hangat menyambut kami di Phoenix, Arizona! Lentera kertas keemasan dan kaktus saguaro yang tinggi bersinar di sepanjang jalan taman di samping Papago Park yang berbatu merah."
+  },
+  "postcard_note_tucson": {
+    "message": "Asyiknya melihat bintang di Gurun Sonoran, Tucson! Kaktus saguaro raksasa dengan banyak cabang menjulang di lereng berbatu, tepat di bawah kubah teleskop putih yang bercahaya di punggung bukit."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Hai dari Los Angeles! Aku melambai ke arah observatorium berkubah hijau besar di perbukitan yang dipenuhi pohon palem—semoga tak ada yang melihat kereta luncur kami lewat teleskop! Lampu kota di bawah sana membentang tak berujung."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Pertunjukan yang sangat indah di Las Vegas! Air mancur yang diterangi cahaya keemasan menari dan melonjak tinggi dari kolam. Di sekitarnya, pohon palem gurun berkelap-kelip dan bianglala bersinar terang."
+  },
+  "postcard_note_yosemite": {
+    "message": "Indahnya pemandangan Lembah Yosemite! Tebing El Capitan yang diterangi cahaya bulan, puncak Half Dome yang berselimut salju, dan Air Terjun Bridalveil menjulang di atas penginapan yang terang benderang dan Sungai Merced."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Cerahnya langit malam di Golden Gate, San Francisco! Kami terbang melintasi jembatan Golden Gate menuju Pulau Alcatraz, Coit Tower, dan gedung-gedung kota yang berkilauan di atas teluk yang gelap."
+  },
+  "postcard_note_redding": {
+    "message": "Selamat berlibur dari Sungai Sacramento di Redding! Menara putih runcing dan lantai kaca hijau kebiruan di Jembatan Sundial bersinar indah di bawah Gunung Shasta yang bersalju."
+  },
+  "postcard_note_portland": {
+    "message": "Indahnya pemandangan dari West Hills di Portland, Oregon! Lentera-lentera di jembatan lengkung Japanese Garden dan tiang hijau Jembatan St. Johns bersinar di bawah Gunung Hood."
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha dari Lihue di Kauai! Rudolph langsung melambat untuk melihat air terjun kembar Wailua Falls yang jatuh ke kolam hutan yang dikelilingi pohon palem. Sepertinya perlu tidur siang sebentar di pantai setelah rute ini!"
+  },
+  "postcard_note_wellington": {
+    "message": "Malam ini bahkan tidak berangin di Wellington! Rusa kutub berlomba melawan kereta gantung merah kecil mendaki bukit hijau di atas pelabuhan. Kami menang tipis!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Sekarang rasanya seperti di rumah di Antartika! Kami mengantarkan hidangan liburan hangat di McMurdo Station sementara rusa kutub menatap gunung es raksasa."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir dari Nouméa! Paviliun kayu tinggi di Tjibaou Cultural Centre tampak seperti lampion anyaman raksasa. Bahkan rusa kutub pun memiringkan kepalanya!"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Sekarang melintasi Pulau Sakhalin yang bersalju! Tepat di pinggiran Yuzhno-Sakhalinsk, gondola ski mendaki gunung di atas deretan gedung kota. Sepertinya asyik untuk main kereta luncur!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Melambaikan tangan menyapa Port Moresby! Dikelilingi pohon palem tinggi di Waigani, atap Parliament Haus yang megah tampak menjulang di bawah langit malam."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo dari Busan! Jembatan Gwangan bertingkat dua yang megah menerangi seluruh teluk untuk kami, mulai dari Pantai Gwangalli hingga menara-menara Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa dari Tokyo! Menara tinggi berwarna merah jingga itu menerangi seluruh cakrawala bagaikan lilin liburan raksasa tepat di atas pepohonan taman. Ada jutaan atap di sini—untung rusa kutub kami cepat!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo dari Seoul yang bersalju! Kami terbang melewati menara observasi bercahaya di puncak bukit dan mengikuti benteng batu tua yang berkelok di sepanjang Gunung Namsan yang dipenuhi pohon pinus di atas kota."
+  },
+  "postcard_note_hohhot": {
+    "message": "Angin utara yang dingin di Hohhot! Kami melewati yurt putih bundar dan Inner Mongolia Museum berbentuk sayap di bawah puncak bersalju, berharap sempat menikmati teh susu hangat dan shaomai!"
+  },
+  "postcard_note_xian": {
+    "message": "Lampion kertas merah di mana-mana di Xi'an kuno! Kami terbang menyusuri Tembok Kota batu berukuran raksasa menuju Menara Lonceng. Sulit untuk dilewatkan dari langit!"
+  },
+  "postcard_note_baguio": {
+    "message": "Udara pegunungan yang sejuk di Baguio! Pohon-pohon pinus di sekitar Burnham Park Lagoon berhiaskan lampu Natal, dan rusa kutub terus menatap perahu angsa kecil di sana."
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko dari Manila! Lampion parol besar berbentuk bintang menerangi jalan kami di atas Intramuros, sementara jeepney yang penuh lampu melaju di jalanan batu di bawah."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko dari Cebu! Kami melihat lampion parol berbentuk bintang tergantung di pohon akasia besar di Plaza Independencia, tepat di luar Fort San Pedro yang bersejarah."
+  },
+  "postcard_note_muara": {
+    "message": "Malam ini hangat dan nyaman di dekat Muara, Brunei! Kami melaju di sepanjang Jembatan Sultan Haji Omar 'Ali Saifuddien yang besar melintasi Teluk Brunei. Rusa kutub suka terbang di samping semua lampu jembatan itu!"
+  },
+  "postcard_note_perth": {
+    "message": "Malam musim panas yang indah di Perth! Kami terbang berputar melewati lengkungan putih Jembatan Elizabeth Quay tepat di depan gemerlap gedung-gedung pusat kota."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Malam tropis yang hangat di Siem Reap! Kami terbang tepat di atas lima menara batu Angkor Wat dan melihat pantulannya di parit yang tenang di bawah. Pemandangan yang luar biasa!"
+  },
+  "postcard_note_kunming": {
+    "message": "Salam dari Kunming, Kota Musim Semi Abadi! Bahkan di bulan Desember, udara di sini terasa sejuk saat kami terbang melintasi Gerbang Golden Horse dan Jade Rooster yang terukir indah."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar dari Kolkata! Jembatan Howrah yang terbuat dari baja raksasa bermandikan cahaya di bawah kami saat kami melintasi Sungai Hooghly melewati Prinsep Ghat dan perahu-perahu kayu."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba dari Yangon! Aku melihat perahu tongkang kerajaan emas Karaweik Hall di Danau Kandawgyi, sementara lampion-lampion hangat berjejer di jalur jalan kaki kayu di bawahnya."
+  },
+  "postcard_note_diego_garcia": {
+    "message": "Angin laut yang sepoi-sepoi di Diego Garcia! Rusa kutub menikmati perjalanan yang tenang melintasi laguna karang berwarna toska dan deretan pohon kelapa yang melambai."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan dari Galle! Mercusuar putih di atas dinding batu tua Galle Fort memandu kereta luncur kami menyusuri atap terakota yang hangat di tepi pantai."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Di atas perbukitan Mussoorie yang sejuk! Pondok-pondok nyaman di lereng bukit dan kereta gantung tampak tepat di bawah pegunungan Garhwal Himalaya yang bersalju. Jadi teringat desa kita di utara."
+  },
+  "postcard_note_ashgabat": {
+    "message": "Melewati jejak dinosaurus purba dan negeri kuda legendaris menuju Ashgabat! Kami terbang di atas jalan raya marmer putih, air mancur emas, dan bianglala berbingkai bintang di dekat pegunungan Kopet Dag."
+  },
+  "postcard_note_samara": {
+    "message": "Baru saja meluncur menyusuri Sungai Volga yang bersalju di Samara! Monumen perahu layar Ladya putih yang menjulang berdiri bermandikan cahaya lentera hangat di seberang Perbukitan Zhiguli yang membeku."
+  },
+  "postcard_note_baghdad": {
+    "message": "Langit gurun yang cerah di Baghdad! Kami terbang di atas lengkungan bata yang terang dan menara jam tinggi Al-Qishla, dengan kebun palem dan jembatan terang yang melintasi Sungai Tigris."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Malam bersalju di sepanjang Sungai Don di Rostov-on-Don! Rusa kutub menoleh dua kali karena heran melihat gedung River Station putih berbentuk kapal tepat di samping Jembatan Voroshilovsky yang tinggi."
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut dari Cluj-Napoca yang bersalju! Aku merapatkan syalku saat melintasi Bukit Cetățuia. Di Unirii Square, puncak menara tinggi St. Michael's Church menunjuk tepat ke arah kereta luncur kami!"
+  },
+  "postcard_note_sorrento": {
+    "message": "Aku bisa mencium aroma lemon segar yang terbawa angin dari tebing-tebing Sorrento! Di teluk kecil Marina Grande, rumah-rumah berwarna pastel dan perahu-perahu nelayan menyambut kami."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale dari Roma! Kami melesat di antara Arch of Constantine dan lengkungan batu besar Colosseum. Rusa kutub merasa seperti kaisar Romawi malam ini!"
+  },
+  "postcard_note_vatican_city": {
+    "message": "Buone Feste dari Vatikan! Kami terbang perlahan di atas Basilika Santo Petrus dan alun-alun besar, melihat pohon Natal tinggi yang berdiri tepat di samping obelisk."
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike dari Ljubljana! Salju menyelimuti ketiga bentang batu melengkung di Jembatan Tiga di atas Sungai Ljubljanica, yang mengantar kami langsung ke Alun-Alun Prešeren."
+  },
+  "postcard_note_lucerne": {
+    "message": "Udara Swiss yang sejuk di Lucerne! Dengan Gunung Pilatus yang bersalju di belakang kami, kami terbang tepat di atas Jembatan Kapel kayu yang diterangi lampu dan Menara Air segi delapan di Sungai Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, aroma kue jahe berempah memenuhi udara bersalju di Nuremberg! Kami meluncur melewati Kastil Imperial langsung ke kios merah-putih Christkindlesmarkt. Hampir saja mampir untuk makan camilan!"
+  },
+  "postcard_note_trondheim": {
+    "message": "Malam bersalju di Trondheim! Kami meluncur di atas lengkungan kayu merah Jembatan Kota Tua dan mengagumi deretan dermaga panggung Bryggene yang berwarna-warni di sepanjang Sungai Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "Pasar yang nyaman di Antwerp! Di Grote Markt, kios kayu dan pohon raksasa menerangi alun-alun di bawah rumah serikat dan menara Katedral. Hampir saja mampir untuk makan wafel!"
+  },
+  "postcard_note_madrid": {
+    "message": "Keajaiban malam di Retiro Park, Madrid! Bangunan kaca besar Palacio de Cristal tampak seperti lentera emas raksasa yang terpantul tepat di kolam di bawah kereta luncur kami."
+  },
+  "postcard_note_shannon": {
+    "message": "Di dekat Muara Shannon di Irlandia! Kami mengitari empat menara batu Kastil Bunratty dan pondok-pondok beratap jerami yang bercat putih di dekat jembatan sungai yang melengkung."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Melintasi São Filipe di Pulau Fogo! Cahaya hangat menyambut kami di rumah-rumah berwarna pastel di puncak tebing di atas ombak laut, dengan gunung berapi Pico do Fogo yang besar menjulang di belakang kota."
+  },
+  "postcard_note_montevideo": {
+    "message": "Angin musim panas yang hangat dari Río de la Plata di Montevideo! Kami mengikuti halaman rumput hijau Rambla menuju Mercusuar Punta Brava di ujung berbatu."
+  },
+  "postcard_note_castries": {
+    "message": "Selamat berlibur dari Saint Lucia! Kami terbang melewati pondok-pondok berberanda warna-warni di sepanjang teluk yang dipenuhi pohon palem, dengan puncak kembar Pitons yang menjulang tinggi dari laut."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad dari Old San Juan! Aku suka angin hangat ini. Kami terbang menyusuri Calle de la Fortaleza melewati balkon warna-warni dan pohon Natal raksasa."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Baru saja terbang menyusuri Victoria Row yang bersalju di Charlottetown! Muka bangunan yang terbuat dari bata, gapura berhias lampu, serta pohon Natal yang terang membuat jalan kecil di pulau ini terasa begitu hangat."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Halo dari Dartmouth, Nova Scotia! Rusa kutub mencoba balapan dengan feri pelabuhan tepat di bawah Jembatan Macdonald yang hijau. Kereta luncur kami menang, dan kapten melambaikan tangan kepada kami!"
+  },
+  "postcard_note_st_john": {
+    "message": "Alunan musik di udara bersalju di atas King's Square, Saint John! Kami mengitari panggung musik dua lantai berhias kornet kuningan di puncaknya, di antara pohon musim dingin dan tiang lampu berbentuk pohon."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas dari Mato Grosso di dekat Cuiabá! Tebing batu pasir merah membingkai air terjun Véu de Noiva yang tinggi dan putih, dan bahkan rusa kutub pun mencondongkan tubuh untuk melihatnya."
+  },
+  "postcard_note_lima": {
+    "message": "Angin laut di sepanjang tebing hijau tinggi Miraflores di Lima! Kami terbang melewati dinding mosaik Parque del Amor yang cerah dan mercusuar bergaris di atas ombak."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Destinasi tropis yang seru di dekat Montego Bay! Kami terbang di atas tangga batu kapur Air Terjun Sungai Dunn yang mengalir langsung ke teluk tenang yang diterangi cahaya bulan."
+  },
+  "postcard_note_orlando": {
+    "message": "Senyum lebar di atas Danau Eola di Orlando! Kami terbang melewati air mancur warna-warni, pohon Natal raksasa di tepi danau, dan perahu angsa putih yang mengenakan topi merah kecil seperti milikku."
+  },
+  "postcard_note_atlanta": {
+    "message": "Sekarang aku tahu kenapa Atlanta disebut Kota di dalam Hutan! Bahkan di malam hari, di bawah sana sangat hijau. Kami terbang di atas kubah kaca di Piedmont Park sebelum menuju ke pusat kota."
+  },
+  "postcard_note_raleigh": {
+    "message": "Oh, rusa kutub suka Pullen Park di Raleigh! Ada kereta Natal kecil di sana, dan mereka ingin berhenti untuk naik komidi putar. Mungkin tahun depan, kawan!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Melintasi perbukitan menuju Charleston, West Virginia! Kubah emas di State Capitol sangat berkilau sampai aku bisa melihatnya dari jarak bermil-mil. Semua kaus kaki di sini sudah terisi penuh!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Salam dari Newport News! Seseorang memasang karangan bunga Natal besar berpita merah di patung singa batu di Lions Bridge. Aku jadi tertawa kecil melihatnya. Andai kamu bisa melihatnya!"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoy dari Inner Harbor di Baltimore! Kami terbang melewati kapal layar tua yang tinggi penuh lampu liburan dan akuarium piramida kaca bercahaya di tepi air. Kujaga suara lonceng tetap pelan agar kepiting biru bisa tidur!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Pemandangan yang megah di Wilmington! Enam pohon liburan besar yang bercahaya berjajar rapi di antara pilar marmer lorong taman bersejarah. Kurasa para peri pasti suka menghias teras kita seperti itu!"
+  },
+  "postcard_note_hershey": {
+    "message": "Kamu bahkan bisa mencium aroma cokelat di udara di Hershey ini! Kami melewati kereta liburan kecil yang berkelok-kelok menembus hutan, dan sekarang aku benar-benar siap menyantap susu dan kue kering."
+  },
+  "postcard_note_new_haven": {
+    "message": "Salju turun perlahan di Hartford! Aku melambaikan tangan ke rumah lama Mark Twain saat melintas. Tahukah kamu dia pernah menulis surat Natal dan berpura-pura menjadi aku? Cukup meyakinkan juga!"
+  },
+  "postcard_note_detroit": {
+    "message": "Halo dari Detroit! Pohon Natal di Campus Martius Park sangat besar, dan arena seluncur esnya terlihat begitu seru sampai aku hampir menukar sepatu botku dengan sepatu seluncur. Waktunya kembali mengantar hadiah!"
+  },
+  "postcard_note_columbus": {
+    "message": "Sambutan yang hangat di Columbus! Bola-bola lampu besar yang bersinar berjejer di Scioto Mile, dan lengkungan jembatan bersinar tepat di atas sungai. Sangat memudahkan kami menemukan jalan!"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Jari kakiku kedinginan di atas Indianapolis! Kami menyeberangi White River melalui Washington Street Bridge dan melihat kubah Statehouse di depan. Saatnya minum cokelat hangat!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho ho ho dari kotaku sendiri, Santa Claus, Indiana! Rusa kutub selalu bersikeras memutar satu kali lagi di atas kastel liburan bak negeri dongeng di kota ini. Aku pun tak bisa menyalahkan mereka!"
+  },
+  "postcard_note_louisville": {
+    "message": "Tut-tut dari Louisville! Perahu sungai Belle of Louisville dihiasi karangan bunga malam ini, dan Jembatan Big Four diterangi warna merah dan hijau khusus untuk Natal."
+  },
+  "postcard_note_st_louis": {
+    "message": "Sampai di St. Louis! Rusa kutub memohon untuk terbang menembus lengkungan Gateway Arch, jadi kami melakukan satu putaran cepat melewatinya. Jangan khawatir, Sayang, aku memegangi topiku erat-erat!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Selamat malam dari Montgomery! Kami mengikuti Sungai Alabama melewati perahu sungai beroda dayung yang berkilau, amfiteater putih, dan Union Station. Senang bisa menghangatkan janggutku sejenak!"
+  },
+  "postcard_note_jackson": {
+    "message": "Malam Desember yang hangat di Jackson, Mississippi! Elang emas di kubah Capitol hijau-emas bersinar terang di samping menara jam Natal merah yang menyala di pusat kota. Semua kaus kaki sudah terisi!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Lihat ke bawah di dekat Danau Michigan di Milwaukee! Museum Seni ini tampak seperti memiliki sayap putih raksasa. Rusa kutub mengira museum itu bisa lepas landas dan terbang tepat di samping kami!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Pakai baju hangat, di Minneapolis dingin sekali! Kami melintasi Sungai Mississippi yang membeku tepat di atas Stone Arch Bridge. Hidungku hampir semerah mantelku malam ini!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, dingin sekali di Winnipeg! Lentera hangat berjejer di jalur seluncur es sungai beku di The Forks, tepat di bawah menara putih tinggi Esplanade Riel. Untung aku bawa sarung tangan paling hangat!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Selesai sudah kunjungan kami di Lincoln, Nebraska! Kami melambaikan tangan ke kubah Capitol yang berwarna emas dan mengintip kereta uap tua serta gerbong merah yang diparkir di Haymarket, semuanya berhiaskan lampu."
+  },
+  "postcard_note_lawrence": {
+    "message": "Di Massachusetts Street di Lawrence, ratusan pohon dihiasi lampu merah, hijau, dan putih! Rasanya seperti terbang di landasan pacu liburan."
+  },
+  "postcard_note_tulsa": {
+    "message": "Menyapa dari pusat kota Tulsa! Menara Art Deco yang tinggi diterangi warna hijau dan emas malam ini, dan ada pohon Natal besar tepat di alun-alun di bawahnya."
+  },
+  "postcard_note_dallas": {
+    "message": "Semuanya memang serba besar di Dallas! Kami terbang di atas lengkungan putih raksasa Jembatan Margaret Hunt Hill dan melambai ke arah bola geodesik bercahaya yang menjulang di atas cakrawala."
+  },
+  "postcard_note_easter_island": {
+    "message": "Jauh di Pasifik Selatan, di Rapa Nui! Aku menyentuh tepi topiku memberi hormat kepada lima patung batu moai kuno yang berdiri tenang di pelataran pesisir di bawah taburan bintang."
+  },
+  "postcard_note_calgary": {
+    "message": "Malam musim dingin yang sejuk di atas Calgary! Kami mengikuti Bow River melewati Peace Bridge merah yang melengkung, dengan gedung-gedung pusat kota yang terang menerangi tepian sungai yang bersalju."
+  },
+  "postcard_note_edmonton": {
+    "message": "Lembah sungai bersalju di Edmonton malam ini! Kami terbang melewati empat piramida kaca Muttart Conservatory yang diterangi cahaya emas, hijau, dan merah di depan gedung-gedung pusat kota."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Salam sedingin salju dari Saskatoon, Kota Jembatan! Kami mengitari hotel tepi sungai yang mirip kastel dengan puncak menara tembaga hijau dan melintasi Jembatan Broadway yang melengkung di atas sungai yang membeku."
+  },
+  "postcard_note_boise": {
+    "message": "Mampir ke Boise malam ini! Stasiun kereta tua tahun 1925 tampak indah di atas kolam beku di Platt Gardens, dengan perbukitan bersalju di belakangnya. Semua cerobong asap di sini sudah beres!"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Salju baru menyelimuti seluruh pegunungan di Salt Lake City! Kami terbang di atas lereng ski dan kereta gantung yang sepi, dan rusa kutub hampir saja meminta menukar kuku mereka dengan papan ski."
+  },
+  "postcard_note_san_diego": {
+    "message": "Tidak perlu sepatu bot salju di San Diego! Aku melonggarkan syalku saat kami terbang di atas Balboa Park. Semua lampu merah, hijau, dan emas di Botanical Building terpantul tepat di Lily Pond."
+  },
+  "postcard_note_tacoma": {
+    "message": "Aku harus memperlambat laju kereta luncur di atas Tacoma! Dari atas Foss Waterway, Jembatan Murray Morgan membingkai Gunung Rainier tepat di kejauhan. Pemandangan yang luar biasa!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Selamat berlibur dari tepi laut Vancouver! Di seberang Burrard Inlet, kami bersorak melihat lima layar di tepi pantai yang bersinar merah dan hijau meriah di bawah puncak pegunungan bersalju."
+  },
+  "postcard_note_anchorage": {
+    "message": "Kembang api di atas Cook Inlet yang membeku di Anchorage! Kami menghindari kembang api yang meletup di atas pusat kota dan melambaikan tangan ke bintang besar yang bersinar di Pegunungan Chugach yang bersalju."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha dari Waipahu! Angin hangat Oahu terasa begitu nyaman setelah dari Alaska. Di Hawaii's Plantation Village, lampu-lampu Natal berjejer menghiasi aula merah, pondok-pondok tua, dan deretan pohon palem."
+  },
+  "postcard_note_maui": {
+    "message": "Wah, seru sekali di Maui! Paus bungkuk melompat keluar dari teluk di bawah kereta luncur kami! Di pantai, pohon palem yang diterangi lampu dan pohon Natal berdiri di bawah Pegunungan West Maui. Hampir selesai!"
+  },
+  "postcard_note_christchurch": {
+    "message": "Musim panas telah tiba di Christchurch! Di bawah kereta luncur kami, trem tua melaju melintasi jembatan di atas Sungai Avon sementara pohon-pohon willow melambai di sepanjang tepiannya."
+  },
+  "postcard_note_queenstown": {
+    "message": "Wah, pemandangan luar biasa di Queenstown! Puncak-puncak terjal The Remarkables terpantul sempurna di permukaan Danau Wakatipu. Aku hampir menghentikan kereta luncur hanya untuk memandanginya."
+  },
+  "postcard_note_gizo": {
+    "message": "Perhentian tropis yang tenang di Gizo! Kami terbang di atas rumah-rumah panggung kecil di laguna, dengan kerucut gunung berapi Kolombangara yang besar menjulang di belakangnya."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai dari Hagåtña! Udara di Guam begitu hangat sampai aku hampir melepas sarung tanganku. Di dekat pohon palem, kami melihat batu latte Chamorro kuno bermandikan cahaya malam."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day dari Cairns yang tropis! Bahkan di tengah malam, angin laut hangat berembus di sela-sela pohon kelapa sepanjang jalan kayu tepi laut sementara bintang berkilauan di atas teluk yang tenang. Tak perlu sarung tangan di sini!"
+  },
+  "postcard_note_townsville": {
+    "message": "Angin musim panas yang hangat dan lembut di Townsville! Kami terbang tepat melewati lereng besar berwarna merah muda Castle Hill di atas The Strand, dengan Pulau Magnetic tampak di seberang teluk."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra bersinar terang malam ini! Kami terbang rendah di atas Danau Burley Griffin saat lampu tepi danau yang hangat dan air mancur bercahaya berkilauan di permukaan air musim panas yang tenang!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Sungguh pemandangan meriah di Adelaide! Di Victoria Square, pohon hias raksasa berkilauan tepat di samping menara jam kantor pos bersejarah."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Di bawah hamparan bintang Outback di Alice Springs! Kami mengikuti Sungai Todd yang kering dan berpasir tepat di antara dinding batu merah Heavitree Gap. Tak ada awan sedikit pun!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ dari Naha di Okinawa! Tinggi di atas dinding batunya yang melengkung, Kastel Shuri berwarna merah menghadap ke arah pohon palem tropis dan perairan pulau yang jernih. Jauh lebih hangat di sini daripada di Kutub Utara!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Malam yang sungguh semarak di Fukuoka! Lampu neon terang menerangi cakrawala Nakasu tepat di belakang deretan kedai mi yatai bercahaya di tepi Sungai Naka. Aromanya sedap sekali sampai ke atas sini!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Pemandangan yang begitu damai di Kyoto yang bersalju! Cahaya lentera hangat dan taburan salju segar menghiasi atap-atap kayu yang tenang serta taman kolam bercahaya di bawah—hampir membuatku ingin singgah minum teh hangat!"
+  },
+  "postcard_note_sendai": {
+    "message": "Malam yang berkilauan di atas Sendai, Kota Pepohonan! Ratusan pohon zelkova bercahaya di sepanjang Jalan Jozenji-dori yang bersalju hampir menyaingi terangnya hidung merah Rudolph tepat di bawah kereta luncur kami!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Kamu harus lihat Hakodate dari atas sini! Di bawah kereta luncur kami, Benteng Goryokaku yang bersalju bersinar bagaikan bintang emas raksasa tepat di kaki Gunung Hakodate. Perhentian termudah di petaku!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao dari Beijing! Kami mengitari atap biru bundar Kuil Surga yang menjulang di atas teras marmer putih bersalju. Sungguh pemandangan megah di malam musim dingin!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Malam yang ramai di Jakarta! Di atas air mancur bercahaya Lapangan Merdeka, seluruh cakrawala kota berkilauan hangat di tengah udara malam tropis. Untung rusa kutub suka angin sepoi-sepoi!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Salam hangat dari Sungai Musi yang luas di Palembang! Lentera bercahaya menerangi perahu kayu tradisional dan dinding benteng tua berwarna putih di tepi air. Rudolph terus mengintip riak sungainya!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee dari Bangkok! Kami meluncur di atas Sungai Chao Phraya yang bercahaya tepat melewati Benteng Phra Sumen tua yang berwarna putih, sementara perahu sungai berlentera yang ramai melintas di bawah!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Lentera di mana-mana di jantung kota Hanoi! Kami berbelok melintasi Jembatan The Huc yang terbuat dari kayu merah di Danau Hoan Kiem sebelum melompati deretan ruko kuning dan atap genteng Kota Tua."
+  },
+  "postcard_note_urumqi": {
+    "message": "Malam musim dingin yang sejuk di Urumqi! Dari tebing bersalju Bukit Merah, pagoda bata tua bersinar hangat di atas gemerlap lampu kota dengan Pegunungan Tianshan yang putih menjulang di belakang kami!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar dan salam dari Dhaka! Kami melambai ke kapal uap kincir berlampu di Sungai Buriganga, tepat di depan Ahsan Manzil yang berkubah merah muda."
+  },
+  "postcard_note_maldives": {
+    "message": "Angin laut hangat berembus melintasi Maladewa! Kami terbang perlahan di atas vila air beratap jerami di sepanjang dermaga kayu sementara perahu dhoni meluncur di bawah. Hampir lupa ini bulan Desember!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Keceriaan malam dari New Delhi! Kami menyusuri Kartavya Path yang berhiaskan deretan pepohonan, lurus dari lengkungan batu Gerbang India menuju kubah besar Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Malam berangin di tepi Laut Kaspia di Baku! Kami meluncur menyusuri Baku Boulevard yang diterangi lentera melewati bangunan batu tua Menara Maiden dan Menara Api yang menyala terang di atas teluk. Pegang erat topimu!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev dari Yerevan! Lampu liburan hangat berkilau di teras dan lengkungan batu merah muda khas kota ini, sementara Gunung Ararat yang bersalju mengawasi kami di langit malam yang sejuk!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba dari Kota Kuwait! Kami meluncur melewati bola-bola keramik biru berkilauan di Menara Kuwait dan melambai ke perahu kayu dhow tradisional yang melaju di sepanjang tepi pantai berjajar pohon palem!"
+  },
+  "postcard_note_doha": {
+    "message": "Malam berangin sepoi-sepoi di atas Doha! Perahu kayu dhow tradisional meluncur melewati dinding batu kapur bertingkat museum tepi laut, sementara menara West Bay yang bercahaya menerangi teluk. Tak sebutir salju pun terlihat!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo dari Zanzibar! Kami meluncur di atas layar perahu kayu dhow tepat melewati beranda lebar House of Wonders dan Benteng Tua dari batu karang di Stone Town."
+  },
+  "postcard_note_bucharest": {
+    "message": "Malam musim dingin yang meriah di Bukares! Kami mengitari kubah dan pilar tinggi Romanian Athenaeum di tamannya yang bersalju sebelum melesat menyusuri Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Salam bersalju dari Sofia! Dengan Gunung Vitosha yang besar menjulang di belakang kota, kami terbang tepat melewati Teater Nasional Ivan Vazov dan air mancur City Garden."
+  },
+  "postcard_note_myra": {
+    "message": "Perhentian yang sangat istimewa bagiku di Demre, Myra kuno! Di sinilah St. Nicholas memulai legenda memberi hadiah secara rahasia. Aku mengangkat topi ke arah teater batu tua dan makam-makam tebingnya!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Kami mendengar gemuruh Air Terjun Victoria dari ketinggian langit! Pelangi bulan yang bercahaya melengkung menembus kabut Mosi-oa-Tunya tepat di samping Jembatan Air Terjun Victoria yang bermandikan cahaya."
+  },
+  "postcard_note_luanda": {
+    "message": "Udara pesisir yang hangat di Luanda! Dari atas dinding putih Fortaleza de São Miguel, kami menyaksikan Avenida Marginal yang berjajar pohon palem melengkung mengelilingi Teluk Luanda."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema dari Tunis! Di ketinggian Sidi Bou Said, rumah-rumah putih bersih dengan balkon biru cerah menghadap ke Teluk Tunis. Aku suka sekali pintu-pintu biru itu!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba dari Gozo! Kami terbang di atas dinding keemasan Cittadella yang bercahaya di puncak bukit dan menyaksikan ladang berteras melandai menuju Laut Mediterania."
+  },
+  "postcard_note_encamp": {
+    "message": "Di ketinggian Pegunungan Pirenia yang bersalju di Encamp! Rusa kutub suka sekali udara pegunungan yang sejuk ini saat kami melewati pondok batu beratap sabak dan jembatan lengkung tua di atas sungai."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes dari Barcelona! Dari teras mosaik keramik warna-warni Park Güell, kami melihat puncak menara emas Sagrada Família yang menjulang dan bersinar hingga ke arah laut. Pemandangan yang menakjubkan!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches dari Sevilla yang hangat! Kami memutar di atas arkade bata yang luas dan jembatan pejalan kaki berhias keramik di Plaza de España. Tak sebutir salju pun di bawah sini!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Di bawah hamparan bintang Sahara di Kiffa! Kami terbang di atas halaman batu pasir bercat dan rumpun pohon kurma yang mengelilingi kolam oasis tenang di samping bukit pasir."
+  },
+  "postcard_note_divo": {
+    "message": "Aroma kakao manis dalam angin hangat di atas Divo! Kami terbang melewati beranda terakota, kebun kakao, dan pohon palem tinggi yang dihiasi lampu meriah di sepanjang perbukitan."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Melintasi Pegunungan Bong yang hijau menuju Gbarnga! Kami melihat paviliun palava bundar beratap jerami, beranda bata yang hangat, dan jembatan melengkung di atas Sungai Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Malam tropis yang hangat di Bo, Sierra Leone! Menara jam kota berwarna pastel dan beranda toko bercahaya di sepanjang jalan raya berjajar pohon palem menyambut kami dengan ceria."
+  },
+  "postcard_note_labe": {
+    "message": "Di Labé, dataran tinggi Fouta Djallon, Guinea! Kami terbang rendah melewati rumah-rumah bundar beratap jerami yang diterangi lentera, tepat di samping tebing batu pasir dan air terjun yang deras."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches dari Santa Cruz de Tenerife! Kami meluncur melewati gedung konser putih berbentuk ombak yang megah dan benteng batu vulkanik tua, dengan pegunungan menjulang di belakang pohon-pohon palem!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir dari Toulouse, Kota Merah Muda! Bangunan bata berwarna merah jambu hangat dan lengkungan batu tua Pont Neuf menerangi tepian Sungai Garonne untuk kami."
+  },
+  "postcard_note_douglas": {
+    "message": "Percikan air laut asin di atas Teluk Douglas di Isle of Man! Kami melesat melewati bangunan batu tua Tower of Refuge di Conister Rock menuju kawasan pejalan kaki tepi laut yang bercahaya warna-warni."
+  },
+  "postcard_note_akureyri": {
+    "message": "Cahaya utara menari-nari tepat di atas Akureyri! Kami terbang di atas rumah-rumah kayu warna-warni yang bersalju dan jalan lintas fyord di bawah gunung berpuncak datar Islandia. Rasanya nyaman sekali di sini!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoy dari pesisir Georgetown! Mercusuar bergaris merah-putih dan beranda berjendela krepyak putih di sepanjang tanggul laut Atlantik memudahkan kami melihat arah."
+  },
+  "postcard_note_kingstown": {
+    "message": "Meluncur melewati lengkungan batu Kingstown! Kami melambai ke arah Benteng tua Charlotte sementara perahu layar bersandar tenang di teluk Saint Vincent yang damai di bawah."
+  },
+  "postcard_note_nuuk": {
+    "message": "Kembali ke salju Arktik sejati di atas Nuuk! Cahaya utara hijau menari-nari di langit saat kami melintasi rumah warna-warni Colonial Harbour, gunung es terapung, dan Sermitsiaq yang bersalju."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Sambutan sedingin es khas Newfoundland di Grand Falls-Windsor! Kami melesat di atas hutan cemara bersalju dan jembatan bercahaya di atas air terjun deras sedingin es di Sungai Exploits."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Pakai jaket tebal di atas Labrador City! Kami mengikuti jalur ski berlentera di tepi Danau Little Wabush yang membeku, di bawah cahaya utara hijau dan pohon cemara berselimut salju tebal."
+  },
+  "postcard_note_caracas": {
+    "message": "Buenas noches dari Caracas! Jauh di atas lembah, kami meluncur melewati lereng hijau rimbun Cerro El Ávila sambil memandang lautan lampu kota yang berkelap-kelip di bawah!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Keceriaan liburan yang hangat di Guayaquil! Di sepanjang Malecón tepi sungai yang ramai, bianglala raksasa bercahaya berkilauan tepat di samping rumah-rumah warna-warni di lereng Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Terbang di atas Zona Colonial di Santo Domingo! Kami melewati lengkungan batu kapur tua Alcázar de Colón di atas alun-alun berpohon palem serta jembatan bercahaya di Sungai Ozama."
+  },
+  "postcard_note_manchester": {
+    "message": "Salam bersalju dari Manchester, New Hampshire! Kereta luncur kami melayang di sepanjang Sungai Merrimack yang dingin melewati Amoskeag Millyard berbata merah bercahaya, pepohonan musim dingin berhiaskan lampu kerlip, dan menara-menara berpuncak hijau di pusat kota."
+  },
+  "postcard_note_sandusky": {
+    "message": "Betapa meriahnya sambutan musim dingin di Sandusky, Ohio! Pohon liburan raksasa yang berkilau dan stan pasar beratap merah yang nyaman menerangi alun-alun pusat kota yang bersalju, tepat di sebelah dermaga Danau Erie!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida dari San José, Kosta Rika! Lampu-lampu hangat menyinari ubin kotak-kotak dan air mancur batu Plaza de la Cultura di depan Teater Nasional yang bermandikan cahaya."
+  },
+  "postcard_note_fernandina": {
+    "message": "Perhentian pulau yang tenang di Fernandina, Galápagos! Kura-kura raksasa dan iguana laut beristirahat di batu lava di bawah gunung berapi La Cumbre. Kujaga lonceng kereta luncur berbunyi sangat pelan!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Kami sudah melihat Fayetteville dari jauh! Lights of the Ozarks menyelimuti seluruh alun-alun kota. Di bawah sana begitu terang sampai aku nyaris tak perlu mengecek petaku!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Sebuah pulau tepat di tengah Cedar Rapids! Kami melintasi dua jembatan di atas sungai yang membeku untuk mencapai Mays Island. Lonceng kereta luncur terdengar merdu di udara dingin."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, dingin membeku di Fargo malam ini! Kami meluncur tepat di atas menara merah Old Main dan semua pohon cemara bersalju di bawah. Untung rusa kutub suka cuaca dingin!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, kabut di Falls Park, Sioux Falls hampir membekukan kumisku! Air terjun esnya disinari cahaya hijau dan emas di dekat kincir batu tua. Untung sekali kami terbang!"
+  },
+  "postcard_note_laramie": {
+    "message": "Terbang tinggi di malam Wyoming yang sejuk di atas Laramie! Lampu liburan berkelap-kelip di sepanjang stasiun kereta bata bersejarah dan kereta api salju antik, sementara bongkahan granit Vedauwoo yang berselimut salju menjulang di dataran."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Jauh di utara di Echo Bay, Danau Great Bear! Tebing bersalju yang terjal, pulau-pulau berhutan cemara, dan hamparan es danau biru yang luas membentang di bawah sementara cahaya utara menari-nari di langit."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Malam Yukon yang tenang di atas Forty Mile yang bersejarah! Kami terbang perlahan melewati bangunan kayu gelondongan Klondike yang bersalju di pertemuan Sungai Fortymile dan Sungai Yukon yang membeku di bawah bintang."
+  },
+  "postcard_note_missoula": {
+    "message": "Tunggu dulu, rusa kutub hampir menghentikan kereta luncur di Missoula! Mereka melihat komidi putar bercahaya di tepi Sungai Clark Fork dan ingin ikut naik. Sebagai gantinya, kujanjikan mereka wortel ekstra."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy dari Elko, Nevada! Di bawah Pegunungan Ruby yang bersalju ini, langit penuh dengan bintang. Gedung pengadilan batu yang megah dan pohon cemara berlampu bersinar di malam musim dingin!"
+  },
+  "postcard_note_eugene": {
+    "message": "Sesuai jadwal di atas Eugene, Oregon! Stasiun kereta tua berbata merah bersinar di sepanjang rel yang basah oleh hujan, dengan karangan bunga di pintu dan pohon cemara berkelap-kelip di alun-alun."
+  },
+  "postcard_note_prince_george": {
+    "message": "Di pertemuan Sungai Nechako dan Sungai Fraser di Prince George! Kami melintasi Jembatan Kereta Fort George yang bercahaya di atas deretan pohon cemara bersalju, dinaungi cahaya utara hijau di langit."
+  },
+  "postcard_note_sitka": {
+    "message": "Menyusuri pesisir ke Sitka, Alaska! Aku melambai ke perahu-perahu nelayan berlampu yang memadati pelabuhan, sementara puncak Three Sisters yang bersalju mengawasi dari balik pohon cemara Sitka yang tinggi."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Dapat teman baru di McGrath, Alaska! Pesawat perintis kecil berwarna merah dengan ski terparkir tepat di samping pondok kayu di Sungai Kuskokwim yang membeku. Senang melihat sesama penerbang musim dingin!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Mush, maju terus, anak-anak! Kami baru saja terbang di atas gerbang finis kayu cemara yang terkenal di Nome, Alaska, dengan cahaya utara hijau menari-nari di langit dan es laut mengapung di perairan."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha dari Molokaʻi! Rudolph membalas kilauan mercusuar putih tinggi di Semenanjung Kalaupapa dengan menyalakan hidung merahnya saat kami melayang melewati tebing laut yang hijau."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha dari Hilo, perhentian terakhir kami! Bahkan puncak Mauna Kea bersalju malam ini, tepat di belakang jembatan merah dan pohon palem. Panaskan air di teko ya, Sayang, aku segera pulang!"
+  }
+}

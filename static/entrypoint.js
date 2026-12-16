@@ -400,6 +400,34 @@ chromeElement.addEventListener('action', (ev) => {
 
 
 /**
+ * Tracks and forwards host-document fullscreen state to the active scene.
+ */
+const fullscreenMedia = window.matchMedia && window.matchMedia('(display-mode: fullscreen)');
+const getFullscreenElement = () =>
+  document.fullscreenElement || document.webkitFullscreenElement || null;
+const isDocumentFullscreen = () =>
+  Boolean(getFullscreenElement() || (fullscreenMedia && fullscreenMedia.matches));
+
+let lastFullscreen = isDocumentFullscreen();
+const syncFullscreen = () => {
+  const fullscreen = isDocumentFullscreen();
+  if (fullscreen === lastFullscreen) {
+    return;
+  }
+  lastFullscreen = fullscreen;
+  const {control} = global.getState();
+  if (control) {
+    control.send({type: 'fullscreen', payload: fullscreen});
+  }
+};
+document.addEventListener('fullscreenchange', syncFullscreen);
+document.addEventListener('webkitfullscreenchange', syncFullscreen);
+if (fullscreenMedia) {
+  fullscreenMedia.addEventListener('change', syncFullscreen);
+}
+
+
+/**
  * Handle preload events from the contained scene. Should not effect global state.
  *
  * @param {!PortControl} control
@@ -469,6 +497,7 @@ async function prepare(control, data) {
             trackerFlags: firebaseConfig.trackerFlags(),
             trackerOffset,
             loudCard: firebaseConfig.loudCard(),
+            fullscreen: isDocumentFullscreen(),
             data,
           };
           control.send({type: 'data', payload});
@@ -616,6 +645,27 @@ async function runner(control, route) {
         // into the santa-chrome element. But for the moment this works and is a
         // quick fix for an accessibility issue.
         document.querySelector('santa-chrome').shadowRoot.querySelector('.menu-button').focus();
+        continue;
+
+      case 'toggle-fullscreen': {
+        try {
+          if (getFullscreenElement()) {
+            const exit = document.exitFullscreen || document.webkitExitFullscreen;
+            if (exit) {
+              Promise.resolve(exit.call(document)).catch(() => {});
+            }
+          } else if (!isDocumentFullscreen()) {
+            const el = document.documentElement;
+            const request = el.requestFullscreen || el.webkitRequestFullscreen;
+            if (request) {
+              Promise.resolve(request.call(el)).catch(() => {});
+            }
+          }
+        } catch (err) {
+          // Ignore fullscreen API errors when disallowed.
+        }
+        continue;
+      }
     }
 
     console.debug('running scene unhandled', op);
@@ -694,6 +744,7 @@ loaderElement.addEventListener(gameloader.events.prepare, (ev) => {
     }
     document.body.classList.remove('loading');  // hide dots
     control.send({type: 'ready'});
+    control.send({type: 'fullscreen', payload: isDocumentFullscreen()});
     window.dispatchEvent(new CustomEvent('entrypoint-route', {detail: route}));
 
     // Go into fullscreen mode on Android, and control orientation lock.

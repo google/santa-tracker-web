@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Elige un cuerpo para tu elfo"
 	},
+	"elfexpress_cat_books": {
+		"message": "Libros"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Peluches"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Deportes"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Golosinas"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehículos"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfo vestido de azul"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfo vestido de verde"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfo vestido de naranja"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfo vestido de morado"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfo vestido de rojo"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfo vestido de amarillo"
+	},
+	"elfexpress_phew": {
+		"message": "¡Uf!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Elige tu elfo"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Saltar tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Trineo {current} de {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "¡Vaya tormenta hay ahí fuera!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Último trineo. Está nevando mucho ahí fuera."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Trineo listo. {done} de {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "¡Enhorabuena! ¡Has ayudado a envolver todos los regalos!"
+	},
+	"elfexpress_start": {
+		"message": "Iniciar turno"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Atrapa los juguetes y toca el conducto correspondiente para enviarlos a que los envuelvan.\n¡Puedes llevar dos juguetes a la vez!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Toca la pantalla para continuar"
+	},
+	"elfexpress_tut_miss": {
+		"message": "A veces no llegarás a tiempo o meterás un juguete en el conducto equivocado. Los juguetes que se te escapen irán al reciclador."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "¡Cuidado con las bolas de nieve! Te ralentizan."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "¡Gracias por ayudar a los elfos a envolver los regalos!"
+	},
+	"elfexpress_win_big": {
+		"message": "FELICES FIESTAS"
+	},
+	"elfexpress_win_small": {
+		"message": "¡Todos los regalos están listos para repartirlos!"
+	},
 	"elves": {
 		"message": "Elfos"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingüino atraparregalos"
 	},
+	"scene_elfexpress": {
+		"message": "Elf Express"
+	},
 	"scene_elfmaker": {
 		"message": "Crea un elfo"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elfo propulsado"
+	},
+	"scene_jollyobby": {
+		"message": "Felices obstáculos"
 	},
 	"scene_latlong": {
 		"message": "Regalos a domicilio"
@@ -4911,7 +4998,7 @@
 		"message": "Bulgaria"
 	},
 	"trivia_hard_012_answer2": {
-		"message": "Macedonia"
+		"message": "Macedonia del Norte"
 	},
 	"trivia_hard_013": {
 		"message": "¿Qué país no limita con el mar del Norte?"
@@ -7071,7 +7158,7 @@
 		"message": "Alemania"
 	},
 	"trivia_medium_087_answer2": {
-		"message": "Macedonia"
+		"message": "Macedonia del Norte"
 	},
 	"trivia_medium_088": {
 		"message": "¿En qué país se encuentra la ciudad de Estambul, considerada un lugar de encuentro de las culturas orientales y occidentales?"

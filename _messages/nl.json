@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Kies een elfenlichaam"
 	},
+	"elfexpress_cat_books": {
+		"message": "Boeken"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pluche"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Snoep"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Voertuigen"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf in het blauw"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf in het groen"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf in het oranje"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf in het paars"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf in het rood"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf in het geel"
+	},
+	"elfexpress_phew": {
+		"message": "Zo!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Kies je elf"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Training overslaan"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Slee {current} van {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wauw, wat een storm daarbuiten!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Laatste slee. Het sneeuwt hard buiten."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Slee weg. {done} van {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Gefeliciteerd! Je hebt geholpen alle cadeaus in te pakken."
+	},
+	"elfexpress_start": {
+		"message": "De shift starten"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Vang het speelgoed en tik op de juiste glijbaan om het te laten inpakken.\nJe kunt 2 cadeaus tegelijk dragen."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tik ergens om door te gaan"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Soms ben je niet op tijd of doe je een speeltje in de verkeerde koker. Gemist speelgoed gaat naar de recyclingbak."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Pas op voor sneeuwballen! Ze vertragen je."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Bedankt dat je de elfen helpt met cadeautjes inpakken."
+	},
+	"elfexpress_win_big": {
+		"message": "FIJNE FEESTDAGEN"
+	},
+	"elfexpress_win_small": {
+		"message": "Alle cadeaus zijn klaar voor bezorging."
+	},
 	"elves": {
 		"message": "Elfen"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Klunen met pinguïns"
 	},
+	"scene_elfexpress": {
+		"message": "Elfenexpress"
+	},
 	"scene_elfmaker": {
 		"message": "Maak je eigen elf"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf-jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Vrolijke hindernisbaan"
 	},
 	"scene_latlong": {
 		"message": "Cadeautjes bezorgen"

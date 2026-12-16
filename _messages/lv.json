@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Izvēlieties rūķīša ķermeni"
 	},
+	"elfexpress_cat_books": {
+		"message": "Grāmatas"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Rotaļlāči"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sports"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Kārumi"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Mašīnas"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfs zilā tērpā"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfs zaļā tērpā"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfs oranžā tērpā"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfs violetā tērpā"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfs sarkanā tērpā"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfs dzeltenā tērpā"
+	},
+	"elfexpress_phew": {
+		"message": "Sanāca!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Izvēlieties savu elfu"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Izlaist mācības"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{current}. kamanas no {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Oho, ārā nu gan ir vētra!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Pēdējās kamanas. Ārā stipri snieg."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Kamanas dodas ceļā. {done}. no {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Apsveicam! Jūs palīdzējāt iesaiņot visas dāvanas!"
+	},
+	"elfexpress_start": {
+		"message": "Sākt maiņu"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Noķeriet rotaļlietas un pēc tam pieskarieties atbilstošajai teknei, lai nosūtītu tās iesaiņošanai.\nVienlaikus varat nest divas rotaļlietas!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Lai turpinātu, pieskarieties jebkur"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Var gadīties, ka nepaspēsiet laikā vai iemetīsiet rotaļlietu nepareizajā teknē. Nepaņemtās rotaļlietas nonāk pārstrādes tvertnē."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Uzmanieties no sniega pikām! Tās palēnina darbu."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Paldies, ka palīdzat elfiem iesaiņot dāvanas!"
+	},
+	"elfexpress_win_big": {
+		"message": "PRIECĪGUS SVĒTKUS!"
+	},
+	"elfexpress_win_small": {
+		"message": "Visas dāvanas ir gatavas piegādei!"
+	},
 	"elves": {
 		"message": "Rūķīši"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvīna skrējiens"
 	},
+	"scene_elfexpress": {
+		"message": "Elfu ekspresis"
+	},
 	"scene_elfmaker": {
 		"message": "Rūķīšu veidotājs"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Spēle Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Līksmā šķēršļu josla"
 	},
 	"scene_latlong": {
 		"message": "Dāvanu piegāde"
@@ -4584,7 +4671,7 @@
 		"message": "Brazīlija"
 	},
 	"trivia_beginner_082_answer1": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"trivia_beginner_082_answer2": {
 		"message": "Vjetnama"
@@ -4923,7 +5010,7 @@
 		"message": "Dānija"
 	},
 	"trivia_hard_013_answer2": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"trivia_hard_014": {
 		"message": "Kura valsts nerobežojas ar Melno jūru?"
@@ -5187,7 +5274,7 @@
 		"message": "Turcija"
 	},
 	"trivia_hard_035_answer2": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"trivia_hard_036": {
 		"message": "Kurš tuksnesis plešas starp Pekinu un Ulanbatoru?"
@@ -6408,7 +6495,7 @@
 		"message": "Norvēģija"
 	},
 	"trivia_medium_032_answer1": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"trivia_medium_032_answer2": {
 		"message": "Šrilanka"
@@ -6672,7 +6759,7 @@
 		"message": "Islande"
 	},
 	"trivia_medium_054_answer1": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"trivia_medium_054_answer2": {
 		"message": "Polija"
@@ -7245,10 +7332,10 @@
 		"message": "Uganda"
 	},
 	"uk_country_name": {
-		"message": "Lielbritānija"
+		"message": "Apvienotā Karaliste"
 	},
 	"uk_tradition": {
-		"message": "Lielbritānijā svētku dalībnieki neatkarīgi no vecuma pie vakariņu galda šauj plaukšķenes. Tās ir krāsainā papīrā ietītas caurules ar aukliņām abos galos. Paraujot aukliņas, caurule ar skaļu blīkšķi pārplīst. Tajā ir papīra cepures, rotaļlietas, joki un balvas, kas sniedz prieku Ziemassvētku vakarā."
+		"message": "Apvienotajā Karalistē svētku dalībnieki neatkarīgi no vecuma pie vakariņu galda šauj plaukšķenes. Tās ir krāsainā papīrā ietītas caurules ar aukliņām abos galos. Paraujot aukliņas, caurule ar skaļu blīkšķi pārplīst. Tajā ir papīra cepures, rotaļlietas, joki un balvas, kas sniedz prieku Ziemassvētku vakarā."
 	},
 	"underconstruction": {
 		"message": "Notiek remontdarbi"

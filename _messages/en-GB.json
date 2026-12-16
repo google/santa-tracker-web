@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Choose an elf body"
 	},
+	"elfexpress_cat_books": {
+		"message": "Books"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Soft toys"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sports"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Treats"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vehicles"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf in blue"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf in green"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf in orange"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf in purple"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf in red"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf in yellow"
+	},
+	"elfexpress_phew": {
+		"message": "Phew!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Pick your elf"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Skip tutorial"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sleigh {current} of {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Wow, what a storm out there!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Last sleigh. It's snowing hard out there."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sleigh away. {done} of {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Congratulations! You've helped wrap all the gifts!"
+	},
+	"elfexpress_start": {
+		"message": "Start the shift"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Catch the toys, then tap the matching chute to send them off to get wrapped.\nYou can carry two toys at a time!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tap anywhere to continue"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Sometimes you won't make it in time, or you'll put a toy in the wrong chute. Missed toys go to the recycler."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Watch out for snowballs! They slow you down."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Thanks for helping the elves wrap presents!"
+	},
+	"elfexpress_win_big": {
+		"message": "HAPPY HOLIDAYS"
+	},
+	"elfexpress_win_small": {
+		"message": "All the gifts are ready to go!"
+	},
 	"elves": {
 		"message": "Elves"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Penguin Dash"
 	},
+	"scene_elfexpress": {
+		"message": "Elf Express"
+	},
 	"scene_elfmaker": {
 		"message": "Elf Maker"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Elf Jetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Jolly Obby"
 	},
 	"scene_latlong": {
 		"message": "Present Delivery"

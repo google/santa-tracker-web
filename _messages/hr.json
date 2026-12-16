@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Odaberi lik vilenjaka"
 	},
+	"elfexpress_cat_books": {
+		"message": "Knjige"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Plišanci"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Poslastice"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Vozila"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Vilenjak u plavom"
+	},
+	"elfexpress_elf_green": {
+		"message": "Vilenjak u zelenom"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Vilenjak u narančastom"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Vilenjak u ljubičastom"
+	},
+	"elfexpress_elf_red": {
+		"message": "Vilenjak u crvenom"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Vilenjak u žutom"
+	},
+	"elfexpress_phew": {
+		"message": "Jupi!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Odaberite vilenjaka"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Preskoči vodič"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Saonice {current} od {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Vau, kakva oluja!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Posljednje saonice. Vani jako sniježi."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Saonice su otišle. {done} od {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Čestitamo! Pomogli ste zamotati sve darove!"
+	},
+	"elfexpress_start": {
+		"message": "Započni smjenu"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Uhvatite igračke, a zatim dodirnite odgovarajući žlijeb da biste ih poslali na zamatanje.\nMožete nositi dvije igračke odjednom!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Dodirnite bilo gdje za nastavak"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Ponekad nećete stići na vrijeme ili ćete staviti igračku u pogrešan žlijeb. Propuštene igračke idu u recikliranje."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Pazite na grude! Usporavaju vas."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Hvala što pomažete vilenjacima zamotati darove!"
+	},
+	"elfexpress_win_big": {
+		"message": "SRETNI BLAGDANI"
+	},
+	"elfexpress_win_small": {
+		"message": "Svi su darovi spremni!"
+	},
 	"elves": {
 		"message": "Vilenjaci"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Utrka pingvina"
 	},
+	"scene_elfexpress": {
+		"message": "Vilenjački ekspres"
+	},
 	"scene_elfmaker": {
 		"message": "Tvorac vilenjaka"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Vilenjački mlazni ruksak"
+	},
+	"scene_jollyobby": {
+		"message": "Veseli poligon"
 	},
 	"scene_latlong": {
 		"message": "Isporuka darova"

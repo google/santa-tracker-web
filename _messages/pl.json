@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Wybierz typ ciała elfa"
 	},
+	"elfexpress_cat_books": {
+		"message": "Książki"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pluszaki"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Smakołyki"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Pojazdy"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elf w niebieskim stroju"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elf w zielonym stroju"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elf w pomarańczowym stroju"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elf w fioletowym stroju"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elf w czerwonym stroju"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elf w żółtym stroju"
+	},
+	"elfexpress_phew": {
+		"message": "Uff!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Wybierz elfa"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Pomiń samouczek"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Sanie {current} z {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Ależ tam szaleje burza!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Ostatni kurs. Na dworze strasznie sypie."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Sanie odjechały. {done} z {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Gratulacje! Udało Ci się spakować wszystkie prezenty."
+	},
+	"elfexpress_start": {
+		"message": "Zacznij zmianę"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Łap zabawki, a potem dotykaj odpowiednich otworów, aby wysłać zabawki do pakowania.\nMożesz przenosić po 2 naraz!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Dotknij ekranu, aby kontynuować"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Może się zdarzyć, że nie zdążysz na czas albo wrzucisz zabawkę do niewłaściwego otworu. Zabawki, których nie złapiesz, trafią do recyklingu."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Uważaj na śnieżki! Spowalniają Cię."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Dzięki za pomaganie elfom w pakowaniu prezentów!"
+	},
+	"elfexpress_win_big": {
+		"message": "WESOŁYCH ŚWIĄT"
+	},
+	"elfexpress_win_small": {
+		"message": "Wszystkie prezenty są gotowe do doręczenia."
+	},
 	"elves": {
 		"message": "Elfy"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingwini bieg"
 	},
+	"scene_elfexpress": {
+		"message": "Ekspres elfów"
+	},
 	"scene_elfmaker": {
 		"message": "Kreator elfów"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Odrzutowy plecak elfów"
+	},
+	"scene_jollyobby": {
+		"message": "Świąteczny tor przeszkód"
 	},
 	"scene_latlong": {
 		"message": "Dostarczanie prezentów"

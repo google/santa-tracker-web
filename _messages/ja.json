@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "妖精の体を選ぼう"
 	},
+	"elfexpress_cat_books": {
+		"message": "本"
+	},
+	"elfexpress_cat_plush": {
+		"message": "ぬいぐるみ"
+	},
+	"elfexpress_cat_sports": {
+		"message": "スポーツ"
+	},
+	"elfexpress_cat_treats": {
+		"message": "お菓子"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "乗り物"
+	},
+	"elfexpress_elf_blue": {
+		"message": "青色のエルフ"
+	},
+	"elfexpress_elf_green": {
+		"message": "緑色のエルフ"
+	},
+	"elfexpress_elf_orange": {
+		"message": "オレンジ色のエルフ"
+	},
+	"elfexpress_elf_purple": {
+		"message": "紫色のエルフ"
+	},
+	"elfexpress_elf_red": {
+		"message": "赤色のエルフ"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "黄色のエルフ"
+	},
+	"elfexpress_phew": {
+		"message": "ふう！"
+	},
+	"elfexpress_pick_elf": {
+		"message": "エルフを選ぼう"
+	},
+	"elfexpress_skip_tut": {
+		"message": "チュートリアルをスキップ"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "そり {current}/{total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "うわあ、すごいあらしだ！"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "最後のそりだ。外は大雪。"
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "そりが出発したよ。{done}/{total} 回目。"
+	},
+	"elfexpress_sr_win": {
+		"message": "おめでとうございます！ラッピングがすべて終わりました。"
+	},
+	"elfexpress_start": {
+		"message": "シフトを開始"
+	},
+	"elfexpress_tut_catch": {
+		"message": "おもちゃをキャッチしたら、同じ色のシュートをタップして、ラッピングしよう。\nおもちゃは一度に 2 つまで運べるよ！"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "続行するには画面をタップ"
+	},
+	"elfexpress_tut_miss": {
+		"message": "間に合わなかったおもちゃや、間違ったシュートに入れたおもちゃは、リサイクルされます。"
+	},
+	"elfexpress_tut_snowball": {
+		"message": "雪玉に気をつけて！動きが遅くなるよ。"
+	},
+	"elfexpress_tut_welcome": {
+		"message": "ギフトのラッピングを手伝ってくれてありがとう！"
+	},
+	"elfexpress_win_big": {
+		"message": "楽しいホリデー シーズンを！"
+	},
+	"elfexpress_win_small": {
+		"message": "すべてのギフトの準備ができました。"
+	},
 	"elves": {
 		"message": "エルフ"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "ペンギン ダッシュ"
 	},
+	"scene_elfexpress": {
+		"message": "エルフ エクスプレス"
+	},
 	"scene_elfmaker": {
 		"message": "妖精メーカー"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "ジェットパック"
+	},
+	"scene_jollyobby": {
+		"message": "ジョリー オビー"
 	},
 	"scene_latlong": {
 		"message": "プレゼント配り"

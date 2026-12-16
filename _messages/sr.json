@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Изабери тело вилењака"
 	},
+	"elfexpress_cat_books": {
+		"message": "Књиге"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Плишане"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Спорт"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Посластице"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Возила"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Вилењак у плавом"
+	},
+	"elfexpress_elf_green": {
+		"message": "Вилењак у зеленом"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Вилењак у наранџастом"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Вилењак у љубичастом"
+	},
+	"elfexpress_elf_red": {
+		"message": "Вилењак у црвеном"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Вилењак у жутом"
+	},
+	"elfexpress_phew": {
+		"message": "Коначно!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Изаберите вилењака"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Прескочи водич"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{current}. санке од {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Вау, каква олуја напољу!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Последње санке. Напољу баш пада снег."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Санке су отишле. {done}. од {total}"
+	},
+	"elfexpress_sr_win": {
+		"message": "Честитамо! Помогли сте да се упакују сви поклони!"
+	},
+	"elfexpress_start": {
+		"message": "Започни смену"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Ухватите играчке, па додирните одговарајући отвор да бисте их послали на паковање.\nМожете да носите две играчке истовремено."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Додирните било где да бисте наставили"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Понекад нећете стићи на време или ћете ставити играчку у погрешан отвор. Погрешно стављене играчке иду у рециклажу."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Пазите се грудви! Оне вас успоравају."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Хвала што помажете вилењацима да упакују поклоне."
+	},
+	"elfexpress_win_big": {
+		"message": "СРЕЋНИ ПРАЗНИЦИ"
+	},
+	"elfexpress_win_small": {
+		"message": "Сви поклони су спремни за испоруку!"
+	},
 	"elves": {
 		"message": "Вилењаци"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Пингвинација"
 	},
+	"scene_elfexpress": {
+		"message": "Вилењачки експрес"
+	},
 	"scene_elfmaker": {
 		"message": "Вилинкрој"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Вилински ракетни ранац"
+	},
+	"scene_jollyobby": {
+		"message": "Весели полигон"
 	},
 	"scene_latlong": {
 		"message": "Испорука поклона"

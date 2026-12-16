@@ -60,6 +60,7 @@ class ModvilTrackerElement extends LitElement {
       _focusOnSanta: {type: Boolean},
       _stops: {type: Array},
       _temporaryDestination: {type: Object},
+      fullscreen: {type: Boolean, reflect: true},
       trackerOffset: {type: Number, attribute: 'tracker-offset'},
       // nb. _details isn't here as it changes only based on now/destinations
     };
@@ -82,12 +83,14 @@ class ModvilTrackerElement extends LitElement {
     this._duringMapChange = false;
     this._duringResize = false;
     this._width = 0;
+    this.fullscreen = false;
 
     this._mapNode = document.createElement('div');
     this._mapNode.classList.add('map');
     this._santaNode = document.createElement('santa-santa');
     this._infoNode = document.createElement('div');  // until replaced later
     this._photosNode = document.createElement('div');  // until replaced later
+    this._mailboxNode = null;
 
     this._preparePromise = this.prepareMaps().then(() => {
       this._ready = true;
@@ -124,6 +127,29 @@ class ModvilTrackerElement extends LitElement {
       this._duringResize = false;
       this._width = window.innerWidth;
     });
+  }
+
+  _recenterAfterLayout() {
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        if (this._infoNode && this._infoOffsetNode) {
+          const bounds = this._infoNode.getBoundingClientRect();
+          this._infoOffsetNode.style.height = `${bounds.height}px`;
+        }
+        if (this._ready && this._focusOnSanta && this._santaOverlay && this._details) {
+          let offset = this._details.stop ? 1 : 0;
+          if (this._details.home) {
+            offset = -10;
+          }
+          this._setLocation(this._santaOverlay.position, offset);
+        }
+      });
+    });
+  }
+
+  _onFullscreenClick() {
+    gtag('event', 'tracker', {action: 'click', label: this.fullscreen ? 'exitFullscreen' : 'enterFullscreen'});
+    this.dispatchEvent(new CustomEvent('toggle-fullscreen'));
   }
 
   connectedCallback() {
@@ -255,8 +281,11 @@ class ModvilTrackerElement extends LitElement {
 
   _onMarkerClick(id) {
     gtag('event', 'tracker', {action: 'click', label: 'marker'});
-    if (this.width <= 600) {
-      return;  // ignore click, mobile UI
+    if (this._mailboxNode) {
+      this._mailboxNode.openForStop(id);
+    }
+    if (this._width <= 600) {
+      return;  // ignore map refocus on mobile UI
     }
 
     const cand = this._dataManager.stop(id);
@@ -371,7 +400,19 @@ class ModvilTrackerElement extends LitElement {
     </div>
   </div>
   <div class="buttons">
-    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops}></modvil-tracker-mailbox>
+    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops} .fullscreen=${this.fullscreen}></modvil-tracker-mailbox>
+    <santa-button
+      class="fullscreen-btn"
+      color="green"
+      aria-label=${_msg`fullscreen`}
+      aria-pressed=${this.fullscreen ? 'true' : 'false'}
+      title=${_msg`fullscreen`}
+      @click=${this._onFullscreenClick}
+    >
+      ${this.fullscreen
+        ? html`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/></svg>`
+        : html`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>`}
+    </santa-button>
     <santa-button aria-label=${_msg`tracker_track`} color="green" class=${this._focusOnSanta ? 'gone' : ''} @click=${this._onFocusSantaClick}>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 257.22 139.5"><defs><style>.cls-1,.cls-3{fill:#fff;}.cls-1,.cls-4{stroke:#f9f9f9;stroke-miterlimit:10;}.cls-2{fill:#e53935;}.cls-4{fill:none;}</style></defs><title>hat_santa</title><g id="Layer_2" data-name="Layer 2"><g id="ART"><path class="cls-1" d="M55.9,28.21A27.7,27.7,0,1,1,28.21.5,27.69,27.69,0,0,1,55.9,28.21Z"/><path class="cls-2" d="M68.45,28.2l-1,0V139H242.87C242.87,77.8,164.78,28.2,68.45,28.2Z"/><rect class="cls-3" x="44.36" y="83.6" width="212.36" height="55.4" rx="16.37" ry="16.37"/><rect class="cls-4" x="44.36" y="83.6" width="212.36" height="55.4" rx="16.37" ry="16.37"/></g></g></svg>
     </santa-button>
@@ -384,6 +425,14 @@ class ModvilTrackerElement extends LitElement {
   firstUpdated() {
     this._infoNode = this.renderRoot.querySelector('.info') || this._infoOffsetNode;
     this._photosNode = this.renderRoot.querySelector('modvil-tracker-photos') || this._photosNode;
+    this._mailboxNode = this.renderRoot.querySelector('modvil-tracker-mailbox');
+  }
+
+  updated(changedProperties) {
+    super.updated(changedProperties);
+    if (changedProperties.has('fullscreen') && changedProperties.get('fullscreen') !== undefined) {
+      this._recenterAfterLayout();
+    }
   }
 
   _onFocusSantaClick() {

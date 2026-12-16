@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Vælg en nissekrop"
 	},
+	"elfexpress_cat_books": {
+		"message": "Bøger"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Bamser"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sport"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Slik"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Køretøjer"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Nisse i blåt tøj"
+	},
+	"elfexpress_elf_green": {
+		"message": "Nisse i grønt tøj"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Nisse i orange tøj"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Nisse i lilla tøj"
+	},
+	"elfexpress_elf_red": {
+		"message": "Nisse i rødt tøj"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Nisse i gult tøj"
+	},
+	"elfexpress_phew": {
+		"message": "Pyha!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Vælg din nisse"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Spring vejledning over"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "Slæde {current} af {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Sikke en snestorm!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Den allersidste slæde. Det sner kraftigt udenfor."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Kanen er fløjet. {done} af {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Tillykke! Du har hjulpet med at pakke alle gaverne ind."
+	},
+	"elfexpress_start": {
+		"message": "Kom i gang med arbejdet"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Grib legetøjet, og tryk derefter på den matchende sliske for at sende det til indpakning.\nDu kan bære to stykker legetøj ad gangen."
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Tryk hvor som helst for at fortsætte"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Nogle gange når du det ikke i tide, eller også får du lagt et stykke legetøj i den forkerte sliske. Forkert placeret legetøj genanvendes."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Pas på snebolde! De forsinker dig."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Tak, fordi du hjalp nisserne med at pakke gaver ind."
+	},
+	"elfexpress_win_big": {
+		"message": "GLÆDELIG JUL!"
+	},
+	"elfexpress_win_small": {
+		"message": "Alle gaverne er klar!"
+	},
 	"elves": {
 		"message": "Nisser"
 	},
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvin med fart på"
 	},
+	"scene_elfexpress": {
+		"message": "Nisseekspressen"
+	},
 	"scene_elfmaker": {
 		"message": "Lav en nisse"
 	},
@@ -1747,6 +1831,9 @@
 	},
 	"scene_jetpack": {
 		"message": "Nissejetpack"
+	},
+	"scene_jollyobby": {
+		"message": "Julebanen"
 	},
 	"scene_latlong": {
 		"message": "Levering af julegaver"

@@ -35,35 +35,88 @@ function postmarkDate(day) {
 }
 
 /**
+ * Formats Santa's flight month and day in natural locale order (e.g. "Dec 24", "24 déc.", "12月24日")
+ * for the quiet footer on note-only fallback cards.
+ * @param {number} day
+ * @return {string}
+ */
+function formatNoteDate(day) {
+  const lang = document.documentElement.lang || undefined;
+  const date = new Date(Date.UTC(new Date().getUTCFullYear(), 11, day));
+  return new Intl.DateTimeFormat(lang, {
+    timeZone: 'UTC',
+    month: 'short',
+    day: 'numeric',
+  }).format(date);
+}
+
+/**
+ * Computes CSS custom properties so longer notes or expanded translations fit naturally on the
+ * cardstock without clipping the next-stop line or signature.
+ * @param {!Object} p resolved postcard or fallback note
+ * @return {string}
+ */
+function noteSizingStyle(p) {
+  const nextLine = p.nextCity ? POSTCARD_UI_STRINGS.nextStop(p.nextCity) : '';
+  const total = (p.message || '').length + nextLine.length;
+  if (p.noteOnly) {
+    const t = Math.max(0, Math.min(1, (total - 195) / 140));
+    const size = (3.45 - t * 0.7).toFixed(2);
+    const lh = (1.5 - t * 0.12).toFixed(2);
+    const gap = (1.0 - t * 0.25).toFixed(2);
+    return `--note-size: ${size}cqw; --note-lh: ${lh}; --note-gap: ${gap}em;`;
+  }
+  const t = Math.max(0, Math.min(1, (total - 150) / 115));
+  const size = (3.55 - t * 0.9).toFixed(2);
+  const lh = (1.5 - t * 0.14).toFixed(2);
+  const gap = (1.05 - t * 0.3).toFixed(2);
+  return `--note-size: ${size}cqw; --note-lh: ${lh}; --note-gap: ${gap}em;`;
+}
+
+/**
  * Rubber-stamp postmark: the designer's ring + wavy-lines artwork (no text). All text (city on the
  * top arc, "Made with Gemini" on the bottom arc, date in the middle) is live text so it
  * localizes; nothing is baked into an image.
+ *
+ * Note: keep every SVG child element directly inside the `<svg>` literal (never inside a nested
+ * `html\`<textPath>...\`` sub-template, which lit-html parses in the HTML namespace instead of SVG).
  * @param {!Object} p resolved postcard
  */
 function renderPostmark(p) {
   const {month, day} = postmarkDate(p.postmarkDay || 24);
-  // Long city names (e.g. Petropavlovsk-Kamchatsky) would run off the top arc: scale down
-  // gently for names over ~15 chars, clamped to at least 32px so text doesn't shrink too small.
-  const cityFontSize = Math.max(
-    32,
-    Math.min(50, Math.floor(500 / (Math.max(1, p.city.length) * 0.65))),
-  );
+  const len = Math.max(1, p.city.length);
+  // Match the bottom "Made with Gemini" band height (~58-60px) for normal cities, and scale gently
+  // across a 210° upper arc for very long names (e.g. Petropavlovsk-Kamchatsky).
+  const cityFontSize =
+    len <= 13 ? 58 : Math.max(36, Math.min(56, Math.floor(560 / (len * 0.61))));
+  const cityTracking = len <= 10 ? '0.1em' : len <= 15 ? '0.05em' : '0.02em';
+  const topR = Math.round(204.5 - cityFontSize * 0.36);
+  const dx = (topR * Math.cos((15 * Math.PI) / 180)).toFixed(1);
+  const dy = (topR * Math.sin((15 * Math.PI) / 180)).toFixed(1);
+  const topPath = `M${(683.5 - Number(dx)).toFixed(1)} ${(282.5 + Number(dy)).toFixed(1)} A${topR} ${topR} 0 1 1 ${(683.5 + Number(dx)).toFixed(1)} ${(282.5 + Number(dy)).toFixed(1)}`;
+
+  const brandText = POSTCARD_UI_STRINGS.madeWithGemini();
+  const brandLen = Math.max(1, brandText.length);
+  const brandFontSize =
+    brandLen <= 16 ? 60 : Math.max(36, Math.floor((60 * 16) / brandLen));
+  const botR = Math.round(205.5 + brandFontSize * 0.36);
+  const botPath = `M${683.5 - botR} 282.5 a${botR} ${botR} 0 0 0 ${botR * 2} 0`;
   return html`
     <svg class="postmark" viewBox="0 0 965 562" aria-hidden="true">
       <defs>
-        <!-- Ring centre (683, 281) and radii are measured from postcard_postmark.png. -->
-        <path id="pm-top" d="M499 281 a184 184 0 0 1 368 0" />
-        <path id="pm-bottom" d="M455 281 a228 228 0 0 0 456 0" />
+        <!-- Ring centre (683.5, 282.5) and band radii (161..247) measured from postcard_postmark.png. -->
+        <path id="pm-top" d=${topPath} />
+        <path id="pm-bottom" d=${botPath} />
       </defs>
       <image href=${POSTCARD_SHARED_ASSETS.postmarkUrl} width="965" height="562" />
-      <text class="pm-arc" style="font-size: ${cityFontSize}px">
+      <text class="pm-arc" style="font-size: ${cityFontSize}px; letter-spacing: ${cityTracking}">
         <textPath href="#pm-top" startOffset="50%" text-anchor="middle">${p.city}</textPath>
       </text>
-      <text class="pm-arc pm-brand">
-        <textPath href="#pm-bottom" startOffset="50%" text-anchor="middle">${POSTCARD_UI_STRINGS.madeWithGemini()}</textPath>
+      <text class="pm-arc pm-brand" style="font-size: ${brandFontSize}px">
+        <textPath href="#pm-bottom" startOffset="50%" text-anchor="middle">${brandText}</textPath>
       </text>
-      <text class="pm-date" x="683" y="268" text-anchor="middle">${month}</text>
-      <text class="pm-date" x="683" y="345" text-anchor="middle">${day}</text>
+      <text class="pm-date pm-month" x="683.5" y="270" text-anchor="middle">${month}</text>
+      <text class="pm-date pm-day" x="683.5" y="334" text-anchor="middle">${day}</text>
     </svg>
   `;
 }
@@ -77,6 +130,7 @@ export class ModvilTrackerPostcard extends LitElement {
     return {
       postcard: {type: Object},
       flipped: {type: Boolean, reflect: true},
+      fullscreen: {type: Boolean, reflect: true},
       interactive: {type: Boolean},
       // Flip/download/share buttons under the card. Off for now: the card flips on click.
       showActions: {type: Boolean, attribute: 'show-actions'},
@@ -87,6 +141,7 @@ export class ModvilTrackerPostcard extends LitElement {
     super();
     this.postcard = null;
     this.flipped = false;
+    this.fullscreen = false;
     this.interactive = true;
     this.showActions = false;
   }
@@ -109,7 +164,7 @@ export class ModvilTrackerPostcard extends LitElement {
   }
 
   _toggleFlip(ev) {
-    if (!this.interactive) {
+    if (!this.interactive || (this.postcard && this.postcard.noteOnly)) {
       return;
     }
     if (ev) {
@@ -132,7 +187,7 @@ export class ModvilTrackerPostcard extends LitElement {
     }
     const link = document.createElement('a');
     link.href = this.postcard.frontUrl;
-    link.download = `santa-postcard-${this.postcard.id}.jpg`;
+    link.download = `santa-postcard-${this.postcard.id}.webp`;
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -160,9 +215,48 @@ export class ModvilTrackerPostcard extends LitElement {
       return html``;
     }
 
+    if (p.noteOnly) {
+      const location = [p.city, p.region].filter(Boolean).join(', ');
+      const dateLabel = formatNoteDate(p.postmarkDay || 24);
+      const footerLabel = [location, dateLabel].filter(Boolean).join(' · ');
+      return html`
+        <div class="postcard-wrapper">
+          <div class="postcard-scene note-only">
+            <div class="postcard-face postcard-back note-only-face" style=${noteSizingStyle(p)}>
+              <div class="inset-frame" aria-hidden="true"></div>
+              <div class="note-body">
+                <p class="dispatch-message">${p.message}</p>
+                <div class="note-signoff">
+                  ${p.stickerUrl
+                    ? html`<img
+                        class="note-sticker sticker-${p.stickerKind || 'santa'}"
+                        src=${p.stickerUrl}
+                        alt=""
+                        aria-hidden="true"
+                      />`
+                    : ''}
+                  <div class="note-signoff-text">
+                    ${p.nextCity
+                      ? html`<p class="dispatch-next">${POSTCARD_UI_STRINGS.nextStop(p.nextCity)}</p>`
+                      : ''}
+                    <p class="dispatch-signature">${POSTCARD_UI_STRINGS.santaSignature()}</p>
+                  </div>
+                </div>
+              </div>
+              ${footerLabel ? html`<div class="note-footer">${footerLabel}</div>` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     const flipLabel = this.flipped
       ? POSTCARD_UI_STRINGS.flipToFront()
       : POSTCARD_UI_STRINGS.flipToBack();
+
+    const imageSizes = this.fullscreen
+      ? '(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), (min-width: 2200px) min(1280px, calc(100vw - 360px)), (min-width: 1400px) min(800px, calc(100vw - 240px)), min(640px, calc(100vw - 200px))'
+      : '(max-height: 520px) calc((100vh - 96px) * 4 / 3), (max-width: 600px) calc(100vw - 44px), min(640px, calc(100vw - 200px))';
 
     return html`
       <div class="postcard-wrapper">
@@ -177,7 +271,9 @@ export class ModvilTrackerPostcard extends LitElement {
           <div class="postcard-face postcard-front" ?inert=${this.flipped}>
             <img
               class="front-illustration"
-              src=${p.frontUrl}
+              src=${p.frontSmallUrl || p.frontUrl}
+              srcset=${p.frontSmallUrl ? `${p.frontSmallUrl} 1200w, ${p.frontUrl} 2400w` : ''}
+              sizes=${imageSizes}
               alt="${p.city}, ${p.region}"
               loading="lazy"
             />
@@ -189,9 +285,13 @@ export class ModvilTrackerPostcard extends LitElement {
             </div>
           </div>
 
-          <div class="postcard-face postcard-back" ?inert=${!this.flipped}>
+          <div
+            class="postcard-face postcard-back"
+            style=${noteSizingStyle(p)}
+            ?inert=${!this.flipped}
+          >
+            <div class="inset-frame" aria-hidden="true"></div>
             <div class="back-left">
-              <h3 class="journal-title">${POSTCARD_UI_STRINGS.journalTitle()}</h3>
               <p class="dispatch-message">${p.message}</p>
               ${p.nextCity
                 ? html`<p class="dispatch-next">${POSTCARD_UI_STRINGS.nextStop(p.nextCity)}</p>`
@@ -208,12 +308,11 @@ export class ModvilTrackerPostcard extends LitElement {
               </div>
               ${renderPostmark(p)}
               <div class="address">
-                <div class="address-line">${POSTCARD_UI_STRINGS.recipientName()}</div>
-                <div class="address-line">${POSTCARD_UI_STRINGS.recipientStreet()}</div>
-                <div class="address-line">${POSTCARD_UI_STRINGS.recipientCity()}</div>
-                <div class="address-line"></div>
+                <div class="address-line"><span>${POSTCARD_UI_STRINGS.recipientName()}</span></div>
+                <div class="address-line"><span>${POSTCARD_UI_STRINGS.recipientStreet()}</span></div>
+                <div class="address-line"><span>${POSTCARD_UI_STRINGS.recipientCity()}</span></div>
+                <div class="address-line" aria-hidden="true"></div>
               </div>
-              <div class="back-footer">${[p.city, p.region].filter(Boolean).join(', ')}</div>
             </div>
           </div>
         </div>

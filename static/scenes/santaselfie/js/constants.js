@@ -43,7 +43,13 @@ app.Constants = {
 
   NEAR_SANTA_DIM: 230,
 
-  // Serialization constants
-  ENCODER: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'.split(''),
+  // Decorations are shown this much smaller than their images, on the beard and on the cursor.
+  DECORATION_SCALE: 0.8,
+
+  // The colour the custom spray starts with, and the most custom colours a beard can hold
+  // while keeping every point state within the URL encoding's 1378-state limit.
+  DEFAULT_CUSTOM_COLOR: 'a0522d',
+  MAX_CUSTOM_COLORS: 12,
+
   INTERACTION_URL_DELAY: 250,
 };

@@ -120,6 +120,10 @@ const sceneApi = (function() {
         target.dispatchEvent(new CustomEvent('data', {detail: payload}));
         return true;
 
+      case 'fullscreen':
+        target.dispatchEvent(new CustomEvent('fullscreen', {detail: Boolean(payload)}));
+        return true;
+
       case 'pause':
       case 'resume':
       case 'restart':
@@ -156,6 +160,7 @@ const sceneApi = (function() {
     'tutorialQueue': true,
     'tutorialDismiss': true,
     'focusOnMenu': true,
+    'toggleFullscreen': false,
     'gtag': true,
     'play': true,
     'data': false,

@@ -14,6 +14,7 @@
  * limitations under the License.
  */
 
+const fs = require('fs');
 const glob = require('glob');
 
 /**
@@ -28,7 +29,6 @@ const glob = require('glob');
  */
 module.exports = (...req) => {
   const out = new Set();
-  const options = {mark: true};
 
   for (let cand of req) {
     const negate = cand[0] === '!';
@@ -36,7 +36,7 @@ module.exports = (...req) => {
       cand = cand.substr(1);
     }
 
-    const result = glob.sync(cand, options);
+    const result = glob.sync(cand);
     if (!result.length && !glob.hasMagic(cand)) {
       throw new Error(`couldn't match file: ${cand}`);
     }
@@ -46,6 +46,12 @@ module.exports = (...req) => {
     }
   }
 
-  // filter out directories
-  return [...out].filter((cand) => !cand.endsWith('/'));
+  // Filter out directories (including symlinks to directories).
+  return [...out].filter((cand) => {
+    try {
+      return !fs.statSync(cand).isDirectory();
+    } catch (err) {
+      return true;
+    }
+  });
 };
