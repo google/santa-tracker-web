@@ -38,11 +38,13 @@ export class ModvilTrackerMailbox extends LitElement {
     return {
       destinations: {type: Array},
       stops: {type: Array},
+      atStop: {type: Boolean},
       open: {type: Boolean, reflect: true},
       fullscreen: {type: Boolean, reflect: true},
+      originProvider: {type: Object},
       _selectedIndex: {type: Number},
       _flyInPostcard: {type: Object},
-      _unreadCount: {type: Number},
+      _receiving: {type: Boolean},
       _flipped: {type: Boolean},
       _fallbackNote: {type: Object},
       _liveAnnouncement: {type: String},
@@ -53,12 +55,20 @@ export class ModvilTrackerMailbox extends LitElement {
     super();
     this.destinations = [];
     this.stops = [];
+    this.atStop = false;
     this.open = false;
     this.fullscreen = false;
+    this.originProvider = null;
     this._selectedIndex = 0;
     this._flyInPostcard = null;
-    this._unreadCount = 0;
+    this._receiving = false;
+    this._arrivalDelayTimer = 0;
+    this._flyInTimer = 0;
+    this._receivingTimer = 0;
+    this._flyInHovered = false;
+    this._flyInLeaving = false;
     this._lastSeenStopId = null;
+    this._shownStopId = null;
     this._flipped = false;  // whether the carousel card shows its back (mirrors the postcard)
     this._fallbackNote = null;  // note-only card shown when clicking a visited stop without a postcard
     this._fallbackDestIndex = -1;
@@ -86,60 +96,223 @@ export class ModvilTrackerMailbox extends LitElement {
   }
 
   updated(changedProps) {
-    if (changedProps.has('stops') && this.stops && this.stops.length) {
+    if (
+      (changedProps.has('stops') || changedProps.has('atStop') || changedProps.has('destinations')) &&
+      this.stops &&
+      this.stops.length
+    ) {
       const latestStopId = this.stops[this.stops.length - 1];
-      if (this._lastSeenStopId && latestStopId !== this._lastSeenStopId) {
+      const isNewArrival = Boolean(
+        this._lastSeenStopId &&
+        latestStopId !== this._lastSeenStopId &&
+        !(this._lastSeenStopId === 'takeoff' && this.stops.length > 2)
+      );
+      if (this.atStop && latestStopId !== this._shownStopId) {
         const destObj = (this.destinations || []).find((d) => d.id === latestStopId);
         const newCard = getPostcardForDestination(destObj);
         if (newCard) {
-          this._triggerFlyIn(newCard);
+          this._shownStopId = latestStopId;
+          // Wait 5s after Santa lands (like it takes him time to write the postcard);
+          // when joining mid-stop, just pause briefly for the map to settle.
+          this._scheduleArrivalFlyIn(newCard, isNewArrival ? 5000 : 600);
         }
       }
       this._lastSeenStopId = latestStopId;
     }
+
+    // Cancel any pending arrival delay or tuck the showcase into the mailbox once Santa takes off.
+    if (changedProps.has('atStop') && !this.atStop) {
+      if (this._arrivalDelayTimer) {
+        window.clearTimeout(this._arrivalDelayTimer);
+        this._arrivalDelayTimer = 0;
+      }
+      if (this._flyInPostcard && !this._flyInLeaving && !this._flyInHovered) {
+        this._tuckFlyInIntoMailbox();
+      }
+    }
+  }
+
+  _scheduleArrivalFlyIn(postcard, delayMs) {
+    if (this._arrivalDelayTimer) {
+      window.clearTimeout(this._arrivalDelayTimer);
+    }
+    this._arrivalDelayTimer = window.setTimeout(() => {
+      this._arrivalDelayTimer = 0;
+      if (this.atStop && !this.open && this._shownStopId === postcard.id) {
+        this._triggerFlyIn(postcard);
+      }
+    }, delayMs);
+  }
+
+  _clearFlyIn() {
+    if (this._arrivalDelayTimer) {
+      window.clearTimeout(this._arrivalDelayTimer);
+      this._arrivalDelayTimer = 0;
+    }
+    if (this._flyInTimer) {
+      window.clearTimeout(this._flyInTimer);
+      this._flyInTimer = 0;
+    }
+    if (this._receivingTimer) {
+      window.clearTimeout(this._receivingTimer);
+      this._receivingTimer = 0;
+    }
+    if (this._flyInAnimation) {
+      this._flyInAnimation.cancel();
+      this._flyInAnimation = null;
+    }
+    this._flyInPostcard = null;
+    this._flyInHovered = false;
+    this._flyInLeaving = false;
+    this._receiving = false;
+  }
+
+  _scheduleFlyInTuck(delayMs) {
+    if (this._flyInTimer) {
+      window.clearTimeout(this._flyInTimer);
+    }
+    this._flyInTimer = window.setTimeout(() => {
+      this._flyInTimer = 0;
+      if (!this._flyInHovered && this._flyInPostcard) {
+        this._tuckFlyInIntoMailbox();
+      }
+    }, delayMs);
+  }
+
+  _onFlyInMouseEnter() {
+    this._flyInHovered = true;
+    if (this._flyInTimer) {
+      window.clearTimeout(this._flyInTimer);
+      this._flyInTimer = 0;
+    }
+  }
+
+  _onFlyInMouseLeave() {
+    this._flyInHovered = false;
+    if (this._flyInPostcard && !this._flyInLeaving && !this.atStop) {
+      this._scheduleFlyInTuck(400);
+    }
+  }
+
+  _onFlyInClick() {
+    const stopId = this._flyInPostcard && this._flyInPostcard.id;
+    this._clearFlyIn();
+    if (!stopId || !this.openForStop(stopId)) {
+      this._toggleOpen();
+    }
   }
 
   async _triggerFlyIn(postcard) {
-    if (!this.open) {
-      this._unreadCount += 1;
+    if (this.open) {
+      return;  // user already has the mailbox open
     }
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      return;
-    }
+    this._clearFlyIn();
     this._flyInPostcard = postcard;
-    if (this._flyInAnimation) {
-      this._flyInAnimation.cancel();
-    }
     await this.updateComplete;
 
     const preview = this.renderRoot.querySelector('.fly-in-preview');
-    const button = this.renderRoot.querySelector('.mailbox-button');
-    if (!preview || !button) {
+    if (!preview) {
       this._flyInPostcard = null;
       return;
     }
 
-    // Fly from the viewport center to wherever the mailbox button actually is.
-    const target = button.getBoundingClientRect();
-    // Aim at the open mailbox slot (left part of the illustration).
-    const dx = target.left + target.width * 0.3 - window.innerWidth / 2;
-    const dy = target.top + target.height * 0.6 - window.innerHeight / 2;
-    const center = 'translate(-50%, -50%)';
+    const reducedMotion = Boolean(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+    if (reducedMotion) {
+      this._flyInAnimation = preview.animate(
+        [{opacity: 0}, {opacity: 1}],
+        {duration: 280, easing: 'ease-out', fill: 'forwards'}
+      );
+    } else {
+      // Launch directly from Santa's stop on the map and glide in a soft arc to open on the side.
+      const rect = preview.getBoundingClientRect();
+      const origin = typeof this.originProvider === 'function'
+        ? this.originProvider()
+        : {x: window.innerWidth / 2, y: window.innerHeight * 0.42};
+      const fromDx = origin.x - (rect.left + rect.width / 2);
+      const fromDy = origin.y - (rect.top + rect.height / 2);
+      const midDx = fromDx * 0.42;
+      const midDy = fromDy * 0.42 - 42;
+
+      this._flyInAnimation = preview.animate(
+        [
+          {
+            transform: `translate(${fromDx}px, ${fromDy}px) scale(0.1) rotate(-14deg)`,
+            opacity: 0,
+          },
+          {
+            transform: `translate(${midDx}px, ${midDy}px) scale(0.62) rotate(-4deg)`,
+            opacity: 0.96,
+            offset: 0.4,
+          },
+          {
+            transform: 'translate(0, 0) scale(1) rotate(1deg)',
+            opacity: 1,
+          },
+        ],
+        {
+          duration: 920,
+          easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
+          fill: 'forwards',
+        }
+      );
+    }
+    // Stay visible while Santa delivers presents at this stop; updated() tucks it in on takeoff.
+  }
+
+  _tuckFlyInIntoMailbox() {
+    if (this._flyInLeaving || !this._flyInPostcard) {
+      return;
+    }
+    this._flyInLeaving = true;
+    const preview = this.renderRoot.querySelector('.fly-in-preview');
+    const button = this.renderRoot.querySelector('.mailbox-button');
+    if (!preview || !button) {
+      this._clearFlyIn();
+      return;
+    }
+
+    const reducedMotion = Boolean(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+    if (reducedMotion) {
+      this._flyInAnimation = preview.animate(
+        [{opacity: 1}, {opacity: 0}],
+        {duration: 240, easing: 'ease-out', fill: 'forwards'}
+      );
+      this._flyInAnimation.onfinish = () => this._clearFlyIn();
+      return;
+    }
+
+    const src = preview.getBoundingClientRect();
+    const dst = button.getBoundingClientRect();
+    // Aim from the showcase card center into the open mailbox slot.
+    const dx = dst.left + dst.width * 0.3 - (src.left + src.width / 2);
+    const dy = dst.top + dst.height * 0.6 - (src.top + src.height / 2);
+
+    const midDx = dx * 0.45;
+    const midDy = dy * 0.45 - 18;
     this._flyInAnimation = preview.animate(
       [
-        {transform: `${center} scale(0.3) rotate(-8deg)`, opacity: 0},
-        {transform: `${center} scale(1.05) rotate(2deg)`, opacity: 1, offset: 0.18},
-        {transform: `${center} scale(1) rotate(0deg)`, opacity: 1, offset: 0.72},
-        {
-          transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(0.1) rotate(12deg)`,
-          opacity: 0,
-        },
+        {transform: 'translate(0, 0) scale(1) rotate(1deg)', opacity: 1},
+        {transform: `translate(${midDx}px, ${midDy}px) scale(0.55) rotate(6deg)`, opacity: 0.88, offset: 0.45},
+        {transform: `translate(${dx}px, ${dy}px) scale(0.1) rotate(11deg)`, opacity: 0},
       ],
-      {duration: 2100, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards'}
+      {duration: 740, easing: 'cubic-bezier(0.32, 0, 0.2, 1)', fill: 'forwards'}
     );
+    this._receivingTimer = window.setTimeout(() => {
+      this._receiving = true;
+      this._receivingTimer = window.setTimeout(() => {
+        this._receiving = false;
+        this._receivingTimer = 0;
+      }, 620);
+    }, 520);
     this._flyInAnimation.onfinish = () => {
       this._flyInPostcard = null;
       this._flyInAnimation = null;
+      this._flyInHovered = false;
+      this._flyInLeaving = false;
     };
   }
 
@@ -208,7 +381,7 @@ export class ModvilTrackerMailbox extends LitElement {
     this._fallbackNote = null;
     this._fallbackDestIndex = -1;
     if (this.open) {
-      this._unreadCount = 0;
+      this._clearFlyIn();
       this._selectedIndex = 0;
       this._flipped = false;
       this._announceCard(this.collectedPostcards[0] || null);
@@ -233,9 +406,9 @@ export class ModvilTrackerMailbox extends LitElement {
     const cards = this.collectedPostcards;
     const idx = cards.findIndex((card) => card.id === stopId);
     if (idx !== -1) {
+      this._clearFlyIn();
       this._fallbackNote = null;
       this._fallbackDestIndex = -1;
-      this._unreadCount = 0;
       this._selectedIndex = idx;
       this._flipped = false;
       this._announceCard(cards[idx]);
@@ -276,6 +449,7 @@ export class ModvilTrackerMailbox extends LitElement {
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('keydown', this._onKeyDown);
+    this._clearFlyIn();
   }
 
   _onKeyDown(ev) {
@@ -338,7 +512,6 @@ export class ModvilTrackerMailbox extends LitElement {
       }
       this._fallbackNote = null;
       this._fallbackDestIndex = -1;
-      this._unreadCount = 0;
       this._selectedIndex = targetIdx;
       this._flipped = false;
       this._announceCard(cards[targetIdx]);
@@ -475,22 +648,28 @@ export class ModvilTrackerMailbox extends LitElement {
 
     return html`
       <button
-        class="mailbox-button ${this._flyInPostcard ? 'receiving' : ''}"
+        class="mailbox-button ${this._receiving ? 'receiving' : ''}"
         aria-label=${POSTCARD_UI_STRINGS.mailboxLabel()}
         @click=${this._toggleOpen}
       >
         <img class="mailbox-icon" src=${POSTCARD_SHARED_ASSETS.mailboxUrl} alt="" width="104" height="95" />
-        ${this._unreadCount > 0
-          ? html`<span class="unread-dot">${this._unreadCount}</span>`
-          : ''}
       </button>
 
       ${this._flyInPostcard
         ? html`
-            <div class="fly-in-preview" @click=${this._toggleOpen}>
-              <img src=${this._flyInPostcard.frontSmallUrl || this._flyInPostcard.frontUrl} alt="" />
-              <span>${this._flyInPostcard.city}</span>
-            </div>
+            <button
+              type="button"
+              class="fly-in-preview"
+              aria-label=${`${this._flyInPostcard.city} — ${POSTCARD_UI_STRINGS.mailboxLabel()}`}
+              @click=${this._onFlyInClick}
+              @mouseenter=${this._onFlyInMouseEnter}
+              @mouseleave=${this._onFlyInMouseLeave}
+            >
+              <modvil-tracker-postcard
+                .postcard=${this._flyInPostcard}
+                .interactive=${false}
+              ></modvil-tracker-postcard>
+            </button>
           `
         : ''}
 

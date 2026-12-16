@@ -118,6 +118,7 @@ class ModvilTrackerElement extends LitElement {
     window.setInterval(updateNow, 1000);
 
     this._onWindowResize = this._onWindowResize.bind(this);
+    this._getSantaScreenPoint = this._getSantaScreenPoint.bind(this);
   }
 
   _onWindowResize() {
@@ -160,6 +161,20 @@ class ModvilTrackerElement extends LitElement {
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('resize', this._onWindowResize);
+  }
+
+  _getSantaScreenPoint() {
+    if (this._santaNode && !this._santaNode.hidden) {
+      const rect = this._santaNode.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        if (cx >= 0 && cx <= window.innerWidth && cy >= 0 && cy <= window.innerHeight) {
+          return {x: cx, y: cy};
+        }
+      }
+    }
+    return {x: window.innerWidth / 2, y: window.innerHeight * 0.42};
   }
 
   focusOnSanta() {
@@ -400,7 +415,7 @@ class ModvilTrackerElement extends LitElement {
     </div>
   </div>
   <div class="buttons">
-    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops} .fullscreen=${this.fullscreen}></modvil-tracker-mailbox>
+    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops} .atStop=${Boolean(this._details && this._details.stop && !this._details.home)} .fullscreen=${this.fullscreen} .originProvider=${this._getSantaScreenPoint}></modvil-tracker-mailbox>
     <santa-button
       class="fullscreen-btn"
       color="green"
