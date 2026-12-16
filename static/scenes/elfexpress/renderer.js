@@ -26,6 +26,7 @@ import {
   feetY, beltY, chuteY, carryY, STARS_BG, HILLS_BG,
   PXS, CWS, CHS, GYS, MOON_X, MOON_Y, takeoffPath, TUT, SNOWBALL_TUT_BOX, tutHole,
   msgSleighCounter, SNOWMAN_ART, SNOWMAN_ARM_ART, ELF_HAT_ART, SNOWBALL_PLAIN_ART, RUDOLPH_GEAR_ART,
+  CHUTE_BOX, CHUTE_ART, CHUTE_LOCKED_ART,
 } from './constants.js';
 import { snowmanHeight, snowmanArms, SNOWMAN_BOX, SNOWMAN_ARM_BOX, snowState, snowRollEnd } from './snowman.js';
 
@@ -63,6 +64,8 @@ export const SNOWBALL_PLAIN_IMG = loadImg(SNOWBALL_PLAIN_ART);
 export const RUDOLPH_GEAR_IMG = Object.fromEntries(
   Object.entries(RUDOLPH_GEAR_ART).map(([k, spec]) => [k, loadImg(spec.src)])
 );
+const CHUTE_IMG = CHUTE_ART.map(loadImg);
+const CHUTE_LOCKED_IMG = loadImg(CHUTE_LOCKED_ART);
 export const SNOWMAN_ARM_IMG = new Image();
 SNOWMAN_ARM_IMG.src = SNOWMAN_ARM_ART;
 
@@ -955,9 +958,7 @@ function getGuideTargets(S) {
   return { beltFloor, beltFloors, chuteFloor, chuteFloors, beltGift, beltGifts };
 }
 
-const CHUTE_FUNNEL_DARK = ['#028899', '#D9B826', '#CC2222', '#5200BF', '#237A3F'];
-
-function drawChuteFunnel(g2, cyy, mainColor, darkColor, highlightColor, highlightAlpha = 1) {
+function drawChuteFunnel(g2, cyy, im, highlightColor, highlightAlpha = 1) {
   const topY = cyy - CHUTE_BH / 2;
   const botY = cyy + CHUTE_BH / 2;
   const leftX = CHUTE_BX;
@@ -981,51 +982,9 @@ function drawChuteFunnel(g2, cyy, mainColor, darkColor, highlightColor, highligh
     g2.restore();
   }
 
-  // 1. Horizontal pipe neck leading into the wrapping machine
-  g2.fillStyle = '#565D63';
-  g2.fillRect(coneR - 10, cyy - 12, 30, 24);
-  g2.fillStyle = '#74797E';
-  g2.fillRect(coneR - 10, cyy - 12, 30, 17);
-  g2.fillStyle = '#41474C';
-  g2.fillRect(coneR + 8, cyy - 15, 7, 30);
-
-  // 2. Top & left flared funnel hopper opening (dark interior where toys drop in)
-  g2.fillStyle = darkColor;
-  g2.beginPath();
-  g2.moveTo(leftX - 6, topY - 5);
-  g2.lineTo(plateR + 2, topY - 5);
-  g2.lineTo(plateR, topY + 4);
-  g2.lineTo(leftX, botY);
-  g2.lineTo(leftX - 6, botY - 4);
-  g2.closePath();
-  g2.fill();
-
-  g2.fillStyle = '#1E293B';
-  g2.beginPath();
-  g2.moveTo(leftX - 2, topY - 2);
-  g2.lineTo(plateR - 4, topY - 2);
-  g2.lineTo(plateR - 10, topY + 5);
-  g2.lineTo(leftX + 6, topY + 5);
-  g2.lineTo(leftX + 6, botY - 6);
-  g2.lineTo(leftX - 2, botY - 9);
-  g2.closePath();
-  g2.fill();
-
-  // 3. Funnel cone on the right tapering into the pipe to the wrapping machine
-  g2.fillStyle = darkColor;
-  g2.beginPath();
-  g2.moveTo(plateR - 2, topY + 3);
-  g2.lineTo(coneR, cyy - 11);
-  g2.lineTo(coneR, cyy + 11);
-  g2.lineTo(plateR - 2, botY);
-  g2.closePath();
-  g2.fill();
-
-  // 4. Flat label plate on the front of the funnel (flat colors, no outlines)
-  g2.fillStyle = mainColor;
-  g2.beginPath();
-  g2.roundRect(leftX + 4, topY + 3, plateR - leftX - 4, CHUTE_BH - 3, 6);
-  g2.fill();
+  if (im && im.complete && im.naturalWidth) {
+    g2.drawImage(im, CHUTE_BX + CHUTE_BOX.x, cyy + CHUTE_BOX.y, CHUTE_BOX.w, CHUTE_BOX.h);
+  }
 }
 
 function drawWorkshop(g2, S, floors) {
@@ -1053,7 +1012,7 @@ function drawWorkshop(g2, S, floors) {
       g2.fillRect(BUILD_X0 + 2, y - FLOOR_H + 2, BUILD_X1 - BUILD_X0 - 4, FLOOR_H - 4);
       const cyy = chuteY(f);
       const lby = cyy - CHUTE_BH / 2;
-      drawChuteFunnel(g2, cyy, '#ECEFF1', '#90A4AE', null, 1);
+      drawChuteFunnel(g2, cyy, CHUTE_LOCKED_IMG, null, 1);
       drawPadlock(g2, CHUTE_BX + 90, lby + CHUTE_BH / 2, 1.25);
       continue;
     }
@@ -1120,7 +1079,7 @@ function drawWorkshop(g2, S, floors) {
       hiColor = '#FFFFFF';
     }
 
-    drawChuteFunnel(g2, cyy, cat.color, CHUTE_FUNNEL_DARK[f], hiColor, hiAlpha);
+    drawChuteFunnel(g2, cyy, CHUTE_IMG[f], hiColor, hiAlpha);
 
     if (hi || pulse > 0 || popT > 0) {
       g2.fillStyle = (popT > 0 || tutChuteGlow)
@@ -1611,26 +1570,11 @@ function drawGustWarning(g2, S) {
   g2.restore();
 }
 
-function drawBounceArrow(g2, x, y, pulse, color = '#FDE047') {
+function drawBounceArrow(g2, x, y, pulse) {
+  const a = PROPS.guideArrow;
+  if (!a || !a.img || !a.img.complete || !a.img.naturalWidth) return;
   const bob = reduceMotion ? 0 : Math.sin(pulse * Math.PI * 2) * 7;
-  const tipY = y + bob;
-  g2.save();
-  g2.fillStyle = color;
-  g2.strokeStyle = '#1D1D1D';
-  g2.lineWidth = 3.2;
-  g2.lineJoin = 'round';
-  g2.beginPath();
-  g2.moveTo(x - 7, tipY - 30);
-  g2.lineTo(x + 7, tipY - 30);
-  g2.lineTo(x + 7, tipY - 15);
-  g2.lineTo(x + 16, tipY - 15);
-  g2.lineTo(x, tipY);
-  g2.lineTo(x - 16, tipY - 15);
-  g2.lineTo(x - 7, tipY - 15);
-  g2.closePath();
-  g2.fill();
-  g2.stroke();
-  g2.restore();
+  g2.drawImage(a.img, x + a.x, y + bob + a.y, a.w, a.h);
 }
 
 function drawGuideArrows(g2, S) {
@@ -1641,14 +1585,14 @@ function drawGuideArrows(g2, S) {
     const cx0 = CHUTE_BX + CHUTE_BW / 2;
     for (const cf of guide.chuteFloors) {
       const cy0 = chuteY(cf) - CHUTE_BH / 2 - 6;
-      drawBounceArrow(g2, cx0, cy0, pulse, '#FDE047');
+      drawBounceArrow(g2, cx0, cy0, pulse);
     }
   }
   if (guide.beltGifts && guide.beltGifts.length) {
     for (const bg of guide.beltGifts) {
       const gx = Math.max(BUILD_X0 + 36, Math.min(TEETER_X, bg.x));
       const gy = beltY(bg.belt) - 34;
-      drawBounceArrow(g2, gx, gy, pulse, '#FDE047');
+      drawBounceArrow(g2, gx, gy, pulse);
     }
   } else if (guide.beltGift || guide.beltFloor >= 0) {
     const gx = guide.beltGift
@@ -1656,11 +1600,11 @@ function drawGuideArrows(g2, S) {
       : (BUILD_X0 + TEETER_X) / 2;
     const bf = guide.beltGift ? guide.beltGift.belt : guide.beltFloor;
     const gy = beltY(bf) - 34;
-    drawBounceArrow(g2, gx, gy, pulse, '#FDE047');
+    drawBounceArrow(g2, gx, gy, pulse);
   } else if (guide.chuteFloor >= 0 && !(guide.chuteFloors && guide.chuteFloors.length)) {
     const cx0 = CHUTE_BX + CHUTE_BW / 2;
     const cy0 = chuteY(guide.chuteFloor) - CHUTE_BH / 2 - 6;
-    drawBounceArrow(g2, cx0, cy0, pulse, '#FDE047');
+    drawBounceArrow(g2, cx0, cy0, pulse);
   }
 }
 
