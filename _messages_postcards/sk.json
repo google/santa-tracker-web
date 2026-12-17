@@ -45,7 +45,7 @@
     "message": "Yokwe z atolu Majuro! Letíme pozdĺž pásu svetiel vinúceho sa úzkym koralovým atolom medzi pokojnou lagúnou a šírym Tichým oceánom."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri z Tarawy! Palmové listy šuštia v teplom rovníkovom vánku, zatiaľ čo Rudolf vedie sane ponad jasné koralové útesy."
+    "message": "Mauri z Tarawy! Palmové listy šuštia v teplom rovníkovom vánku, zatiaľ čo soby vedú sane ponad jasné koralové útesy."
   },
   "postcard_note_funafuti": {
     "message": "Talofa z malého Funafuti! Lagúna je dnes v noci taká pokojná, že hviezdy na oblohe vyzerajú, akoby sa vznášali priamo na vode."
@@ -93,7 +93,7 @@
     "message": "Mesto {city} bolo dnes večer také pokojné! S každým darčekom som kráčal po špičkách a musel som byť tak potichu, že som sa neodvážil cvaknúť foťákom. Neboj sa – o rok je prvé na zozname pohľadníc!"
   },
   "postcard_fallback_note_3": {
-    "message": "Mesto {city} bolo úžasné! Veľmi sme si užili let nad strechami pri rozdávaní darčekov, no Rudolf sa tak rozbláznil, že nám skočil do záberu na pohľadnicu! O rok budeme mať s fotkou viac šťastia!"
+    "message": "Mesto {city} bolo úžasné! Veľmi sme si užili let nad strechami pri rozdávaní darčekov, no jeden zo sobov sa tak rozbláznil, že nám skočil do záberu na pohľadnicu! O rok budeme mať s fotkou viac šťastia!"
   },
   "postcard_fallback_note_4": {
     "message": "Mesto {city} sa len tak radostne mihlo! Soby leteli plnou rýchlosťou, aby všetky darčeky dorazili načas, a tak som nemal ani chvíľku poslať pohľadnicu. Na budúci rok si odkladám špeciálnu známku!"
@@ -327,7 +327,7 @@
     "message": "Adaab z Islamabádu! Pod zelenými kopcami Margalla sa týči Pakistanský pamätník s rozkvitnutými žulovými okvetnými lístkami, ktorý sa vypína nad pokojným jazerom Rawal."
   },
   "postcard_note_samarkand": {
-    "message": "Salom zo Samarkandu! Tyrkysové mozaikové kupoly a vysoké oblúky zdobené kachličkami na námestí Registan sa trblietali ako drahokamy pozdĺž starej Hodvábnej cesty. Dokonca aj Rudolf na chvíľu zastal, aby si ten pohľad vychutnal!"
+    "message": "Salom zo Samarkandu! Tyrkysové mozaikové kupoly a vysoké oblúky zdobené kachličkami na námestí Registan sa trblietali ako drahokamy pozdĺž starej Hodvábnej cesty. Dokonca aj soby na chvíľu zastali, aby si ten pohľad vychutnali!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le zo Saint-Denis! Pastelové kreolské verandy pozdĺž palmového nábrežia Barachois hrejivo žiarili pod strmými sopečnými útesmi La Montagne pri Indickom oceáne."
@@ -468,7 +468,7 @@
     "message": "Z Francúzskej štvrte v New Orleans sa k nám niesli tóny jazzu a pravá vianočná nálada! Zdobené kované balkóny ovešané papraďami a plynovými lampami žiarili do noci, zatiaľ čo popri nich ladne prechádzala historická električka."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, s tým Veterným mestom naozaj nežartujú! Preleteli sme nízko nad mostami ľadovej rieky Chicago, zatiaľ čo som si oboma rukami držal čiapku. Ešteže Rudolfovi vetrík neprekáža!"
+    "message": "Brrr, s tým Veterným mestom naozaj nežartujú! Preleteli sme nízko nad mostami ľadovej rieky Chicago, zatiaľ čo som si oboma rukami držal čiapku. Ešteže sobom vetrík neprekáža!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad z Monterrey! Hrejivé lampy na promenáde lemovali kľukatý kanál Paseo Santa Lucia a viedli nás popri historickej tehlovej vysokej peci v parku Fundidora priamo pod majestátnym vrchom Cerro de la Silla."
@@ -516,7 +516,7 @@
     "message": "Výhľad z West Hills v Portlande v Oregone. Pod horou Mount Hood sa rozžiarili lampy pri mesačnom moste v japonskej záhrade aj zelené oblúky mosta St. Johns Bridge."
   },
   "postcard_note_lihue": {
-    "message": "Aloha z Lihue na Kauai! Rudolf hneď spomalil, aby sledoval dvojité vodopády Wailua padajúce do jazierka v džungli obklopeného palmami. Po tejto trase si asi doprajem krátky šlofík na pláži!"
+    "message": "Aloha z Lihue na Kauai! Soby hneď spomalili, aby sledovali dvojité vodopády Wailua padajúce do jazierka v džungli obklopeného palmami. Po tejto trase si asi doprajem krátky šlofík na pláži!"
   },
   "postcard_note_wellington": {
     "message": "Dnes večer vo Wellingtone ani nefúka! Soby sa pretekali s malou červenou lanovkou až hore na zelené kopce nad prístavom. Vyhrali sme iba o chlp!"
@@ -804,7 +804,7 @@
     "message": "Aký pokojný pohľad v zasneženom Kjóte! Teplé svetlo lampášov a čerstvý sneh zdobili tiché drevené strechy a žiariace záhrady s jazierkami dolu – skoro som dostal chuť zastaviť sa na horúci čaj!"
   },
   "postcard_note_sendai": {
-    "message": "Trblietavá noc nad Sendai, Mestom stromov! Stovky rozsvietených stromov zelkovy pozdĺž zasneženej triedy Jozenji-dori priamo pod našimi saňami takmer zatienili Rudolfov červený nos!"
+    "message": "Trblietavá noc nad Sendai, Mestom stromov! Stovky rozsvietených stromov zelkovy pozdĺž zasneženej triedy Jozenji-dori rozžiarili celú zimnú oblohu priamo pod našimi saňami!"
   },
   "postcard_note_hakodate": {
     "message": "Počkaj, keď uvidíš Hakodate odtiaľto zhora! Dolu pod našimi saňami žiari zasnežená pevnosť Gorjókaku ako obrovská zlatá hviezda priamo pod horou Hakodate. Najľahšia zastávka na mojej mape!"
@@ -816,7 +816,7 @@
     "message": "Rušný večer v Jakarte! Nad žiariacimi fontánami na námestí Merdeka sa celá panoráma mesta hrejivo trblietala v tropickom nočnom vzduchu. Ešteže soby milujú vánok!"
   },
   "postcard_note_pelambang": {
-    "message": "Srdečné pozdravy od širokej rieky Musi v Palembangu! Žiariace lampáše osvetľovali tradičné drevené riečne člny a staré biele hradby pozdĺž brehu. Rudolf nevedel odtrhnúť oči od vlniek!"
+    "message": "Srdečné pozdravy od širokej rieky Musi v Palembangu! Žiariace lampáše osvetľovali tradičné drevené riečne člny a staré biele hradby pozdĺž brehu. Soby nevedeli odtrhnúť oči od vlniek!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee z Bangkoku! Zleteli sme nad žiariacu rieku Chao Phraya priamo okolo starej bielej pevnosti Phra Sumen, zatiaľ čo dolu plávali rušné riečne lode osvetlené lampášmi!"
@@ -987,7 +987,7 @@
     "message": "Hybaj, chlapci, hybaj! Práve sme preleteli ponad slávny smrekový cieľový oblúk v Nome na Aljaške, nad hlavou nám tancovala zelená polárna žiara a po vode plávali morské ľadové kryhy."
   },
   "postcard_note_molokai": {
-    "message": "Aloha z Molokaʻi! Rudolf rozsvietil svoj červený nos na pozdrav vysokému bielemu majáku na polostrove Kalaupapa, keď sme sa vznášali okolo zelených morských útesov."
+    "message": "Aloha z Molokaʻi! Zamávali sme na pozdrav vysokému bielemu majáku na polostrove Kalaupapa, keď sme sa vznášali okolo zelených morských útesov."
   },
   "postcard_note_hilo": {
     "message": "Aloha z Hila, našej úplne poslednej zastávky! Dnes večer má sneh na vrchole dokonca aj Mauna Kea, hneď za červeným mostom a palmami. Postav vodu na čaj, drahá, už letím domov!"

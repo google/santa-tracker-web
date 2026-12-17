@@ -45,7 +45,7 @@
     "message": "\"Yokwe\" Majurolta! Seurasimme kapean koralliatollin valoja tyynen laguunin ja valtaisan Tyynenmeren välissä."
   },
   "postcard_note_tarawa": {
-    "message": "\"Mauri\" eli tervehdys Tarawasta! Palmunlehdet havisivat päiväntasaajan lämpimässä tuulessa, kun Petteri johdatti reen kirkkaiden koralliriuttojen yli."
+    "message": "\"Mauri\" eli tervehdys Tarawasta! Palmunlehdet havisivat päiväntasaajan lämpimässä tuulessa, kun porot johdattivat reen kirkkaiden koralliriuttojen yli."
   },
   "postcard_note_funafuti": {
     "message": "\"Talofa\" pienestä Funafutista! Laguuni on tänä iltana niin tyyni, että tähdet näyttävät kelluvan veden pinnalla."
@@ -93,7 +93,7 @@
     "message": "{city} oli tänä yönä niin rauhallinen! Hiivin sisään lahjojen kanssa niin hiljaa, etten uskaltanut räpsäyttää kameraa. Älä huoli – se on ensi vuoden postikorttilistani kärjessä!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} oli huikea pysähdys! Nautimme kattojen yllä liitämisestä ja lahjojen jakamisesta, mutta Petteri innostui niin, että tunki keskelle postikorttikuvaa! Parempi onni ensi vuonna!"
+    "message": "{city} oli huikea pysähdys! Nautimme kattojen yllä liitämisestä ja lahjojen jakamisesta, mutta yksi poroista innostui niin, että tunki keskelle postikorttikuvaa! Parempi onni ensi vuonna!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} vilahti ohi iloisessa vauhdissa! Porot kiitivät täyttä päätä, jotta kaikki lahjat ehtisivät perille, enkä ehtinyt lähettää postikorttia. Säästän erikoispostimerkin ensi vuodelle!"
@@ -327,7 +327,7 @@
     "message": "\"Adaab\" Islamabadista! Näimme Margallavuorten juurella sijaitsevan Pakistanin kansallismonumentin. Se on graniitista rakennettu kukan muotoinen muistomerkki, josta on näkymä Rawaljärvelle."
   },
   "postcard_note_samarkand": {
-    "message": "\"Salom\" Samarkandista! Registan-aukion turkoosit mosaiikkikupolit ja korkealle kohoavat kaakeloidut kaaret kimalsivat jalokivien tavoin vanhan Silkkitien varrella. Jopa Petteri pysähtyi hetkeksi ihailemaan näkyä!"
+    "message": "\"Salom\" Samarkandista! Registan-aukion turkoosit mosaiikkikupolit ja korkealle kohoavat kaakeloidut kaaret kimalsivat jalokivien tavoin vanhan Silkkitien varrella. Jopa porot pysähtyivät hetkeksi ihailemaan näkyä!"
   },
   "postcard_note_saint-denis": {
     "message": "\"Commen i le\" Saint-Denis'stä! Pastellinväriset kreoliverannat hehkuivat lämpimästi palmujen reunustamalla Barachoisin ranta-alueella Intian valtameren rannalla. Taustalla kohosivat La Montagnen jyrkät tulivuorikalliot."
@@ -468,7 +468,7 @@
     "message": "Jazz ja joulutunnelma leijailivat New Orleansin ranskalaisesta korttelista. Saniaisten koristamat takorautaiset parvekkeet ja kaasulamput loistivat vanhanaikaisen raitiovaunun liukuessa ohi."
   },
   "postcard_note_chicago": {
-    "message": "Hrrr, Tuulinen kaupunki on todella nimensä veroinen! Lensimme matalalla jäisen Chicagojoen siltojen yli, ja pidin lakistani kiinni kaksin käsin. Onneksi Petteri ei tuulesta hätkähdä!"
+    "message": "Hrrr, Tuulinen kaupunki on todella nimensä veroinen! Lensimme matalalla jäisen Chicagojoen siltojen yli, ja pidin lakistani kiinni kaksin käsin. Onneksi porot eivät tuulesta hätkähdä!"
   },
   "postcard_note_monterrey": {
     "message": "\"Feliz Navidad\" Monterreystä! Kävelykadun lämpimästi hehkuvat lamput reunustivat mutkittelevaa Paseo Santa Lucian kanavaa ohi Parque Fundidoran historiallisen masuunin Cerro de la Sillan juurella."
@@ -516,7 +516,7 @@
     "message": "Oregonin Portlandissa katselimme maisemaa West Hills -kukkuloilta. Mount Hoodin juurella loistivat kuusillan lyhdyt japanilaisessa puutarhassa ja St. Johns Bridgen vihreät kaaret."
   },
   "postcard_note_lihue": {
-    "message": "\"Aloha\" Kauain Lihuesta! Petteri hidasti katsomaan, kuinka Wailua Fallsin kaksoisvesiputoukset roiskuivat palmujen ympäröimään viidakkoaltaaseen. Tämän kierroksen jälkeen tekisi mieli ottaa pienet rantatorkut!"
+    "message": "\"Aloha\" Kauain Lihuesta! Porot hidastivat katsomaan, kuinka Wailua Fallsin kaksoisvesiputoukset roiskuivat palmujen ympäröimään viidakkoaltaaseen. Tämän kierroksen jälkeen tekisi mieli ottaa pienet rantatorkut!"
   },
   "postcard_note_wellington": {
     "message": "Wellingtonissa on tyyntä tänä yönä. Porot kisasivat pienen punaisen kaapelivaunun kanssa sataman yllä kohoavilla vihreillä kukkuloilla. Voitimme täpärästi!"
@@ -804,7 +804,7 @@
     "message": "Mikä rauhallinen näky lumisessa Kiotossa! Lämpimät lyhdyt valaisivat ja tuore lumi kuorrutti hiljaisia puukattoja ja hehkuvia lampipuutarhoja – melkein teki mieli pysähtyä kuumalle teelle!"
   },
   "postcard_note_sendai": {
-    "message": "Säihkyvä yö Sendain, puiden kaupungin, yllä! Sadat hehkuvat tselkovapuut lumisen Jozenji-dorin varrella melkein päihittivät Petterin punaisen nenän loiston aivan rekemme alla!"
+    "message": "Säihkyvä yö Sendain, puiden kaupungin, yllä! Sadat hehkuvat tselkovapuut lumisen Jozenji-dorin varrella valaisivat koko talvitaivaan aivan rekemme alla!"
   },
   "postcard_note_hakodate": {
     "message": "Kunpa näkisit Hakodaten täältä ylhäältä! Rekemme alla luminen Goryokakun linnoitus hehkuu kuin valtava kultainen tähti Hakodate-vuoren juurella. Helpoin pysähdys kartallani!"
@@ -816,7 +816,7 @@
     "message": "Vilkas ilta Jakartassa! Merdeka-aukion hehkuvien suihkulähteiden yllä koko kaupungin siluetti kimalteli lämpimässä trooppisessa yöilmassa. Onneksi porot pitävät tuulenvireestä!"
   },
   "postcard_note_pelambang": {
-    "message": "Lämpimät terveiset leveän Musi-joen varrelta Palembangista! Hehkuvat lyhdyt valaisivat perinteisiä puisia jokiveneitä ja vanhoja valkoisia linnoitusmuureja rannalla. Petteri kurkki väreilevää vettä!"
+    "message": "Lämpimät terveiset leveän Musi-joen varrelta Palembangista! Hehkuvat lyhdyt valaisivat perinteisiä puisia jokiveneitä ja vanhoja valkoisia linnoitusmuureja rannalla. Porot kurkkivat väreilevää vettä!"
   },
   "postcard_note_bangkok": {
     "message": "\"Sawasdee\" Bangkokista! Kiidimme hehkuvan Chao Phraya -joen yli aivan vanhan valkoisen Phra Sumen -linnakkeen ohi lyhdyin valaistujen jokiveneiden lipuessa alapuolella!"
@@ -987,7 +987,7 @@
     "message": "Matkaan, pojat, matkaan! Lensimme juuri Alaskan Nomen kuuluisan kuusisen maalikaaren yli vihreiden revontulten tanssiessa taivaalla ja merijään ajelehtiessa vedessä."
   },
   "postcard_note_molokai": {
-    "message": "\"Aloha\" Molokaʻilta! Petteri sytytti punaisen nenänsä vastaukseksi Kalaupapan niemimaan korkealle valkoiselle majakalle, kun liidimme vehreiden rantakallioiden ohi."
+    "message": "\"Aloha\" Molokaʻilta! Vilkutimme takaisin Kalaupapan niemimaan korkealle valkoiselle majakalle, kun liidimme vehreiden rantakallioiden ohi."
   },
   "postcard_note_hilo": {
     "message": "\"Aloha\" Hilosta, aivan viimeiseltä pysähdykseltämme! Jopa Mauna Kean huipulla on lunta tänä yönä, punaisen sillan ja palmujen takana. Laita pannu porisemaan, rakas, olen tulossa kotiin!"

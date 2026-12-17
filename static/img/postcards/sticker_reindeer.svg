@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 212" width="180" height="212">
   <defs>
-    <style>.cls-1{isolation:isolate;}.cls-11,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:15px;}.cls-2{stroke:#bc955c;}.cls-3{fill:#e1b77e;}.cls-4{fill:#bc955c;}.cls-5{fill:#fff;}.cls-6,.cls-9{opacity:0.2;mix-blend-mode:multiply;}.cls-7,.cls-9{fill:#231f20;}.cls-8{fill:#76777a;}.cls-10{fill:#e53935;}.cls-11{stroke:#e1b77e;}</style>
-    <clipPath id="rudolph-frame"><rect x="16" y="22" width="148" height="142" rx="3"/></clipPath>
+    <style>.cls-1{isolation:isolate;}.cls-11,.cls-2{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:15px;}.cls-2{stroke:#bc955c;}.cls-3{fill:#e1b77e;}.cls-4{fill:#bc955c;}.cls-5{fill:#fff;}.cls-6,.cls-9{opacity:0.2;mix-blend-mode:multiply;}.cls-7,.cls-9{fill:#231f20;}.cls-8{fill:#76777a;}.cls-10{fill:#3b2619;}.cls-11{stroke:#e1b77e;}</style>
+    <clipPath id="reindeer-frame"><rect x="16" y="22" width="148" height="142" rx="3"/></clipPath>
   </defs>
   <rect x="6" y="12" width="168" height="192" rx="6" fill="#fffdf8" stroke="#e6dcc8" stroke-width="1"/>
   <rect x="16" y="22" width="148" height="142" rx="3" fill="#243c6b"/>
-  <g clip-path="url(#rudolph-frame)">
+  <g clip-path="url(#reindeer-frame)">
     <circle cx="34" cy="40" r="2.2" fill="#ffe082"/>
     <circle cx="146" cy="38" r="2.8" fill="#ffe082"/>
     <circle cx="138" cy="64" r="1.6" fill="#ffffff"/>

@@ -45,7 +45,7 @@
     "message": "Yokwe des de Majuro! Resseguint el rastre de llums per l'estret atol de corall, entre la calma de la llacuna i la immensitat de l'oceà Pacífic."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri des de Tarawa! Les fulles de les palmeres es mouen amb la càlida brisa equatorial mentre el Rudolph guia el trineu pels esculls de corall brillants."
+    "message": "Mauri des de Tarawa! Les fulles de les palmeres es mouen amb la càlida brisa equatorial mentre els rens guien el trineu pels esculls de corall brillants."
   },
   "postcard_note_funafuti": {
     "message": "Talofa des del petit atol de Funafuti! La llacuna està tan calmada aquesta nit que les estrelles del cel semblen surar directament sobre l'aigua."
@@ -93,7 +93,7 @@
     "message": "{city} respirava tanta pau aquesta nit! He entrat de puntetes amb cada regal i no m'he atrevit ni a fer clic amb la càmera. No pateixis: l'any que ve encapçalarà la meva llista de postals!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} ha estat genial! Ens ha encantat sobrevolar les teulades repartint regals, però Rudolph s'ha emocionat tant que s'ha colat a la foto de la postal! Més sort amb la imatge l'any que ve!"
+    "message": "{city} ha estat genial! Ens ha encantat sobrevolar les teulades repartint regals, però un dels rens s'ha emocionat tant que s'ha colat a la foto de la postal! Més sort amb la imatge l'any que ve!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} ha passat en un tres i no res! Els rens volaven a tota velocitat per repartir tots els regals a temps i no he tingut ni un segon per enviar una postal. Guardo un segell especial per a l'any que ve!"
@@ -327,7 +327,7 @@
     "message": "Adaab des d'Islamabad! A recer dels verds turons de Margalla, els pètals de granit del Monument del Pakistan s'alçaven sobre les aigües serenes del llac Rawal."
   },
   "postcard_note_samarkand": {
-    "message": "Salom des de Samarcanda! Les cúpules de mosaic turquesa i els imponents arcs revestits de rajoles de la plaça del Registan brillaven com joies al llarg de l'antiga Ruta de la Seda. Fins i tot en Rudolf es va aturar a contemplar-ho!"
+    "message": "Salom des de Samarcanda! Les cúpules de mosaic turquesa i els imponents arcs revestits de rajoles de la plaça del Registan brillaven com joies al llarg de l'antiga Ruta de la Seda. Fins i tot els rens es van aturar a contemplar-ho!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i lé des de Saint-Denis! Les galeries criolles de tons pastel que voregen el passeig marítim del Barachois, ple de palmeres, resplendien càlidament sota els escarpats penya-segats volcànics de La Montagne, a la vora de l'oceà Índic!"
@@ -468,7 +468,7 @@
     "message": "Notes de jazz i alegria nadalenca pujaven des del Barri Francès de Nova Orleans! Els balcons de filigrana de ferro forjat, guarnits amb falgueres i fanals de gas, resplendien mentre un tramvia d'època lliscava pel carrer."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, no exageraven amb això de la Ciutat del Vent! Hem volat baix sobre els ponts del gelat riu Chicago mentre m'agafava el barret amb totes dues mans. Sort que a Rudolph no li fa res la brisa!"
+    "message": "Brrr, no exageraven amb això de la Ciutat del Vent! Hem volat baix sobre els ponts del gelat riu Chicago mentre m'agafava el barret amb totes dues mans. Sort que als rens no els fa res la brisa!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad des de Monterrey! Els càlids fanals del passeig resseguien el sinuós canal de Santa Lucía, passant per l'històric alt forn de maó del parc Fundidora, sota la silueta del Cerro de la Silla."
@@ -516,7 +516,7 @@
     "message": "Vistes des de West Hills, a Portland, Oregon! Els fanals del pont de la lluna del jardí japonès i els arcs verds del pont de St. Johns brillaven sota el mont Hood."
   },
   "postcard_note_lihue": {
-    "message": "Aloha des de Lihue, a Kauai! Rudolph ha afluixat el pas per veure les cascades bessones de Wailua caient en un gorg de jungla envoltat de palmeres. Potser necessitaré una migdiada a la platja en acabar la ruta!"
+    "message": "Aloha des de Lihue, a Kauai! Els rens han afluixat el pas per veure les cascades bessones de Wailua caient en un gorg de jungla envoltat de palmeres. Potser necessitaré una migdiada a la platja en acabar la ruta!"
   },
   "postcard_note_wellington": {
     "message": "Ni tan sols fa vent, aquesta nit a Wellington! Els rens han fet una cursa amb el petit telefèric vermell fins a dalt dels turons verds, per sobre del port. Hem guanyat per un pèl!"
@@ -804,7 +804,7 @@
     "message": "Quina escena més serena a la nevada Kyoto! Fanalets càlids i neu fresca vestien les tranquil·les teulades de fusta i els jardins amb estanys il·luminats: gairebé m'han agafat ganes d'aturar-me a fer un te calent!"
   },
   "postcard_note_sendai": {
-    "message": "Nit resplendent sobre Sendai, la Ciutat dels Arbres! Centenars de zelkoves il·luminades al llarg de la nevada avinguda Jozenji-dori gairebé han eclipsat el nas vermell de Rudolph just sota el nostre trineu!"
+    "message": "Nit resplendent sobre Sendai, la Ciutat dels Arbres! Centenars de zelkoves il·luminades al llarg de la nevada avinguda Jozenji-dori van il·luminar tot el cel d'hivern just sota el nostre trineu!"
   },
   "postcard_note_hakodate": {
     "message": "Espera a veure Hakodate des d'aquí dalt! Just sota el trineu, el fort nevat de Goryokaku brilla com una estrella daurada gegant als peus del mont Hakodate. La parada més fàcil del meu mapa!"
@@ -816,7 +816,7 @@
     "message": "Vespre animat a Jakarta! Per sobre de les fonts il·luminades de la plaça Merdeka, tot l'horitzó de la ciutat brillava amb calidesa en l'aire nocturn tropical. Sort que als rens els encanta la brisa!"
   },
   "postcard_note_pelambang": {
-    "message": "Una càlida salutació des de l'ample riu Musi, a Palembang! Fanalets resplendents il·luminaven les barques tradicionals de fusta i les antigues muralles blanques del fort a la riba. Rudolph no parava de guaitar les onadetes!"
+    "message": "Una càlida salutació des de l'ample riu Musi, a Palembang! Fanalets resplendents il·luminaven les barques tradicionals de fusta i les antigues muralles blanques del fort a la riba. Els rens no paraven de guaitar les onadetes!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee des de Bangkok! Hem planejat sobre el resplendent riu Chao Phraya just davant l'antic fort blanc de Phra Sumen mentre barques animades i plenes de fanalets navegaven allà baix!"
@@ -987,7 +987,7 @@
     "message": "Arri, nois, arri! Acabem de sobrevolar el famós arc d'arribada de fusta d'avet a Nome, Alaska, amb aurores boreals verdes ballant al cel i gel marí flotant sobre l'aigua."
   },
   "postcard_note_molokai": {
-    "message": "Aloha des de Molokaʻi! Rudolph ha encès el nas vermell per respondre a l'alt far blanc de la península de Kalaupapa mentre sobrevolàvem els verds penya-segats marins."
+    "message": "Aloha des de Molokaʻi! Vam saludar amb la mà l'alt far blanc de la península de Kalaupapa mentre sobrevolàvem els verds penya-segats marins."
   },
   "postcard_note_hilo": {
     "message": "Aloha des de Hilo, la nostra última parada! Fins i tot el Mauna Kea té neu al cim aquesta nit, just darrere el pont vermell i les palmeres. Posa a bullir l'aigua, estimada, que ja torno cap a casa!"

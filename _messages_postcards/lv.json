@@ -45,7 +45,7 @@
     "message": "Jokve no Madžuro! Mūsu ceļš seko gaismas joslai gar šauro koraļļu atolu starp rāmo lagūnu un plašo Kluso okeānu."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri no Taravas! Palmu lapas šalc siltajā ekvatoriālajā vējā, tikmēr Rūdolfs vada kamanas pāri košajiem koraļļu rifiem."
+    "message": "Mauri no Taravas! Palmu lapas šalc siltajā ekvatoriālajā vējā, tikmēr ziemeļbrieži vada kamanas pāri košajiem koraļļu rifiem."
   },
   "postcard_note_funafuti": {
     "message": "Talofa no sīksīkās Funafuti! Šonakt lagūna ir tik mierīga, ka šķiet — zvaigznes mirdz tieši no okeāna dzīlēm."
@@ -93,7 +93,7 @@
     "message": "{city} šonakt bija tik mierīga vieta! Ar katru dāvanu ielavījos uz pirkstgaliem un biju tik kluss, ka neuzdrošinājos nospiest fotoaparāta pogu. Neuztraucies — nākamgad tā būs mana pastkaršu saraksta augšgalā!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} bija īsts piedzīvojums! Mums ļoti patika slīdēt pāri jumtiem un dalīt dāvanas, bet Rūdolfs tā sapriecājās, ka ielēca kadrā un sabojāja pastkartes foto! Cerams, nākamgad ar bildi paveiksies labāk!"
+    "message": "{city} bija īsts piedzīvojums! Mums ļoti patika slīdēt pāri jumtiem un dalīt dāvanas, bet viens no ziemeļbriežiem tā sapriecājās, ka ielēca kadrā un sabojāja pastkartes foto! Cerams, nākamgad ar bildi paveiksies labāk!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} palidoja garām vienā priecīgā mirklī! Ziemeļbrieži traucās pilnā ātrumā, lai laikā nogādātu visas dāvanas, tāpēc nebija ne sekundes, lai nosūtītu pastkarti. Taupu īpašu pastmarku nākamajam gadam!"
@@ -327,7 +327,7 @@
     "message": "Adab no Islāmābādas! Zem zaļajiem Margallas kalniem Pakistānas pieminekļa granīta ziedlapiņas noraugās uz rāmo Rāvalas ezeru."
   },
   "postcard_note_samarkand": {
-    "message": "Salom no Samarkandas! Registāna laukuma tirkīzzilie mozaīkas kupoli un augstās, flīzēm rotātās arkas mirdzēja kā dārgakmeņi gar seno Zīda ceļu. Pat Rūdolfs uz brīdi apstājās, lai to apbrīnotu!"
+    "message": "Salom no Samarkandas! Registāna laukuma tirkīzzilie mozaīkas kupoli un augstās, flīzēm rotātās arkas mirdzēja kā dārgakmeņi gar seno Zīda ceļu. Pat ziemeļbrieži uz brīdi apstājās, lai to apbrīnotu!"
   },
   "postcard_note_saint-denis": {
     "message": "Komenīl no Sendenī! Indijas okeāna piekraste — kreolu verandas pasteļtoņos gar palmu ieskauto Barašuā krastmalu silti spīdēja zem Lamontaņas stāvajām vulkāniskajām klintīm!"
@@ -468,7 +468,7 @@
     "message": "No Ņūorleānas Franču kvartāla skanēja džeza mūzika un svētku prieks! Smalki kaltie dzelzs balkoni, pie kuriem vējā šūpojās papardes un gāzes laternas, iemirdzējās, kad garām slīdēja retro tramvajs."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, par Vēju pilsētu viņi tiešām nejoko! Mēs zemu lidojām pāri ledainās Čikāgas upes tiltiem, kamēr es ar abām rokām turēju cepuri. Labi, ka Rūdolfam vējš netraucē!"
+    "message": "Brrr, par Vēju pilsētu viņi tiešām nejoko! Mēs zemu lidojām pāri ledainās Čikāgas upes tiltiem, kamēr es ar abām rokām turēju cepuri. Labi, ka ziemeļbriežiem vējš netraucē!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad no Monterrejas! Siltas promenādes laternas sekoja līkumotajam Paseo Santa Lucia kanālam garām vēsturiskajai ķieģeļu domnas krāsnij parkā Parque Fundidora kalna Cerro de la Silla pakājē."
@@ -516,7 +516,7 @@
     "message": "Skats no Rietumu kalniem Portlendā, Oregonā! Japāņu dārza mēness tiltiņu izgaismoja laternu siltā gaisma, bet tālāk lejā zaigoja St. Johns tilta zaļās arkas. Visu šo ainavu ieskāva majestātiskais Huda kalns."
   },
   "postcard_note_lihue": {
-    "message": "Aloha no Lihues Kauai salā! Rūdolfs piebremzēja, lai pavērotu Vailuas dubulto ūdenskritumu, kas šļakstījās džungļu ezeriņā starp palmām. Pēc šī maršruta man prasīsies īsa diendusa pludmalē!"
+    "message": "Aloha no Lihues Kauai salā! Ziemeļbrieži piebremzēja, lai pavērotu Vailuas dubulto ūdenskritumu, kas šļakstījās džungļu ezeriņā starp palmām. Pēc šī maršruta man prasīsies īsa diendusa pludmalē!"
   },
   "postcard_note_wellington": {
     "message": "Šonakt Velingtonā viss tik mierīgs! Ziemeļbrieži sacentās ar mazo sarkano vagoniņu, kas traucās augšup zaļajos kalnos virs ostas. Mēs uzvarējām par mata tiesu!"
@@ -804,7 +804,7 @@
     "message": "Cik mierpilns skats sniegotajā Kioto! Siltas laternu gaismas un svaigs sniegs rotāja klusos koka jumtus un izgaismotos dīķu dārzus lejā — gandrīz sagribējās piestāt uz tasi karstas tējas!"
   },
   "postcard_note_sendai": {
-    "message": "Dzirkstoša nakts virs Sendai — Koku pilsētas! Simtiem izgaismotu celkvu gar sniegoto Džodzendži-dori avēniju tepat zem mūsu kamanām spožumā gandrīz pārspēja Rūdolfa sarkano degunu!"
+    "message": "Dzirkstoša nakts virs Sendai — Koku pilsētas! Simtiem izgaismotu celkvu gar sniegoto Džodzendži-dori avēniju izgaismoja visu ziemas debess jumu tepat zem mūsu kamanām!"
   },
   "postcard_note_hakodate": {
     "message": "Pagaidi tikai, kad redzēsi Hakodati no augšas! Zem mūsu kamanām sniegotais Gorjokaku cietoksnis mirdz kā milzīga zelta zvaigzne pie Hakodates kalna. Visvieglāk atrodamā pietura manā kartē!"
@@ -816,7 +816,7 @@
     "message": "Rosīgs vakars Džakartā! Virs Merdekas laukuma izgaismotajām strūklakām visa pilsētas panorāma silti mirdzēja tropu nakts gaisā. Labi, ka ziemeļbriežiem patīk vējiņš!"
   },
   "postcard_note_pelambang": {
-    "message": "Silti sveicieni no Palembangas pie platās Musi upes! Mirdzošas laternas izgaismoja tradicionālās upes koka laivas un vecā baltā forta mūrus krastmalā. Rūdolfs visu laiku lūkojās uz ūdens vilnīšiem!"
+    "message": "Silti sveicieni no Palembangas pie platās Musi upes! Mirdzošas laternas izgaismoja tradicionālās upes koka laivas un vecā baltā forta mūrus krastmalā. Ziemeļbrieži visu laiku lūkojās uz ūdens vilnīšiem!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee no Bangkokas! Mēs traucāmies pāri mirdzošajai Čaoprajas upei tieši garām senajam baltajam Phra Sumena fortam, kamēr lejā rosīgi slīdēja laternām rotātas upes laivas!"
@@ -987,7 +987,7 @@
     "message": "Uz priekšu, puiši, uz priekšu! Mēs tikko lidojām pāri slavenajai egļu finiša arkai Nomā, Aļaskā, kamēr virs galvas dejoja zaļā ziemeļblāzma un ūdenī dreifēja jūras ledus."
   },
   "postcard_note_molokai": {
-    "message": "Aloha no Molokai! Rūdolfs ar savu sarkano degunu atmirdzēja pretī augstajai baltajai bākai Kalaupapas pussalā, kamēr mēs planējām garām zaļajām piekrastes klintīm."
+    "message": "Aloha no Molokai! Mēs pamājām pretī augstajai baltajai bākai Kalaupapas pussalā, kamēr planējām garām zaļajām piekrastes klintīm."
   },
   "postcard_note_hilo": {
     "message": "Aloha no Hilo — mūsu pēdējās pieturvietas! Pat Maunakea kalna virsotnē šonakt ir sniegs tieši aiz sarkanā tilta un palmām. Uzliec tējkannu, mīļā, es jau dodos mājup!"

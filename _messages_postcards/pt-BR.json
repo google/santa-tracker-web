@@ -45,7 +45,7 @@
     "message": "\"Yokwe\" de Majuro! Segui as luzes ao longo do estreito atol de corais que divide as águas calmas da lagoa e a imensidão do Oceano Pacífico."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri! Estamos em Tarawa. As folhas das palmeiras balançam com a brisa equatorial enquanto Rudolph guia o trenó pelos recifes de corais."
+    "message": "Mauri! Estamos em Tarawa. As folhas das palmeiras balançam com a brisa equatorial enquanto as renas guiam o trenó pelos recifes de corais."
   },
   "postcard_note_funafuti": {
     "message": "Talofa! Estamos na pequena Funafuti! A lagoa está tão calma esta noite que as estrelas parecem estar flutuando diretamente na água."
@@ -93,7 +93,7 @@
     "message": "{city} estava em plena paz hoje! Entrei na ponta dos pés com cada presente e fiz tanto silêncio que nem ousei disparar a câmera. Não se preocupe — já está no topo da lista de cartões-postais para o ano que vem!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} foi demais! Adoramos deslizar pelos telhados entregando presentes, mas o Rodolfo ficou tão animado que invadiu a foto do cartão-postal! Mais sorte com o clique no ano que vem!"
+    "message": "{city} foi demais! Adoramos deslizar pelos telhados entregando presentes, mas uma das renas ficou tão animada que invadiu a foto do cartão-postal! Mais sorte com o clique no ano que vem!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} passou num piscar de olhos! As renas voavam a toda velocidade para entregar cada presente a tempo, então não tive um segundo para enviar um cartão-postal. Vou guardar um selo especial para o ano que vem!"
@@ -327,7 +327,7 @@
     "message": "\"Adaab\" de Islamabad! Aos pés das colinas verdejantes de Margalla, as pétalas de granito do Monumento do Paquistão se abriam sobre o tranquilo lago Rawal."
   },
   "postcard_note_samarkand": {
-    "message": "Salom de Samarcanda! As cúpulas de mosaico turquesa e os altos arcos de azulejos da Praça Registan brilhavam como joias ao longo da antiga Rota da Seda. Até o Rodolfo parou para admirar a vista!"
+    "message": "Salom de Samarcanda! As cúpulas de mosaico turquesa e os altos arcos de azulejos da Praça Registan brilhavam como joias ao longo da antiga Rota da Seda. Até as renas pararam para admirar a vista!"
   },
   "postcard_note_saint-denis": {
     "message": "\"Commen i le\" de Saint-Denis! As varandas em tons pastel ao longo da orla de Barachois, repleta de palmeiras, brilhavam sob os penhascos vulcânicos íngremes de La Montagne, juntinho ao Oceano Índico!"
@@ -468,7 +468,7 @@
     "message": "O jazz e o clima de fim de ano tomaram conta do Bairro Francês em Nova Orleans! As varandas de ferro forjado brilhavam com suas lâmpadas a gás vendo o antigo bonde passar."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, não é à toa que chamam de Cidade dos Ventos! Voamos baixinho sobre as pontes do gelado Rio Chicago enquanto eu segurava meu gorro com as duas mãos. Ainda bem que o Rodolfo não se importa com a ventania!"
+    "message": "Brrr, não é à toa que chamam de Cidade dos Ventos! Voamos baixinho sobre as pontes do gelado Rio Chicago enquanto eu segurava meu gorro com as duas mãos. Ainda bem que as renas não se importam com a ventania!"
   },
   "postcard_note_monterrey": {
     "message": "\"Feliz Navidad\" de Monterrey! As luzes do calçadão seguiram as curvas do canal Paseo Santa Lucia, passando pela antiga fundição do Parque Fundidora, aos pés do Cerro de la Silla."
@@ -516,7 +516,7 @@
     "message": "Uma vista das colinas de West Hills em Portland, Oregon! As lanternas da ponte do Jardim Japonês e os arcos verdes da ponte de St. Johns brilhavam aos pés do Monte Hood."
   },
   "postcard_note_lihue": {
-    "message": "Aloha de Lihue, em Kauai! O Rodolfo desacelerou para ver as quedas gêmeas de Wailua Falls desaguando na piscina natural cercada de palmeiras. Acho que vou precisar de um cochilo na praia depois dessa viagem!"
+    "message": "Aloha de Lihue, em Kauai! As renas desaceleraram para ver as quedas gêmeas de Wailua Falls desaguando na piscina natural cercada de palmeiras. Acho que vou precisar de um cochilo na praia depois dessa viagem!"
   },
   "postcard_note_wellington": {
     "message": "Não tem nem um ventinho hoje em Wellington! As renas apostaram corrida com o bondinho vermelho até as colinas verdes acima do porto. Ganhamos por um triz!"
@@ -804,7 +804,7 @@
     "message": "Que paz na nevada Quioto! Lanternas acolhedoras iluminavam os telhados de madeira cobertos de neve fresca e os jardins com lagos lá embaixo — quase parei para tomar um chá quentinho!"
   },
   "postcard_note_sendai": {
-    "message": "Noite cintilante sobre Sendai, a Cidade das Árvores! Centenas de árvores zelkova iluminadas na nevada Avenida Jozenji-dori quase ofuscaram o nariz vermelho do Rodolfo bem abaixo do nosso trenó!"
+    "message": "Noite cintilante sobre Sendai, a Cidade das Árvores! Centenas de árvores zelkova iluminadas na nevada Avenida Jozenji-dori iluminaram todo o céu de inverno bem abaixo do nosso trenó!"
   },
   "postcard_note_hakodate": {
     "message": "Espere só até ver Hakodate daqui de cima! Sob o nosso trenó, o nevado Forte Goryokaku brilha como uma estrela dourada gigante aos pés do Monte Hakodate. A parada mais fácil do meu mapa!"
@@ -816,7 +816,7 @@
     "message": "Noite movimentada em Jacarta! Acima das fontes iluminadas da Praça Merdeka, todo o horizonte da cidade cintilava no ar tropical da noite. Ainda bem que as renas adoram uma brisa!"
   },
   "postcard_note_pelambang": {
-    "message": "Um abraço caloroso do largo Rio Musi, em Palembang! Lanternas brilhantes iluminavam os barcos tradicionais de madeira e as antigas muralhas brancas do forte à beira d'água. O Rodolfo não parava de espiar as ondinhas!"
+    "message": "Um abraço caloroso do largo Rio Musi, em Palembang! Lanternas brilhantes iluminavam os barcos tradicionais de madeira e as antigas muralhas brancas do forte à beira d'água. As renas não paravam de espiar as ondinhas!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee de Bangcoc! Voamos baixinho sobre o iluminado Rio Chao Phraya, rente ao antigo Forte Phra Sumen, todo branco, enquanto barcos cheios de lanternas navegavam lá embaixo!"
@@ -987,7 +987,7 @@
     "message": "Avante, turma, avante! Acabamos de sobrevoar o famoso arco de chegada de abeto em Nome, no Alasca, com a aurora boreal verde dançando no céu e blocos de gelo flutuando no mar."
   },
   "postcard_note_molokai": {
-    "message": "Aloha de Molokaʻi! O Rodolfo respondeu acendendo seu nariz vermelho para o alto farol branco da Península de Kalaupapa enquanto sobrevoávamos os verdes penhascos costeiros."
+    "message": "Aloha de Molokaʻi! Acenamos de volta para o alto farol branco da Península de Kalaupapa enquanto sobrevoávamos os verdes penhascos costeiros."
   },
   "postcard_note_hilo": {
     "message": "Aloha de Hilo, nossa última parada! Até o Mauna Kea tem neve no topo hoje, bem atrás da ponte vermelha e das palmeiras. Coloque a chaleira no fogo, querida, estou voltando para casa!"

@@ -63,8 +63,8 @@ const POSTCARD_FALLBACK_NOTES = [
     getMessage: () => _msg`postcard_fallback_note_2`,
   },
   {
-    stickerKind: 'rudolph',
-    stickerUrl: _static`img/postcards/sticker_rudolph.svg`,
+    stickerKind: 'reindeer',
+    stickerUrl: _static`img/postcards/sticker_reindeer.svg`,
     getMessage: () => _msg`postcard_fallback_note_3`,
   },
   {
