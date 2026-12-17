@@ -23,10 +23,10 @@ goog.require('app.Constants');
  * Manages the current fan speed and scene elements that depend on it.
  *
  * @param {!Element} context DOM element that wraps the scene.
- * @param {!app.Rudolf} rudolf The scene's rudolf.
+ * @param {!app.Reindeer} reindeer The scene's reindeer.
  * @constructor
  */
-app.FanStateManager = function(context, rudolf) {
+app.FanStateManager = function(context, reindeer) {
   this.stateCycle_ = [
     app.Constants.FAN_STATE_LOW,
     app.Constants.FAN_STATE_MED,
@@ -44,7 +44,7 @@ app.FanStateManager = function(context, rudolf) {
   this.currentStateIndex_ = 0;
   this.stateChangeDelta_ = 1;
 
-  this.rudolf_ = rudolf;
+  this.reindeer_ = reindeer;
 
   this.animations_ = new app.Animations();
 
@@ -138,7 +138,7 @@ app.FanStateManager.prototype.getThreadsClass = function() {
  * @private
  */
 app.FanStateManager.prototype.updateScene_ = function() {
-  this.rudolf_.onFanStateChanged(this.getState());
+  this.reindeer_.onFanStateChanged(this.getState());
   this.updateAnimations_();
 };
 
