@@ -600,13 +600,6 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_astana`,
   },
-  bishkek: {
-    id: 'bishkek',
-    frontUrl: _static`img/postcards/bishkek.webp`,
-    frontSmallUrl: _static`img/postcards/bishkek_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_bishkek`,
-  },
   samarkand: {
     id: 'samarkand',
     frontUrl: _static`img/postcards/samarkand.webp`,
@@ -725,13 +718,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/ashgabat_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_ashgabat`,
-  },
-  samara: {
-    id: 'samara',
-    frontUrl: _static`img/postcards/samara.webp`,
-    frontSmallUrl: _static`img/postcards/samara_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_samara`,
   },
   tbilisi: {
     id: 'tbilisi',
@@ -1040,20 +1026,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/rome_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_rome`,
-  },
-  vatican_city: {
-    id: 'vatican_city',
-    frontUrl: _static`img/postcards/vatican_city.webp`,
-    frontSmallUrl: _static`img/postcards/vatican_city_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_vatican_city`,
-  },
-  venice: {
-    id: 'venice',
-    frontUrl: _static`img/postcards/venice.webp`,
-    frontSmallUrl: _static`img/postcards/venice_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_venice`,
   },
   split: {
     id: 'split',

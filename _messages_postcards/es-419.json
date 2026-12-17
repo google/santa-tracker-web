@@ -156,10 +156,7 @@
     "message": "¡Howzit desde Ciudad del Cabo! La Montaña de la Mesa, de cima plana, se alzaba imponente bajo las estrellas de verano detrás de la roja Torre del Reloj victoriana, la rueda de la fortuna iluminada y los barcos del animado puerto."
   },
   "postcard_note_palermo": {
-    "message": "¡Una gran noche siciliana en Palermo! Las columnas neoclásicas y la cúpula del Teatro Massimo brillaban bajo los reflectores dorados, con el acantilado rocoso del Monte Pellegrino elevándose junto al mar."
-  },
-  "postcard_note_venice": {
-    "message": "¡Nos deslizamos por el Gran Canal de Venecia! El arco de piedra blanca del Puente de Rialto y los coloridos palacios góticos venecianos brillaban en el agua mientras las góndolas iluminadas por faroles se deslizaban debajo."
+    "message": "¡Ciao desde Palermo! Volamos alrededor de los imponentes acantilados del Monte Pellegrino y saludamos a los botecitos de pesca en el puerto con palmeras: ¡a los renos les encantó la cálida brisa siciliana!"
   },
   "postcard_note_split": {
     "message": "A lo largo del paseo marítimo Riva de Split, bordeado de palmeras, las antiguas arcadas de piedra caliza blanca del Palacio de Diocleciano y los barcos de madera del puerto se reflejaban como oro en el tranquilo mar Adriático."
@@ -246,7 +243,7 @@
     "message": "¡Una noche helada donde el lago Ontario se une con el río San Lorenzo en Kingston! Los muros redondos de piedra caliza de la histórica Torre Murney brillaban en su montículo nevado junto a la orilla helada del lago."
   },
   "postcard_note_roswell": {
-    "message": "¿Somos los únicos que volamos sobre Roswell esta noche? Los renos se rieron del edificio con forma de platillo volador y de las farolas verdes con forma de alienígenas que se veían abajo. ¡Mejor seguimos viaje!"
+    "message": "¿Seremos los únicos volando sobre Roswell esta noche? Saludamos a los faroles verdes de alienígenas y a las ventanas con planetas de neón en Main Street: ¡hasta los renos les guiñaron el ojo!"
   },
   "postcard_note_seattle": {
     "message": "¡Despiertos y deslumbrados en Seattle! La luminosa torre coronada por un platillo, los elegantes arcos blancos y un ferri verde y blanco brillaban sobre la bahía Elliott."
@@ -307,9 +304,6 @@
   },
   "postcard_note_lhasa": {
     "message": "¡En lo alto de los Himalayas estrellados sobre Lhasa! Las paredes inclinadas en blanco y rojo del Palacio de Potala se alzaban sobre la plaza de Potala, cubierta de nieve, y los distantes picos de las montañas."
-  },
-  "postcard_note_bishkek": {
-    "message": "¡Saludos desde Biskek! Pasamos por encima de la plaza Ala-Too, cubierta de nieve, donde el monumento iluminado de Manas y el museo de mármol blanco reposaban bajo los imponentes picos de la cordillera Ala-Too kirguisa."
   },
   "postcard_note_dushanbe": {
     "message": "¡Salom desde Dusambé! Volamos sobre la gran rotonda con columnas del Palacio Navruz y su amplia cúpula turquesa acanalada que brilla junto a los miradores del lago y las colinas de Hissar cubiertas de nieve."
@@ -510,7 +504,7 @@
     "message": "¡Cielos despejados esta noche sobre el Golden Gate en San Francisco! Volamos sobre el puente Golden Gate hacia la isla de Alcatraz, la torre Coit y el horizonte de la ciudad que brillaba sobre las oscuras aguas de la bahía."
   },
   "postcard_note_redding": {
-    "message": "¡Felices fiestas sobre el río Sacramento en Redding! La elegante aguja blanca en voladizo y la pasarela de vidrio turquesa del puente Sundial resplandecían bajo la silueta del monte Shasta cubierto de nieve."
+    "message": "¡Felices fiestas desde Redding! ¡Los renos casi se detienen en el aire para ver un trencito navideño serpenteando entre las luces brillantes junto al río bajo el nevado monte Shasta!"
   },
   "postcard_note_portland": {
     "message": "¡Una vista desde West Hills en Portland, Oregón! Los faroles junto al puente de la luna del Jardín Japonés y los arcos verdes del puente de St. Johns resplandecían bajo la silueta del monte Hood."
@@ -587,9 +581,6 @@
   "postcard_note_ashgabat": {
     "message": "Entre antiguas huellas de dinosaurios y el legendario país de los caballos, ¡llegamos a Asjabad! Volamos sobre bulevares de mármol blanco, fuentes doradas y una rueda de la fortuna enmarcada por estrellas junto a las montañas Kopet Dag."
   },
-  "postcard_note_samara": {
-    "message": "¡Acabamos de recorrer el nevado río Volga en Samara! El alto monumento blanco del velero Ladya estaba iluminado por cálidos faroles frente a las heladas colinas de Zhigulí."
-  },
   "postcard_note_baghdad": {
     "message": "¡Cielo despejado en el desierto sobre Bagdad! Volamos sobre los arcos de ladrillo iluminados y la alta torre del reloj de Al-Qishla, con jardines de palmeras y un puente brillante que cruza el río Tigris."
   },
@@ -603,10 +594,7 @@
     "message": "¡El aroma de los limones frescos nos alcanzó desde los acantilados de Sorrento! En la pequeña cala de Marina Grande, nos recibieron casas de colores pastel y barcos pesqueros."
   },
   "postcard_note_rome": {
-    "message": "¡Feliz Navidad desde Roma! Pasamos justo entre el Arco de Constantino y los grandes arcos de piedra del Coliseo. ¡Los renos se sintieron como emperadores romanos esta noche!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "¡Buone Feste desde Ciudad del Vaticano! Volamos suavemente sobre la Basílica de San Pedro y la gran plaza, y vimos el gran árbol de Navidad junto al obelisco."
+    "message": "¡Buon Natale desde Roma! Planeamos justo sobre las guirnaldas de estrellas y las acogedoras calles empedradas, ¡y el rico aroma de las trattorias casi distrae a todo el trineo!"
   },
   "postcard_note_ljubljana": {
     "message": "¡Vesele praznike desde Liubliana! La nieve cubría los famosos dragones verdes del Puente de los Dragones, justo junto a las cálidas farolas encendidas y un brillante árbol de Navidad en el casco antiguo."
@@ -711,7 +699,7 @@
     "message": "¡Una cálida noche de diciembre en Jackson, Misisipi! El águila dorada sobre la cúpula verde y oro del Capitolio resplandecía con fuerza, justo al lado de la torre del reloj del centro, que brillaba con un rojo navideño. ¡Todos los calcetines están llenos!"
   },
   "postcard_note_milwaukee": {
-    "message": "¡Mira hacia el lago Míchigan en Milwaukee! El Museo de Arte parece tener alas blancas gigantes. Los renos pensaron que iba a despegar para volar a nuestro lado."
+    "message": "¡Jo, jo, jo desde la nevada Milwaukee! El alto campanario del histórico Ayuntamiento sonó justo cuando pasábamos sobre los techos nevados del centro: ¡qué bueno que esta noche voy justo a tiempo!"
   },
   "postcard_note_minneapolis": {
     "message": "¡Hay que abrigarse! Hace mucho frío aquí en Mineápolis. Cruzamos las gélidas aguas del Misisipi justo por encima del puente Stone Arch. Esta noche, tengo la nariz casi tan roja como mi abrigo."
@@ -729,7 +717,7 @@
     "message": "¡Reportándonos desde el centro de Tulsa! Las imponentes torres de estilo art déco están iluminadas de verde y dorado esta noche, y hay un gran árbol de Navidad en la plaza."
   },
   "postcard_note_dallas": {
-    "message": "¡De verdad que todo es grande en Dallas! Volamos sobre el enorme arco blanco del puente Margaret Hunt Hill y saludamos a la brillante esfera geodésica que se alza sobre el horizonte."
+    "message": "¡Hola desde Dallas! En Texas de verdad todo es enorme: la esfera brillante de la Reunion Tower y los rascacielos iluminados con neón resplandecían sobre las copas doradas de los árboles mientras cruzábamos la ciudad."
   },
   "postcard_note_easter_island": {
     "message": "¡Estuvimos allá por el Pacífico Sur, en Rapa Nui! Saludé con mi gorro a cinco antiguos moáis de piedra tallada que se encontraban en silencio en su plataforma costera bajo las estrellas."
