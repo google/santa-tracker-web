@@ -18,7 +18,7 @@ goog.provide('SB.Object.Renderable');
 
 /**
  * The base object for all renderable items in the game: santa,
- * rudolf, present, trees and rocks.
+ * reindeer, present, trees and rocks.
  * @constructor
  * @struct
  */
@@ -59,7 +59,7 @@ SB.Object.Renderable = function() {
 
   // NOTE: The following properties are provided for use by subclasses, as
   // various code interacts with Renderable instances where they are known to be
-  // specific types that share these properties (e.g. Santa/Rudolf share
+  // specific types that share these properties (e.g. Santa/Reindeer share
   // targetRotation/targetVelocity).
 
   /** @type {number} */

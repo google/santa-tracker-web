@@ -61,8 +61,8 @@ app.Constants = {
     'snowblower-switch--high'
   ],
 
-  RUDOLF_NORMAL_CLASSNAME: 'rudolf-wrap--normal',
-  RUDOLF_SERIOUS_CLASSNAME: 'rudolf-wrap--serious',
+  REINDEER_NORMAL_CLASSNAME: 'reindeer-wrap--normal',
+  REINDEER_SERIOUS_CLASSNAME: 'reindeer-wrap--serious',
 
   PARACHUTE_ANIMATION_DURATION_MS: 600,
   WIND_BALLOON_ANIMATION_DURATION_MS: 500,

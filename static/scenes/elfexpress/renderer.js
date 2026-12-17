@@ -25,7 +25,7 @@ import {
   ELF_H, ELF_SCALE, GIFT_R, BOX_X, BOX_Y, BOX_W, BOX_H, PAD_TOP, PAD_BOT, PAD_SIDE,
   feetY, beltY, chuteY, carryY, STARS_BG, HILLS_BG,
   PXS, CWS, CHS, GYS, MOON_X, MOON_Y, takeoffPath, TUT, SNOWBALL_TUT_BOX, tutHole,
-  msgSleighCounter, SNOWMAN_ART, SNOWMAN_ARM_ART, ELF_HAT_ART, SNOWBALL_PLAIN_ART, RUDOLPH_GEAR_ART,
+  msgSleighCounter, SNOWMAN_ART, SNOWMAN_ARM_ART, ELF_HAT_ART, SNOWBALL_PLAIN_ART, REINDEER_GEAR_ART,
   CHUTE_BOX, CHUTE_ART, CHUTE_LOCKED_ART,
 } from './constants.js';
 import { snowmanHeight, snowmanArms, SNOWMAN_BOX, SNOWMAN_ARM_BOX, snowState, snowRollEnd } from './snowman.js';
@@ -61,8 +61,8 @@ const loadImg = (src) => { const im = new Image(); im.src = src; return im; };
 export const HAT_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.src), side: loadImg(a.side.src) }));
 export const HAT_TRIM_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.trim), side: loadImg(a.side.trim) }));
 export const SNOWBALL_PLAIN_IMG = loadImg(SNOWBALL_PLAIN_ART);
-export const RUDOLPH_GEAR_IMG = Object.fromEntries(
-  Object.entries(RUDOLPH_GEAR_ART).map(([k, spec]) => [k, loadImg(spec.src)])
+export const REINDEER_GEAR_IMG = Object.fromEntries(
+  Object.entries(REINDEER_GEAR_ART).map(([k, spec]) => [k, loadImg(spec.src)])
 );
 const CHUTE_IMG = CHUTE_ART.map(loadImg);
 const CHUTE_LOCKED_IMG = loadImg(CHUTE_LOCKED_ART);
@@ -206,18 +206,18 @@ function drawDrift(g2, x0, x1, y, depth, lumpy) {
   g2.restore();
 }
 
-function drawRudolphGear(g2, key) {
-  const spec = RUDOLPH_GEAR_ART[key];
-  const im = RUDOLPH_GEAR_IMG[key];
+function drawReindeerGear(g2, key) {
+  const spec = REINDEER_GEAR_ART[key];
+  const im = REINDEER_GEAR_IMG[key];
   if (spec && im && im.complete && im.naturalWidth) {
-    g2.drawImage(im, 0, spec.y, PROPS.rudolph.w, spec.h);
+    g2.drawImage(im, 0, spec.y, PROPS.reindeer.w, spec.h);
   }
 }
 
 function gearA(g2, S) {
   const t = S.t, gust = S.gustT > 0;
-  drawRudolphGear(g2, has(S, 'sneakers') ? 'sneakers' : 'hooves');
-  if (has(S, 'blanket')) drawRudolphGear(g2, 'blanket');
+  drawReindeerGear(g2, has(S, 'sneakers') ? 'sneakers' : 'hooves');
+  if (has(S, 'blanket')) drawReindeerGear(g2, 'blanket');
   g2.save();
   if (!has(S, 'blanket') && S.snowDepth > 0.3) {
     g2.globalAlpha = Math.min(1, (S.snowDepth - 0.3) * 2); g2.fillStyle = '#F1F5F9';
@@ -244,14 +244,20 @@ function gearA(g2, S) {
 
 function gearB(g2, S) {
   const t = S.t;
-  if (has(S, 'goggles')) drawRudolphGear(g2, 'goggles');
-  if (has(S, 'lights')) drawRudolphGear(g2, 'lights');
-  if (has(S, 'hat')) drawRudolphGear(g2, 'hat');
+  if (has(S, 'goggles')) drawReindeerGear(g2, 'goggles');
+  if (has(S, 'lights')) drawReindeerGear(g2, 'lights');
+  if (has(S, 'hat')) drawReindeerGear(g2, 'hat');
   if (has(S, 'nose')) {
     g2.save();
     const p = 0.6 + 0.4 * Math.abs(Math.sin(t * 4));
-    g2.fillStyle = 'rgba(255,45,85,' + (0.6 * p) + ')';
-    g2.beginPath(); g2.arc(10, 125, 40 * p, 0, 7); g2.fill();
+    // Golden halo around the (brown) nose; the nose itself is left uncovered.
+    const glow = g2.createRadialGradient(10.3, 125, 10.3, 10.3, 125, 40 * p);
+    glow.addColorStop(0, 'rgba(255,215,0,' + (0.95 * p) + ')');
+    glow.addColorStop(0.4, 'rgba(255,193,7,' + (0.6 * p) + ')');
+    glow.addColorStop(1, 'rgba(255,193,7,0)');
+    g2.fillStyle = glow;
+    g2.beginPath(); g2.arc(10.3, 125, 40 * p, 0, Math.PI * 2);
+    g2.moveTo(20.6, 125); g2.arc(10.3, 125, 10.3, 0, Math.PI * 2); g2.fill('evenodd');
     g2.fillStyle = 'rgba(255,255,255,.9)';
     g2.beginPath(); g2.arc(6, 121, 4, 0, 7); g2.fill();
     g2.restore();
@@ -260,7 +266,7 @@ function gearB(g2, S) {
 
 function drawReindeer(g2, S) {
   if (!has(S, 'appear')) return;
-  const r = PROPS.rudolph;
+  const r = PROPS.reindeer;
   if (!r.img.complete) return;
   const h = 90, k = h / r.h, w = r.w * k;
   const gy = SLEIGH_Y + 36, cxPos = DEER_X + 12;

@@ -2135,9 +2135,9 @@
     "description": "The name of a character that can be found in a Search game, a penguin who lives at the North Pole.",
     "message": "Penguin"
   },
-  "santasearch_character_rudolph": {
-    "description": "The name of a character that can be found in a Search game, Rudolph the Reindeer.",
-    "message": "Rudolph"
+  "santasearch_character_reindeer": {
+    "description": "The name of a character that can be found in a Search game, a reindeer.",
+    "message": "Reindeer"
   },
   "santasearch_character_santa": {
     "description": "The name of a character that can be found in a Search game, Santa.",
@@ -2464,8 +2464,8 @@
     "message": "Quick Draw"
   },
   "scene_racer": {
-    "description": "Title of a scene/game. Race Rudolph through the snow, collecting the most presents along the way.",
-    "message": "Rudolph Racer"
+    "description": "Title of a scene/game. Race the reindeer and sleigh through the snow, collecting the most presents along the way.",
+    "message": "Sleigh Racer"
   },
   "scene_railroad": {
     "description": "Title of a scene/game. Players play as an elf riding on a railroad through Santa's village, throwing presents to elves along the way.",
@@ -2628,7 +2628,7 @@
     "message": "Yule Log"
   },
   "scene_windtunnel": {
-    "description": "Title of a scene/game. Watch Rudolph's flying skills be tested in a wind tunnel.",
+    "description": "Title of a scene/game. Watch a reindeer's flying skills be tested in a wind tunnel.",
     "message": "Wind Tunnel"
   },
   "scene_wrap": {
