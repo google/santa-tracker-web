@@ -28,7 +28,7 @@ SB.Assets.init = function(componentDir) {
     manifest[name] = image;
   }
   load('santa', 'santa-sleigh.png');
-  load('rudolf', 'rudolf.png');
+  load('reindeer', 'reindeer.png');
   load('tree', 'tree.png');
   load('rock', 'rock.png');
   load('present', 'present.png');

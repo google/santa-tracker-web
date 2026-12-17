@@ -14,56 +14,56 @@
  * the License.
  */
 
-goog.provide('SB.Object.Rudolf');
+goog.provide('SB.Object.Reindeer');
 
 goog.require('SB.Object.Renderable');
 
 /**
- * Represents Rudolf in the game.
+ * Represents Reindeer in the game.
  * @param {Constants.PosType} position The global position of the object.
  * @constructor
  * @struct
  * @extends SB.Object.Renderable
  */
-SB.Object.Rudolf = function(position) {
+SB.Object.Reindeer = function(position) {
   SB.Object.Renderable.call(this);
   this.position = position;
 
   /**
-   * Rudolf's maximum velocity.
+   * Reindeer's maximum velocity.
    * @type {number}
    * @const
    */
   this.MAX_VELOCITY = 15;
 
   /**
-   * Rudolf's maximum deviation from true north, in radians.
+   * Reindeer's maximum deviation from true north, in radians.
    * @type {number}
    * @const
    */
   this.MAX_ANGLE = 0.35;
 
   /**
-   * The sprite for rendering Rudolf
+   * The sprite for rendering Reindeer
    * @type {!HTMLImageElement}
    * @const
    */
-  this.IMAGE = SB.Assets.get("rudolf");
+  this.IMAGE = SB.Assets.get("reindeer");
 
   /**
-   * Rudolf's velocity.
+   * Reindeer's velocity.
    * @type {number}
    */
   this.velocity = 0;
 
 };
 
-SB.Object.Rudolf.prototype = Object.create(SB.Object.Renderable.prototype);
+SB.Object.Reindeer.prototype = Object.create(SB.Object.Renderable.prototype);
 
 /**
  * Lower speed on hit.
  */
-SB.Object.Rudolf.prototype.hit = function() {
+SB.Object.Reindeer.prototype.hit = function() {
   this.velocity = this.MAX_VELOCITY / 3;
 };
 
@@ -75,15 +75,15 @@ SB.Object.Rudolf.prototype.hit = function() {
  * @return {number} The value clamped to max and min.
  * @private
  */
-SB.Object.Rudolf.prototype.limit_ = function(value, max, min) {
+SB.Object.Reindeer.prototype.limit_ = function(value, max, min) {
   return Math.min(max, Math.max(min, value));
 };
 
 /**
- * Updates Rudolf's target rotation.
+ * Updates Reindeer's target rotation.
  * @param {number} value The rotation delta, in radians.
  */
-SB.Object.Rudolf.prototype.turn = function(value) {
+SB.Object.Reindeer.prototype.turn = function(value) {
   var amount = value -
       (value * 0.3 * (this.targetVelocity / this.MAX_VELOCITY));
 
@@ -91,25 +91,25 @@ SB.Object.Rudolf.prototype.turn = function(value) {
 };
 
 /**
- * Causes Rudolf to accelerate.
+ * Causes Reindeer to accelerate.
  * @param {number} value The velocity delta.
  */
-SB.Object.Rudolf.prototype.accelerate = function(value) {
+SB.Object.Reindeer.prototype.accelerate = function(value) {
   this.targetVelocity += value;
 };
 
 /**
- * Causes Rudolf to decelerate.
+ * Causes Reindeer to decelerate.
  * @param {number} value The velocity delta.
  */
-SB.Object.Rudolf.prototype.decelerate = function(value) {
+SB.Object.Reindeer.prototype.decelerate = function(value) {
   this.targetVelocity -= value;
 };
 
 /**
- * Updates Rudolf's velocity, rotation and position.
+ * Updates Reindeer's velocity, rotation and position.
  */
-SB.Object.Rudolf.prototype.update = function() {
+SB.Object.Reindeer.prototype.update = function() {
   this.targetVelocity = this.limit_(this.targetVelocity,
       this.MAX_VELOCITY, 0);
   this.targetRotation = this.limit_(this.targetRotation,
@@ -137,10 +137,10 @@ SB.Object.Rudolf.prototype.update = function() {
 };
 
 /**
- * Draws Rudolf to the canvas context.
+ * Draws Reindeer to the canvas context.
  * @param {!CanvasRenderingContext2D} ctx
  */
-SB.Object.Rudolf.prototype.render = function(ctx) {
+SB.Object.Reindeer.prototype.render = function(ctx) {
   ctx.fillStyle = "#FF0000";
   ctx.save();
   ctx.translate(-15, -20);
