@@ -45,7 +45,7 @@
     "message": "Yokwe mula sa Majuro! Sinusundan ang ribbon ng mga ilaw sa kahabaan ng makitid na coral atoll sa pagitan ng kalmadong lagoon at malawak na Pacific Ocean."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri mula sa Tarawa! Kumakaluskos ang mga dahon ng palm tree sa mainit na ihip ng hangin sa equator habang pinangungunahan ni Rudolph ang sleigh sa ibabaw ng matitingkad na coral reef."
+    "message": "Mauri mula sa Tarawa! Kumakaluskos ang mga dahon ng palm tree sa mainit na ihip ng hangin sa equator habang pinangungunahan ng mga reindeer ang sleigh sa ibabaw ng matitingkad na coral reef."
   },
   "postcard_note_funafuti": {
     "message": "Talofa mula sa munting Funafuti! Kalmadong-kalmado ang lagoon ngayong gabi kaya parang lumulutang sa tubig ang mga bituin sa itaas."
@@ -93,7 +93,7 @@
     "message": "Napakapayapa sa {city} ngayong gabi! Patingkayad at tahimik akong pumasok dala ang bawat regalo kaya hindi ko pinindot ang camera ko. Huwag mag-alala — una ito sa listahan ko ng postcard sa susunod na taon!"
   },
   "postcard_fallback_note_3": {
-    "message": "Ang saya sa {city}! Nag-enjoy kaming lumipad sa ibabaw ng mga bubong habang naghahatid ng regalo, pero sa sobrang tuwa ni Rudolph ay nag-photobomb siya sa postcard! Bawi na lang sa litrato sa susunod na taon!"
+    "message": "Ang saya sa {city}! Nag-enjoy kaming lumipad sa ibabaw ng mga bubong habang naghahatid ng regalo, pero sa sobrang tuwa ng isa sa mga reindeer ay nag-photobomb siya sa postcard! Bawi na lang sa litrato sa susunod na taon!"
   },
   "postcard_fallback_note_4": {
     "message": "Ang bilis at saya ng pagdaan sa {city}! Todo-bilis ang lipad ng mga reindeer para maihatid sa oras ang bawat regalo, kaya hindi ako nakapagpadala ng postcard. Magtatabi ako ng espesyal na selyo sa susunod na taon!"
@@ -327,7 +327,7 @@
     "message": "Adaab mula sa Islamabad! Nasa ibaba ng berdeng Margalla Hills, tanaw ng mga namumukadkad na granite petal ng Pakistan Monument ang kalmadong Rawal Lake."
   },
   "postcard_note_samarkand": {
-    "message": "Salom mula sa Samarkand! Kumislap na parang mga hiyas ang mga turquoise na mosaic dome at matatayog na tiled arch ng Registan Square sa kahabaan ng lumang Silk Road. Kahit si Rudolph ay huminto saglit para pagmasdan ito!"
+    "message": "Salom mula sa Samarkand! Kumislap na parang mga hiyas ang mga turquoise na mosaic dome at matatayog na tiled arch ng Registan Square sa kahabaan ng lumang Silk Road. Kahit ang mga reindeer ay huminto saglit para pagmasdan ito!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le mula sa Saint-Denis! Ang mga pastel na Creole veranda sa kahabaan ng Barachois waterfront na may hanay ng mga palm tree ay nagbibigay ng warm na liwanag sa ilalim ng matatarik na volcanic cliff ng La Montagne sa tabi ng Indian Ocean!"
@@ -468,7 +468,7 @@
     "message": "Pumapaibabaw ang jazz at holiday cheer mula sa French Quarter sa New Orleans! Nagniningning ang mga lacy wrought-iron na balkonaheng may mga nakasabit na fern at gas lamp habang nag-glide ang isang vintage na streetcar."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, hindi nga sila nagbibiro tungkol sa Windy City! Mababa kaming lumipad sa ibabaw ng mga tulay ng nagyeyelong Chicago River habang hawak ko nang dalawang kamay ang sombrero ko. Buti na lang hindi iniinda ni Rudolph ang hangin!"
+    "message": "Brrr, hindi nga sila nagbibiro tungkol sa Windy City! Mababa kaming lumipad sa ibabaw ng mga tulay ng nagyeyelong Chicago River habang hawak ko nang dalawang kamay ang sombrero ko. Buti na lang hindi iniinda ng mga reindeer ang hangin!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad mula sa Monterrey! Sinundan ng mga warm na ilaw sa promenade ang paliku-likong kanal ng Paseo Santa Lucia lampas sa makasaysayang brick blast furnace ng Parque Fundidora sa ibaba ng Cerro de la Silla."
@@ -516,7 +516,7 @@
     "message": "Nakatanaw mula sa West Hills sa Portland, Oregon! Nagniningning ang mga lantern sa tabi ng moon bridge ng Japanese Garden at ang mga berdeng arko ng St. Johns Bridge sa ibaba ng Mount Hood."
   },
   "postcard_note_lihue": {
-    "message": "Aloha mula sa Lihue sa Kauai! Nagbagal si Rudolph para panoorin ang kambal na talon ng Wailua Falls na bumabagsak sa lawa sa gubat na napapalibutan ng mga palm tree. Baka kailangan ko ng sandaling idlip sa dalampasigan pagkatapos ng biyaheng ito!"
+    "message": "Aloha mula sa Lihue sa Kauai! Nagbagal ang mga reindeer para panoorin ang kambal na talon ng Wailua Falls na bumabagsak sa lawa sa gubat na napapalibutan ng mga palm tree. Baka kailangan ko ng sandaling idlip sa dalampasigan pagkatapos ng biyaheng ito!"
   },
   "postcard_note_wellington": {
     "message": "Hindi man lang mahangin ngayong gabi sa Wellington! Nakipagkarera ang mga reindeer sa maliit na pulang cable car paakyat sa mga berdeng burol sa itaas ng daungan. Muntik na, pero nanalo tayo!"
@@ -804,7 +804,7 @@
     "message": "Napakapayapang tanawin sa maniyebeng Kyoto! Banayad na liwanag ng mga lantern at sariwang niyebe ang bumabalot sa tahimik na mga kahoy na bubong at nagliliwanag na harding may lawa sa ibaba—muntik na akong huminto para uminom ng mainit na tsaa!"
   },
   "postcard_note_sendai": {
-    "message": "Kumikinang na gabi sa Sendai, ang Lungsod ng mga Puno! Daan-daang nagliliwanag na punong zelkova sa maniyebeng Jozenji-dori Avenue ang muntik nang tumalo sa liwanag ng pulang ilong ni Rudolph sa ilalim mismo ng sleigh namin!"
+    "message": "Kumikinang na gabi sa Sendai, ang Lungsod ng mga Puno! Daan-daang nagliliwanag na punong zelkova sa maniyebeng Jozenji-dori Avenue ang nagpaliwanag sa buong kalangitan ng taglamig sa ilalim mismo ng sleigh namin!"
   },
   "postcard_note_hakodate": {
     "message": "Hintayin mo lang na makita ang Hakodate mula rito sa itaas! Sa ibaba ng sleigh namin, nagliliwanag na parang higanteng gintong bituin ang maniyebeng Goryokaku Fort sa paanan ng Mount Hakodate. Pinakamadaling stop sa mapa ko!"
@@ -816,7 +816,7 @@
     "message": "Abalang gabi sa Jakarta! Sa itaas ng nagliliwanag na mga fountain ng Merdeka Square, maaliwalas na kumikinang ang buong skyline ng lungsod sa tropikal na hanging panggabi. Buti na lang mahilig sa simoy ng hangin ang mga reindeer!"
   },
   "postcard_note_pelambang": {
-    "message": "Mainit na pagbati sa kahabaan ng malawak na Musi River sa Palembang! Pinaliwanag ng mga nagliliwanag na lantern ang mga tradisyonal na kahoy na bangka at ang lumang puting pader ng kuta sa tabi ng tubig. Panay ang silip ni Rudolph sa maliliit na alon!"
+    "message": "Mainit na pagbati sa kahabaan ng malawak na Musi River sa Palembang! Pinaliwanag ng mga nagliliwanag na lantern ang mga tradisyonal na kahoy na bangka at ang lumang puting pader ng kuta sa tabi ng tubig. Panay ang silip ng mga reindeer sa maliliit na alon!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee mula sa Bangkok! Lumipad kami sa ibabaw ng nagliliwanag na Chao Phraya River lampas mismo sa lumang puting Phra Sumen Fort habang dahan-dahang lumulutang sa ibaba ang abalang mga bangkang may mga lantern!"
@@ -987,7 +987,7 @@
     "message": "Mush, mga kasama, mush! Kalilipad lang namin sa ibabaw ng sikat na spruce finish arch sa Nome, Alaska, habang sumasayaw sa itaas ang berdeng northern lights at lumulutang ang yelo sa dagat."
   },
   "postcard_note_molokai": {
-    "message": "Aloha mula sa Molokaʻi! Pinailaw rin ni Rudolph ang pula niyang ilong bilang tugon sa matangkad na puting parola sa Kalaupapa Peninsula habang lumilipad kami lampas sa mga berdeng bangin sa dagat."
+    "message": "Aloha mula sa Molokaʻi! Kumaway rin kami pabalik sa matangkad na puting parola sa Kalaupapa Peninsula habang lumilipad kami lampas sa mga berdeng bangin sa dagat."
   },
   "postcard_note_hilo": {
     "message": "Aloha mula sa Hilo, ang pinakahuling stop namin! Pati ang Mauna Kea ay may niyebe sa tuktok ngayong gabi, sa likod mismo ng pulang tulay at mga palm tree. Magpakulo ka na ng tubig, mahal, pauwi na ako!"

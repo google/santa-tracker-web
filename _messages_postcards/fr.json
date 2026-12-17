@@ -45,7 +45,7 @@
     "message": "\"Yokwe !\", comme on dit à Majuro. Nous avons suivi le ruban de lumières le long de l'atoll de corail étroit entre le lagon calme et le vaste océan Pacifique."
   },
   "postcard_note_tarawa": {
-    "message": "\"Mauri !\", comme on dit à Tarawa. Les palmes bruissent dans la brise équatoriale chaude tandis que Rudolph mène le traîneau au-dessus des récifs coralliens."
+    "message": "\"Mauri !\", comme on dit à Tarawa. Les palmes bruissent dans la brise équatoriale chaude tandis que les rennes mènent le traîneau au-dessus des récifs coralliens."
   },
   "postcard_note_funafuti": {
     "message": "\"Talofa !\", comme on dit dans le petit atoll de Funafuti. Le lagon est si calme ce soir que les étoiles semblent flotter à la surface de l'eau."
@@ -93,7 +93,7 @@
     "message": "{city}, quel calme ce soir ! J'ai déposé chaque cadeau sur la pointe des pieds sans oser déclencher l'appareil photo. Ne t'inquiète pas, c'est en tête de ma liste de cartes postales pour l'an prochain !"
   },
   "postcard_fallback_note_3": {
-    "message": "{city}, c'était génial ! On a adoré survoler les toits pour distribuer les cadeaux, mais Rudolphe était si excité qu'il s'est incrusté sur la photo ! On aura plus de chance pour le cliché l'an prochain !"
+    "message": "{city}, c'était génial ! On a adoré survoler les toits pour distribuer les cadeaux, mais l'un des rennes était si excité qu'il s'est incrusté sur la photo ! On aura plus de chance pour le cliché l'an prochain !"
   },
   "postcard_fallback_note_4": {
     "message": "{city} a défilé en un tourbillon joyeux ! Les rennes volaient à toute allure pour distribuer chaque cadeau à temps, sans une seconde pour poster une carte. Je garde un timbre spécial pour l'an prochain !"
@@ -327,7 +327,7 @@
     "message": "\"Adaab !\", comme on dit à Islamabad. Niché au pied des collines verdoyantes de Margalla, le monument du Pakistan, avec ses pétales de granit en fleurs, surplombait le lac Rawal, aux eaux calmes."
   },
   "postcard_note_samarkand": {
-    "message": "\"Salom !\", comme on dit à Samarcande. Les coupoles en mosaïque turquoise et les arches élancées en céramique de la place du Régistan scintillaient comme des joyaux le long de l'ancienne route de la soie. Même Rudolph s'est arrêté un instant pour admirer le spectacle !"
+    "message": "\"Salom !\", comme on dit à Samarcande. Les coupoles en mosaïque turquoise et les arches élancées en céramique de la place du Régistan scintillaient comme des joyaux le long de l'ancienne route de la soie. Même les rennes se sont arrêtés un instant pour admirer le spectacle !"
   },
   "postcard_note_saint-denis": {
     "message": "\"Comen i lé !\", comme on dit à Saint-Denis, sur l'île de la Réunion. Les vérandas créoles aux couleurs pastel du front de mer bordé de palmiers du Barachois brillaient d'une lueur chaleureuse sous les falaises volcaniques abruptes de la Montagne, au bord de l'océan Indien !"
@@ -468,7 +468,7 @@
     "message": "Un air de jazz et de fête flottait sur le Quartier français de La Nouvelle-Orléans ! Des balcons en fer forgé ornés de fougères et des lampes à gaz brillaient alors que passait un tramway d'époque."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, la « ville des vents » porte bien son surnom ! Nous avons rasé les ponts de la rivière Chicago glacée tandis que je tenais mon bonnet à deux mains. Heureusement que Rudolphe ne craint pas la brise !"
+    "message": "Brrr, la « ville des vents » porte bien son surnom ! Nous avons rasé les ponts de la rivière Chicago glacée tandis que je tenais mon bonnet à deux mains. Heureusement que les rennes ne craignent pas la brise !"
   },
   "postcard_note_monterrey": {
     "message": "\"Feliz Navidad\" de Monterrey ! Les lampadaires de la promenade éclairaient d'une lumière chaleureuse le canal sinueux du Paseo Santa Lucia, qui passe devant le haut-fourneau historique en briques du Parque Fundidora, au pied du Cerro de la Silla."
@@ -516,7 +516,7 @@
     "message": "Vue depuis les West Hills à Portland, Oregon ! Les lanternes du pont de la lune du jardin japonais et les arches vertes du pont St. Johns brillaient sous le mont Hood."
   },
   "postcard_note_lihue": {
-    "message": "Aloha de Lihue, sur l'île de Kauai ! Rudolphe a ralenti pour regarder les cascades jumelles de Wailua plonger dans un bassin au cœur de la jungle, bordé de palmiers. Une petite sieste sur la plage s'imposera peut-être après cette tournée !"
+    "message": "Aloha de Lihue, sur l'île de Kauai ! Les rennes ont ralenti pour regarder les cascades jumelles de Wailua plonger dans un bassin au cœur de la jungle, bordé de palmiers. Une petite sieste sur la plage s'imposera peut-être après cette tournée !"
   },
   "postcard_note_wellington": {
     "message": "Pas un souffle de vent ce soir à Wellington ! Les rennes ont fait la course avec le petit funiculaire rouge sur les collines vertes au-dessus du port. On a gagné d'un museau !"
@@ -804,7 +804,7 @@
     "message": "Quelle vision paisible à Kyoto sous la neige ! Des lanternes chaleureuses et la neige fraîche habillaient les toits de bois tranquilles et les jardins aux bassins illuminés : j'ai presque eu envie de m'arrêter pour un thé chaud !"
   },
   "postcard_note_sendai": {
-    "message": "Nuit étincelante au-dessus de Sendai, la ville des arbres ! Les centaines de zelkovas illuminés le long de l'avenue enneigée Jozenji-dori ont presque éclipsé le nez rouge de Rudolphe sous notre traîneau !"
+    "message": "Nuit étincelante au-dessus de Sendai, la ville des arbres ! Les centaines de zelkovas illuminés le long de l'avenue enneigée Jozenji-dori illuminaient tout le ciel d'hiver juste sous notre traîneau !"
   },
   "postcard_note_hakodate": {
     "message": "Attends de voir Hakodate d'ici ! Sous notre traîneau, le fort enneigé de Goryokaku brille telle une immense étoile dorée au pied du mont Hakodate. L'étape la plus facile à repérer sur ma carte !"
@@ -816,7 +816,7 @@
     "message": "Soirée animée à Jakarta ! Au-dessus des fontaines lumineuses de la place Merdeka, tous les gratte-ciel scintillaient chaleureusement dans l'air de la nuit tropicale. Heureusement que les rennes adorent la brise !"
   },
   "postcard_note_pelambang": {
-    "message": "Meilleurs vœux au fil du large fleuve Musi à Palembang ! Des lanternes étincelantes éclairaient les barques traditionnelles en bois et les vieux remparts blancs du fort au bord de l'eau. Rudolphe n'arrêtait pas d'observer les ondulations de l'eau !"
+    "message": "Meilleurs vœux au fil du large fleuve Musi à Palembang ! Des lanternes étincelantes éclairaient les barques traditionnelles en bois et les vieux remparts blancs du fort au bord de l'eau. Les rennes n'arrêtaient pas d'observer les ondulations de l'eau !"
   },
   "postcard_note_bangkok": {
     "message": "\"Sawasdee !\", comme on dit à Bangkok. Nous avons filé au-dessus du fleuve Chao Phraya illuminé, juste devant le vieux fort blanc de Phra Sumen, tandis que des bateaux parés de lanternes glissaient en contrebas !"
@@ -987,7 +987,7 @@
     "message": "En avant, les gars, en avant ! Nous venons de survoler la célèbre arche d'arrivée en bois d'épicéa à Nome, en Alaska, tandis que des aurores boréales vertes dansaient dans le ciel et que la banquise dérivait sur l'eau."
   },
   "postcard_note_molokai": {
-    "message": "Aloha de Molokaʻi ! Rudolphe a fait clignoter son nez rouge en réponse au grand phare blanc de la péninsule de Kalaupapa pendant que nous planions devant les falaises côtières verdoyantes."
+    "message": "Aloha de Molokaʻi ! Nous avons salué de la main le grand phare blanc de la péninsule de Kalaupapa pendant que nous planions devant les falaises côtières verdoyantes."
   },
   "postcard_note_hilo": {
     "message": "Aloha de Hilo, notre toute dernière étape ! Même le Mauna Kea a de la neige au sommet ce soir, juste derrière le pont rouge et les palmiers. Fais chauffer la bouilloire, ma chérie, je rentre à la maison !"

@@ -9987,7 +9987,7 @@
   },
   "postcard_note_tarawa": {
     "description": "Short 2-3 sentence festive dispatch written by Santa on the back of a postcard from Tarawa, Kiribati (Stop 6). Tone is warm, playful, and family-friendly. Appears on the back left side of the postcard. [CHAR_LIMIT=220]",
-    "message": "Mauri from Tarawa! The palm fronds are rustling in the warm equatorial breeze while Rudolph leads the sleigh across the bright coral reefs."
+    "message": "Mauri from Tarawa! The palm fronds are rustling in the warm equatorial breeze while the reindeer lead the sleigh across the bright coral reefs."
   },
   "postcard_note_funafuti": {
     "description": "Short 2-3 sentence festive dispatch written by Santa on the back of a postcard from Funafuti, Tuvalu (Stop 7). Tone is warm, playful, and family-friendly. Appears on the back left side of the postcard. [CHAR_LIMIT=220]",
@@ -10051,7 +10051,7 @@
   },
   "postcard_fallback_note_3": {
     "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 3 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
-    "message": "{city} was a blast! We loved gliding over the rooftops delivering presents, but Rudolph got so excited he photobombed the postcard shot! Better luck with the picture next year!"
+    "message": "{city} was a blast! We loved gliding over the rooftops delivering presents, but one of the reindeer got so excited and photobombed the postcard shot! Better luck with the picture next year!"
   },
   "postcard_fallback_note_4": {
     "description": "Short 2-3 sentence playful note written by Santa to Mrs. Claus when a user clicks a visited city pin that does not have a postcard this year (variant 4 of 5). Tone is warm, festive, and kid-friendly. Keep {city} exactly as is; it is replaced at runtime with the localized city name (placed as the sentence subject so you can keep it in the nominative case or phrase around it like 'the city of {city}' if your language needs it). [CHAR_LIMIT=220]",
@@ -10362,7 +10362,7 @@
     "description": "Santa's travel-journal postcard note from Islamabad, Pakistan."
   },
   "postcard_note_samarkand": {
-    "message": "Salom from Samarkand! The turquoise mosaic domes and soaring tiled arches of Registan Square sparkled like jewels along the old Silk Road. Even Rudolph paused to take it in!",
+    "message": "Salom from Samarkand! The turquoise mosaic domes and soaring tiled arches of Registan Square sparkled like jewels along the old Silk Road. Even the reindeer paused to take it in!",
     "description": "Santa's travel-journal postcard note from Samarkand, Uzbekistan."
   },
   "postcard_note_saint-denis": {
@@ -10550,7 +10550,7 @@
     "description": "Santa's travel-journal postcard note from New Orleans, Louisiana, United States."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, they aren't kidding about the Windy City! We buzzed low over the bridges on the icy Chicago River while I held onto my hat with both hands. Good thing Rudolph doesn't mind a breeze!",
+    "message": "Brrr, they aren't kidding about the Windy City! We buzzed low over the bridges on the icy Chicago River while I held onto my hat with both hands. Good thing the reindeer don't mind a breeze!",
     "description": "Santa's travel-journal postcard note from Chicago, Illinois, United States."
   },
   "postcard_note_monterrey": {
@@ -10614,7 +10614,7 @@
     "description": "Santa's travel-journal postcard note from Portland, Oregon, United States."
   },
   "postcard_note_lihue": {
-    "message": "Aloha from Lihue on Kauai! Rudolph slowed right down to watch the twin waterfalls of Wailua Falls splashing into a jungle pool surrounded by palms. Might need a quick beach nap after this route!",
+    "message": "Aloha from Lihue on Kauai! The reindeer slowed right down to watch the twin waterfalls of Wailua Falls splashing into a jungle pool surrounded by palms. Might need a quick beach nap after this route!",
     "description": "Santa's travel-journal postcard note from Lihue, Hawaii, United States."
   },
   "postcard_note_wellington": {
@@ -10998,7 +10998,7 @@
     "description": "Santa's travel-journal postcard note from Kyoto, Japan."
   },
   "postcard_note_sendai": {
-    "message": "Sparkling night over Sendai, the City of Trees! Hundreds of glowing zelkova trees along snowy Jozenji-dori Avenue almost outshone Rudolph's red nose right beneath our sleigh!",
+    "message": "Sparkling night over Sendai, the City of Trees! Hundreds of glowing zelkova trees along snowy Jozenji-dori Avenue lit up the whole winter sky right beneath our sleigh!",
     "description": "Santa's travel-journal postcard note from Sendai, Japan."
   },
   "postcard_note_hakodate": {
@@ -11014,7 +11014,7 @@
     "description": "Santa's travel-journal postcard note from Jakarta, Indonesia."
   },
   "postcard_note_pelambang": {
-    "message": "Warm wishes along the wide Musi River in Palembang! Glowing lanterns lit up traditional wooden riverboats and the old white fort walls along the water's edge. Rudolph kept peeking at the ripples!",
+    "message": "Warm wishes along the wide Musi River in Palembang! Glowing lanterns lit up traditional wooden riverboats and the old white fort walls along the water's edge. The reindeer kept peeking at the ripples!",
     "description": "Santa's travel-journal postcard note from Pelambang, Indonesia."
   },
   "postcard_note_bangkok": {
@@ -11242,7 +11242,7 @@
     "description": "Santa's travel-journal postcard note from Nome, Alaska, United States."
   },
   "postcard_note_molokai": {
-    "message": "Aloha from Moloka\u02bbi! Rudolph lit up his red nose right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs.",
+    "message": "Aloha from Moloka\u02bbi! We waved right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs.",
     "description": "Santa's travel-journal postcard note from Molokai, Hawaii, United States."
   },
   "postcard_note_hilo": {
