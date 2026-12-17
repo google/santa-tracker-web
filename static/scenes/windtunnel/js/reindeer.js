@@ -14,22 +14,22 @@
  * the License.
  */
 
-goog.provide('app.Rudolf');
+goog.provide('app.Reindeer');
 
 goog.require('app.Animations');
 goog.require('app.Constants');
 
 /**
- * Windtunnel Rudolf class.
+ * Windtunnel Reindeer class.
  *
- * @param {!Element} context DOM element that wraps Rudolf.
+ * @param {!Element} context DOM element that wraps Reindeer.
  * @constructor
  */
-app.Rudolf = function(context) {
+app.Reindeer = function(context) {
   this.context_ = $(context);
 
-  this.light_ = this.context_.find('.rudolf-light');
-  this.rudolf_ = this.context_.find('.rudolf');
+  this.light_ = this.context_.find('.reindeer-light');
+  this.reindeer_ = this.context_.find('.reindeer');
   this.parachuteContainer_ = this.context_.find('.parachute-wrap');
   this.parachuteElem_ = this.parachuteContainer_.find('.parachute');
   this.parachuteShadowElem_ = this.parachuteContainer_.find('.parachute-shadow');
@@ -42,13 +42,13 @@ app.Rudolf = function(context) {
   this.parachuteShadowAnimation_ = new SequenceEffect([]);
   this.animationPlayer_ = document.timeline.play(this.parachuteAnimation_);
 
-  this.onRudolfClicked_ = this.onRudolfClicked_.bind(this);
+  this.onReindeerClicked_ = this.onReindeerClicked_.bind(this);
 };
 
 /**
- * Initializes Rudolf.
+ * Initializes Reindeer.
  */
-app.Rudolf.prototype.init = function() {
+app.Reindeer.prototype.init = function() {
   this.addEventListeners_();
   this.updateAnimations_();
 };
@@ -56,24 +56,24 @@ app.Rudolf.prototype.init = function() {
 /**
  * Removes event listeners and other cleanup.
  */
-app.Rudolf.prototype.destroy = function() {
+app.Reindeer.prototype.destroy = function() {
   this.removeEventListeners_();
   this.stopAnimations_();
 };
 
 /**
- * Update rudolf based on fan speed.
+ * Update reindeer based on fan speed.
  * @param  {number} state The new state.
  */
-app.Rudolf.prototype.onFanStateChanged = function(state) {
+app.Reindeer.prototype.onFanStateChanged = function(state) {
   this.fanState_ = state;
 
   if (state == app.Constants.FAN_STATE_HIGH) {
-    this.context_.removeClass(app.Constants.RUDOLF_NORMAL_CLASSNAME)
-        .addClass(app.Constants.RUDOLF_SERIOUS_CLASSNAME);
-  } else if (this.context_.hasClass(app.Constants.RUDOLF_SERIOUS_CLASSNAME)) {
-    this.context_.removeClass(app.Constants.RUDOLF_SERIOUS_CLASSNAME)
-        .addClass(app.Constants.RUDOLF_NORMAL_CLASSNAME);
+    this.context_.removeClass(app.Constants.REINDEER_NORMAL_CLASSNAME)
+        .addClass(app.Constants.REINDEER_SERIOUS_CLASSNAME);
+  } else if (this.context_.hasClass(app.Constants.REINDEER_SERIOUS_CLASSNAME)) {
+    this.context_.removeClass(app.Constants.REINDEER_SERIOUS_CLASSNAME)
+        .addClass(app.Constants.REINDEER_NORMAL_CLASSNAME);
   }
 
   this.updateAnimations_();
@@ -84,8 +84,8 @@ app.Rudolf.prototype.onFanStateChanged = function(state) {
  *
  * @private
  */
-app.Rudolf.prototype.addEventListeners_ = function() {
-  this.rudolf_.on('click', this.onRudolfClicked_);
+app.Reindeer.prototype.addEventListeners_ = function() {
+  this.reindeer_.on('click', this.onReindeerClicked_);
 };
 
 /**
@@ -93,16 +93,16 @@ app.Rudolf.prototype.addEventListeners_ = function() {
  *
  * @private
  */
-app.Rudolf.prototype.removeEventListeners_ = function() {
-  this.rudolf_.off('click', this.onRudolfClicked_);
+app.Reindeer.prototype.removeEventListeners_ = function() {
+  this.reindeer_.off('click', this.onReindeerClicked_);
 };
 
 /**
- * Toggles Rudolf's nose.
+ * Toggles Reindeer's nose.
  *
  * @private
  */
-app.Rudolf.prototype.onRudolfClicked_ = function() {
+app.Reindeer.prototype.onReindeerClicked_ = function() {
   this.light_.toggleClass('litup');
 };
 
@@ -111,7 +111,7 @@ app.Rudolf.prototype.onRudolfClicked_ = function() {
  *
  * @private
  */
-app.Rudolf.prototype.updateAnimations_ = function() {
+app.Reindeer.prototype.updateAnimations_ = function() {
   // Grab the state before animations are killed.
   const parachuteEffect = this.animations_.getParachuteAnimation(
       this.parachuteElem_[0], this.fanState_,
@@ -131,7 +131,7 @@ app.Rudolf.prototype.updateAnimations_ = function() {
  *
  * @private
  */
-app.Rudolf.prototype.stopAnimations_ = function() {
+app.Reindeer.prototype.stopAnimations_ = function() {
   if (this.animation_) {
     this.animation_.cancel();
   }

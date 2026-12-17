@@ -18,7 +18,7 @@ goog.provide('app.Game');
 
 goog.require('app.Fan');
 goog.require('app.FanStateManager');
-goog.require('app.Rudolf');
+goog.require('app.Reindeer');
 goog.require('app.Snow');
 goog.require('app.Snowblower');
 
@@ -30,13 +30,13 @@ goog.require('app.Snowblower');
  * @export
  */
 app.Game = function(context) {
-  this.rudolf = new app.Rudolf(
-      /** @type {!Element} */ (context.querySelector('.rudolf-wrap')));
+  this.reindeer = new app.Reindeer(
+      /** @type {!Element} */ (context.querySelector('.reindeer-wrap')));
 
   this.snowblower = new app.Snowblower(
       /** @type {!Element} */ (context.querySelector('.snowblower')));
 
-  this.fanStateManager = new app.FanStateManager(context, this.rudolf);
+  this.fanStateManager = new app.FanStateManager(context, this.reindeer);
   this.fan = new app.Fan(
       /** @type {!Element} */ (context.querySelector('.fan-base')),
       this.fanStateManager);
@@ -57,7 +57,7 @@ app.Game = function(context) {
 app.Game.prototype.init_ = function() {
   this.fan.init();
   this.fanStateManager.init();
-  this.rudolf.init();
+  this.reindeer.init();
   this.snowblower.init();
   this.snow.init();
 };
@@ -70,7 +70,7 @@ app.Game.prototype.init_ = function() {
 app.Game.prototype.destroy = function() {
   this.fan.destroy();
   this.fanStateManager.destroy();
-  this.rudolf.destroy();
+  this.reindeer.destroy();
   this.snowblower.destroy();
   this.snow.destroy();
 };
