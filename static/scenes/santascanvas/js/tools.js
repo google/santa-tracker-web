@@ -215,8 +215,8 @@ app.Tools = function(game, $elem) {
   this.stickerMrsClaus = new app.Sticker($elem, 'mrs-claus', 1.5);
   this.stickerNarwhal = new app.Sticker($elem, 'narwhal');
   this.stickerPenguinPresents = new app.Sticker($elem, 'penguin-presents', 2);
-  this.stickerRudolphFront = new app.Sticker($elem, 'rudolph-front');
-  this.stickerRudolphSide = new app.Sticker($elem, 'rudolph-side');
+  this.stickerReindeerFront = new app.Sticker($elem, 'reindeer-front');
+  this.stickerReindeerSide = new app.Sticker($elem, 'reindeer-side');
   this.stickerSantaSled = new app.Sticker($elem, 'santa-sled', 1.5);
   this.stickerSnowMonster = new app.Sticker($elem, 'snow-monster');
   this.stickerCloud1 = new app.Sticker($elem, 'cloud1', 1);
@@ -346,7 +346,7 @@ app.Tools = function(game, $elem) {
   this.stickerReindeerBabyGirl = new app.Sticker($elem, 'reindeer-baby-girl', 2);
   this.stickerReindeerWhite = new app.Sticker($elem, 'reindeer-white');
   this.stickerRobotPurple = new app.Sticker($elem, 'robot-purple');
-  this.stickerRudolphDancing2 = new app.Sticker($elem, 'rudolph-dancing2');
+  this.stickerReindeerDancing2 = new app.Sticker($elem, 'reindeer-dancing2');
   this.stickerScubaGreen = new app.Sticker($elem, 'scuba-green');
   this.stickerScubaOrange = new app.Sticker($elem, 'scuba-orange');
   this.stickerSeagullFly2 = new app.Sticker($elem, 'seagull-fly2', 3);
@@ -474,8 +474,8 @@ app.Tools = function(game, $elem) {
     this.stickerMrsClaus,
     this.stickerNarwhal,
     this.stickerPenguinPresents,
-    this.stickerRudolphFront,
-    this.stickerRudolphSide,
+    this.stickerReindeerFront,
+    this.stickerReindeerSide,
     this.stickerSantaSled,
     this.stickerSanta,
     this.stickerSnowMonster,
@@ -609,7 +609,7 @@ app.Tools = function(game, $elem) {
     this.stickerReindeerBabyGirl,
     this.stickerReindeerWhite,
     this.stickerRobotPurple,
-    this.stickerRudolphDancing2,
+    this.stickerReindeerDancing2,
     this.stickerScubaGreen,
     this.stickerScubaOrange,
     this.stickerSeagullFly2,
