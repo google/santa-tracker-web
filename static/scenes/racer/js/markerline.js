@@ -20,7 +20,7 @@ goog.require('SB.Object.Renderable');
 
 /**
  * Represents the red line over which you drive Santa and
- * Rudolf. Triggers a level up and some points.
+ * Reindeer. Triggers a level up and some points.
  * @constructor
  * @struct
  * @extends SB.Object.Renderable

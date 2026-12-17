@@ -31,7 +31,7 @@ SB.Object.Santa = function(position) {
   this.radius = 25;
 
   /**
-   * The sprite for rendering Rudolf.
+   * The sprite for rendering Reindeer.
    * @type {!HTMLImageElement}
    * @const
    */
@@ -51,29 +51,29 @@ SB.Object.Santa = function(position) {
 
   /**
    * The base length of the notional spring connecting
-   * Santa's sled to Rudolf.
+   * Santa's sled to Reindeer.
    * @type {number}
    */
   this.baseExtension = 0;
 
   /**
    * The current extension of the notional spring connecting
-   * Santa's sled to Rudolf.
+   * Santa's sled to Reindeer.
    * @type {number}
    */
   this.extension = 0;
 
   /**
-   * Our Rudolf.
-   * @type {SB.Object.Rudolf}
+   * Our Reindeer.
+   * @type {SB.Object.Reindeer}
    */
-  this.rudolf_ = null;
+  this.reindeer_ = null;
 };
 
 SB.Object.Santa.prototype = Object.create(SB.Object.Renderable.prototype);
 
 /**
- * The sound to play when Rudolf has a collision.
+ * The sound to play when Reindeer has a collision.
  */
 SB.Object.Santa.prototype.hit = function() {
   window.santaApp.fire('sound-trigger', "rc_player_crash");
@@ -86,8 +86,8 @@ SB.Object.Santa.prototype.update = function() {
 
   // calculate the force being exerted,
   // which should be the extension on the reins
-  var distX = this.rudolf_.position.x - this.position.x;
-  var distY = this.rudolf_.position.y - this.position.y;
+  var distX = this.reindeer_.position.x - this.position.x;
+  var distY = this.reindeer_.position.y - this.position.y;
   var extension = Math.sqrt(distX * distX + distY * distY) -
     this.baseExtension;
 
@@ -120,8 +120,8 @@ SB.Object.Santa.prototype.update = function() {
  * @param {!CanvasRenderingContext2D} ctx
  */
 SB.Object.Santa.prototype.render = function(ctx) {
-  var rudolfRotationX = Math.sin(this.rudolf_.rotation) * 6;
-  var rudolfRotationY = Math.cos(this.rudolf_.rotation) * 6;
+  var reindeerRotationX = Math.sin(this.reindeer_.rotation) * 6;
+  var reindeerRotationY = Math.cos(this.reindeer_.rotation) * 6;
 
   ctx.save();
   ctx.translate(-23, -35);
@@ -139,15 +139,15 @@ SB.Object.Santa.prototype.render = function(ctx) {
   ctx.beginPath();
 
   var startX = -6, startY = -4,
-    endX = this.rudolf_.position.x - this.position.x - 6,
-    endY = this.rudolf_.position.y - this.position.y,
+    endX = this.reindeer_.position.x - this.position.x - 6,
+    endY = this.reindeer_.position.y - this.position.y,
     curve = Math.min(
       7,
       Math.max(0, 7 - (this.extension * 0.1))
     );
 
-  endX -= rudolfRotationX;
-  endY += rudolfRotationY;
+  endX -= reindeerRotationX;
+  endY += reindeerRotationY;
 
   ctx.moveTo(startX, startY);
   ctx.quadraticCurveTo(
@@ -162,8 +162,8 @@ SB.Object.Santa.prototype.render = function(ctx) {
   ctx.beginPath();
 
   startX = 6;
-  endX = this.rudolf_.position.x - this.position.x + 6;
-  endX -= rudolfRotationX;
+  endX = this.reindeer_.position.x - this.position.x + 6;
+  endX -= reindeerRotationX;
 
   ctx.moveTo(startX, startY);
 
@@ -180,10 +180,10 @@ SB.Object.Santa.prototype.render = function(ctx) {
 };
 
 /**
- * Stores a reference to the rudolf instance for convenience.
- * @param {SB.Object.Rudolf} rudolf The instance of Rudolf.
+ * Stores a reference to the reindeer instance for convenience.
+ * @param {SB.Object.Reindeer} reindeer The instance of Reindeer.
  */
-SB.Object.Santa.prototype.connectTo = function(rudolf) {
-  this.rudolf_ = rudolf;
-  this.baseExtension = this.position.y - this.rudolf_.position.y;
+SB.Object.Santa.prototype.connectTo = function(reindeer) {
+  this.reindeer_ = reindeer;
+  this.baseExtension = this.position.y - this.reindeer_.position.y;
 };
