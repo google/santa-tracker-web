@@ -305,9 +305,6 @@
   "postcard_note_the_settlement": {
     "message": "Vi var selvfølgelig nødt til at besøge Juleøen! Knald­røde krabber pilede langs den lanterneoplyste sti oven for Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Varme hilsner fra Ho Chi Minh-byen! Vi fløj lavt langs den svale flodbred ved Saigon-floden for at beundre det skulpturelle, lotusformede tårn og dets oplyste helikopterplatform højt over byens natlige skyline."
-  },
   "postcard_note_lhasa": {
     "message": "Højt oppe i Himalaya under den stjerneklare himmel over Lhasa! Potalapaladsets skrånende mure i hvidt og rødt rejste sig over Potala-pladsen, der var dækket af et let lag sne, med fjerne bjergtoppe i baggrunden."
   },
@@ -331,9 +328,6 @@
   },
   "postcard_note_samarkand": {
     "message": "Salom fra Samarkand! De turkise mosaikkupler og de tårnhøje, flisebeklædte buer på Registan-pladsen glitrede som juveler langs den gamle Silkevej. Selv Rudolf stoppede op for at nyde synet!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba fra Abu Dhabi! Ikke et snefnug i sigte – kun varme briser fra bugten, prægtige gyldne kupler og høje blå glastårne langs havnefronten. Rensdyrene nød pausen fra sneen!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le fra Saint-Denis! Verandaerne i kreolsk stil langs den palmeomkransede Barachois-havnefront strålede varmt i pastelfarver under La Montagnes stejle vulkanske klipper ud mod Det Indiske Ocean!"
@@ -381,7 +375,7 @@
     "message": "Fra den hvide stenmølle Montefiore Windmill og de små huse med røde tegltage i Mishkenot Sha'ananim var der udsigt over dalen til Citadellets gamle, gyldne kalkstensvolde og firkantede tårne, der strålede i natten!"
   },
   "postcard_note_alexandria": {
-    "message": "Sikke et syn langs Alexandrias østlige havn! Bibliotheca Alexandrinas lysende, skråtstillede skive og det gyldne Qaitbay-citadel strålede på den anden side af bugten, hvor fiskerbåde af træ vuggede på bølgerne."
+    "message": "Sikke et syn langs Alexandrias Østhavn! De gyldne stenmure på Qaitbay-citadellet lyste ud på pynten forbi vuggende fiskerbåde af træ."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún fra Lagos! Der var festlig stemning i luften, mens vores slæde gled hen over de gyldne kabler på Lekki-Ikoyi Link Bridge, der forbinder Ikoyi og Lekki, og videre mod Victoria Islands lysende skyline."
@@ -423,7 +417,7 @@
     "message": "Boa noite fra Lissabon! De udskårne kalkstensbalkoner og vagttårne på Belém-tårnet strålede i et varmt, gyldent lys ved bredden af Tejo-floden med 25 de Abril-broen lysende i baggrunden."
   },
   "postcard_note_bilbao": {
-    "message": "Glædelig højtid fra Bilbao! Langs Nervión-floden strøg vi forbi La Salve-broens markante røde port og de glitrende titaniumbuer, der skinnede langs havnefronten."
+    "message": "Glædelig jul fra Bilbao! Langs Nervión-floden gled vi forbi Teatro Arriagas oplyste buer og de glimtende julelys i den gamle bydel."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen fra Wales! Yderst i Swansea Bay viste det hvidkalkede, ottekantede Mumbles Lighthouse og den victorianske mole vej for vores slæde langs den buede strandpromenade."
@@ -444,7 +438,7 @@
     "message": "Ved Patagoniens kant i Punta Arenas! Farverige huse med bliktag på skråningen og de vejrbidte træpæle på den gamle Loreto Pier lyste op langs det stjerneklare Magellanstræde."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches fra Buenos Aires! Nede ved Puerto Maderos dokker af mursten hældede den slanke, hvide mast på Puente de la Mujer elegant ud over det rolige havnebassin."
+    "message": "¡Feliz Navidad fra Buenos Aires! Vi susede hen over den lysende turkise kuppel på Nationalkongressen, mens sommerfyrværkeri og lilla jacarandatræer oplyste Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Córdobas Parque Sarmiento strålede i aften! Faro del Bicentenario tårnede sig op som et kæmpe, glitrende lystræ ved siden af jacarandatræer, den hvide buebro og den stille lagune."
@@ -507,7 +501,7 @@
     "message": "Hej fra Los Angeles! Jeg vinkede til det store observatorium med grønne kupler oppe i de palmedækkede bakker – håber ikke, nogen så vores slæde gennem et teleskop! Byens lys strækker sig i det uendelige."
   },
   "postcard_note_las_vegas": {
-    "message": "Sikke et imponerende syn i Las Vegas! Gyldent lys oplyste de dansende springvand, der skød op fra lagunen ved siden af ørkenpalmer med funklende lyskæder og det lysende pariserhjul."
+    "message": "Sikke en blændende velkomst i Las Vegas! Det lysende vintage neonskilt funklede under ørkenstjernerne og de lyskædepyntede palmer – selv rensdyrene ville have et hurtigt billede!"
   },
   "postcard_note_yosemite": {
     "message": "Sikke en betagende udsigt over Yosemite Valley! Det månebelyste El Capitan, det snedækkede Half Dome og det sølvskinnende Bridalveil Fall tårnede sig op over den oplyste Yosemite Valley lodge og Merced River."
@@ -531,7 +525,7 @@
     "message": "Det her føles næsten som at være hjemme i Grønland! Vi har leveret varme julegodter til McMurdo Station, mens rensdyrene kiggede på de gigantiske isbjerge."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir fra Nouméa! De høje træpavilloner ved Tjibaou-kulturcenteret lignede kæmpestore vævede lanterner. Selv rensdyrene lagde hovedet på skrå."
+    "message": "Bonsoir fra Nouméa! Place des Cocotiers strålede under kokospalmerne med lyskæder omkring den gamle musikpavillon og et kæmpe juletræ på pladsen!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Nu over den snedækkede ø Sakhalin! Lige i udkanten af Juzjno-Sakhalinsk klatrede skilifter op ad bjerget over byens boligblokke. Det ser ud til at være en god kælkebakke."
@@ -615,7 +609,7 @@
     "message": "Buone Feste fra Vatikanstaten! Vi fløj roligt hen over Peterskirken og den store plads og fik øje på det høje juletræ, der stod lige ved siden af obelisken."
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike fra Ljubljana! Sneen dækkede den tredobbelte stenbro Tromostovje over floden Ljubljanica, der førte os direkte til Prešeren-pladsen."
+    "message": "Vesele praznike fra Ljubljana! Sne dryssede over de berømte grønne drager på Dragebroen, lige ved siden af varmt lysende lamper og et funklende juletræ i den gamle bydel."
   },
   "postcard_note_lucerne": {
     "message": "Frisk schweizisk luft i Luzern! Med det snedækkede Pilatus-bjerg bag os fløj vi lige over den oplyste Kapel-træbro og det ottekantede vandtårn ved floden Reuss."

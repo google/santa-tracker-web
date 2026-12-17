@@ -305,9 +305,6 @@
   "postcard_note_the_settlement": {
     "message": "Tentu saja kami harus mengunjungi Pulau Natal! Kepiting-kepiting merah cerah berlarian di jalan setapak yang diterangi lentera di atas Teluk Flying Fish."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Salam hangat dari Kota Ho Chi Minh! Kami terbang rendah menyusuri tepi Sungai Saigon yang berangin sepoi-sepoi untuk mengagumi menara berbentuk teratai dan helipad bercahaya tinggi di atas cakrawala malam."
-  },
   "postcard_note_lhasa": {
     "message": "Terbang tinggi di atas Lhasa, melintasi Himalaya yang bertabur bintang! Dinding putih-merah Istana Potala yang miring menjulang di atas Lapangan Potala yang tertutup salju tipis, dengan puncak gunung tampak di kejauhan."
   },
@@ -331,9 +328,6 @@
   },
   "postcard_note_samarkand": {
     "message": "Salom dari Samarkand! Kubah mosaik berwarna pirus dan lengkungan berubin yang menjulang tinggi di Lapangan Registan berkilauan bagai permata di sepanjang Jalur Sutra kuno. Bahkan Rudolph pun berhenti sejenak untuk mengaguminya!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba dari Abu Dhabi! Tak sebutir salju pun terlihat—hanya angin hangat dari teluk, kubah-kubah emas megah, dan menara kaca biru tinggi di tepi laut. Rusa kutub senang sekali rehat sejenak dari salju!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le dari Saint-Denis! Di tepi laut Barachois yang dihiasi pohon palem, teras-teras rumah Kreol berwarna pastel memancarkan cahaya hangat di bawah tebing vulkanik La Montagne yang curam di samping Samudra Hindia!"
@@ -381,7 +375,7 @@
     "message": "Dari Kincir Angin Montefiore yang terbuat dari batu putih dan rumah-rumah beratap merah di Mishkenot Sha'ananim, kami melihat menara persegi dan benteng tua dari batu kapur keemasan di Citadel bersinar di malam hari!"
   },
   "postcard_note_alexandria": {
-    "message": "Indahnya Pelabuhan Timur Alexandria! Cakram miring Bibliotheca Alexandrina yang bercahaya dan Citadel of Qaitbay yang keemasan tampak bersinar di sepanjang teluk, dengan perahu-perahu nelayan yang terombang-ambing."
+    "message": "Pemandangan yang menakjubkan di Pelabuhan Timur Aleksandria! Dinding batu keemasan Benteng Qaitbay berkilau di ujung tanjung di balik perahu nelayan kayu yang terombang-ambing."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún dari Lagos! Suasana liburan terasa meriah saat kereta luncur kami terbang di atas kabel keemasan Lekki-Ikoyi Link Bridge yang menghubungkan Ikoyi dan Lekki, menuju gemerlap gedung tinggi di Pulau Victoria."
@@ -423,7 +417,7 @@
     "message": "Boa noite dari Lisbon! Menara Belem dengan balkon dan menara pengawas yang terbuat dari batu kapur berukir berkilau keemasan di tepi Sungai Tagus. Di kejauhan, Jembatan 25 de Abril tampak bersinar."
   },
   "postcard_note_bilbao": {
-    "message": "Selamat berlibur dari Bilbao! Menyusuri Sungai Nervion, kami meluncur melewati gerbang merah mencolok Jembatan La Salve dan lengkungan titanium berkilauan di tepi sungai."
+    "message": "Selamat liburan dari Bilbao! Di sepanjang Sungai Nervión, kami meluncur melewati lengkungan megah Teatro Arriaga yang bercahaya dan gemerlap lampu Natal di Kota Tua."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen dari Wales! Di ujung Teluk Swansea, Mercusuar Mumbles yang berbentuk segi delapan dan berwarna putih serta dermaga bergaya Victoria memandu kereta luncur kami menyusuri jalan tepi laut yang melengkung."
@@ -444,7 +438,7 @@
     "message": "Di ujung Patagonia, tepatnya di Punta Arenas! Rumah-rumah di lereng bukit dengan atap seng warna-warni dan tiang-tiang kayu tua di Dermaga Loreto tampak berkilau di tepi Selat Magellan yang bertabur bintang."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches dari Buenos Aires! Di sepanjang dermaga bata Puerto Madero, tiang putih ramping Jembatan Puente de la Mujer melengkung anggun di atas air pelabuhan yang tenang."
+    "message": "¡Feliz Navidad dari Buenos Aires! Kami melintas di atas kubah pirus Kongres Nasional yang bersinar saat kembang api musim panas dan pohon jakaranda ungu menerangi Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Parque Sarmiento di Cordoba bersinar terang malam ini! Faro del Bicentenario menjulang bagaikan pohon liburan raksasa yang berkilauan di samping pohon jakaranda, jembatan lengkung putih, dan laguna yang tenang."
@@ -507,7 +501,7 @@
     "message": "Hai dari Los Angeles! Aku melambai ke arah observatorium berkubah hijau besar di perbukitan yang dipenuhi pohon palem—semoga tak ada yang melihat kereta luncur kami lewat teleskop! Lampu kota di bawah sana membentang tak berujung."
   },
   "postcard_note_las_vegas": {
-    "message": "Pertunjukan yang sangat indah di Las Vegas! Air mancur yang diterangi cahaya keemasan menari dan melonjak tinggi dari kolam. Di sekitarnya, pohon palem gurun berkelap-kelip dan bianglala bersinar terang."
+    "message": "Sambutan yang memukau di Las Vegas! Papan neon klasik yang menyala berkilauan di bawah bintang gurun dan pohon palem berlampu—bahkan para rusa kutub ingin berfoto sejenak!"
   },
   "postcard_note_yosemite": {
     "message": "Indahnya pemandangan Lembah Yosemite! Tebing El Capitan yang diterangi cahaya bulan, puncak Half Dome yang berselimut salju, dan Air Terjun Bridalveil menjulang di atas penginapan yang terang benderang dan Sungai Merced."
@@ -531,7 +525,7 @@
     "message": "Sekarang rasanya seperti di rumah di Antartika! Kami mengantarkan hidangan liburan hangat di McMurdo Station sementara rusa kutub menatap gunung es raksasa."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir dari Nouméa! Paviliun kayu tinggi di Tjibaou Cultural Centre tampak seperti lampion anyaman raksasa. Bahkan rusa kutub pun memiringkan kepalanya!"
+    "message": "Bonsoir dari Nouméa! Place des Cocotiers berkilauan di bawah pohon kelapa, dengan lampu hias menyala mengelilingi gazebo musik tua dan pohon Natal raksasa di alun-alun!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Sekarang melintasi Pulau Sakhalin yang bersalju! Tepat di pinggiran Yuzhno-Sakhalinsk, gondola ski mendaki gunung di atas deretan gedung kota. Sepertinya asyik untuk main kereta luncur!"
@@ -615,7 +609,7 @@
     "message": "Buone Feste dari Vatikan! Kami terbang perlahan di atas Basilika Santo Petrus dan alun-alun besar, melihat pohon Natal tinggi yang berdiri tepat di samping obelisk."
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike dari Ljubljana! Salju menyelimuti ketiga bentang batu melengkung di Jembatan Tiga di atas Sungai Ljubljanica, yang mengantar kami langsung ke Alun-Alun Prešeren."
+    "message": "Vesele praznike dari Ljubljana! Salju menyelimuti patung naga hijau terkenal di Jembatan Naga, tepat di samping lampu-lampu hangat yang bersinar dan pohon Natal Kota Tua yang berkilau."
   },
   "postcard_note_lucerne": {
     "message": "Udara Swiss yang sejuk di Lucerne! Dengan Gunung Pilatus yang bersalju di belakang kami, kami terbang tepat di atas Jembatan Kapel kayu yang diterangi lampu dan Menara Air segi delapan di Sungai Reuss."

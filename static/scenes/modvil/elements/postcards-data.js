@@ -565,13 +565,6 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_siem_reap`,
   },
-  ho_chi_minh_city: {
-    id: 'ho_chi_minh_city',
-    frontUrl: _static`img/postcards/ho_chi_minh_city.webp`,
-    frontSmallUrl: _static`img/postcards/ho_chi_minh_city_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_ho_chi_minh_city`,
-  },
   hanoi: {
     id: 'hanoi',
     frontUrl: _static`img/postcards/hanoi.webp`,
@@ -781,13 +774,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/doha_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_doha`,
-  },
-  abu_dhabi: {
-    id: 'abu_dhabi',
-    frontUrl: _static`img/postcards/abu_dhabi.webp`,
-    frontSmallUrl: _static`img/postcards/abu_dhabi_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_abu_dhabi`,
   },
   'saint-denis': {
     id: 'saint-denis',
