@@ -29,7 +29,7 @@ app.Constants = {
   HINT_ZOOM: 2,
   HINT_BUTTON_PAN_TIME: 0.6, // seconds
   HINT_RANDOM_DISTANCE: 15, // percentage of map (0 - 100)
-  CHARACTERS: ['santa', 'penguin', 'gingerbread-man', 'rudolph', 'pegman', 'mrs-claus'],
+  CHARACTERS: ['santa', 'penguin', 'gingerbread-man', 'reindeer', 'pegman', 'mrs-claus'],
   SPAWN_COUNT: 6,
 
   // Used by the shared scoreboard but not this game
