@@ -40,7 +40,7 @@ app.Map = function(elem, mapElem, componentDir, controls) {
     santa: null,
     penguin: null,
     'gingerbread-man': null,
-    rudolph: null,
+    reindeer: null,
     pegman: null,
     'mrs-claus': null,
   };
