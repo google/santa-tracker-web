@@ -1,15 +1,15 @@
 {
   "about-content-one": {
     "description": "One of three paragraphs describing the Santa Tracker website. Tone should be whimsical. The Dashboard will be a google map with information displayed on top, like the name of the city he's in, the number of presents delivered, the current temperature, etc.",
-    "message": "On Christmas Eve we\u2019ll be proudly showcasing a Santa\u2019s dashboard, the technology that powers his sleigh during his around-the-world journey. We\u2019ve received this special preview from one of Santa\u2019s many developer elves, who are hard at work in the North Pole helping Santa prepare for his big day. Santa\u2019s dashboard - featuring the latest and greatest in Google Maps technology and sleigh engineering - will allow you to follow his progress around the world, and also learn a little about some of his stops along the way."
+    "message": "On Christmas Eve we’ll be proudly showcasing a Santa’s dashboard, the technology that powers his sleigh during his around-the-world journey. We’ve received this special preview from one of Santa’s many developer elves, who are hard at work in the North Pole helping Santa prepare for his big day. Santa’s dashboard - featuring the latest and greatest in Google Maps technology and sleigh engineering - will allow you to follow his progress around the world, and also learn a little about some of his stops along the way."
   },
   "about-content-three": {
     "description": "One of three paragraphs describing the Santa Tracker website. Tone should be light, but direct, as it links people to more help.",
-    "raw": "The Google Maps Santa Tracker is created and developed by Google, with a little help from Santa\u2019s elves. Need help or have another question? Visit our <ph name=\"BEGIN_LINK\"><ex>&lt;a href=\"link\"&gt;</ex>&lt;a href=\"//support.google.com/santatracker\"&gt;</ph>Help Center<ph name=\"END_LINK\"><ex>&lt;/a&gt;</ex>&lt;/a&gt;</ph>."
+    "raw": "The Google Maps Santa Tracker is created and developed by Google, with a little help from Santa’s elves. Need help or have another question? Visit our <ph name=\"BEGIN_LINK\"><ex>&lt;a href=\"link\"&gt;</ex>&lt;a href=\"//support.google.com/santatracker\"&gt;</ph>Help Center<ph name=\"END_LINK\"><ex>&lt;/a&gt;</ex>&lt;/a&gt;</ph>."
   },
   "about-content-two": {
     "description": "One of three paragraphs describing the Santa Tracker website. Tone should be whimsical. The Village is the main navigation for Santa Tracker.",
-    "message": "Our friendly elves have also invited you to explore Santa\u2019s village while Santa gets ready for his journey. So go ahead and explore his village, you might just find some fun activities and meet some interesting elves."
+    "message": "Our friendly elves have also invited you to explore Santa’s village while Santa gets ready for his journey. So go ahead and explore his village, you might just find some fun activities and meet some interesting elves."
   },
   "about-santa": {
     "description": "Link text. Please keep this short. Links to the Santa Tracker About page. Page supplies more info about the project.",
@@ -107,35 +107,35 @@
     "description": "Name of a country. This appears as a label in a geography game.",
     "message": "Bhutan"
   },
-  "buildandbolt-build-car-multiple" : {
+  "buildandbolt-build-car-multiple": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build <ph name=\"COUNT\"><ex>3</ex>{{count}}</ph> cars!"
   },
-  "buildandbolt-build-car-single" : {
+  "buildandbolt-build-car-single": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build 1 car!"
   },
-  "buildandbolt-build-robot-multiple" : {
+  "buildandbolt-build-robot-multiple": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build <ph name=\"COUNT\"><ex>3</ex>{{count}}</ph> robots!"
   },
-  "buildandbolt-build-robot-single" : {
+  "buildandbolt-build-robot-single": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build 1 robot!"
   },
-  "buildandbolt-build-teddybear-multiple" : {
+  "buildandbolt-build-teddybear-multiple": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build <ph name=\"COUNT\"><ex>3</ex>{{count}}</ph> teddy bears!"
   },
-  "buildandbolt-build-teddybear-single" : {
+  "buildandbolt-build-teddybear-single": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build 1 teddy bear!"
   },
-  "buildandbolt-build-rocket-multiple" : {
+  "buildandbolt-build-rocket-multiple": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build <ph name=\"COUNT\"><ex>3</ex>{{count}}</ph> rockets!"
   },
-  "buildandbolt-build-rocket-single" : {
+  "buildandbolt-build-rocket-single": {
     "description": "Message telling the player the quantity and type of toy they need to make.",
     "raw": "Build 1 rocket!"
   },
@@ -273,7 +273,7 @@
   },
   "ci_country_name": {
     "description": "Name of a country. This appears as a label in a geography game.",
-    "message": "C\u00f4te d'Ivoire"
+    "message": "Côte d'Ivoire"
   },
   "citylights-contribute": {
     "description": "CTA link to a community where people can upload panoramas of their own. Includes a placeholder with current localised city/country name.",
@@ -801,7 +801,7 @@
   },
   "de_tradition": {
     "description": "Describes a local holiday tradition. Restrict to 300 characters.",
-    "message": "In nearly Every German town Christmas markets open in town squares. Townspeople gather to hear brass bands, and enjoy traditional fare of the region. They eat gingerbread hearts, sugar-roasted almonds, sweets of all kinds, and drink mulled wine (Gl\u00fchwein) or apple cider."
+    "message": "In nearly Every German town Christmas markets open in town squares. Townspeople gather to hear brass bands, and enjoy traditional fare of the region. They eat gingerbread hearts, sugar-roasted almonds, sweets of all kinds, and drink mulled wine (Glühwein) or apple cider."
   },
   "deck": {
     "description": "Link text. Deck out implies decorating.",
@@ -1233,7 +1233,7 @@
   },
   "fr_tradition": {
     "description": "Describes a local holiday tradition. Restrict to 300 characters.",
-    "message": "In France, children traditionally put their shoes out next to the fireplace in anticipation of P\u00e8re No\u00ebl's arrival. If children have been good throughout the year, P\u00e8re No\u00ebl will fill the shoes with gifts."
+    "message": "In France, children traditionally put their shoes out next to the fireplace in anticipation of Père Noël's arrival. If children have been good throughout the year, Père Noël will fill the shoes with gifts."
   },
   "fullscreen": {
     "description": "Label for a button which makes the site fullscreen. Short, but no limit.",
@@ -1293,7 +1293,7 @@
   },
   "gr_tradition": {
     "description": "Describes a local holiday tradition. Restrict to 300 characters.",
-    "message": "In Greece, friendly but troublesome creatures called 'kallik\u00e1ntzari' live most of the year in the center of the earth. But at Christmas, they love to hide in people's houses, frightening people, playing tricks, or devouring Christmas foods. Greeks perform rituals to keep these hobgoblins away."
+    "message": "In Greece, friendly but troublesome creatures called 'kallikántzari' live most of the year in the center of the earth. But at Christmas, they love to hide in people's houses, frightening people, playing tricks, or devouring Christmas foods. Greeks perform rituals to keep these hobgoblins away."
   },
   "gt_country_name": {
     "description": "Name of a country. This appears as a label in a game that teaches children about holiday traditions from around the world.",
@@ -1669,7 +1669,7 @@
   },
   "nonprofit-nature-description": {
     "description": "The description of a non-profit organization. Descriptions are supplied by the non-profit organization. Please do not translate the name of the non-profit.",
-    "message": "The Nature Conservancy works to protect and restore forests in the United States and around the world. These iconic forests sustain life around the planet. They filter water, clean our air, support communities of people and provide habitat for important plant and animal species. At the current rate of deforestation, our forests will be wiped out within 100 years. The Nature Conservancy\u2019s Plant a Billion Trees program is working to plant one billion trees by 2025 and restore the world\u2019s most critical forests."
+    "message": "The Nature Conservancy works to protect and restore forests in the United States and around the world. These iconic forests sustain life around the planet. They filter water, clean our air, support communities of people and provide habitat for important plant and animal species. At the current rate of deforestation, our forests will be wiped out within 100 years. The Nature Conservancy’s Plant a Billion Trees program is working to plant one billion trees by 2025 and restore the world’s most critical forests."
   },
   "nonprofit-nature-type": {
     "description": "The type of work that the non-profit supports. Work is defined very broadly. eg. a type of animal, water, sun, etc.",
@@ -1725,7 +1725,7 @@
   },
   "nonprofit-wwf-description": {
     "description": "The description of a non-profit organization. Descriptions are supplied by the non-profit organization. Please do not translate the name of the non-profit.",
-    "raw": "Climate change continues to disrupt the balance of many of the world\u2019s ecosystems, both warm and cold places. In the Arctic, polar bears are losing their sea ice habitat with rising temperatures, and face added threats from human activities, such as oil and gas development and shipping. World Wildlife Fund works to ensure the survival of the species through scientific research and working in partnership with Arctic native communities. Google.org is proud to be a <ph name=\"BEGIN_LINK\"><ex>&lt;a href=\"link\"&gt;</ex>&lt;a href=\"https://www.worldwildlife.org/stories/google-helps-wwf-stop-wildlife-crime\"&gt;</ph> supporter<ph name=\"END_LINK\"><ex>&lt;/a&gt;</ex>&lt;/a&gt;</ph> with World Wildlife Fund."
+    "raw": "Climate change continues to disrupt the balance of many of the world’s ecosystems, both warm and cold places. In the Arctic, polar bears are losing their sea ice habitat with rising temperatures, and face added threats from human activities, such as oil and gas development and shipping. World Wildlife Fund works to ensure the survival of the species through scientific research and working in partnership with Arctic native communities. Google.org is proud to be a <ph name=\"BEGIN_LINK\"><ex>&lt;a href=\"link\"&gt;</ex>&lt;a href=\"https://www.worldwildlife.org/stories/google-helps-wwf-stop-wildlife-crime\"&gt;</ph> supporter<ph name=\"END_LINK\"><ex>&lt;/a&gt;</ex>&lt;/a&gt;</ph> with World Wildlife Fund."
   },
   "nonprofit-wwf-type": {
     "description": "The type of work that the non-profit supports. Work is defined very broadly. eg. a type of animal, water, sun, etc.",
@@ -5083,7 +5083,7 @@
   },
   "trivia_beginner_013": {
     "description": "A trivia question.",
-    "message": "Niger, a country with one of the world\u2019s fastest growing populations, is located in the northwestern part of which continent?"
+    "message": "Niger, a country with one of the world’s fastest growing populations, is located in the northwestern part of which continent?"
   },
   "trivia_beginner_013_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5195,7 +5195,7 @@
   },
   "trivia_beginner_020": {
     "description": "A trivia question.",
-    "message": "Home to 30 percent of the world\u2019s pandas, the Sichuan Giant Panda Sanctuaries are located in which country?"
+    "message": "Home to 30 percent of the world’s pandas, the Sichuan Giant Panda Sanctuaries are located in which country?"
   },
   "trivia_beginner_020_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5211,7 +5211,7 @@
   },
   "trivia_beginner_021": {
     "description": "A trivia question.",
-    "message": "About 90 percent of the world\u2019s ice can be found on which continent?"
+    "message": "About 90 percent of the world’s ice can be found on which continent?"
   },
   "trivia_beginner_021_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5227,7 +5227,7 @@
   },
   "trivia_beginner_022": {
     "description": "A trivia question.",
-    "message": "Angel Falls, the world\u2019s highest waterfall, is located on which continent?"
+    "message": "Angel Falls, the world’s highest waterfall, is located on which continent?"
   },
   "trivia_beginner_022_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5467,7 +5467,7 @@
   },
   "trivia_beginner_037": {
     "description": "A trivia question.",
-    "message": "Saint Basil\u2019s Cathedral stands on Red Square next to the Kremlin in which Russian city?"
+    "message": "Saint Basil’s Cathedral stands on Red Square next to the Kremlin in which Russian city?"
   },
   "trivia_beginner_037_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5675,7 +5675,7 @@
   },
   "trivia_beginner_050": {
     "description": "A trivia question.",
-    "message": "The Gateway Arch, symbolizing America\u2019s westward expansion in the 1800s, is located along the Mississippi River in which U.S. city?"
+    "message": "The Gateway Arch, symbolizing America’s westward expansion in the 1800s, is located along the Mississippi River in which U.S. city?"
   },
   "trivia_beginner_050_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -5947,7 +5947,7 @@
   },
   "trivia_beginner_067": {
     "description": "A trivia question.",
-    "message": "Giant tortoises live on the Gal\u00e1pagos Islands, located west of South America in which ocean?"
+    "message": "Giant tortoises live on the Galápagos Islands, located west of South America in which ocean?"
   },
   "trivia_beginner_067_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -6107,7 +6107,7 @@
   },
   "trivia_beginner_077": {
     "description": "A trivia question.",
-    "message": "To navigate the Suez Canal and to visit Cairo\u2019s City of the Dead, you would travel to which country?"
+    "message": "To navigate the Suez Canal and to visit Cairo’s City of the Dead, you would travel to which country?"
   },
   "trivia_beginner_077_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -6155,7 +6155,7 @@
   },
   "trivia_beginner_080": {
     "description": "A trivia question.",
-    "message": "To visit ancient Maya ruins and to swim at the beaches of Canc\u00fan, you would travel to\nwhich country?"
+    "message": "To visit ancient Maya ruins and to swim at the beaches of Cancún, you would travel to\nwhich country?"
   },
   "trivia_beginner_080_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -6171,7 +6171,7 @@
   },
   "trivia_beginner_081": {
     "description": "A trivia question.",
-    "message": "To visit St. Patrick\u2019s Cathedral in Dublin and enjoy the Arts Festival in Kilkenny, you\nwould travel to which country?"
+    "message": "To visit St. Patrick’s Cathedral in Dublin and enjoy the Arts Festival in Kilkenny, you\nwould travel to which country?"
   },
   "trivia_beginner_081_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -6187,7 +6187,7 @@
   },
   "trivia_beginner_082": {
     "description": "A trivia question.",
-    "message": "To take a rain forest tour and to dance at Rio de Janeiro\u2019s Carnival celebration, you\nwould travel to which country?"
+    "message": "To take a rain forest tour and to dance at Rio de Janeiro’s Carnival celebration, you\nwould travel to which country?"
   },
   "trivia_beginner_082_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -6779,7 +6779,7 @@
   },
   "trivia_hard_022": {
     "description": "A trivia question.",
-    "message": "The Yucat\u00e1n Channel separates Mexico and which island?"
+    "message": "The Yucatán Channel separates Mexico and which island?"
   },
   "trivia_hard_022_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -7291,7 +7291,7 @@
   },
   "trivia_hard_054": {
     "description": "A trivia question.",
-    "message": "Which city, located on the R\u00edo de la Plata estuary, is the largest city in Uruguay?"
+    "message": "Which city, located on the Río de la Plata estuary, is the largest city in Uruguay?"
   },
   "trivia_hard_054_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -7375,7 +7375,7 @@
   },
   "trivia_hard_059_answer0": {
     "description": "A potential answer for the trivia question.",
-    "message": "San Jos\u00e9"
+    "message": "San José"
   },
   "trivia_hard_059_answer1": {
     "description": "A potential answer for the trivia question.",
@@ -7439,7 +7439,7 @@
   },
   "trivia_hard_063_answer0": {
     "description": "A potential answer for the trivia question.",
-    "message": "Bogot\u00e1"
+    "message": "Bogotá"
   },
   "trivia_hard_063_answer1": {
     "description": "A potential answer for the trivia question.",
@@ -7579,7 +7579,7 @@
   },
   "trivia_hard_072": {
     "description": "A trivia question.",
-    "message": "Painters such as C\u00e9zanne were inspired by the landscape of Provence, a region in which country?"
+    "message": "Painters such as Cézanne were inspired by the landscape of Provence, a region in which country?"
   },
   "trivia_hard_072_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -7595,7 +7595,7 @@
   },
   "trivia_hard_073": {
     "description": "A trivia question.",
-    "message": "Bah\u00eda Blanca is a major shipping point for the Pampas region in which country?"
+    "message": "Bahía Blanca is a major shipping point for the Pampas region in which country?"
   },
   "trivia_hard_073_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -7755,7 +7755,7 @@
   },
   "trivia_hard_083": {
     "description": "A trivia question.",
-    "message": "Located near the mouth of the Vistula River, Gda\u0144sk is a major port in which European country?"
+    "message": "Located near the mouth of the Vistula River, Gdańsk is a major port in which European country?"
   },
   "trivia_hard_083_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -7783,7 +7783,7 @@
   },
   "trivia_hard_084_answer2": {
     "description": "A potential answer for the trivia question.",
-    "message": "Paran\u00e1 River"
+    "message": "Paraná River"
   },
   "trivia_hard_085": {
     "description": "A trivia question.",
@@ -7835,7 +7835,7 @@
   },
   "trivia_hard_088": {
     "description": "A trivia question.",
-    "message": "Guaran\u00ed is the name of one of the official languages and also the currency of which South American country?"
+    "message": "Guaraní is the name of one of the official languages and also the currency of which South American country?"
   },
   "trivia_hard_088_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -8171,7 +8171,7 @@
   },
   "trivia_medium_004": {
     "description": "A trivia question.",
-    "message": "Teotihuac\u00e1n was the great center of an early civilization on which continent?"
+    "message": "Teotihuacán was the great center of an early civilization on which continent?"
   },
   "trivia_medium_004_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -8303,7 +8303,7 @@
   },
   "trivia_medium_012_answer0": {
     "description": "A potential answer for the trivia question.",
-    "message": "S\u00e3o Paulo, Brazil"
+    "message": "São Paulo, Brazil"
   },
   "trivia_medium_012_answer1": {
     "description": "A potential answer for the trivia question.",
@@ -8491,7 +8491,7 @@
   },
   "trivia_medium_024": {
     "description": "A trivia question.",
-    "message": "Which capital city, located on Table Bay, is the seat of South Africa\u2019s national parliament?"
+    "message": "Which capital city, located on Table Bay, is the seat of South Africa’s national parliament?"
   },
   "trivia_medium_024_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -8587,7 +8587,7 @@
   },
   "trivia_medium_030": {
     "description": "A trivia question.",
-    "message": "Located south of the Black Sea, which capital city is the center of Turkey\u2019s transportation system?"
+    "message": "Located south of the Black Sea, which capital city is the center of Turkey’s transportation system?"
   },
   "trivia_medium_030_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -9531,7 +9531,7 @@
   },
   "trivia_medium_089": {
     "description": "A trivia question.",
-    "message": "The Maya city of Cop\u00e1n is a popular tourist attraction in which country that borders El Salvador and Nicaragua?"
+    "message": "The Maya city of Copán is a popular tourist attraction in which country that borders El Salvador and Nicaragua?"
   },
   "trivia_medium_089_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -9579,7 +9579,7 @@
   },
   "trivia_medium_092": {
     "description": "A trivia question.",
-    "message": "The city of Bel\u00e9m is located at the southern mouth of the Amazon River in which country?"
+    "message": "The city of Belém is located at the southern mouth of the Amazon River in which country?"
   },
   "trivia_medium_092_answer0": {
     "description": "A potential answer for the trivia question.",
@@ -10066,7 +10066,7 @@
     "description": "Santa's travel-journal postcard note from Brisbane, Australia."
   },
   "postcard_note_sydney": {
-    "message": "G'day from sunny\u2014well, starry\u2014Sydney! The reindeer tried to race a ferry right under the big Harbour Bridge while those famous white roof sails lit up the bay. Sure beats snowdrifts!",
+    "message": "G'day from sunny—well, starry—Sydney! The reindeer tried to race a ferry right under the big Harbour Bridge while those famous white roof sails lit up the bay. Sure beats snowdrifts!",
     "description": "Santa's travel-journal postcard note from Sydney, Australia."
   },
   "postcard_note_wollongong": {
@@ -10234,7 +10234,7 @@
     "description": "Santa's travel-journal postcard note from Burlington, Vermont, United States."
   },
   "postcard_note_maine": {
-    "message": "Ahoy from Portland's snowy Old Port in Maine! Down on the cobblestone wharf, they stacked real lobster traps with colorful buoys and twinkling lights into a giant holiday tree\u2014topped with a glowing red lobster!",
+    "message": "Ahoy from Portland's snowy Old Port in Maine! Down on the cobblestone wharf, they stacked real lobster traps with colorful buoys and twinkling lights into a giant holiday tree—topped with a glowing red lobster!",
     "description": "Santa's travel-journal postcard note from Portland, Maine, United States."
   },
   "postcard_note_quebec_city": {
@@ -10534,7 +10534,7 @@
     "description": "Santa's travel-journal postcard note from Ottawa, Ontario, Canada."
   },
   "postcard_note_toronto": {
-    "message": "Chilly night over Toronto! We followed the big needle tower and the glowing blue stadium dome right off Lake Ontario. Every roof is dusted in snow\u2014my kind of weather!",
+    "message": "Chilly night over Toronto! We followed the big needle tower and the glowing blue stadium dome right off Lake Ontario. Every roof is dusted in snow—my kind of weather!",
     "description": "Santa's travel-journal postcard note from Toronto, Ontario, Canada."
   },
   "postcard_note_sault_ste_marie": {
@@ -10578,11 +10578,11 @@
     "description": "Santa's travel-journal postcard note from Colorado Springs, Colorado, United States."
   },
   "postcard_note_boulder": {
-    "message": "Crisp mountain air over Boulder, Colorado! Holiday string lights trimmed the wraparound wooden porch of historic Chautauqua Dining Hall right beneath the snow-dusted Flatirons.",
+    "message": "Season's greetings from snowy Boulder! From Chautauqua Park we spotted that giant glowing star shining on Flagstaff Mountain right beside the Flatirons—what a beacon for the sleigh!",
     "description": "Santa's travel-journal postcard note from Boulder, Colorado, United States."
   },
   "postcard_note_phoenix": {
-    "message": "Warm desert breezes greeted us in Phoenix, Arizona! Golden paper luminarias and tall saguaro cacti glowed along the garden trails beside red-rock Papago Park.",
+    "message": "Warm desert greetings from Phoenix! Leave it to Arizona to stack a thousand glittering white tumbleweeds into a giant holiday tree under the palms—even the reindeer couldn't stop giggling!",
     "description": "Santa's travel-journal postcard note from Phoenix, Arizona, United States."
   },
   "postcard_note_tucson": {
@@ -10590,11 +10590,11 @@
     "description": "Santa's travel-journal postcard note from Tucson, Arizona, United States."
   },
   "postcard_note_los_angeles": {
-    "message": "Hey from Los Angeles! I waved at the big green-domed observatory up in the palm-covered hills\u2014hope nobody spotted our sleigh through a telescope! The city lights go on forever down there.",
+    "message": "Hey from Los Angeles! I waved at the big green-domed observatory up in the palm-covered hills—hope nobody spotted our sleigh through a telescope! The city lights go on forever down there.",
     "description": "Santa's travel-journal postcard note from Los Angeles, California, United States."
   },
   "postcard_note_las_vegas": {
-    "message": "What a dazzling welcome in Las Vegas! The glowing vintage neon sign sparkled beneath the desert stars and fairy-lit palms\u2014even the reindeer wanted a quick photo!",
+    "message": "What a dazzling welcome in Las Vegas! The glowing vintage neon sign sparkled beneath the desert stars and fairy-lit palms—even the reindeer wanted a quick photo!",
     "description": "Santa's travel-journal postcard note from Las Vegas, Nevada, United States."
   },
   "postcard_note_yosemite": {
@@ -10610,7 +10610,7 @@
     "description": "Santa's travel-journal postcard note from Redding, California, United States."
   },
   "postcard_note_portland": {
-    "message": "Looking out from the West Hills in Portland, Oregon! Lanterns by the Japanese Garden moon bridge and the green arches of the St. Johns Bridge shone below Mount Hood.",
+    "message": "Season's greetings from Portland, Oregon! Every storybook Tudor cottage down Peacock Lane was glowing in the rain-slicked street beneath the tall firs—felt just like flying down a candy-cane runway!",
     "description": "Santa's travel-journal postcard note from Portland, Oregon, United States."
   },
   "postcard_note_lihue": {
@@ -10642,7 +10642,7 @@
     "description": "Santa's travel-journal postcard note from Busan, South Korea."
   },
   "postcard_note_tokyo": {
-    "message": "Konbanwa from Tokyo! That tall orange-red tower lit up the whole skyline like a giant holiday candle right above the park trees. Millions of rooftops here\u2014good thing the reindeer are fast!",
+    "message": "Konbanwa from Tokyo! That tall orange-red tower lit up the whole skyline like a giant holiday candle right above the park trees. Millions of rooftops here—good thing the reindeer are fast!",
     "description": "Santa's travel-journal postcard note from Tokyo, Japan."
   },
   "postcard_note_seoul": {
@@ -10786,7 +10786,7 @@
     "description": "Santa's travel-journal postcard note from Charlottetown, Prince Edward Island, Canada."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy from Dartmouth, Nova Scotia! The reindeer tried racing the harbour ferry right under green Macdonald Bridge. Our sleigh won, and the captain gave us a big wave!",
+    "message": "Ahoy and merry Christmas from Dartmouth! The brightly painted fishing huts along Fisherman's Cove glowed across the icy harbor while a tiny string-lit fishing boat bobbed beside the wharf!",
     "description": "Santa's travel-journal postcard note from Dartmouth, Nova Scotia, Canada."
   },
   "postcard_note_st_john": {
@@ -10846,11 +10846,11 @@
     "description": "Santa's travel-journal postcard note from Detroit, Michigan, USA."
   },
   "postcard_note_columbus": {
-    "message": "Such a warm welcome in Columbus! Big glowing globes line the Scioto Mile, and the bridge arch shines right over the river. Made it very easy to find our way!",
+    "message": "Such a bright holiday welcome in Columbus! The Art Deco LeVeque Tower and Broad Street Bridge arches glowed red and green over the Scioto River while fairy-lit trees sparkled along the snowy Scioto Mile!",
     "description": "Santa's travel-journal postcard note from Columbus, Ohio, USA."
   },
   "postcard_note_indianapolis": {
-    "message": "My toes are chilly over Indianapolis! We crossed the White River over the Washington Street Bridge and spotted the Statehouse dome ahead. Time for warm cocoa!",
+    "message": "Ho ho ho from snowy Indianapolis! They draped the whole downtown monument in giant glowing light strands to turn it into a 284-foot Christmas tree—we spotted Monument Circle from miles away!",
     "description": "Santa's travel-journal postcard note from Indianapolis, Indiana, USA."
   },
   "postcard_note_santa_claus": {
@@ -10890,7 +10890,7 @@
     "description": "Santa's travel-journal postcard note from Lincoln, Nebraska, USA."
   },
   "postcard_note_lawrence": {
-    "message": "Down on Massachusetts Street in Lawrence, hundreds of trees are wrapped in red, green, and white lights! It felt like flying right down a holiday runway.",
+    "message": "Ho ho ho from snowy Lawrence! The downtown clocktower glowed like a winter castle right across from South Park's sparkling golden light tunnel and colorful holiday trees!",
     "description": "Santa's travel-journal postcard note from Lawrence, Kansas, USA."
   },
   "postcard_note_tulsa": {
@@ -10962,7 +10962,7 @@
     "description": "Santa's travel-journal postcard note from Gizo, Solomon Islands."
   },
   "postcard_note_hagatna": {
-    "message": "H\u00e5fa Adai from Hag\u00e5t\u00f1a! It's so warm out here in Guam that I nearly took my mittens off. Down by the palms, we spotted the ancient Chamorro latte stones lit up for the night.",
+    "message": "Håfa Adai from Hagåtña! It's so warm out here in Guam that I nearly took my mittens off. Down by the palms, we spotted the ancient Chamorro latte stones lit up for the night.",
     "description": "Santa's travel-journal postcard note from Hagatna, Guam."
   },
   "postcard_note_cairns": {
@@ -10986,7 +10986,7 @@
     "description": "Santa's travel-journal postcard note from Alice Springs, Australia."
   },
   "postcard_note_naha": {
-    "message": "\u3081\u3093\u305d\u30fc\u308c from Naha in Okinawa! High up on its curved stone walls, red Shuri Castle looked out over tropical palms and clear island waters. Sure is milder here than the North Pole!",
+    "message": "めんそーれ from Naha in Okinawa! High up on its curved stone walls, red Shuri Castle looked out over tropical palms and clear island waters. Sure is milder here than the North Pole!",
     "description": "Santa's travel-journal postcard note from Naha, Okinawa, Japan."
   },
   "postcard_note_fukuoka": {
@@ -10994,7 +10994,7 @@
     "description": "Santa's travel-journal postcard note from Fukuoka, Japan."
   },
   "postcard_note_kyoto": {
-    "message": "What a peaceful sight in snowy Kyoto! Warm lanterns and fresh snow dusted the quiet wooden roofs and glowing pond gardens below\u2014almost made me want to pause for hot tea!",
+    "message": "What a peaceful sight in snowy Kyoto! Warm lanterns and fresh snow dusted the quiet wooden roofs and glowing pond gardens below—almost made me want to pause for hot tea!",
     "description": "Santa's travel-journal postcard note from Kyoto, Japan."
   },
   "postcard_note_sendai": {
@@ -11078,7 +11078,7 @@
     "description": "Santa's travel-journal postcard note from Victoria Falls, Zimbabwe."
   },
   "postcard_note_luanda": {
-    "message": "Warm coastal air in Luanda! From above the white walls of Fortaleza de S\u00e3o Miguel, we watched palm-lined Avenida Marginal curve all around Luanda Bay.",
+    "message": "Warm coastal air in Luanda! From above the white walls of Fortaleza de São Miguel, we watched palm-lined Avenida Marginal curve all around Luanda Bay.",
     "description": "Santa's travel-journal postcard note from Luanda, Angola."
   },
   "postcard_note_tunis": {
@@ -11086,7 +11086,7 @@
     "description": "Santa's travel-journal postcard note from Tunis, Tunisia."
   },
   "postcard_note_gozo": {
-    "message": "Mer\u0127ba from Gozo! We flew over the glowing honey-gold walls of the hilltop Cittadella and watched terraced fields slope down toward the Mediterranean Sea.",
+    "message": "Merħba from Gozo! We flew over the glowing honey-gold walls of the hilltop Cittadella and watched terraced fields slope down toward the Mediterranean Sea.",
     "description": "Santa's travel-journal postcard note from Gozo, Malta."
   },
   "postcard_note_encamp": {
@@ -11094,11 +11094,11 @@
     "description": "Santa's travel-journal postcard note from Encamp, Andorra."
   },
   "postcard_note_barcelona": {
-    "message": "Bones Festes from Barcelona! From the colorful tiled mosaic terrace of Park G\u00fcell, we spotted the soaring golden spires of Sagrada Fam\u00edlia glowing right down toward the sea. What a view!",
+    "message": "Bones Festes from Barcelona! From the colorful tiled mosaic terrace of Park Güell, we spotted the soaring golden spires of Sagrada Família glowing right down toward the sea. What a view!",
     "description": "Santa's travel-journal postcard note from Barcelona, Spain."
   },
   "postcard_note_seville": {
-    "message": "Buenas noches from warm Seville! We looped over the wide brick arcades and ceramic footbridges of the Plaza de Espa\u00f1a. Not a flake of snow down here!",
+    "message": "Buenas noches from warm Seville! We looped over the wide brick arcades and ceramic footbridges of the Plaza de España. Not a flake of snow down here!",
     "description": "Santa's travel-journal postcard note from Seville, Spain."
   },
   "postcard_note_kiffa": {
@@ -11107,7 +11107,7 @@
   },
   "postcard_note_divo": {
     "message": "Sweet cocoa in the warm breeze over Divo! We flew past terracotta verandas, cacao groves, and tall palms strung with festive lights across the hills.",
-    "description": "Santa's travel-journal postcard note from Divo, Cote D\u2019Ivoire."
+    "description": "Santa's travel-journal postcard note from Divo, Cote D’Ivoire."
   },
   "postcard_note_gbarnga": {
     "message": "Over the green Bong Range into Gbarnga! We spotted a round thatched palava pavilion, warm brick verandas, and an arched bridge over the Jor River.",
@@ -11118,7 +11118,7 @@
     "description": "Santa's travel-journal postcard note from Bo, Sierra Leone."
   },
   "postcard_note_labe": {
-    "message": "Up in Guinea's Fouta Djallon highlands at Lab\u00e9! We dipped past round thatched homesteads lit by lanterns right beside sandstone cliffs and a rushing waterfall.",
+    "message": "Up in Guinea's Fouta Djallon highlands at Labé! We dipped past round thatched homesteads lit by lanterns right beside sandstone cliffs and a rushing waterfall.",
     "description": "Santa's travel-journal postcard note from Labe, Guinea."
   },
   "postcard_note_santa_cruz_de_tenerife": {
@@ -11134,7 +11134,7 @@
     "description": "Santa's travel-journal postcard note from Douglas, Isle of Man."
   },
   "postcard_note_akureyri": {
-    "message": "Northern lights danced right over Akureyri! We flew above colorful snowy timber houses and the fjord causeway under Iceland's flat-topped mountains. Feels cozy here!",
+    "message": "Gleðileg jól from snowy Akureyri! Green northern lights danced over the fjord while the town's famous glowing red heart traffic lights told us to slow down and admire the view!",
     "description": "Santa's travel-journal postcard note from Akureyri, Iceland."
   },
   "postcard_note_georgetown": {
@@ -11158,15 +11158,15 @@
     "description": "Santa's travel-journal postcard note from Labrador City, Newfoundland, Canada."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches from Caracas! High above the valley, we skimmed past the lush green slopes of Cerro El \u00c1vila looking down on a twinkling sea of city lights below!",
+    "message": "¡Feliz Navidad from Caracas! Below Cerro El Ávila, Plaza Altamira's fairy-lit promenade is all set for Christmas roller-skating—the reindeer nearly tried on the skates waiting by the benches!",
     "description": "Santa's travel-journal postcard note from Caracas, Venezuela."
   },
   "postcard_note_guayaquil": {
-    "message": "Warm holiday cheer in Guayaquil! Along the lively riverfront Malec\u00f3n, the giant glowing Ferris wheel sparkled right beside the colorful hillside houses climbing Cerro Santa Ana!",
+    "message": "Warm holiday cheer in Guayaquil! Along the lively riverfront Malecón, the giant glowing Ferris wheel sparkled right beside the colorful hillside houses climbing Cerro Santa Ana!",
     "description": "Santa's travel-journal postcard note from Guayaquil, Ecuador."
   },
   "postcard_note_santo_domingo": {
-    "message": "Flying over the Zona Colonial in Santo Domingo! We passed the old limestone arches of Alc\u00e1zar de Col\u00f3n above the palm plaza and the lit bridge on the Ozama River.",
+    "message": "Flying over the Zona Colonial in Santo Domingo! We passed the old limestone arches of Alcázar de Colón above the palm plaza and the lit bridge on the Ozama River.",
     "description": "Santa's travel-journal postcard note from Santo Domingo, Dominican Republic."
   },
   "postcard_note_manchester": {
@@ -11178,11 +11178,11 @@
     "description": "Santa's travel-journal postcard note from Sandusky, Ohio, United States."
   },
   "postcard_note_san_jose": {
-    "message": "Pura vida from San Jos\u00e9, Costa Rica! Warm lights shone across the checkered tiles and stone fountain of Plaza de la Cultura in front of the glowing National Theatre.",
+    "message": "Pura vida from San José, Costa Rica! Warm lights shone across the checkered tiles and stone fountain of Plaza de la Cultura in front of the glowing National Theatre.",
     "description": "Santa's travel-journal postcard note from San Jose, Costa Rica."
   },
   "postcard_note_fernandina": {
-    "message": "Quiet island stop at Fernandina in the Gal\u00e1pagos! Giant tortoises and marine iguanas rested on the lava rocks below La Cumbre volcano. I kept the sleigh bells extra soft!",
+    "message": "Quiet island stop at Fernandina in the Galápagos! Giant tortoises and marine iguanas rested on the lava rocks below La Cumbre volcano. I kept the sleigh bells extra soft!",
     "description": "Santa's travel-journal postcard note from Fernandina, Galapagos Islands."
   },
   "postcard_note_fayetteville": {
@@ -11242,7 +11242,7 @@
     "description": "Santa's travel-journal postcard note from Nome, Alaska, United States."
   },
   "postcard_note_molokai": {
-    "message": "Aloha from Moloka\u02bbi! We waved right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs.",
+    "message": "Aloha from Molokaʻi! We waved right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs.",
     "description": "Santa's travel-journal postcard note from Molokai, Hawaii, United States."
   },
   "postcard_note_hilo": {
