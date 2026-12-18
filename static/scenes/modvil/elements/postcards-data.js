@@ -103,13 +103,6 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_petropavlovsk-kamchatsky`,
   },
-  bikini: {
-    id: 'bikini',
-    frontUrl: _static`img/postcards/bikini.webp`,
-    frontSmallUrl: _static`img/postcards/bikini_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_bikini`,
-  },
   majuro: {
     id: 'majuro',
     frontUrl: _static`img/postcards/majuro.webp`,
@@ -648,13 +641,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/yangon_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_yangon`,
-  },
-  diego_garcia: {
-    id: 'diego_garcia',
-    frontUrl: _static`img/postcards/diego_garcia.webp`,
-    frontSmallUrl: _static`img/postcards/diego_garcia_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_diego_garcia`,
   },
   maldives: {
     id: 'maldives',
