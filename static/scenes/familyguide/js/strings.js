@@ -64,12 +64,6 @@ const models = [
         title: _msg`scene_mercator`,
         body: _msg`familyguide_card_06_body`,
       },
-      {
-        id: 'traditionsquiz',
-        title: _msg`scene_traditionsquiz`,
-        body: _msg`familyguide_card_07_body`,
-        href: 'https://earth.google.com/web/@43.129579,-112.010821,1838a,2269637d,35y,0.00000182h,0.4t,0r/data=CisSKRIgZDRkYTI4YTFkMmYwMTFlODk2YTFjZDc4YmJiZmMxYTkiBXNwbC0w',
-      },
       /* TODO: Holding GOOGLE EARTH HOLIDAY FOODS card */
       // {
       //   id: 'holdiayfoods',
