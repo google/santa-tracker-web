@@ -450,7 +450,6 @@ export const GEAR = {
   blanket: 4,
   lights: 5,
   hat: 6,
-  nose: 7,
 };
 
 export const ELF_MIN_X = 72, ELF_MAX_X = 598;
