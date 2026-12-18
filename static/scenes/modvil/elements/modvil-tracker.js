@@ -161,12 +161,14 @@ class ModvilTrackerElement extends LitElement {
   connectedCallback() {
     super.connectedCallback();
     window.addEventListener('resize', this._onWindowResize);
+    window.addEventListener('keydown', this._onKeyDown); 
     this._scheduleLaunchUpdate();
   }
 
   disconnectedCallback() {
     super.disconnectedCallback();
     window.removeEventListener('resize', this._onWindowResize);
+    window.removeEventListener('keydown', this._onKeyDown); 
     window.clearTimeout(this._launchTimeout);
     this._launchTimeout = 0;
   }
