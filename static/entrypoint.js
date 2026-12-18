@@ -294,6 +294,7 @@ global.subscribe((state) => {
   // Configure whether the menubar opens nav, or goes home. Display if we're on the top-level route
   // and the control channel is available (scene ready).
   chromeElement.showHome = (state.route !== '' || !state.control);
+  chromeElement.trackerOffset = state.trackerOffset;
 
   // Only if we have an explicit orientation, the scene has one, and they're different.
   const orientationChangeNeeded =
@@ -872,7 +873,8 @@ configureCustomKeys(loaderElement);
 (function() {
 
   /**
-   * Adjust Santa's location between 0-1 along his total route.
+   * Adjust Santa's location between 0-1 along his total route. Negative values
+   * place the clock before launch (as a fraction of the 25h flight).
    */
   window.santaApp.adjustSanta = (ratio, offset = 0) => {
     const year = new Date().getFullYear();
@@ -892,8 +894,9 @@ configureCustomKeys(loaderElement);
     try {
       const params = new URLSearchParams(window.location.search);
       // Adjusting Santa's location using the 'adjustSanta' query parameter.
+      // Negative values are accepted so pre-launch countdown states can be tested.
       const testLocation = Number.parseFloat(params.get('adjustSanta'));
-      if (testLocation >= 0 && testLocation <= 1) {
+      if (Number.isFinite(testLocation) && testLocation <= 1) {
         window.santaApp.adjustSanta(testLocation);
       }
       // Start with the tracker closed and open it in N seconds using the 'testOpenTracker' parameter.

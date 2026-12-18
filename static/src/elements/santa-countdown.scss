@@ -223,3 +223,67 @@ h2 {
     opacity: 0;
   }
 }
+
+:host([finale]) {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 64vmin;
+  height: 64vmin;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  pointer-events: none;
+
+  main {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    filter: drop-shadow(1.2vmin 2.4vmin 0 rgba(0, 0, 0, 0.15));
+  }
+
+  svg {
+    height: 100%;
+    width: 16vmin;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .inner {
+    flex: 1;
+    height: 100%;
+    margin: 0 -1px;
+    z-index: 1;
+
+    &::before {
+      left: 0;
+      right: 0;
+    }
+  }
+
+  .counter-box:not([data-key="seconds"]) {
+    display: none;
+  }
+
+  .counter-box[data-key="seconds"] {
+    flex: 0 0 calc(100% + 16vmin);
+    width: calc(100% + 16vmin);
+    margin: 0 -8vmin;
+    height: 100%;
+    overflow: hidden;
+
+    .holder {
+      font-size: 28.8vmin;
+      line-height: 54.4vmin;
+      margin-bottom: 0;
+      letter-spacing: 0;
+    }
+  }
+
+  h2 {
+    font-size: 5.6vmin;
+    line-height: 5.6vmin;
+    bottom: 6.4vmin;
+    letter-spacing: 0.32vmin;
+  }
+}

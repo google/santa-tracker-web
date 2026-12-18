@@ -45,7 +45,7 @@
     "message": "\"Yokwe\" Majurolta! Seurasimme kapean koralliatollin valoja tyynen laguunin ja valtaisan Tyynenmeren välissä."
   },
   "postcard_note_tarawa": {
-    "message": "\"Mauri\" eli tervehdys Tarawasta! Palmunlehdet havisivat päiväntasaajan lämpimässä tuulessa, kun Petteri johdatti reen kirkkaiden koralliriuttojen yli."
+    "message": "\"Mauri\" eli tervehdys Tarawasta! Palmunlehdet havisivat päiväntasaajan lämpimässä tuulessa, kun porot johdattivat reen kirkkaiden koralliriuttojen yli."
   },
   "postcard_note_funafuti": {
     "message": "\"Talofa\" pienestä Funafutista! Laguuni on tänä iltana niin tyyni, että tähdet näyttävät kelluvan veden pinnalla."
@@ -93,7 +93,7 @@
     "message": "{city} oli tänä yönä niin rauhallinen! Hiivin sisään lahjojen kanssa niin hiljaa, etten uskaltanut räpsäyttää kameraa. Älä huoli – se on ensi vuoden postikorttilistani kärjessä!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} oli huikea pysähdys! Nautimme kattojen yllä liitämisestä ja lahjojen jakamisesta, mutta Petteri innostui niin, että tunki keskelle postikorttikuvaa! Parempi onni ensi vuonna!"
+    "message": "{city} oli huikea pysähdys! Nautimme kattojen yllä liitämisestä ja lahjojen jakamisesta, mutta yksi poroista innostui niin, että tunki keskelle postikorttikuvaa! Parempi onni ensi vuonna!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} vilahti ohi iloisessa vauhdissa! Porot kiitivät täyttä päätä, jotta kaikki lahjat ehtisivät perille, enkä ehtinyt lähettää postikorttia. Säästän erikoispostimerkin ensi vuodelle!"
@@ -156,10 +156,7 @@
     "message": "\"Howzit\" Kapkaupungista! Tasahuippuinen Pöytävuori kohosi uljaasti kesätähtien alla punaisen viktoriaanisen kellotornin, valaistun maailmanpyörän ja vilkkaan sataman veneiden takana."
   },
   "postcard_note_palermo": {
-    "message": "Upea sisilialainen ilta Palermossa! Teatro Massimon uusklassiset pylväät ja kupoli on valaistu kullanhohtaviksi, ja taustalla kohoaa Monte Pellegrinon kallioniemeke."
-  },
-  "postcard_note_venice": {
-    "message": "Liidellen Venetsian Canal Granden yllä! Rialton sillan valkoinen kivikaari ja värikkäät venetsialaiset goottilaistyyliset palatsit kimmeltävät vedessä, jossa lipuu lyhdyillä valaistuja gondoleita."
+    "message": "Ciao Palermosta! Kaarsimme Monte Pellegrinon korkeiden kallioiden ympäri ja vilkutimme palmujen reunustamassa satamassa keinuville kalastusveneille—porot ihastuivat lämpimään sisilialaiseen merituuleen!"
   },
   "postcard_note_split": {
     "message": "Splitin palmuilla reunustetulla Riva-rantakadulla Diocletianuksen palatsin muinaiset valkoiset kalkkikiviholvit ja sataman puiset veneet heijastuvat kultaisina Adrianmeren tyyneen pintaan."
@@ -213,7 +210,7 @@
     "message": "Korkealla Perun Andeilla Machu Picchun yllä! Inkojen muinaiset kivipengermät ja Huayna Picchun jyrkkä vihreä huippu näyttävät taianomaisilta vuoristomaisemassa tähtitaivaan alla."
   },
   "postcard_note_washington": {
-    "message": "Rauhallinen talviyö Washington D.C:n Tidal Basin ‑tekojärven yllä. Jeffersonin muistomerkin valkoinen marmoripylväikkö heijastuu tyynestä vedestä, ja kirsikkapuut on koristeltu jouluvaloin."
+    "message": "Shhh, Tidal Basinin yllä Washingtonissa on tänä yönä niin hiljaista! Hidastin rekeä Jeffersonin muistomerkin kohdalla, jotta porot saivat kurkistaa heijastuksiaan tuikkivien kirsikkapuiden vierellä."
   },
   "postcard_note_asbury_park": {
     "message": "Kiisimme yli lumisen Jersey Shoren Asbury Parkissa. Vintagevalot valaisevat puista rantabulevardia, joka johtaa kohti kuparikattoista Convention Hallia Atlantin rannalla."
@@ -225,7 +222,7 @@
     "message": "Aallot lyövät Newportin lumista Cliff Walk -reittiä vasten Rhode Islandissa! Korkealla merenrantajyrkänteellä The Breakers -kartanon upeat kalkkikiviholvit hohtavat lämpimän kultaisessa valossa."
   },
   "postcard_note_boston": {
-    "message": "Tunnelmallista joulun taikaa Bostonissa! Beacon Hillissä Acorn Street -kadun lumiset mukulakivet hohtavat valurautaisten kaasulamppujen, punatiilisten rivitalojen ja jouluisten oviseppeleiden alla."
+    "message": "Mikä viihtyisä luminen yö Bostonissa! Huomasin State Housen kiiltävän kultaisen kupolin jo kaukaa, ja edustan suuri joulukuusi antoi reelle lämpimimmän vastaanoton Beacon Hillillä."
   },
   "postcard_note_burlington": {
     "message": "Vermontin talven taikaa Burlingtonin lähellä! Perinteinen punainen katettu puusilta hehkuu lyhtyjen lämpimässä valossa jäätyneen puron yllä lumisten Green Mountains -vuorten juurella."
@@ -246,7 +243,7 @@
     "message": "Kylmä yö Kingstonissa, jossa Ontariojärvi kohtaa Saint Lawrencen joen. Historiallisen Murney Towerin pyöreät kalkkikiviseinät loistavat yössä lumisella kukkulalla jäisen järven rannalla."
   },
   "postcard_note_roswell": {
-    "message": "Olemmekohan ainoat, jotka lensivät Roswellin yli tänä yönä? Porot hihittelivät lentävän lautasen muotoiselle rakennukselle ja vihreille ufokatuvaloille. Parempi jatkaa matkaa!"
+    "message": "Olemmekohan ainoita Roswellin yllä tänä yönä? Nostimme hattua Main Streetin vihreinä hohtaville avaruusolentolyhdyille ja neonplaneettaikkunoille—porotkin iskivät niille iloisesti silmää!"
   },
   "postcard_note_seattle": {
     "message": "Uneton ja säihkyvä Seattle! Hehkuva lautashuippuinen torni, sirot valkoiset kaaret ja vihreävalkoinen lautta loistivat Elliott Bayn yllä."
@@ -305,14 +302,8 @@
   "postcard_note_the_settlement": {
     "message": "Totta kai meidän piti käydä myös Joulusaarella. Kirkkaanpunaiset ravut vilistivät lyhdyin valaistulla polulla Flying Fish Coven yläpuolella."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Lämpimät terveiset Hồ Chí Minhin kaupungista! Kaarsimme matalalla tuulisen Saigonjoen rantaa pitkin ihailemaan lootuksenmuotoista tornia ja sen korkealla öisen siluetin yllä hehkuvaa helikopterikenttää."
-  },
   "postcard_note_lhasa": {
     "message": "Lensimme korkealla Himalajan tähtitaivaalla Lhasan yllä. Potalan palatsin punavalkoiset seinät kohosivat lumisen Potalan aukion ja kaukana siintävien vuorenhuippujen yläpuolelle."
-  },
-  "postcard_note_bishkek": {
-    "message": "\"Salam\" Biškekistä! Lensimme lumisen Ala-Too-aukion yli. Siellä näimme valaistun Manas-monumentin ja valkoisen marmorimuseon, joiden taustalla kohosivat Kirgiisivuorten huiput."
   },
   "postcard_note_dushanbe": {
     "message": "\"Salom\" Dušanbesta! Lensimme Navruz-palatsin upean pylväsrotundan ja suuren turkoosin kupolin ohi. Ne loistivat järvenrantahuvimajojen ja lumisten Hissar-kukkuloiden vierellä."
@@ -330,10 +321,7 @@
     "message": "\"Adaab\" Islamabadista! Näimme Margallavuorten juurella sijaitsevan Pakistanin kansallismonumentin. Se on graniitista rakennettu kukan muotoinen muistomerkki, josta on näkymä Rawaljärvelle."
   },
   "postcard_note_samarkand": {
-    "message": "\"Salom\" Samarkandista! Registan-aukion turkoosit mosaiikkikupolit ja korkealle kohoavat kaakeloidut kaaret kimalsivat jalokivien tavoin vanhan Silkkitien varrella. Jopa Petteri pysähtyi hetkeksi ihailemaan näkyä!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "\"Marhaba\" Abu Dhabista! Ei lumihiutalettakaan näkyvissä – vain lämmin lahden tuulenvire, upeat kultakupolit ja korkeat siniset lasitornit rannalla. Poroille teki hyvää pieni tauko lumesta!"
+    "message": "\"Salom\" Samarkandista! Registan-aukion turkoosit mosaiikkikupolit ja korkealle kohoavat kaakeloidut kaaret kimalsivat jalokivien tavoin vanhan Silkkitien varrella. Jopa porot pysähtyivät hetkeksi ihailemaan näkyä!"
   },
   "postcard_note_saint-denis": {
     "message": "\"Commen i le\" Saint-Denis'stä! Pastellinväriset kreoliverannat hehkuivat lämpimästi palmujen reunustamalla Barachoisin ranta-alueella Intian valtameren rannalla. Taustalla kohosivat La Montagnen jyrkät tulivuorikalliot."
@@ -381,7 +369,7 @@
     "message": "Ihailimme näkymää laakson yli valkoisesta kivestä rakennetulta Montefioren tuulimyllyltä ja Mishkenot Sha'ananimin punakattoisilta mökeiltä. Muinaiset kultaiset kalkkikivivallit ja linnoituksen neliönmuotoiset tornit loistivat yössä."
   },
   "postcard_note_alexandria": {
-    "message": "Aleksandrian itäisessä satamassa meitä odotti huikea näky. Bibliotheca Alexandrinan hehkuva, kalteva kiekko ja Qaitbayn kultainen linnoitus loistivat lahdella, jossa keinui puisia kalastusveneitä."
+    "message": "Mikä näky Aleksandrian itäisessä satamassa! Qaitbayn linnoituksen kultaiset kivimuurit hehkuivat niemennokassa keinuvien puisten kalastusveneiden takana."
   },
   "postcard_note_lagos": {
     "message": "\"Ẹ kú ọdún\" Lagosista! Juhlakauden energia täytti ilman, kun rekemme liukui Ikoyin ja Lekkin yhdistävän Link Bridgen kultaisten kaapeleiden yli kohti Victoria Islandin kaupunkisiluettia."
@@ -423,7 +411,7 @@
     "message": "\"Boa noite\" Lissabonista! Belémin tornin kaiverretut kalkkikiviparvekkeet ja vartiotornit hehkuivat lämpimässä kultaisessa valossa Tajojoen rannalla. Taustalla loisti 25 de Abril ‑silta."
   },
   "postcard_note_bilbao": {
-    "message": "Hyvää juhla-aikaa Bilbaosta! Kiidimme Nervión-jokea pitkin La Salve -sillan näyttävän punaisen portin ja rannan kimmeltävien titaanikaarteiden ohi."
+    "message": "Hyvää joulua Bilbaosta! Liisimme Nervión-jokea pitkin Teatro Arriagan hehkuvien kaarien ja vanhankaupungin tuikkivien jouluvalojen ohi."
   },
   "postcard_note_swansea": {
     "message": "\"Nadolig Llawen\" Walesista! Swansea Bayn kärjessä valkoiseksi kalkittu kahdeksankulmainen Mumblesin majakka ja viktoriaaninen laituri ohjasivat rekeämme mutkittelevan rantakadun myötäisesti."
@@ -444,7 +432,7 @@
     "message": "Pyörähdimme myös Patagonian laidalla Punta Arenasissa. Värikkäät peltikattoiset rinnetalot ja vanhan Loreto Pierin kuluneet puupilarit hehkuivat tähtitaivaan alla Magalhãesinsalmen rannalla."
   },
   "postcard_note_buenos_aires": {
-    "message": "\"Buenas noches\" Buenos Airesista! Puerto Maderon tiililaitureiden päässä Puente de la Mujerin tyylikäs valkoinen masto kaartui sulavasti sataman tyynen veden ylle."
+    "message": "¡Feliz Navidad Buenos Airesista! Liisimme kansalliskongressin hohtavan turkoosin kupolin ylitse kesäisen ilotulituksen ja violettien jakarandapuiden valaistessa Plaza del Congreson!"
   },
   "postcard_note_cordoba": {
     "message": "Córdoban Parque Sarmiento loisti kirkkaana tänä yönä! Faro del Bicentenario kohosi valtavana kimaltelevana juhlapuuna jakarandojen, valkoisen kaarisillan ja tyynen laguunin rinnalla."
@@ -474,7 +462,7 @@
     "message": "Jazz ja joulutunnelma leijailivat New Orleansin ranskalaisesta korttelista. Saniaisten koristamat takorautaiset parvekkeet ja kaasulamput loistivat vanhanaikaisen raitiovaunun liukuessa ohi."
   },
   "postcard_note_chicago": {
-    "message": "Hrrr, Tuulinen kaupunki on todella nimensä veroinen! Lensimme matalalla jäisen Chicagojoen siltojen yli, ja pidin lakistani kiinni kaksin käsin. Onneksi Petteri ei tuulesta hätkähdä!"
+    "message": "Hrrr, Tuulinen kaupunki on todella nimensä veroinen! Lensimme matalalla jäisen Chicagojoen siltojen yli, ja pidin lakistani kiinni kaksin käsin. Onneksi porot eivät tuulesta hätkähdä!"
   },
   "postcard_note_monterrey": {
     "message": "\"Feliz Navidad\" Monterreystä! Kävelykadun lämpimästi hehkuvat lamput reunustivat mutkittelevaa Paseo Santa Lucian kanavaa ohi Parque Fundidoran historiallisen masuunin Cerro de la Sillan juurella."
@@ -495,10 +483,10 @@
     "message": "Koimme Kalliovuorten pakkasyön Colorado Springsin yllä. Garden of the Godsin lumiset punaiset hiekkakivimuodostelmat hehkuivat lämpimästi majesteettisen Pikes Peakin edustalla."
   },
   "postcard_note_boulder": {
-    "message": "Hengitimme raikasta vuoristoilmaa Coloradon Boulderissa. Jouluvalot koristivat historiallisen Chautauqua Dining Hallin puista kuistia lumisten Flatirons-vuorten juurella."
+    "message": "Hyvää joulua lumisesta Boulderista! Chautauqua Parkista bongasimme valtavan hohtavan tähden Flagstaff Mountainin rinteellä aivan Flatironsin vieressä—mikä loistava majakka reelle!"
   },
   "postcard_note_phoenix": {
-    "message": "Lämpimät aavikkotuulet toivottivat meidät tervetulleiksi Arizonan Phoenixiin. Kullanväriset paperilyhdyt ja korkeat saguarokaktukset hehkuivat puutarhapolkujen varrella punakallioisen Papago Parkin lähistöllä."
+    "message": "Lämpimiä aavikkoterveisiä Phoenixista! Vain Arizonassa pinotaan tuhat kimaltavaa valkoista aavikkopalloa jättiläismäiseksi joulupuuksi palmujen alle—jopa porot kikattivat koko matkan!"
   },
   "postcard_note_tucson": {
     "message": "Ihailimme tähtiä Sonoran aavikolla Tucsonissa. Jättimäiset monihaaraiset saguarokaktukset seisoivat kivisillä rinteillä, joiden yläpuolella harjanteella näkyi myös valkoisia teleskooppikupoleita."
@@ -507,22 +495,22 @@
     "message": "Hei Los Angelesista! Vilkutin palmujen peittämien kukkuloiden vihreäkupoliselle observatoriolle – toivottavasti kukaan ei nähnyt rekeämme kaukoputkella! Kaupungin valot jatkuvat silmänkantamattomiin."
   },
   "postcard_note_las_vegas": {
-    "message": "Las Vegasissa meitä odotti häikäisevä esitys. Kullanhohtoiset tanssivat suihkulähteet nousivat laguunista valaistujen palmujen ja hehkuvan maailmanpyörän edustalla."
+    "message": "Mikä häikäisevä vastaanotto Las Vegasissa! Hohtava vintage-neonkyltti kimmelsi aavikon tähtien ja valoketjuin koristeltujen palmujen alla – jopa porot halusivat nopean kuvan!"
   },
   "postcard_note_yosemite": {
     "message": "Saimme nauttia henkeäsalpaavasta näkymästä Yosemiten laaksoon. Kuun valaisema El Capitan, luminen Half Dome ja hopeinen Bridalveil Fall kohosivat hehkuvan hirsihuvilan ja Mercedjoen yllä."
   },
   "postcard_note_san_francisco": {
-    "message": "Yötaivas oli selkeä Golden Gaten yllä San Franciscossa. Lensimme Golden Gate ‑sillan yli kohti Alcatrazin saarta, Coit Toweria ja tumman lahden yllä kimaltelevaa kaupunkisiluettia."
+    "message": "Tänä yönä San Franciscossa ei ole lainkaan sumua – mikä onni! Porot rakastivat syöksyä suoraan Golden Gate -sillan yli, ja Alcatrazin kirkas majakka näytti meille mainiosti suuntaa kohti Coit Toweria!"
   },
   "postcard_note_redding": {
-    "message": "Joulutervehdys Reddingistä Sacramento-joen yltä! Sundial Bridgen tyylikäs valkoinen torni ja turkoosi lasikansi hehkuivat lumisen Mount Shastan alapuolella."
+    "message": "Hyvää joulua Reddingistä! Porot olivat pysähtyä kesken lennon katsomaan pientä joulujunaa, joka pujotteli joenvarren kimaltelevien valojen keskellä lumisen Mount Shastan juurella!"
   },
   "postcard_note_portland": {
-    "message": "Oregonin Portlandissa katselimme maisemaa West Hills -kukkuloilta. Mount Hoodin juurella loistivat kuusillan lyhdyt japanilaisessa puutarhassa ja St. Johns Bridgen vihreät kaaret."
+    "message": "Hyvää joulua Portlandista Oregonista! Jokainen satumainen Tudor-talo Peacock Lanella loisti sateen kastelemalla kadulla korkeiden kuusten alla—tuntui kuin lentäisimme karkkikeppikiitotietä pitkin!"
   },
   "postcard_note_lihue": {
-    "message": "\"Aloha\" Kauain Lihuesta! Petteri hidasti katsomaan, kuinka Wailua Fallsin kaksoisvesiputoukset roiskuivat palmujen ympäröimään viidakkoaltaaseen. Tämän kierroksen jälkeen tekisi mieli ottaa pienet rantatorkut!"
+    "message": "\"Aloha\" Kauain Lihuesta! Porot hidastivat katsomaan, kuinka Wailua Fallsin kaksoisvesiputoukset roiskuivat palmujen ympäröimään viidakkoaltaaseen. Tämän kierroksen jälkeen tekisi mieli ottaa pienet rantatorkut!"
   },
   "postcard_note_wellington": {
     "message": "Wellingtonissa on tyyntä tänä yönä. Porot kisasivat pienen punaisen kaapelivaunun kanssa sataman yllä kohoavilla vihreillä kukkuloilla. Voitimme täpärästi!"
@@ -531,7 +519,7 @@
     "message": "Etelämanner tuntuu ihan kodilta! Jätimme lämpimiä jouluherkkuja McMurdon tutkimusasemalle, ja porot ihailivat jättimäisiä jäävuoria."
   },
   "postcard_note_noumea": {
-    "message": "\"Bonsoir\" Nouméasta! Tjibaoun kulttuurikeskuksen korkeat puupaviljongit ovat kuin jättimäisiä kudottuja lyhtyjä. Ne saivat porotkin kallistamaan päätään!"
+    "message": "Bonsoir Nouméasta! Place des Cocotiers kimmelsi kookospalmujen alla, valoketjut hohtivat vanhan musiikkipaviljongin ympärillä ja aukiolla kohosi jättimäinen joulukuusi!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Tässä lennämme lumisen Sahalinin saaren yllä. Aivan Južno-Sahalinskin laidalla gondolihissit nousevat vuorelle korttelien yllä. Mikä erinomainen pulkkamäki!"
@@ -593,9 +581,6 @@
   "postcard_note_ashgabat": {
     "message": "Matka jatkuu muinaisten dinosaurusten jälkien ja legendaarisen hevosmaan läpi Aşgabatiin. Lensimme valkoisten marmoribulevardien, kultaisten suihkulähteiden ja tähden muotoisen maailmanpyörän yli Kopetdag-vuorten juurella."
   },
-  "postcard_note_samara": {
-    "message": "Seuraavaksi liitelimme lumisen Volgan yllä Samarassa. Lyhdyin valaistun valkoisen Ladya-purjelaivamonumentin takana näkyivät huurteiset Žiguli-vuoret."
-  },
   "postcard_note_baghdad": {
     "message": "Kirkas aavikkotaivas Bagdadin yllä! Lensimme Al-Qishlan valaistujen tiilikaarien ja korkean kellotornin yli, ja näimme myös palmupuutarhoja ja Tigrisin ylittävän sillan."
   },
@@ -609,13 +594,10 @@
     "message": "Tuoreiden sitruunoiden tuoksu leijaili Sorrenton kallioilta! Marina Granden pienessä poukamassa meitä odottivat pastellinväriset talot ja kalastusveneet."
   },
   "postcard_note_rome": {
-    "message": "\"Buon Natale\" Roomasta! Sujahdimme Konstantinuksen riemukaaren ja Colosseumin suurten kivikaarien välistä. Porot tunsivat itsensä tänä iltana kuin Rooman keisareiksi!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "\"Buone Feste\" Vatikaanista! Liitelimme leppoisasti Pietarinkirkon ja suuren aukion yli ja näimme obeliskin vieressä korkean joulukuusen."
+    "message": "Buon Natale Roomasta! Liidimme aivan hehkuvien tähtiköynnösten ja tunnelmallisten mukulakivikujien yllä, ja trattorioiden herkulliset tuoksut alhaalta olivat viedä koko reen huomion!"
   },
   "postcard_note_ljubljana": {
-    "message": "\"Vesele praznike\" Ljubljanasta! Ljubljanica-joen ylittävälle Kolmoissillalle oli juuri satanut tuore lumi, ja silta johdatti meidät suoraan Prešerenin aukiolle."
+    "message": "Vesele praznike Ljubljanasta! Lumi kuorrutti Lohikäärmesillan kuuluisat vihreät lohikäärmeet, aivan lämpimästi hohtavien lyhtyjen ja vanhankaupungin kimmeltävän joulukuusen vieressä."
   },
   "postcard_note_lucerne": {
     "message": "Raikasta vuoristoilmaa Luzernissa! Luminen Pilatus-vuori jäi taaksemme, kun lensimme Reuss-joen ylittävän valaistun Kapellbrücke-puusillan ja sen kahdeksankulmaisen vesitornin yli."
@@ -651,7 +633,7 @@
     "message": "Reki kiidätti meidät lumisen Victoria Row'n yli Charlottetownissa. Tiiliset kaupparakennukset, valaistu kaari ja välkehtivä joulukuusi toivottivat meidät tervetulleeksi tälle pienelle saarikadulle."
   },
   "postcard_note_dartmouth": {
-    "message": "Ohoi Dartmouthista, Nova Scotiasta! Porot kisasivat satamalautan kanssa vihreän Macdonald Bridgen alla. Rekemme voitti, ja kapteeni vilkutti meille!"
+    "message": "Ahoi ja hyvää joulua Dartmouthista! Fisherman's Coven kirkkaanväriset kalastajamökit hehkuivat jäisen sataman yllä, kun pieni valoilla koristeltu kalastusvene keinui laiturin vieressä!"
   },
   "postcard_note_st_john": {
     "message": "Ilmassa oli musiikkia Saint Johnin lumisella King's Squarella! Kaarsimme ympäri kaksikerroksisen soittolavan, jonka huipulla oli pieni messinkinen kornetti, talvisten puiden ja vihreiden puunmuotoisten lyhtypylväiden välistä."
@@ -669,7 +651,7 @@
     "message": "Iloisia kasvoja Orlandon Eola-järvellä! Näimme rekemme alla värikkään suihkulähteen, jättisuuren joulukuusen järven rannalla sekä vedessä lipuvia valkoisia joutsenveneitä, joilla oli päässä samanlaiset punaiset hatut kuin minulla!"
   },
   "postcard_note_atlanta": {
-    "message": "Nyt ymmärrän, miksi Atlantaa kutsutaan metsäkaupungiksi. Siellä on niin vihreää jopa yöllä. Lensimme Piedmont Parkin lasikupolin yli ja suuntasimme sitten kohti keskustaa."
+    "message": "Nyt ymmärrän, miksi Atlantaa kutsutaan metsän keskellä olevaksi kaupungiksi! Onneksi poroni ovat mestareita väistelemään puiden latvoja – sujahdimme Piedmont Parkin yli ja melkein pysähdyimme sillan viihtyisälle huvimajalle kaakaotauolle!"
   },
   "postcard_note_raleigh": {
     "message": "Porot pitivät kovasti Raleigh'n Pullen Parkista. Siellä oli pieni joulujuna, ja meidän teki mieli pysähtyä karuselliajelulle. Ehkä ensi vuonna, poroset!"
@@ -696,16 +678,16 @@
     "message": "Terveisiä Detroitista! Campus Martius Parkin joulukuusi on valtava, ja luistinrata näytti niin hauskalta, että melkein vaihdoin saappaat luistimiin. Takaisin tekemään toimituksia!"
   },
   "postcard_note_columbus": {
-    "message": "Saimme lämpimän tervetulotoivotuksen Columbuksessa. Suuret hehkuvat pallot reunustavat Scioto Milea, ja sillan kaari loistaa joen yllä. Perille löytäminen oli helppoa!"
+    "message": "Mikä loistava joulutervetuloa Columbuksessa! Art deco -tyylinen LeVeque Tower ja Broad Streetin sillan kaaret hehkuivat punaisena ja vihreänä Scioto-joen yllä, kun valaistut puut kimaltelivat lumisella Scioto Milella!"
   },
   "postcard_note_indianapolis": {
-    "message": "Varpaitani palelsi Indianapolisissa! Ylitimme White River ‑joen Washington Street Bridgeä pitkin ja näimme edessä Statehousen kupolin. Hyvä hetki hörpätä lämmintä kaakaota!"
+    "message": "Ho ho ho lumisesta Indianapolisista! Koko keskustan monumentti on verhottu jättimäisiin valonauhoihin valtavaksi joulukuuseksi—huomasimme Monument Circlen jo kaukaa!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho omasta kaupungistani, Indianan Santa Clausista! Porot vaativat aina ylimääräisen kierroksen kaupungin satumaisen juhlalinnan yllä. Enkä voi niitä siitä moittia!"
   },
   "postcard_note_louisville": {
-    "message": "Louisvillestä kuuluu laivan törähdyksiä! Belle of Louisville ‑jokilaiva on koristeltu seppeleillä, ja Big Four Bridge on valaistu joulun kunniaksi punaiseksi ja vihreäksi."
+    "message": "Tuut-tuut Louisvillestä! Vilkutin iloisesti allamme puksuttavalle Belle of Louisville -höyrylaivalle, ja porot melkein tanssivat ilmassa, kun Big Four Bridge syttyi punaiseksi ja vihreäksi!"
   },
   "postcard_note_st_louis": {
     "message": "Pääsimme perille St. Louisiin! Porot halusivat lentää Gateway Archin läpi, joten teimme nopean kierroksen sen ympäri. Älä huoli, pidin hatustani kiinni!"
@@ -717,7 +699,7 @@
     "message": "Lämmin joulukuun yö Jacksonissa, Mississippissä! Vihreäkultaisen Capitol-kupolin päällä oleva kultainen maakotka loisti kirkkaasti keskustan punaisena hohtavan joulukellotornin vieressä. Kaikki joulusukat on täytetty!"
   },
   "postcard_note_milwaukee": {
-    "message": "Katso alas Michiganjärvelle Milwaukeessa! Taidemuseo näyttää siltä kuin sillä olisi jättimäiset valkoiset siivet. Porot pohtivat, voiko se lähteä lentoon ja lentää vierellämme!"
+    "message": "Ho ho ho lumisesta Milwaukeesta! Historiallisen kaupungintalon korkea kellotorni kumahti juuri kun kiidimme lumisten kattojen yli—onneksi olen tänä yönä täsmälleen aikataulussa!"
   },
   "postcard_note_minneapolis": {
     "message": "Puimme lisää ylle, sillä täällä Minneapolisissa on hyytävän kylmä! Ylitimme jäisen Mississipin seuraten Stone Arch Bridge ‑siltaa. Nenäni on tänä iltana melkein yhtä punainen kuin takkini!"
@@ -729,13 +711,13 @@
     "message": "Seuraava pysähdyksemme oli Lincolnissa, Nebraskassa! Vilkutimme kohti Capitol-rakennuksen kultaista kupolia ja katselimme kauniisti valaistua vanhaa höyryjunaa ja sen punaista tavaravaunua Haymarketissa."
   },
   "postcard_note_lawrence": {
-    "message": "Massachusetts Streetillä Lawrencessa sadoittain puita on koristeltu punaisilla, vihreillä ja valkoisilla valoilla. Kuin olisimme lentäneet pitkin jouluista kiitorataa."
+    "message": "Ho ho ho lumisesta Lawrencesta! Keskustan kellotorni loisti kuin talvilinna aivan South Parkin kimaltavan kultaisen valotunnelin ja värikkäiden juhlapuiden vastapäätä!"
   },
   "postcard_note_tulsa": {
     "message": "Terveisiä Tulsan keskustasta! Korkeat art deco -tyyliset tornit on koristeltu vihrein ja kultaisin valoin, ja aukiolla on suuri joulukuusi."
   },
   "postcard_note_dallas": {
-    "message": "Dallasissa kaikki todella on suurta! Lensimme Margaret Hunt Hill -sillan valtavan valkoisen kaaren yli ja vilkutimme taivaanrannan ylle kohoavalle hehkuvalle pallolle."
+    "message": "Terveiset Dallasista! Texasissa kaikki on todella suurta—Reunion Towerin hehkuva pallo ja neonvalojen koristama siluetti loistivat suoraan kultaisina tuikkivien puidenlatvojen yllä kiitäessämme kaupungin yli!"
   },
   "postcard_note_easter_island": {
     "message": "Kaukana eteläisellä Tyynellämerellä Pääsiäissaarella! Nostin hattua viidelle muinaiselle kivestä veistetylle moai-patsaalle, jotka seisovat hiljaa rannalla tähtien alla."
@@ -810,7 +792,7 @@
     "message": "Mikä rauhallinen näky lumisessa Kiotossa! Lämpimät lyhdyt valaisivat ja tuore lumi kuorrutti hiljaisia puukattoja ja hehkuvia lampipuutarhoja – melkein teki mieli pysähtyä kuumalle teelle!"
   },
   "postcard_note_sendai": {
-    "message": "Säihkyvä yö Sendain, puiden kaupungin, yllä! Sadat hehkuvat tselkovapuut lumisen Jozenji-dorin varrella melkein päihittivät Petterin punaisen nenän loiston aivan rekemme alla!"
+    "message": "Säihkyvä yö Sendain, puiden kaupungin, yllä! Sadat hehkuvat tselkovapuut lumisen Jozenji-dorin varrella valaisivat koko talvitaivaan aivan rekemme alla!"
   },
   "postcard_note_hakodate": {
     "message": "Kunpa näkisit Hakodaten täältä ylhäältä! Rekemme alla luminen Goryokakun linnoitus hehkuu kuin valtava kultainen tähti Hakodate-vuoren juurella. Helpoin pysähdys kartallani!"
@@ -822,7 +804,7 @@
     "message": "Vilkas ilta Jakartassa! Merdeka-aukion hehkuvien suihkulähteiden yllä koko kaupungin siluetti kimalteli lämpimässä trooppisessa yöilmassa. Onneksi porot pitävät tuulenvireestä!"
   },
   "postcard_note_pelambang": {
-    "message": "Lämpimät terveiset leveän Musi-joen varrelta Palembangista! Hehkuvat lyhdyt valaisivat perinteisiä puisia jokiveneitä ja vanhoja valkoisia linnoitusmuureja rannalla. Petteri kurkki väreilevää vettä!"
+    "message": "Lämpimät terveiset leveän Musi-joen varrelta Palembangista! Hehkuvat lyhdyt valaisivat perinteisiä puisia jokiveneitä ja vanhoja valkoisia linnoitusmuureja rannalla. Porot kurkkivat väreilevää vettä!"
   },
   "postcard_note_bangkok": {
     "message": "\"Sawasdee\" Bangkokista! Kiidimme hehkuvan Chao Phraya -joen yli aivan vanhan valkoisen Phra Sumen -linnakkeen ohi lyhdyin valaistujen jokiveneiden lipuessa alapuolella!"
@@ -912,7 +894,7 @@
     "message": "Suolaisia meren pärskeitä Mansaaren Douglasinlahdella! Sujahdimme Conister Rockin vanhan kivisen Tower of Refugen ohi kohti värikkäänä hehkuvaa rantabulevardia."
   },
   "postcard_note_akureyri": {
-    "message": "Revontulet tanssivat aivan Akureyrin yllä! Lensimme värikkäiden lumisten puutalojen ja vuonon pengertien yli Islannin tasahuippuisten vuorten alla. Täällä on kotoisaa!"
+    "message": "Gleðileg jól lumisesta Akureyrista! Vihreät revontulet tanssivat vuonon yllä, kun kaupungin kuuluisat punaiset sydänliikennevalot kehottivat meitä hidastamaan ja ihailemaan maisemaa!"
   },
   "postcard_note_georgetown": {
     "message": "Ohoi Georgetownin rannikolta! Punavalkoraidallinen majakka ja Atlantin merivallin valkoiset verannat ikkunaluukkuineen tekivät reitin löytämisestä helppoa."
@@ -930,7 +912,7 @@
     "message": "Pukeudu lämpimästi Labrador Cityn yllä! Seurasimme lyhdyin valaistuja latuja jäätyneen Little Wabush -järven rannalla vihreiden revontulten ja lumen painamien kuusien alla."
   },
   "postcard_note_caracas": {
-    "message": "\"Buenas noches\" Caracasista! Korkealla laakson yllä liidimme Cerro El Ávilan vehreiden rinteiden ohi ja katselimme alla tuikkivaa kaupungin valomerta!"
+    "message": "¡Feliz Navidad Caracasista! Cerro El Ávilan juurella Plaza Altamiran valaistu kävelykatu on valmis joulun rullaluisteluun—porot melkein sovittivat penkkien vieressä odottavia rullaluistimia!"
   },
   "postcard_note_guayaquil": {
     "message": "Lämmintä juhlatunnelmaa Guayaquilissa! Vilkkaalla jokirannan Malecónilla valtava hehkuva maailmanpyörä kimalteli aivan Cerro Santa Anan rinteen värikkäiden talojen vieressä!"
@@ -993,7 +975,7 @@
     "message": "Matkaan, pojat, matkaan! Lensimme juuri Alaskan Nomen kuuluisan kuusisen maalikaaren yli vihreiden revontulten tanssiessa taivaalla ja merijään ajelehtiessa vedessä."
   },
   "postcard_note_molokai": {
-    "message": "\"Aloha\" Molokaʻilta! Petteri sytytti punaisen nenänsä vastaukseksi Kalaupapan niemimaan korkealle valkoiselle majakalle, kun liidimme vehreiden rantakallioiden ohi."
+    "message": "\"Aloha\" Molokaʻilta! Vilkutimme takaisin Kalaupapan niemimaan korkealle valkoiselle majakalle, kun liidimme vehreiden rantakallioiden ohi."
   },
   "postcard_note_hilo": {
     "message": "\"Aloha\" Hilosta, aivan viimeiseltä pysähdykseltämme! Jopa Mauna Kean huipulla on lunta tänä yönä, punaisen sillan ja palmujen takana. Laita pannu porisemaan, rakas, olen tulossa kotiin!"

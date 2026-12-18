@@ -45,7 +45,7 @@
     "message": "„Yokwe“ iš Madžūro! Sekite šviesų juostą palei siaurą koralų atolą tarp ramios lagūnos ir bekraščio Ramiojo vandenyno."
   },
   "postcard_note_tarawa": {
-    "message": "„Mauri“ iš Taravos! Palmių lapams šlamant šiltame pusiaujo vėjyje Rudolfas veda kinkinį virš ryškiaspalvių koralų rifų."
+    "message": "„Mauri“ iš Taravos! Palmių lapams šlamant šiltame pusiaujo vėjyje elniai veda kinkinį virš ryškiaspalvių koralų rifų."
   },
   "postcard_note_funafuti": {
     "message": "„Talofa“ iš mažyčio Funafučio! Šį vakarą lagūna tokia rami, kad atrodo, jog žvaigždės plūduriuoja tiesiog vandens paviršiuje."
@@ -93,7 +93,7 @@
     "message": "{city} – kokia rami stotelė šįvakar! Su visomis dovanomis sėlinau ant pirštų galiukų taip tyliai, kad nedrįsau net spragtelėti fotoaparatu. Nesijaudink – kitąmet ši vieta bus mano atvirukų sąrašo viršuje!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} – tikras džiaugsmas! Mums labai patiko skrieti virš stogų ir dalyti dovanas, bet Rudolfas taip įsismagino, kad įlindo į atviruko kadrą! Kitąmet su nuotrauka pasiseks geriau!"
+    "message": "{city} – tikras džiaugsmas! Mums labai patiko skrieti virš stogų ir dalyti dovanas, bet vienas iš elnių taip įsismagino, kad įlindo į atviruko kadrą! Kitąmet su nuotrauka pasiseks geriau!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} – viskas pralėkė lyg linksmas mirksnis! Elniai skriejo visu greičiu, kad visas dovanas pristatytų laiku, tad neturėjau nė sekundės atvirukui išsiųsti. Kitiems metams saugau ypatingą pašto ženklą!"
@@ -156,10 +156,7 @@
     "message": "„Howzit“ iš Keiptauno! Plokščiaviršūnis Stalo kalnas didingai kilo po vasaros žvaigždėmis už raudonojo Viktorijos laikų Laikrodžio bokšto, apšviesto apžvalgos rato ir laivų judrioje uosto krantinėje."
   },
   "postcard_note_palermo": {
-    "message": "Puikus sicilietiškas vakaras Palerme! Auksiniais prožektoriais nutviekstos neoklasikinės „Teatro Massimo“ kolonos ir kupolas tviskėjo jūros pakrantėje, virš kurios didingai kilo uolėtas Pelegrino kalno kyšulys."
-  },
-  "postcard_note_venice": {
-    "message": "Sklendžiame virš Venecijos Didžiojo kanalo! Balto akmens Rialto tilto arka ir spalvingi Venecijos gotikos rūmai raibuliavo vandenyje, o apačioje grakščiai plaukė žibintų apšviestos gondolos."
+    "message": "Ciao iš Palermo! Apsukome aukštas Monte Pellegrino uolas ir pamojavome palmių apsuptame uoste siūbuojančioms žvejų valtelėms—elniams labai patiko šiltas Sicilijos jūros brizas!"
   },
   "postcard_note_split": {
     "message": "Palei palmių nusėtą Splito Rivos promenadą senovinės baltos Diokletiano rūmų kalkakmenio arkados ir medinės uosto valtys ramioje Adrijos jūroje tviska tarsi auksas!"
@@ -213,7 +210,7 @@
     "message": "Aukštai Peru Anduose, virš paties Maču Pikču! Senovinės laiptuotos inkų terasos ir stati žaliuojanti Huaina Pikču viršūnė po žvaigždėtu kalnų skliautu atrodė tiesiog stebuklingai."
   },
   "postcard_note_washington": {
-    "message": "Rami žiemos naktis virš Vašingtono „Tidal Basin“ baseino! Balto marmuro Džefersono memorialo kolonada atsispindi ramiame vandenyje šalia girliandomis padabintų sakurų."
+    "message": "Ššš, kaip tylu šiąnakt virš Taidal Beisino Vašingtone! Pristabdžiau roges pro Džefersono memorialą, kad elniai galėtų žvilgtelėti į savo atspindžius šalia tų žibančių vyšnių medžių."
   },
   "postcard_note_asbury_park": {
     "message": "Skriejame virš snieguotos Džersio pakrantės Asberi Parke! Senoviniai Žemės rutulio formos žibintai apšviečia medinį lentų taką, vedantį į variniu stogu dengtą „Convention Hall“ arkadą virš Atlanto bangų mūšos."
@@ -225,7 +222,7 @@
     "message": "Bangos dūžta į snieguotą Niuporto „Cliff Walk“ taką Rod Ailande! Aukštai ant vandenyno pakrantės skardžio didingos „The Breakers“ dvaro kalkakmenio arkos tviskėjo šilta auksine šviesa."
   },
   "postcard_note_boston": {
-    "message": "Jaukus šventinis Bostono žavesys! Sniegu nubarstyti Bikon Hilio rajono Acorn gatvės grindinio akmenys jaukiai žėrėjo ketaus dujinių žibintų šviesoje, apsupti raudonų plytų namų ir šventinių durų vainikų."
+    "message": "Kokia jauki snieguota naktis Bostone! Blizgantį auksinį „State House“ kupolą pastebėjau jau iš tolo, o ta didelė Kalėdų eglė priešais jį šilčiausiai pasitiko roges ant Bikon Hilo."
   },
   "postcard_note_burlington": {
     "message": "Tikra Vermonto žiemos magija visai šalia Berlingtono! Snieguotų Žaliųjų kalnų papėdėje, virš užšalusio upelio žibintų šviesoje jaukiai švytėjo klasikinis sodrios raudonos spalvos medinis dengtas tiltas."
@@ -246,7 +243,7 @@
     "message": "Žvarbi naktis Kingstone, kur susitinka Ontarijo ežeras ir Šv. Lauryno upė! Apvalios istorinio Murney bokšto kalkakmenio sienos švytėjo ant snieguotos kalvos prie užšalusio ežero kranto."
   },
   "postcard_note_roswell": {
-    "message": "Ar mes vieninteliai šįvakar skrendame virš Rosvelio? Elniai prunkštė iš juoko žiūrėdami į skraidančios lėkštės formos pastatą ir apačioje žibančius žalius ateivius primenančius gatvės žibintus. Metas judėti toliau!"
+    "message": "Ar tik mes šiąnakt skraidome virš Rosvelo? Kilstelėjome kepures žaliai švytintiems ateivių gatvės žibintams ir neoninių planetų langams Main Street gatvėje—net elniai jiems linksmai pamerkė akį!"
   },
   "postcard_note_seattle": {
     "message": "Nemiegantis ir spindintis Sietlas! Švytintis bokštas su lėkštės formos viršūne, grakščios baltos arkos ir žaliai baltas keltas nušvietė visą Elioto įlanką."
@@ -305,14 +302,8 @@
   "postcard_note_the_settlement": {
     "message": "Žinoma, turėjome aplankyti Kalėdų Salą! Ryškiai raudoni krabai bėgiojo žibintais apšviestu taku virš Skraidančių žuvų įlankos."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Šilčiausi linkėjimai iš Hošimino! Praskridome žemai palei vėjuotą Saigono upės krantinę, kad pasigrožėtume skulptūrišku lotoso formos bokštu ir jo švytinčia sraigtasparnių aikštele virš naktinio miesto."
-  },
   "postcard_note_lhasa": {
     "message": "Aukštai žvaigždėtuose Himalajuose virš Lhasos! Nuožulnios baltos ir raudonos Potalos rūmų sienos iškilusios virš snieguotos Potalos aikštės ir tolimų kalnų viršūnių."
-  },
-  "postcard_note_bishkek": {
-    "message": "„Salam“ iš Biškeko! Praskriejome virš sniegu padengtos Ala To aikštės, kurioje po aukštomis Kirgizijos Ala To viršūnėmis stovi apšviestas Manaso paminklas ir balto marmuro muziejus."
   },
   "postcard_note_dushanbe": {
     "message": "„Salom“ iš Dušanbės! Praskridome pro Navruzo rūmų didingą kolonų rotondą ir platų briaunotą turkio spalvos kupolą, spindintį šalia pavėsinių prie ežero ir snieguotų Hisaro kalvų!"
@@ -330,10 +321,7 @@
     "message": "„Adaab“ iš Islamabado! Žaliųjų Margalos kalvų papėdėje žydintys Pakistano paminklo granito žiedlapiai žvelgė į ramų Ravalo ežerą."
   },
   "postcard_note_samarkand": {
-    "message": "„Salom“ iš Samarkando! Registano aikštės turkio spalvos mozaikiniai kupolai ir aukštai kylančios plytelėmis puoštos arkos spindėjo tarsi brangakmeniai palei senąjį Šilko kelią. Net Rudolfas stabtelėjo tuo pasigrožėti!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "„Marhaba“ iš Abu Dabio! Nė vienos snaigės – tik šiltas įlankos brizas, didingi auksiniai kupolai ir aukšti mėlyno stiklo bokštai pakrantėje. Elniams labai patiko pailsėti nuo sniego!"
+    "message": "„Salom“ iš Samarkando! Registano aikštės turkio spalvos mozaikiniai kupolai ir aukštai kylančios plytelėmis puoštos arkos spindėjo tarsi brangakmeniai palei senąjį Šilko kelią. Net elniai stabtelėjo tuo pasigrožėti!"
   },
   "postcard_note_saint-denis": {
     "message": "„Commen i le“ iš Sen Deni! Pastelinės kreolų verandos palei palmėmis apsodintą Barašua krantinę šiltai švytėjo po stačiais La Montanės vulkaniniais skardžiais prie Indijos vandenyno."
@@ -381,7 +369,7 @@
     "message": "Žvelgiant per slėnį nuo balto akmens Montefiorės vėjo malūno ir raudonstogių Miškenot Šaananimo namelių, senoviniai auksiniai kalkakmenio pylimai ir kvadratiniai citadelės bokštai švytėjo naktį."
   },
   "postcard_note_alexandria": {
-    "message": "Koks vaizdas palei Aleksandrijos rytinį uostą! Švytintis pasviręs Aleksandrijos bibliotekos diskas ir auksinė Kaitbėjaus citadelė švytėjo įlankoje už linguojančių medinių žvejybinių laivelių."
+    "message": "Koks vaizdas Aleksandrijos Rytų uoste! Auksinės Kaitbėjaus citadelės akmeninės sienos švytėjo kyšulyje už siūbuojančių medinių žvejų valčių."
   },
   "postcard_note_lagos": {
     "message": "„Ẹ kú ọdún“ iš Lagoso! Šventinė energija užpildė orą mūsų rogėms slystant per auksinius Lekio–Ikojo vantinio tilto, jungiančio Ikojį ir Lekį, lynus link ryškios Viktorijos salos panoramos."
@@ -423,7 +411,7 @@
     "message": "„Boa noite“ iš Lisabonos! Išraižyti kalkakmenio balkonai ir Belemo bokšto sargybos bokšteliai švytėjo šilta auksine šviesa Težo upės krante, o už jų švietė Balandžio 25-osios tiltas."
   },
   "postcard_note_bilbao": {
-    "message": "Linksmų švenčių iš Bilbao! Palei Nervijono upę praskriejome pro ryškią raudoną La Salvės tilto arką ir pakrantėje spindinčius titano linkius."
+    "message": "Linksmų švenčių iš Bilbao! Palei Nerviono upę prasklendėme pro švytinčias didingas „Teatro Arriaga“ arkas ir mirgančias senamiesčio Kalėdų šviesas."
   },
   "postcard_note_swansea": {
     "message": "„Nadolig Llawen“ iš Velso! Svonsio įlankos pakraštyje baltai nudažytas aštuonkampis Mamblso švyturys ir Viktorijos laikų prieplauka vedė mūsų roges palei vingiuotą promenadą."
@@ -444,7 +432,7 @@
     "message": "Patagonijos pakraštyje, Punta Arenase! Spalvingi namai skardiniais stogais ant kalvos šlaito ir senosios Loreto prieplaukos mediniai poliai švytėjo palei žvaigždėtą Magelano sąsiaurį."
   },
   "postcard_note_buenos_aires": {
-    "message": "„Buenas noches“ iš Buenos Airių! Prie Puerto Madero mūrinių dokų grakščiai virš ramaus uosto vandens iškilęs elegantiškas baltas Moters tilto stiebas."
+    "message": "¡Feliz Navidad iš Buenos Airių! Praskridome virš švytinčio turkio spalvos Nacionalinio kongreso kupolo, kai vasaros fejerverkai ir violetinės žakarandos nušvietė Kongreso aikštę!"
   },
   "postcard_note_cordoba": {
     "message": "Kordobos Sarmiento parkas šįvakar ryškiai spindėjo! „Faro del Bicentenario“ bokštas kilo lyg milžiniška žėrinti šventinė eglė šalia jakarandų, baltojo arkinio tilto ir ramios lagūnos."
@@ -474,7 +462,7 @@
     "message": "Džiazas ir šventinė nuotaika sklido iš Naujojo Orleano Prancūzų kvartalo! Ornamentuoti kaltos geležies balkonai, papuošti paparčiais ir dujiniais žibintais, švytėjo pro šalį riedant senoviniam tramvajui."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, ne veltui Čikaga vadinama Vėjų miestu! Žemai praskriejome virš ledinės Čikagos upės tiltų, o aš abiem rankomis laikiau kepurę. Gerai, kad Rudolfui vėjas nebaisus!"
+    "message": "Brrr, ne veltui Čikaga vadinama Vėjų miestu! Žemai praskriejome virš ledinės Čikagos upės tiltų, o aš abiem rankomis laikiau kepurę. Gerai, kad elniams vėjas nebaisus!"
   },
   "postcard_note_monterrey": {
     "message": "„Feliz Navidad“ iš Monterėjaus! Šiltos promenados lempos apšvietė vingiuotą Paseo Santa Lucia kanalą, einantį pro istorinę Parque Fundidora plytinę aukštakrosnę po Cerro de la Silla."
@@ -495,10 +483,10 @@
     "message": "Giedra Uolinių kalnų naktis virš Kolorado Springso! Sniegu padengtos raudonos smiltainio uolos Dievų sode švytėjo priešais didingą Paiko kalną."
   },
   "postcard_note_boulder": {
-    "message": "Gaivus kalnų oras virš Boulderio, Kolorade! Šventinės girliandos puošė medinę istorinio restorano „Chautauqua“ verandą, esančią tiesiai po snieguotomis Lygintuvo kalno uolomis."
+    "message": "Linksmų švenčių iš apsnigto Bolderio! Iš Chautauqua parko pamatėme tą milžinišką šviečiančią žvaigždę ant Flagstaff kalno šalia Flatirons uolų—koks puikus švyturys rogėms!"
   },
   "postcard_note_phoenix": {
-    "message": "Šiltas dykumos vėjelis pasitiko mus Finikse, Arizonoje! Auksiniai popieriniai šviestuvai ir aukšti saguaro kaktusai švytėjo sodo takuose šalia raudonųjų uolų Papagų parko."
+    "message": "Šilti dykumos linkėjimai iš Finikso! Tik Arizonoje po palmėmis iš tūkstančio žvilgančių baltų vėjaridžių sukrauna milžinišką šventinę eglę—net šiaurės elniai negalėjo nustoti kikenti!"
   },
   "postcard_note_tucson": {
     "message": "Stebint žvaigždes virš Sonoros dykumos Tusone! Milžiniški daugiašakiai saguaro kaktusai stovėjo ant uolėtų šlaitų po švytinčiais baltais teleskopų kupolais ant kalnagūbrio."
@@ -507,22 +495,22 @@
     "message": "Labas iš Los Andželo! Pamojavau didelei observatorijai su žaliu kupolu ant palmėmis apaugusių kalvų – tikiuosi, niekas nepastebėjo mūsų rogių pro teleskopą! Miesto žiburiai apačioje driekiasi be galo."
   },
   "postcard_note_las_vegas": {
-    "message": "Koks akinantis šou Las Vegase! Auksu apšviesti šokantys vandens fontanai kilo iš lagūnos šalia pasakiškai apšviestų dykumos palmių ir švytinčio apžvalgos rato."
+    "message": "Koks akinantis sutikimas Las Vegase! Švytintis senovinis neoninis ženklas žibėjo po dykumos žvaigždėmis ir lemputėmis papuoštomis palmėmis – net elniai užsimanė greitos nuotraukos!"
   },
   "postcard_note_yosemite": {
     "message": "Koks kvapą gniaužiantis Josemičio slėnio vaizdas! Mėnulio apšviestas Kapitono kalnas, snieguota Half Dome uola ir sidabrinis Braidalveilio krioklys stūkso virš švytinčio namelio ir Mersido upės."
   },
   "postcard_note_san_francisco": {
-    "message": "Šįvakar giedras dangus virš Aukso Vartų San Fransiske! Skridome virš Aukso Vartų tilto link Alkatraso salos, Koito bokšto ir tamsioje įlankoje spindinčio miesto."
+    "message": "Šiąnakt San Fransiske jokio rūko – kaip mums pasisekė! Elniams taip patiko nerti tiesiai virš Aukso Vartų tilto, o ryškus Alkatraso švyturys tapo puikiu kelrodžiu link Koito bokšto!"
   },
   "postcard_note_redding": {
-    "message": "Kalėdiniai sveikinimai virš Sakramento upės Redinge! Elegantiška balta konsolinė smailė ir turkio spalvos stiklinė Sundial tilto danga švytėjo po snieguotu Šastos kalnu."
+    "message": "Šventiniai linkėjimai iš Redingo! Elniai vos nesustojo ore, kad pažiūrėtų, kaip mažasis šventinis traukinukas vingiuoja tarp švytinčių paupio šviesų po snieguotu Šastos kalnu!"
   },
   "postcard_note_portland": {
-    "message": "Žvelgiant nuo Vakarų kalvų Portlande, Oregone! Žibintai prie Japoniško sodo mėnulio tilto ir žalios Šv. Jono tilto arkos švietė po Hudo kalnu."
+    "message": "Linksmų švenčių iš Portlando, Oregone! Kiekvienas pasakiškas Tiudorų stiliaus namelis Peacock Lane gatvėje švietė lietaus sudrėkintoje gatvėje po aukštomis eglėmis—jautėmės lyg skristume saldainių lazdelių taku!"
   },
   "postcard_note_lihue": {
-    "message": "„Aloha“ iš Lihuės Kauajio saloje! Rudolfas net sulėtino skrydį, kad pasižiūrėtų, kaip dvigubas Vailua krioklys tyška į palmių apsuptą džiunglių ežerėlį. Po šios kelionės tikrai praverstų trumpas pogulis paplūdimyje!"
+    "message": "„Aloha“ iš Lihuės Kauajio saloje! Elniai net sulėtino skrydį, kad pasižiūrėtų, kaip dvigubas Vailua krioklys tyška į palmių apsuptą džiunglių ežerėlį. Po šios kelionės tikrai praverstų trumpas pogulis paplūdimyje!"
   },
   "postcard_note_wellington": {
     "message": "Šį vakarą Velingtone net nevėjuota! Elniai lenktyniavo su mažu raudonu funikulieriumi kildami tiesiai į žaliuojančias kalvas virš uosto. Laimėjome vos per plauką!"
@@ -531,7 +519,7 @@
     "message": "Jaučiuosi visai kaip namie Antarktyje! Makmerdo stotyje palikome šiltų šventinių skanėstų, kol elniai spoksojo į milžiniškus ledkalnius."
   },
   "postcard_note_noumea": {
-    "message": "„Bonsoir“ iš Numėjos! Tie aukšti mediniai Tjibaou kultūros centro paviljonai atrodė tarsi milžiniški pinti žibintai. Net elniai iš nuostabos kraipė galvas!"
+    "message": "Bonsoir iš Numėjos! Kokosų aikštė žibėjo po kokoso palmėmis, girliandos švietė aplink senąją muzikos pavėsinę, o aikštėje stovėjo milžiniška Kalėdų eglė!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Skriejame virš snieguotosios Sachalino salos! Pačiame Južno Sachalinsko pakraštyje slidinėjimo keltuvų gondolos kilo į kalną virš miesto kvartalų. Panašu, kad čia puiki vieta čiuožti rogėmis!"
@@ -593,9 +581,6 @@
   "postcard_note_ashgabat": {
     "message": "Pro senovinius dinozaurų pėdsakus ir legendinį žirgų kraštą – tiesiai į Ašgabatą! Skriejome virš balto marmuro bulvarų, auksinių fontanų ir žvaigždės formos apžvalgos rato Kopet Dago kalnų papėdėje."
   },
-  "postcard_note_samara": {
-    "message": "Ką tik praskriejome palei snieguotąją Volgą Samaroje! Aukštas baltas burlaivio „Ladja“ monumentas skendėjo šiltų žibintų šviesoje, žvelgdamas į šerkšnu pasidengusias Žigulių kalvas kitoje kranto pusėje."
-  },
   "postcard_note_baghdad": {
     "message": "Giedras dykumos dangus virš Bagdado! Sklendėme virš apšviestų mūrinių arkų ir aukšto Al Kišlos laikrodžio bokšto, palmių sodų ir ryškiai spindinčio tilto per Tigro upę."
   },
@@ -609,13 +594,10 @@
     "message": "Net užuodžiau šviežių citrinų aromatą, kylantį tiesiai nuo Sorento uolų! Žemai, mažoje Marina Grandės įlankoje, mus pasitiko pastelinių spalvų namukai ir žvejų laiveliai."
   },
   "postcard_note_rome": {
-    "message": "„Buon Natale“ iš Romos! Praskriejome tiesiai tarp Konstantino arkos ir didingų akmeninių Koliziejaus arkų. Šįvakar šiaurės elniai pasijuto tikrais Romos imperatoriais!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "„Buone Feste“ iš Vatikano! Grakščiai sklendėme virš Šv. Petro bazilikos ir didžiosios aikštės, grožėdamiesi aukšta Kalėdų egle, iškilusia pačiame centre šalia obelisko."
+    "message": "Buon Natale iš Romos! Sklendėme tiesiai virš švytinčių žvaigždžių girliandų ir jaukių akmenimis grįstų gatvelių, o iš apačios kylantys tratorijų kvapai vos neišblaškė visų rogių!"
   },
   "postcard_note_ljubljana": {
-    "message": "„Vesele praznike“ iš Liublianos! Sniegas lengvai padengė visas tris išlenktas akmenines Trigubo tilto per Liublianicos upę arkas, vedančias mus tiesiai į Prešereno aikštę."
+    "message": "Vesele praznike iš Liublianos! Sniegas apibarstė garsiuosius žalius drakonus ant Drakonų tilto, visai šalia šiltai šviečiančių žibintų ir žibančios senamiesčio Kalėdų eglės."
   },
   "postcard_note_lucerne": {
     "message": "Gaivus Šveicarijos oras Liucernoje! Palikę snieguotą Pilato kalną už nugaros, praskriejome tiesiai virš apšviesto medinio Koplyčios tilto ir aštuonkampio Vandens bokšto ant Roiso upės."
@@ -651,7 +633,7 @@
     "message": "Ką tik praskridome virš snieguotosios Viktorijos gatvės Šarlottaune! Mūriniai parduotuvių fasadai, apšviesta arka ir spindinti Kalėdų eglė suteikė šiai mažai salos gatvelei nepaprasto jaukumo."
   },
   "postcard_note_dartmouth": {
-    "message": "„Ahoi“ iš Dartmuto, Naujosios Škotijos! Elniai bandė lenktyniauti su uosto keltu tiesiai po žaliuoju Makdonaldo tiltu. Mūsų rogės laimėjo, o kapitonas mums linksmai pamojavo!"
+    "message": "Ahoi ir linksmų Kalėdų iš Dartmuto! Ryškiaspalviai žvejų nameliai Fisherman's Cove įlankoje švietė virš stingdančio uosto, o šalia prieplaukos sūpavosi lemputėmis papuoštas žvejybos laivelis!"
   },
   "postcard_note_st_john": {
     "message": "Sningant virš Sent Džono Karaliaus aikštės skamba muzika! Apsukome ratą aplink dviejų aukštų estradą su mažu žalvariniu kornetu ant stogo, jaukiai įsitaisiusią tarp apsnigtų medžių ir žalių, medžius primenančių žibintų."
@@ -669,7 +651,7 @@
     "message": "Plačios šypsenos virš Eolos ežero Orlande! Praskriejome pro spalvingą fontaną, milžinišką eglę ant ežero kranto ir baltas gulbių formos valteles, pasipuošusias mažomis raudonomis kepuraitėmis – visai kaip mano!"
   },
   "postcard_note_atlanta": {
-    "message": "Dabar suprantu, kodėl Atlanta vadinama miestu miške! Net naktį ten viskas žaliuoja. Praskriejome virš stiklinio Pjemonto parko kupolo, o tada pasukome link miesto centro."
+    "message": "Dabar suprantu, kodėl Atlantą vadina miestu miške! Gerai, kad mano elniai puikiai moka laviruoti virš medžių viršūnių – pralėkėme virš Pidmonto parko ir vos nesustojome prie tos jaukios pavėsinės ant tilto kakavos pertraukėlei!"
   },
   "postcard_note_raleigh": {
     "message": "O, elniams labai patiko Puleno parkas Rolyje! Apačioje rieda nedidelis kalėdinis traukinukas – elniai taip norėjo sustoti ir pasisukti karusele. Galbūt kitais metais, vyručiai!"
@@ -696,16 +678,16 @@
     "message": "Linkėjimai iš Detroito! Kalėdų eglė Kampus Martijaus parke yra milžiniška, o čiuožykla atrodė taip smagiai, kad vos neiškeičiau savo batų į pačiūžas. Metas vėl išvežioti dovanas!"
   },
   "postcard_note_columbus": {
-    "message": "Koks šiltas sutikimas Kolumbe! Palei Sajoto mylią išsirikiavę dideli švytintys rutuliai, o tiesiai virš upės spindi tilto arka. Dėl to buvo labai lengva rasti kelią!"
+    "message": "Koks šviesus šventinis pasitikimas Kolumbuse! Art deco stiliaus LeVeque bokštas ir Broad Street tilto arkos švietė raudonai ir žaliai virš Scioto upės, o lemputėmis papuošti medžiai žibėjo apsnigtoje Scioto Mile pakrantėje!"
   },
   "postcard_note_indianapolis": {
-    "message": "Kojų pirštai visai sužvarbo virš Indianapolio! Kirtome Baltąją upę Vašingtono gatvės tiltu ir priešakyje išvydome valstijos Kapitolijaus kupolą. Laikas šiltai kakavai!"
+    "message": "Ho ho ho iš apsnigto Indianapolio! Visą miesto centro paminklą apjuosė milžiniškomis šviesų girliandomis ir pavertė jį didžiule Kalėdų eglute—Monument Circle pastebėjome jau iš tolo!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho iš mano paties miesto – Santa Kloso Indianoje! Elniai visada užsispiria apsukti dar vieną ratą virš pasakiškos šventinės miesto pilies. Ir visai jų nekaltinu!"
   },
   "postcard_note_louisville": {
-    "message": "„Toot-toot“ iš Luisvilio! Šįvakar upių laivas „Belle of Louisville“ pasipuošęs šventiniais vainikais, o Didžiojo ketverto tiltas specialiai Kalėdoms nušvito raudona ir žalia šviesomis."
+    "message": "Tūt-tūt iš Luisvilio! Plačiai pamojavau po mumis plaukiančiam garlaiviui „Belle of Louisville“, o elniai vos nepradėjo šokti, kai „Big Four“ tiltas nušvito raudonai ir žaliai!"
   },
   "postcard_note_st_louis": {
     "message": "Jau pasiekėme Sent Luisą! Elniai tiesiog maldavo praskristi kiaurai Vartų arką, tad apsukome vieną greitą ratą aplink ją. Nesijaudink, brangioji, aš tvirtai laikiau savo kepurę!"
@@ -717,7 +699,7 @@
     "message": "Šilta gruodžio naktis Džeksone, Misisipės valstijoje! Auksinis erelis ant žalsvai auksinio Kapitolijaus kupolo ryškiai spindėjo šalia švytinčio raudono Kalėdų laikrodžio bokšto miesto centre. Kiekviena kojinė prikimšta dovanų!"
   },
   "postcard_note_milwaukee": {
-    "message": "Tik pažvelkit žemyn į Mičigano ežerą Milvokyje! Meno muziejus atrodo tarsi būtų išskleidęs milžiniškus baltus sparnus. Elniams pasirodė, kad jis tuoj pakils ir nuskries kartu su mumis!"
+    "message": "Ho ho ho iš snieguoto Milvokio! Istorinės rotušės aukštas varpinės bokštas sumušė kaip tik tada, kai skriejome virš apsnigtų miesto centro stogų—gerai, kad šiąnakt laikausi grafiko!"
   },
   "postcard_note_minneapolis": {
     "message": "Susisukite šilčiau, Mineapolyje tikras speigas! Ledinę Misisipę kirtome skriedami tiesiai virš Akmeninio arkos tilto. Šįvakar mano nosis raudonumu beveik lenkia mano paltą!"
@@ -729,13 +711,13 @@
     "message": "Savo darbus užbaigėme Linkolne, Nebraskoje! Pamojavome auksiniam Kapitolijaus kupolui ir dirstelėjome į seną garvežį bei raudoną vagoną, rymančius šviesų girliandose Haymarket aikštėje."
   },
   "postcard_note_lawrence": {
-    "message": "Lorenso Masačusetso gatvėje šimtai medžių tiesiog skendi raudonų, žalių ir baltų lempučių šviesoje! Atrodė, tarsi skristume tiesiai per šventinį kilimo taką."
+    "message": "Ho ho ho iš apsnigto Lorenso! Miesto centro laikrodžio bokštas švietė tarsi žiemos pilis priešais žėrintį auksinį šviesų tunelį ir spalvingus šventinius medžius South Park parke!"
   },
   "postcard_note_tulsa": {
     "message": "Sveikinimai iš Talsos centro! Aukštieji „Art Deco“ bokštai šįvakar nušvito žalia ir aukso spalvomis, o pačioje aikštėje puikuojasi didžiulė Kalėdų eglė."
   },
   "postcard_note_dallas": {
-    "message": "Dalase viskas tikrai milžiniška! Praskridome virš didžiulės baltos Margaret Hant Hil tilto arkos ir pamojavome virš miesto panoramos kylančiam švytinčiam geodeziniam gaubliui."
+    "message": "Linkėjimai iš Dalaso! Teksase tikrai viskas didinga—švytinti „Reunion Tower“ sfera ir neonu žėrintis miesto siluetas spindėjo tiesiai virš auksinėmis lemputėmis pasipuošusių medžių viršūnių!"
   },
   "postcard_note_easter_island": {
     "message": "Toli toli Ramiojo vandenyno pietuose – Velykų saloje! Kilstelėjau kepurę penkioms senovinėms akmeninėms moajų skulptūroms, tykiai rymančioms ant pakrantės platformos po žvaigždėtu dangumi."
@@ -810,7 +792,7 @@
     "message": "Koks ramus vaizdas snieguotajame Kiote! Šilta žibintų šviesa ir šviežias sniegas apgaubė tylius medinius stogus bei švytinčius sodus su tvenkiniais apačioje – net užsimaniau stabtelėti išgerti karštos arbatos!"
   },
   "postcard_note_sendai": {
-    "message": "Spindinti naktis virš Sendajaus, Medžių miesto! Šimtai švytinčių zelkovų palei snieguotą Džozendži Dori alėją tiesiai po mūsų rogėmis beveik nustelbė raudoną Rudolfo nosį!"
+    "message": "Spindinti naktis virš Sendajaus, Medžių miesto! Šimtai švytinčių zelkovų palei snieguotą Džozendži Dori alėją nušvietė visą žiemos dangų tiesiai po mūsų rogėmis!"
   },
   "postcard_note_hakodate": {
     "message": "Pamatytum Hakodatę iš čia! Apačioje po mūsų rogėmis snieguotas Goriokaku fortas švyti lyg milžiniška auksinė žvaigždė pačioje Hakodatės kalno papėdėje. Lengviausiai randama stotelė mano žemėlapyje!"
@@ -822,7 +804,7 @@
     "message": "Judrus vakaras Džakartoje! Virš švytinčių Merdekos aikštės fontanų visa miesto panorama šiltai mirgėjo tropinėje naktyje. Gerai, kad elniai mėgsta vėjelį!"
   },
   "postcard_note_pelambang": {
-    "message": "Šilčiausi linkėjimai nuo plačiosios Musio upės Palembange! Švytintys žibintai apšvietė tradicinius medinius upės laivelius ir senąsias baltas forto sienas prie pat vandens. Rudolfas vis žvilgčiojo į raibuliuojantį vandenį!"
+    "message": "Šilčiausi linkėjimai nuo plačiosios Musio upės Palembange! Švytintys žibintai apšvietė tradicinius medinius upės laivelius ir senąsias baltas forto sienas prie pat vandens. Elniai vis žvilgčiojo į raibuliuojantį vandenį!"
   },
   "postcard_note_bangkok": {
     "message": "„Sawasdee“ iš Bankoko! Praskriejome virš švytinčios Čao Prajos upės tiesiai pro senąjį baltą Fra Sumeno fortą, o apačioje plaukiojo žibintais apšviesti laiveliai!"
@@ -912,7 +894,7 @@
     "message": "Sūrūs jūros purslai virš Daglaso įlankos Meno saloje! Praskriejome pro senąjį akmeninį Prieglobsčio bokštą ant Konisterio uolos link spalvingos švytinčios pajūrio promenados."
   },
   "postcard_note_akureyri": {
-    "message": "Šiaurės pašvaistė šoko tiesiai virš Akureirio! Skridome virš spalvingų snieguotų medinių namų ir fjordo pylimo po plokščiaviršūniais Islandijos kalnais. Čia taip jauku!"
+    "message": "Gleðileg jól iš snieguoto Akureirio! Žaliosios šiaurės pašvaistės šoko virš fiordo, o garsieji raudonos širdelės formos šviesoforai ragino mus sulėtinti greitį ir pasigrožėti vaizdu!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoi iš Džordžtauno pakrantės! Raudonai ir baltai dryžuotas švyturys ir baltos verandos su langinėmis palei Atlanto pylimą padėjo lengvai rasti kelią."
@@ -930,7 +912,7 @@
     "message": "Apsirenkime šilčiau virš Labrador Sičio! Skridome palei žibintais apšviestas slidinėjimo trasas, užšalusį Mažojo Vabušo ežerą ir sniego nulinkusias egles po žalia šiaurės pašvaiste."
   },
   "postcard_note_caracas": {
-    "message": "„Buenas noches“ iš Karakaso! Aukštai virš slėnio praskriejome pro vešliai žaliuojančius Sero El Avilos šlaitus, žvelgdami į apačioje mirgančią miesto žiburių jūrą!"
+    "message": "¡Feliz Navidad iš Karakaso! Po Cerro El Ávila kalnu lemputėmis papuošta Plaza Altamira alėja jau paruošta kalėdiniam riedėjimui riedučiais—elniai vos nepasimatavo prie suoliukų paliktų riedučių!"
   },
   "postcard_note_guayaquil": {
     "message": "Šilta šventinė nuotaika Gvajakilyje! Gyvybingoje Malekono krantinėje prie upės milžiniškas švytintis apžvalgos ratas spindėjo visai šalia spalvingų namelių, kopiančių į Santa Anos kalvą!"
@@ -993,7 +975,7 @@
     "message": "Pirmyn, berniukai, pirmyn! Ką tik praskridome virš garsiosios eglinės finišo arkos Nome, Aliaskoje – virš galvų šoko žalia šiaurės pašvaistė, o vandenyje dreifavo jūros ledas."
   },
   "postcard_note_molokai": {
-    "message": "„Aloha“ iš Molokajaus! Rudolfas atsakė savo raudonos nosies šviesa aukštam baltam švyturiui Kalaupapos pusiasalyje, kai skriejome pro žaliuosius jūros skardžius."
+    "message": "„Aloha“ iš Molokajaus! Pamojavome aukštam baltam švyturiui Kalaupapos pusiasalyje, kai skriejome pro žaliuosius jūros skardžius."
   },
   "postcard_note_hilo": {
     "message": "„Aloha“ iš Hilo – mūsų paskutinės stotelės! Šįvakar net Mauna Kea viršūnė padengta sniegu, tiesiai už raudonojo tilto ir palmių. Brangioji, kaisk arbatinuką, aš jau skrendu namo!"

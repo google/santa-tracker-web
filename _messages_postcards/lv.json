@@ -45,7 +45,7 @@
     "message": "Jokve no Madžuro! Mūsu ceļš seko gaismas joslai gar šauro koraļļu atolu starp rāmo lagūnu un plašo Kluso okeānu."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri no Taravas! Palmu lapas šalc siltajā ekvatoriālajā vējā, tikmēr Rūdolfs vada kamanas pāri košajiem koraļļu rifiem."
+    "message": "Mauri no Taravas! Palmu lapas šalc siltajā ekvatoriālajā vējā, tikmēr ziemeļbrieži vada kamanas pāri košajiem koraļļu rifiem."
   },
   "postcard_note_funafuti": {
     "message": "Talofa no sīksīkās Funafuti! Šonakt lagūna ir tik mierīga, ka šķiet — zvaigznes mirdz tieši no okeāna dzīlēm."
@@ -93,7 +93,7 @@
     "message": "{city} šonakt bija tik mierīga vieta! Ar katru dāvanu ielavījos uz pirkstgaliem un biju tik kluss, ka neuzdrošinājos nospiest fotoaparāta pogu. Neuztraucies — nākamgad tā būs mana pastkaršu saraksta augšgalā!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} bija īsts piedzīvojums! Mums ļoti patika slīdēt pāri jumtiem un dalīt dāvanas, bet Rūdolfs tā sapriecājās, ka ielēca kadrā un sabojāja pastkartes foto! Cerams, nākamgad ar bildi paveiksies labāk!"
+    "message": "{city} bija īsts piedzīvojums! Mums ļoti patika slīdēt pāri jumtiem un dalīt dāvanas, bet viens no ziemeļbriežiem tā sapriecājās, ka ielēca kadrā un sabojāja pastkartes foto! Cerams, nākamgad ar bildi paveiksies labāk!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} palidoja garām vienā priecīgā mirklī! Ziemeļbrieži traucās pilnā ātrumā, lai laikā nogādātu visas dāvanas, tāpēc nebija ne sekundes, lai nosūtītu pastkarti. Taupu īpašu pastmarku nākamajam gadam!"
@@ -156,10 +156,7 @@
     "message": "Howzit no Keiptaunas! Galda kalns ar plakano virsotni stalti slējās zem vasaras zvaigznēm aiz sarkanā Viktorijas laikmeta pulksteņa torņa, izgaismotā panorāmas rata un rosīgās ostas laivām."
   },
   "postcard_note_palermo": {
-    "message": "Lielisks vakars sicīliešu stilā Palermo! Teatro Massimo neoklasicisma stila kolonnas un kupols mirdzēja zelta prožektoru gaismā, un pie jūras pacēlās akmeņainais Monte Pellegrino zemesrags."
-  },
-  "postcard_note_venice": {
-    "message": "Slīdot pāri Venēcijas Lielajam kanālam! Rialto tilta baltā akmens arka un krāsainās Venēcijas gotikas stila pilis spoguļojās ūdenī, bet zem tilta slīdēja laternu apgaismotas gondolas."
+    "message": "Ciao no Palermo! Mēs apmetām loku ap augstajām Monte Pellegrino klintīm un pamājām zvejnieku laiviņām palmu ieskautajā ostā—ziemeļbriežiem ļoti patika siltā Sicīlijas jūras brīze!"
   },
   "postcard_note_split": {
     "message": "Gar Splitas palmu ieskauto Rivas promenādi rāmajā Adrijas jūrā kā zelts atspīd Diokletiāna pils senās baltā kaļķakmens arkas un ostā pietauvotās koka laivas."
@@ -213,7 +210,7 @@
     "message": "Augstu Peru Andos virs Maču Pikču! Senās inku akmens terases un stāvā, zaļā Huainapiču virsotne izskatījās patiesi maģiski zem zvaigžņotajām debesīm augstu kalnos."
   },
   "postcard_note_washington": {
-    "message": "Mierīga ziemas nakts virs Plūdmaiņas baiseina ūdenskrātuves Vašingtonā! Džefersona memoriāla baltā marmora kolonāde atspoguļojas rāmajā ūdenī blakus ķiršu kokiem, kas izrotāti ar sīku lampiņu virtenēm."
+    "message": "Kuś, cik kluss šonakt virs Taidalbeisinas Vašingtonā! Pie Džefersona memoriāla piebremzēju kamanas, lai ziemeļbrieži varētu palūkoties uz savu atspulgu blakus mirdzošajiem ķiršu kokiem."
   },
   "postcard_note_asbury_park": {
     "message": "Sniegotā Džērsijas krasta vēsma Asburijas parkā! Retro stila apaļas lampas izgaismo koka taciņas, kas ved uz vara jumta Convention Hall pasāžu pār Atlantijas okeāna viļņiem."
@@ -225,7 +222,7 @@
     "message": "Viļņi triecās pret Ņūportas sniegoto Cliff Walk taku Rodailendā! Augstu okeāna krasta klintī silti zeltainā gaismā mirdzēja Breikersas savrupmājas varenās kaļķakmens arkas."
   },
   "postcard_note_boston": {
-    "message": "Omulīgs svētku šarms Bostonā! Sniega klātie bruģakmeņi Bīkonhilas Akornstrītā mirdzēja zem čuguna gāzes lampām, sarkanu ķieģeļu rindu mājām un svētku vainagiem izrotātajām durvīm."
+    "message": "Cik mājīga, sniegota nakts Bostonā! Štata nama spožo zelta kupolu pamanīju jau pa gabalu, un lielā Ziemassvētku egle tā priekšā Bīkonhilā sagaidīja kamanas ar vissiltāko sveicienu."
   },
   "postcard_note_burlington": {
     "message": "Īsta Vermontas ziemas burvība Bērlingtonas tuvumā! Klasisks, tumšsarkans koka tilts ar jumtu, kas mirdz siltā laternu gaismā, pāri aizsalušam strautam zem sniegotajiem Zaļajiem kalniem."
@@ -246,7 +243,7 @@
     "message": "Sarmota nakts, kurā Ontārio ezers satiekas ar Sentlorensas upi Kingstonā… Vēsturiskā Mērnija torņa apaļās kaļķakmens sienas vizēja uz sniegotā pakalna blakus ledainajam ezera krastam."
   },
   "postcard_note_roswell": {
-    "message": "Vai mēs esam vienīgie, kas šonakt lido pāri Rozvelai? Ziemeļbrieži ķiķināja, ieraugot lejā lidojošajam šķīvītim līdzīgo ēku un zaļās citplanētiešu formas laternas ielu malās. Labāk dodamies tālāk!"
+    "message": "Vai šonakt virs Rozvelas lidojam tikai mēs? Mēs pacēlām cepures zaļi spīdošajiem citplanētiešu ielu lukturiem un neona planētu skatlogiem uz Main Street—pat ziemeļbrieži tiem jautri piemiedza ar aci!"
   },
   "postcard_note_seattle": {
     "message": "Bez miega un dzirkstošā noskaņojumā Sietlā! Izgaismotais tornis ar šķīvi galotnē, graciozās baltās arkas un zaļi baltais prāmis spoži mirdzēja pār Eliota līci."
@@ -305,14 +302,8 @@
   "postcard_note_the_settlement": {
     "message": "Un kur nu bez Ziemsvētku salas apmeklējuma! Spilgti sarkani krabji rāpoja pa laternu izgaismoto taku virs Flaiingfiškova."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Silti sveicieni no Hošiminas! Mēs nolaidāmies zemāk gar vējaino Saigonas upes krastmalu, lai nakts panorāmā apbrīnotu lotosa formas torni un tā mirdzošo helikopteru laukumu debesīs."
-  },
   "postcard_note_lhasa": {
     "message": "Augstu zvaigžņotajos Himalajos virs Lhasas! Potalas pils slīpās balti sarkanās sienas pacēlās virs sniegotā Potalas laukuma, izceļoties uz tālīno kalnu virsotņu fona."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam no Biškekas! Mēs lidojām virs sniegotā Ala-Too laukuma, kur zem augstajām Kirgīzu Republikas Ala-Too kalnu virsotnēm atradās izgaismotais Manas piemineklis un baltā marmora muzejs."
   },
   "postcard_note_dushanbe": {
     "message": "Salom no Dušanbes! Mēs lidojām garām Navruzas pils varenajai rotondai un platajam, rievotajam tirkīza kupolam, kas mirdzēja līdzās lapenēm ezera krastā un sniegotajiem Hisaras kalniem."
@@ -330,10 +321,7 @@
     "message": "Adab no Islāmābādas! Zem zaļajiem Margallas kalniem Pakistānas pieminekļa granīta ziedlapiņas noraugās uz rāmo Rāvalas ezeru."
   },
   "postcard_note_samarkand": {
-    "message": "Salom no Samarkandas! Registāna laukuma tirkīzzilie mozaīkas kupoli un augstās, flīzēm rotātās arkas mirdzēja kā dārgakmeņi gar seno Zīda ceļu. Pat Rūdolfs uz brīdi apstājās, lai to apbrīnotu!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba no Abū Dabī! Ne sniegpārsliņas tuvumā — tikai siltas vēsmas no līča, majestātiski zelta kupoli un augsti zila stikla torņi krastmalā. Ziemeļbriežiem ļoti patika atpūta no sniega!"
+    "message": "Salom no Samarkandas! Registāna laukuma tirkīzzilie mozaīkas kupoli un augstās, flīzēm rotātās arkas mirdzēja kā dārgakmeņi gar seno Zīda ceļu. Pat ziemeļbrieži uz brīdi apstājās, lai to apbrīnotu!"
   },
   "postcard_note_saint-denis": {
     "message": "Komenīl no Sendenī! Indijas okeāna piekraste — kreolu verandas pasteļtoņos gar palmu ieskauto Barašuā krastmalu silti spīdēja zem Lamontaņas stāvajām vulkāniskajām klintīm!"
@@ -381,7 +369,7 @@
     "message": "Raugoties pāri ielejai no baltā akmens Montefiores vējdzirnavām un Miškenot Šaananimas sarkanajiem jumtiem, varēja manīt, kā naktī mirdzēja senie zeltainā kaļķakmens vaļņi un Citadeles kvadrātveida torņi."
   },
   "postcard_note_alexandria": {
-    "message": "Kāds skats paveras pār Aleksandrijas Austrumu ostu! Pāri līcim, kurā vieglos viļņos šūpojās koka zvejas laivas, mirdzēja Aleksandrijas bibliotēkas slīpais disks un Kaitbeja citadele."
+    "message": "Kāds skats Aleksandrijas Austrumu ostā! Kaitbejas citadeles zeltainie akmens mūri mirdzēja zemesragā aiz šūpojošajām koka zvejas laivām."
   },
   "postcard_note_lagos": {
     "message": "Sveicieni no Lagosas! Svētku noskaņa piepildīja gaisu, kad mūsu kamanas slīdēja pāri Lekki-Ikoyi tilta zeltainajām trosēm, kas savieno Ikoyi un Lekki ar Viktorijas salas žilbinošo panorāmu."
@@ -423,7 +411,7 @@
     "message": "Boa noite no Lisabonas! Belenas torņa grebtie kaļķakmens balkoni un sargtorņi mirdzēja siltā zelta gaismā Težu upes krastā, un aiz tā vizēja izgaismotais tilts 25 de Abril Bridge."
   },
   "postcard_note_bilbao": {
-    "message": "Priecīgus svētkus no Bilbao! Gar Nervionas upi mēs traucāmies garām Lasalves tilta spilgti sarkanajiem vārtiem un mirdzošajiem titāna izliekumiem, kas vizēja krastmalā."
+    "message": "Priecīgus svētkus no Bilbao! Gar Nervjonas upi mēs slīdējām garām izgaismotajām Teatro Arriaga diženajām arkām un vecpilsētas mirgojošajām Ziemassvētku gaismiņām."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llauen no Velsas! Svonzi līča galā baltais astoņstūrainais Mamblsas bākas tornis un Viktorijas laikmeta mols rādīja ceļu mūsu kamanām pār līkumoto promenādi."
@@ -444,7 +432,7 @@
     "message": "Patagonijas malā Puntaarenasā! Krāsainās mājas ar skārda jumtiem kalna nogāzē un vecā Loreto mola koka pāļi, ko skāris laika zobs, vizēja gar zvaigžņoto Magelāna šaurumu."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas nočes no Buenosairesas! Lejā gar Puerto Madero ķieģeļu piestātnēm un graciozi pāri mierīgajam ostas ūdenim slējās tilta Puente de la Mujer elegantais baltais masts."
+    "message": "¡Feliz Navidad no Buenosairesas! Mēs pārlidojām pāri Nacionālā kongresa mirdzošajam tirkīza kupolam, kamēr vasaras uguņošana un violetās žakarandas izgaismoja Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Sarmjento parks Kordovā šonakt spoži mirdzēja! Divsimtgades bāka slējās kā milzīga, dzirkstoša svētku egle blakus žakarandām, baltajam arkveida tiltam un mierīgajai lagūnai."
@@ -474,7 +462,7 @@
     "message": "No Ņūorleānas Franču kvartāla skanēja džeza mūzika un svētku prieks! Smalki kaltie dzelzs balkoni, pie kuriem vējā šūpojās papardes un gāzes laternas, iemirdzējās, kad garām slīdēja retro tramvajs."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, par Vēju pilsētu viņi tiešām nejoko! Mēs zemu lidojām pāri ledainās Čikāgas upes tiltiem, kamēr es ar abām rokām turēju cepuri. Labi, ka Rūdolfam vējš netraucē!"
+    "message": "Brrr, par Vēju pilsētu viņi tiešām nejoko! Mēs zemu lidojām pāri ledainās Čikāgas upes tiltiem, kamēr es ar abām rokām turēju cepuri. Labi, ka ziemeļbriežiem vējš netraucē!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad no Monterrejas! Siltas promenādes laternas sekoja līkumotajam Paseo Santa Lucia kanālam garām vēsturiskajai ķieģeļu domnas krāsnij parkā Parque Fundidora kalna Cerro de la Silla pakājē."
@@ -495,10 +483,10 @@
     "message": "Skaidra Klinšu kalnu nakts pār Kolorādospringsas! Dievu dārza sarkanā smilšakmens klinšu torņi, viegli apsniguši, silti vizuļoja uz majestātiskās Paiksa smailes fona."
   },
   "postcard_note_boulder": {
-    "message": "Svaigs kalnu gaiss virs Bolderas, Kolorādo! Svētku gaismiņu virtenes rotāja vēsturiskās Chautauqua Dining Hall koka verandu, kas atrodas tieši zem sniegotajiem Flatirons kalniem."
+    "message": "Priecīgus svētkus no sniegotās Boulderas! No Chautauqua parka ieraudzījām milzīgo mirdzošo zvaigzni Flagstaff kalnā tieši blakus Flatirons—kāda lieliska bāka kamanām!"
   },
   "postcard_note_phoenix": {
-    "message": "Siltas tuksneša vēsmas mūs sagaidīja Fīniksā, Arizonā! Zeltainu papīra laternu gaismā gar dārza takām slējās augstie sagvāro kaktusi, bet līdzās sarkanīgi mirdzēja Papago parka klintis."
+    "message": "Silti tuksneša sveicieni no Fīniksas! Tikai Arizonā zem palmām no tūkstoš mirdzošiem baltiem vējrullīšiem saliek milzu svētku egli—pat ziemeļbrieži nespēja beigt ķiķināt!"
   },
   "postcard_note_tucson": {
     "message": "Vērojot zvaigznes virs Sonoras tuksneša Tūsonā! Klinšainajās nogāzēs majestātiski slējās milzu sagvāro kaktusi, bet kalna korē spoži mirdzēja baltie teleskopu kupoli."
@@ -507,22 +495,22 @@
     "message": "Sveiki no Losandželosas! Es pamāju lielajai observatorijai ar zaļo kupolu palmām klātajos pakalnos — cerams, neviens mūsu kamanas nepamanīja caur teleskopu! Pilsētas gaismas tur lejā stiepjas bez gala."
   },
   "postcard_note_las_vegas": {
-    "message": "Kāds žilbinošs šovs Lasvegasā! Lagūnas ūdeņos dejodamas šāvās augšup zeltainām gaismām izgaismotas strūklakas, bet krastos mirdzēja gaismiņās rotātas palmas un spožs panorāmas rats."
+    "message": "Cik žilbinoša sagaidīšana Lasvegasā! Mirdzošā vintage neona izkārtne vizēja zem tuksneša zvaigznēm un lampiņām rotātām palmām – pat ziemeļbrieži gribēja ātru fotogrāfiju!"
   },
   "postcard_note_yosemite": {
     "message": "Cik elpu aizraujošs skats uz Josemitu ieleju! Mēness sudrabotajā gaismā atmirdzēja Elkapitana klints, sniegotā Half Dome virsotne un Bridalveil ūdenskritums, bet lejā siltā gaismā vizuļoja kalnu viesnīca un Mersedas upe."
   },
   "postcard_note_san_francisco": {
-    "message": "Šonakt skaidras debesis virs Zelta Vārtu tilta Sanfrancisko! Mēs traucāmies pāri Zelta Vārtu tiltam, garām Alkatrasas salai un Koita tornim, bet lejā tumšā līča krastā zaigoja naksnīgā pilsēta."
+    "message": "Šonakt Sanfrancisko nemaz nav miglas — kā mums paveicās! Ziemeļbrieži ar prieku pikēja tieši pāri Zelta vārtu tiltam, un spožā Alkatrasas bāka bija lieliska ceļazīme uz Koita torni!"
   },
   "postcard_note_redding": {
-    "message": "Svētku sveicieni virs Sakramento upes Redingā! Sundial tilta elegantā baltā arka un tirkīzzilais stikla klājs atmirdzēja ziemas gaismā, bet fonā majestātiski slejās sniegotais Šastas kalns."
+    "message": "Svētku sveicieni no Redingas! Ziemeļbrieži gandrīz apstājās gaisā, lai vērotu, kā mazs svētku vilcieniņš vijas cauri mirdzošajām upmalas gaismām zem sniegotā Šastas kalna!"
   },
   "postcard_note_portland": {
-    "message": "Skats no Rietumu kalniem Portlendā, Oregonā! Japāņu dārza mēness tiltiņu izgaismoja laternu siltā gaisma, bet tālāk lejā zaigoja St. Johns tilta zaļās arkas. Visu šo ainavu ieskāva majestātiskais Huda kalns."
+    "message": "Priecīgus svētkus no Portlendas Oregonā! Katra pasakainā Tjūdoru stila mājiņa Peacock Lane ielā mirdzēja lietus samitrinātajā ielā zem augstajām eglēm—šķita, ka lidojam pa konfekšu spieķīšu skrejceļu!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha no Lihues Kauai salā! Rūdolfs piebremzēja, lai pavērotu Vailuas dubulto ūdenskritumu, kas šļakstījās džungļu ezeriņā starp palmām. Pēc šī maršruta man prasīsies īsa diendusa pludmalē!"
+    "message": "Aloha no Lihues Kauai salā! Ziemeļbrieži piebremzēja, lai pavērotu Vailuas dubulto ūdenskritumu, kas šļakstījās džungļu ezeriņā starp palmām. Pēc šī maršruta man prasīsies īsa diendusa pludmalē!"
   },
   "postcard_note_wellington": {
     "message": "Šonakt Velingtonā viss tik mierīgs! Ziemeļbrieži sacentās ar mazo sarkano vagoniņu, kas traucās augšup zaļajos kalnos virs ostas. Mēs uzvarējām par mata tiesu!"
@@ -531,7 +519,7 @@
     "message": "Nu gan te jūtos kā mājās — pašā Antarktikā! Siltie svētku gardumi palika Makmerdo stacijā, kur ziemeļbrieži vēroja milzīgos aisbergus."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir no Numeas! Augstie koka paviljoni Tjibau kultūras centrā izskatījās kā milzīgas pītas laternas. Pat ziemeļbrieži pārsteigumā atskatījās!"
+    "message": "Bonsoir no Numeas! Place des Cocotiers mirdzēja zem kokospalmām, gaismiņas spīdēja ap veco mūzikas paviljonu, un laukumā slējās milzīga Ziemassvētku egle!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Tagad lidojam pār sniegoto Sahalīnu! Pie pašas Južnosahaļinskas pār pilsētu gaisā pacēlās vagoniņi ar slēpotājiem. Izskatās, ka šeit var lieliski izvizināties ar ragaviņām!"
@@ -593,9 +581,6 @@
   "postcard_note_ashgabat": {
     "message": "Garām seniem dinozauru pēdu nospiedumiem un leģendārajām zirgu zemēm — uz Ašgabatu! Mēs pārlidojām pāri balta marmora bulvāriem, zeltā mirdzošām strūklakām un zvaigžņu motīviem rotātam panorāmas ratam, kura fonā slejās Kopetdaga kalni."
   },
-  "postcard_note_samara": {
-    "message": "Mēs tikko traucāmies gar sniegoto Volgas krastu Samarā! Baltā, augstā buru kuģa stēla “Ladja” mirdzēja silto laternu gaismā iepretim sarmas klātajiem Žiguļu kalniem."
-  },
   "postcard_note_baghdad": {
     "message": "Skaidras tuksneša debesis virs Bagdādes! Mēs lidojām pāri izgaismotiem Alkišlas cietokšņa ķieģeļu arkām un augstajam pulksteņtornim, gar palmu dārziem un spoži mirdzošu tiltu pār Tigras upi."
   },
@@ -609,13 +594,10 @@
     "message": "No Sorrento stāvajām piekrastes klintīm līdz mums pacēlās svaigu citronu reibinošais aromāts! Mazajā Marina Grande līcītī mūs sagaidīja pasteļtoņos krāsotas mājiņas un zvejas laivas."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale no Romas! Mēs zibenīgi traucāmies cauri telpai starp Konstantīna arku un Kolizeja iespaidīgajām akmens arkām. Šovakar ziemeļbrieži jutās gluži kā Romas imperatori!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste no Vatikāna! Mēs maigi slīdējām pāri Svētā Pētera bazilikai un plašajam laukumam, kur līdzās obeliskam lepni slējās augstā Ziemassvētku egle."
+    "message": "Buon Natale no Romas! Mēs slīdējām tieši pāri mirdzošām zvaigžņu virtenēm un mājīgām bruģētām ieliņām, un no apakšas plūstošās tratoriju smaržas gandrīz novērsa visas kamanas!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike no Ļubļanas! Sniega kārtiņa klāja visus trīs Ljubljanicas upes Trīskāršā tilta akmens lokus, un tie mūs veda taisni uz Prešeren laukumu."
+    "message": "Vesele praznike no Ļubļanas! Sniegs apsnidza slavenos zaļos pūķus uz Pūķu tilta, tieši blakus silti mirdzošajām laternām un dzirkstošajai vecpilsētas Ziemassvētku eglei."
   },
   "postcard_note_lucerne": {
     "message": "Malks svaiga Šveices gaisa Lucernā! Aiz mums slejoties sniegotajam Pilāta kalnam, mēs pārlidojām pāri izgaismotajam koka Kapelas tiltam un astoņstūru ūdenstornim pie Reisas upes."
@@ -651,7 +633,7 @@
     "message": "Tikko traucāmies lejup pa sniegoto Viktorijas ielu Šarlottaunā! Ķieģeļu ēku fasādes, spoži izgaismota arka un mirdzoša Ziemassvētku egle piešķīra šai nelielajai salas ieliņai īpaši omulīgu un viesmīlīgu noskaņu."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoi no Dārtmutas Jaunskotijā! Ziemeļbrieži mēģināja sacensties ātrumā ar ostas prāmi, kas brauca turpat zem zaļā Makdonalda tilta. Mūsu kamanas uzvarēja, un kapteinis mums pamāja!"
+    "message": "Ahoi un priecīgus Ziemassvētkus no Dārtmutas! Koši krāsotās zvejnieku būdiņas Fisherman's Cove līcī mirdzēja pāri ledainajai ostai, kamēr pie piestātnes šūpojās maza izgaismota zvejas laiva!"
   },
   "postcard_note_st_john": {
     "message": "Pār sniegoto Sentdžonsas Karaļa laukumu plūda mūzikas skaņas! Mēs aplidojām divlīmeņu estrādi, kuras jumtu rotāja neliels misiņa kornets, un to ieskāva ziemas koki un zaļas, eglīšu siluetā veidotas laternas."
@@ -669,7 +651,7 @@
     "message": "Prieka pilni smaidi virs Eolas ezera Orlando! Mēs palidojām garām krāsainajai strūklakai un milzīgajai Ziemassvētku eglei ezera krastā, kā arī baltajām gulbju laiviņām, kuru rotātās galviņas greznoja tādas pašas mazas sarkanas cepurītes kā manējā!"
   },
   "postcard_note_atlanta": {
-    "message": "Tagad es saprotu, kāpēc Atlantu dēvē par pilsētu mežā! Pat naktī tur lejā viss ir tik zaļš. Mēs pārlidojām pāri stikla kupolam Pjemontas parkā un tad devāmies pilsētas centra virzienā."
+    "message": "Tagad saprotu, kāpēc Atlantu sauc par pilsētu mežā! Labi, ka mani ziemeļbrieži lieliski prot apiet koku galotnes — traucāmies pāri Pīdmontas parkam un gandrīz piestājām pie jaukās lapenes uz tilta uz kakao pauzi!"
   },
   "postcard_note_raleigh": {
     "message": "Ak, cik ļoti ziemeļbriežiem patika Pulena parks Roli pilsētā! Tur lejā kursē mazs Ziemassvētku vilcieniņš, un ziemeļbrieži ļoti vēlējās piestāt, lai izbrauktu arī karuselī! Varbūt nākamgad, draugi!"
@@ -696,16 +678,16 @@
     "message": "Sveiciens no Detroitas! Ziemassvētku egle Kampusa Martiusa parkā ir milzīga, un slidotava izskatījās tik vilinoša, ka es gandrīz samainīju savus zābakus pret slidām! Atpakaļ pie Ziemassvētku dāvanu piegādēm!"
   },
   "postcard_note_columbus": {
-    "message": "Tik silta uzņemšana Kolumbusā! Gar Scioto Mile promenādi rindojas milzīgas, spoži mirdzošas gaismas lodes, bet tilta arka izgaismojas turpat virs upes. Ceļu atrast bija pavisam viegli!"
+    "message": "Cik spoža svētku sagaidīšana Kolumbusā! Art deco stila LeVeque tornis un Broad Street tilta arkas sarkanā un zaļā gaismā mirdzēja pār Scioto upi, kamēr izgaismoti koki vizēja sniegotajā Scioto Mile!"
   },
   "postcard_note_indianapolis": {
-    "message": "Man virs Indianapolisas pamatīgi salst kāju pirksti! Mēs šķērsojām Balto upi pa Vašingtonstrītas tiltu un tālumā ieraudzījām Štata Kapitolija kupolu. Laiks siltam kakao!"
+    "message": "Ho-ho-ho no sniegotās Indianapolisas! Visu pilsētas centra pieminekli ietērpa milzīgās gaismas virtenēs, pārvēršot to par gigantisku Ziemassvētku eglīti—Monument Circle pamanījām jau no tālienes!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho, ho, ho no manas pilsētiņas — Santa Claus Indiānā! Ziemeļbrieži vienmēr uzstāj, ka jāizmet vēl viens loks virs pasakainās svētku pils. Nevaru viņiem to pārmest!"
   },
   "postcard_note_louisville": {
-    "message": "Tu-tū no Luisvilas! Šovakar upes kuģis “Belle of Louisville” greznojās Ziemassvētku vainagos, bet Lielais Četrinieka tilts mirdzēja sarkanzaļās gaismās par godu Ziemassvētkiem!"
+    "message": "Tūt-tūt no Luisvilas! Sirsnīgi pamāju zem mums slīdošajam tvaikonim „Belle of Louisville“, un ziemeļbrieži teju metās dejā, kad „Big Four“ tilts iemirdzējās sarkanā un zaļā krāsā!"
   },
   "postcard_note_st_louis": {
     "message": "Esmu Sentluisā! Ziemeļbrieži lūdzās, lai mēs izlidotu tieši cauri Vārtu arkai, tāpēc tās apkārtnē vēl ātri apmetām vienu goda loku! Neuztraucies, cepuri turēju cieši, lai vējš to neaizpūš!"
@@ -717,7 +699,7 @@
     "message": "Silta decembra nakts Džeksonā, Misisipi! Zaļi zeltīto Kapitolija kupolu rotājošais zelta ērglis mirdzēja spožā gaismā līdzās pilsētas centra izgaismotajam sarkanajam Ziemassvētku pulksteņtornim. Visas zeķes ir piepildītas!"
   },
   "postcard_note_milwaukee": {
-    "message": "Paskatieties lejup uz Mičiganas ezeru pie Milvoki! Mākslas muzejs izskatās tā, it kā tam būtu milzīgi balti spārni! Ziemeļbriežiem šķita, ka muzejs tūlīt pacelsies gaisā un lidos mums līdzās!"
+    "message": "Ho, ho, ho no sniegotās Milvoki! Vēsturiskā rātsnama augstais zvanu tornis noskanēja tieši brīdī, kad traucāmies pāri sniegotajiem centra jumtiem—labi, ka šonakt esmu precīzi laikā!"
   },
   "postcard_note_minneapolis": {
     "message": "Silti saģērbieties — te, Mineapolisā, ir stindzinoši auksti! Mēs pārlidojām pāri ledainajai Misisipi upei tieši virs Akmens arku tilta. Šovakar mans deguns ir gandrīz tikpat sarkans kā mans mētelis!"
@@ -729,13 +711,13 @@
     "message": "Visas pieturas Linkolnā, Nebraskā, esam veiksmīgi pabeiguši! Mēs pamājām zeltītajam Kapitolija kupolam un ielūkojāmies vecajā tvaika lokomotīvē un sarkanajā kravas vagonā, kas stāvēja Heimārketas rajonā, spoži izrotāti ar svētku gaismiņām."
   },
   "postcard_note_lawrence": {
-    "message": "Lejā Lorensa pilsētas Masačūsetsas ielā simtiem koku mirdz sarkanās, zaļās un baltās svētku gaismiņās! Bija sajūta, it kā mēs lidotu tieši pa svētku gaismām rotātu skrejceļu!"
+    "message": "Ho-ho-ho no sniegotās Lorensas! Pilsētas centra pulksteņtornis mirdzēja kā ziemas pils tieši pretim South Park mirdzošajam zelta gaismas tunelim un krāsainajiem svētku kokiem!"
   },
   "postcard_note_tulsa": {
     "message": "Sveicieni no Talsas centra! Šovakar augstie Art Deco stila torņi mirdz zaļā un zelta gaismā, bet turpat lejā, laukumā, slejas liela Ziemassvētku egle."
   },
   "postcard_note_dallas": {
-    "message": "Dalasā tiešām viss ir liels! Mēs lidojām pāri Mārgaretas Hantas Hilas tilta milzīgajai baltajai arkai un pamājām mirdzošajai ģeodēziskajai lodei virs pilsētas panorāmas."
+    "message": "Sveicieni no Dalasas! Teksasā patiešām viss ir liels—Reunion Tower mirdzošā lode un neonā izgaismotā pilsētas panorāma spīdēja tieši virs zeltaini izrotātajām koku galotnēm, kad traucāmies pāri pilsētai!"
   },
   "postcard_note_easter_island": {
     "message": "Pašā Klusā okeāna dienvidu daļā, tālajā Rapanui salā! Es noņēmu cepuri piecu seno, akmenī kalto moaju priekšā, kas klusi un majestātiski stāvēja savā piekrastes svētvietā zem zvaigžņotajām debesīm."
@@ -810,7 +792,7 @@
     "message": "Cik mierpilns skats sniegotajā Kioto! Siltas laternu gaismas un svaigs sniegs rotāja klusos koka jumtus un izgaismotos dīķu dārzus lejā — gandrīz sagribējās piestāt uz tasi karstas tējas!"
   },
   "postcard_note_sendai": {
-    "message": "Dzirkstoša nakts virs Sendai — Koku pilsētas! Simtiem izgaismotu celkvu gar sniegoto Džodzendži-dori avēniju tepat zem mūsu kamanām spožumā gandrīz pārspēja Rūdolfa sarkano degunu!"
+    "message": "Dzirkstoša nakts virs Sendai — Koku pilsētas! Simtiem izgaismotu celkvu gar sniegoto Džodzendži-dori avēniju izgaismoja visu ziemas debess jumu tepat zem mūsu kamanām!"
   },
   "postcard_note_hakodate": {
     "message": "Pagaidi tikai, kad redzēsi Hakodati no augšas! Zem mūsu kamanām sniegotais Gorjokaku cietoksnis mirdz kā milzīga zelta zvaigzne pie Hakodates kalna. Visvieglāk atrodamā pietura manā kartē!"
@@ -822,7 +804,7 @@
     "message": "Rosīgs vakars Džakartā! Virs Merdekas laukuma izgaismotajām strūklakām visa pilsētas panorāma silti mirdzēja tropu nakts gaisā. Labi, ka ziemeļbriežiem patīk vējiņš!"
   },
   "postcard_note_pelambang": {
-    "message": "Silti sveicieni no Palembangas pie platās Musi upes! Mirdzošas laternas izgaismoja tradicionālās upes koka laivas un vecā baltā forta mūrus krastmalā. Rūdolfs visu laiku lūkojās uz ūdens vilnīšiem!"
+    "message": "Silti sveicieni no Palembangas pie platās Musi upes! Mirdzošas laternas izgaismoja tradicionālās upes koka laivas un vecā baltā forta mūrus krastmalā. Ziemeļbrieži visu laiku lūkojās uz ūdens vilnīšiem!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee no Bangkokas! Mēs traucāmies pāri mirdzošajai Čaoprajas upei tieši garām senajam baltajam Phra Sumena fortam, kamēr lejā rosīgi slīdēja laternām rotātas upes laivas!"
@@ -912,7 +894,7 @@
     "message": "Sāļas jūras šļakatas virs Daglasas līča Menas salā! Mēs strauji palidojām garām senajam Patvēruma akmens tornim uz Konisteras klints pretī krāsaini izgaismotajai piekrastes promenādei."
   },
   "postcard_note_akureyri": {
-    "message": "Ziemeļblāzma dejoja tieši virs Akureiri! Mēs lidojām pāri krāsainām, sniegotām koka mājām un fjorda dambim zem Īslandes kalniem ar plakanajām virsotnēm. Šeit jūtamies tik mājīgi!"
+    "message": "Gleðileg jól no sniegotās Akureiri! Zaļā ziemeļblāzma dejoja pār fjordu, kamēr pilsētas slavenie sarkanie sirds formas luksofori mudināja mūs piebremzēt un apbrīnot skatu!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoj no Džordžtaunas piekrastes! Sarkanbalti svītrainā bāka un baltās verandas ar slēģiem gar Atlantijas okeāna krasta dambi palīdzēja mums viegli atrast ceļu."
@@ -930,7 +912,7 @@
     "message": "Virs Labradorsitijas jāsaģērbjas silti! Mēs sekojām laternu izgaismotajām slēpošanas trasēm gar aizsalušo Mazo Vabušas ezeru zem zaļās ziemeļblāzmas un bieza sniega klātajām eglēm."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches no Karakasas! Augstu virs ielejas mēs slīdējām garām sulīgi zaļajām Elavilas kalna nogāzēm, raugoties lejup uz mirdzošo pilsētas gaismu jūru!"
+    "message": "¡Feliz Navidad no Karakasas! Zem Cerro El Ávila lampiņām izrotātā Plaza Altamira promenāde jau ir gatava Ziemassvētku skrituļošanai—brieži gandrīz uzmērīja skrituļslidas pie soliņiem!"
   },
   "postcard_note_guayaquil": {
     "message": "Silts svētku prieks Gvajakilā! Rosīgajā upes krastmalā Malekonā milzīgais izgaismotais panorāmas rats mirdzēja tieši blakus krāsainajiem namiņiem, kas kāpa augšup Santaanas pakalnā!"
@@ -993,7 +975,7 @@
     "message": "Uz priekšu, puiši, uz priekšu! Mēs tikko lidojām pāri slavenajai egļu finiša arkai Nomā, Aļaskā, kamēr virs galvas dejoja zaļā ziemeļblāzma un ūdenī dreifēja jūras ledus."
   },
   "postcard_note_molokai": {
-    "message": "Aloha no Molokai! Rūdolfs ar savu sarkano degunu atmirdzēja pretī augstajai baltajai bākai Kalaupapas pussalā, kamēr mēs planējām garām zaļajām piekrastes klintīm."
+    "message": "Aloha no Molokai! Mēs pamājām pretī augstajai baltajai bākai Kalaupapas pussalā, kamēr planējām garām zaļajām piekrastes klintīm."
   },
   "postcard_note_hilo": {
     "message": "Aloha no Hilo — mūsu pēdējās pieturvietas! Pat Maunakea kalna virsotnē šonakt ir sniegs tieši aiz sarkanā tilta un palmām. Uzliec tējkannu, mīļā, es jau dodos mājup!"

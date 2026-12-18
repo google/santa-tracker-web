@@ -45,7 +45,7 @@
     "message": "\"Yokwe\" de Majuro! Segui as luzes ao longo do estreito atol de corais que divide as águas calmas da lagoa e a imensidão do Oceano Pacífico."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri! Estamos em Tarawa. As folhas das palmeiras balançam com a brisa equatorial enquanto Rudolph guia o trenó pelos recifes de corais."
+    "message": "Mauri! Estamos em Tarawa. As folhas das palmeiras balançam com a brisa equatorial enquanto as renas guiam o trenó pelos recifes de corais."
   },
   "postcard_note_funafuti": {
     "message": "Talofa! Estamos na pequena Funafuti! A lagoa está tão calma esta noite que as estrelas parecem estar flutuando diretamente na água."
@@ -93,7 +93,7 @@
     "message": "{city} estava em plena paz hoje! Entrei na ponta dos pés com cada presente e fiz tanto silêncio que nem ousei disparar a câmera. Não se preocupe — já está no topo da lista de cartões-postais para o ano que vem!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} foi demais! Adoramos deslizar pelos telhados entregando presentes, mas o Rodolfo ficou tão animado que invadiu a foto do cartão-postal! Mais sorte com o clique no ano que vem!"
+    "message": "{city} foi demais! Adoramos deslizar pelos telhados entregando presentes, mas uma das renas ficou tão animada que invadiu a foto do cartão-postal! Mais sorte com o clique no ano que vem!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} passou num piscar de olhos! As renas voavam a toda velocidade para entregar cada presente a tempo, então não tive um segundo para enviar um cartão-postal. Vou guardar um selo especial para o ano que vem!"
@@ -156,10 +156,7 @@
     "message": "Howzit da Cidade do Cabo! A Montanha da Mesa, com seu topo plano, se erguia imponente sob as estrelas de verão atrás da torre do relógio vitoriana vermelha, da roda-gigante iluminada e dos barcos no movimentado porto."
   },
   "postcard_note_palermo": {
-    "message": "Uma noite siciliana em Palermo! As colunas neoclássicas e a cúpula do Teatro Massimo brilhavam sob os holofotes dourados, com o Monte Pellegrino se erguendo à beira-mar."
-  },
-  "postcard_note_venice": {
-    "message": "Deslizando pelo Grande Canal de Veneza! O arco de pedra branca da Ponte de Rialto e os palácios góticos coloridos brilhavam na água, enquanto gôndolas iluminadas por lanternas passavam lá embaixo."
+    "message": "Ciao de Palermo! Fizemos uma curva pelos penhascos imponentes do Monte Pellegrino e acenamos para os barquinhos de pesca no porto cheio de palmeiras—as renas adoraram a brisa quentinha da Sicília!"
   },
   "postcard_note_split": {
     "message": "Ao longo do calçadão Riva, em Split, as antigas arcadas de calcário branco do Palácio de Diocleciano e os barcos de madeira do porto se refletiam como ouro no calmo Mar Adriático!"
@@ -213,7 +210,7 @@
     "message": "No alto dos Andes peruanos, acima de Machu Picchu! Os antigos terraços de pedra incas e o pico verde de Huayna Picchu pareciam mágicos sob o céu estrelado e montanhoso."
   },
   "postcard_note_washington": {
-    "message": "Uma noite de inverno tranquila sobre a Tidal Basin em Washington, D.C.! A colunata de mármore branco do Jefferson Memorial podia ser vista na água calma ao lado de cerejeiras iluminadas."
+    "message": "Psiu, está tão silencioso sobre o Tidal Basin em Washington, D.C. esta noite! Diminuí bem a velocidade do trenó ao passar pelo Memorial de Jefferson para as renas espiarem seu reflexo perto daquelas cerejeiras cintilantes."
   },
   "postcard_note_asbury_park": {
     "message": "Curtindo a brisa gelada na costa de Jersey, em Asbury Park! Os antigos postes iluminavam o píer de madeira que leva ao teatro Convention Hall e seu telhado de cobre, acima das ondas do Atlântico."
@@ -225,7 +222,7 @@
     "message": "Ondas quebram ao longo do Cliff Walk coberto de neve em Newport, Rhode Island! No alto do penhasco à beira-mar, os grandes arcos de calcário da mansão The Breakers brilhavam com uma luz dourada e quente."
   },
   "postcard_note_boston": {
-    "message": "O charme do Natal em Boston! Os paralelepípedos cobertos de neve na Acorn Street, em Beacon Hill, reluziam sob os postes de ferro, as casas geminadas de tijolos vermelhos e as guirlandas festivas nas portas."
+    "message": "Que noite nevada e aconchegante em Boston! Consegui avistar a cúpula dourada reluzente da State House de longe, e aquela grande árvore de Natal bem na frente deu ao trenó as boas-vindas mais calorosas em Beacon Hill."
   },
   "postcard_note_burlington": {
     "message": "A magia do inverno de Vermont, perto de Burlington! Abaixo das montanhas Green Mountains, uma clássica ponte coberta de madeira vermelha brilhava sob uma luz amarela, passando por cima de um riacho congelado."
@@ -246,7 +243,7 @@
     "message": "Uma noite gelada onde o Lago Ontário encontra o Rio São Lourenço em Kingston! As paredes redondas de calcário da histórica Murney Tower brilhavam no monte nevado ao lado da margem gelada do lago."
   },
   "postcard_note_roswell": {
-    "message": "Será que somos os únicos sobrevoando Roswell hoje? As renas riram do prédio em forma de disco voador e dos postes de luz verdes que parecem ETs lá embaixo. É melhor continuar voando!"
+    "message": "Será que somos os únicos voando sobre Roswell esta noite? Tiramos o chapéu para os postes verdes de alienígenas e as vitrines com planetas de neon na Main Street—até as renas deram uma piscadinha animada!"
   },
   "postcard_note_seattle": {
     "message": "Noite cintilante e sem sono em Seattle! A torre iluminada com topo de disco voador, os elegantes arcos brancos e uma balsa verde e branca brilhavam na Baía de Elliott."
@@ -305,14 +302,8 @@
   "postcard_note_the_settlement": {
     "message": "Claro que a gente precisava visitar a Ilha Christmas! Caranguejos vermelhos corriam pelo caminho iluminado por lanternas acima de Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Um abraço caloroso da Cidade de Ho Chi Minh! Voamos baixinho pela orla do Rio Saigon, aproveitando a brisa, para admirar a torre em forma de lótus e seu heliporto iluminado nas alturas."
-  },
   "postcard_note_lhasa": {
     "message": "Entre as estrelas do Himalaia, sobrevoando Lhasa! As paredes inclinadas em brancas e vermelhas inclinadas do Palácio de Potala se erguiam acima da Praça de Potala, coberta de neve, e dos picos das montanhas distantes."
-  },
-  "postcard_note_bishkek": {
-    "message": "\"Salam\" de Bishkek! Passamos pela praça Ala-Too, coberta de neve, onde vimos o monumento Manas iluminado e o museu de mármore branco aos pés dos imponentes picos de Ala-Too, no Quirguistão."
   },
   "postcard_note_dushanbe": {
     "message": "\"Salom\" de Dushanbe! Passamos pela grande rotunda com colunas do Palácio Navruz e pela ampla cúpula turquesa que brilha ao lado dos gazebos à beira do lago e das colinas de Hissar cobertas de neve!"
@@ -330,10 +321,7 @@
     "message": "\"Adaab\" de Islamabad! Aos pés das colinas verdejantes de Margalla, as pétalas de granito do Monumento do Paquistão se abriam sobre o tranquilo lago Rawal."
   },
   "postcard_note_samarkand": {
-    "message": "Salom de Samarcanda! As cúpulas de mosaico turquesa e os altos arcos de azulejos da Praça Registan brilhavam como joias ao longo da antiga Rota da Seda. Até o Rodolfo parou para admirar a vista!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba de Abu Dhabi! Nem um floco de neve à vista — só a brisa quente da baía, grandes cúpulas douradas e altas torres de vidro azul à beira-mar. As renas adoraram a folga da neve!"
+    "message": "Salom de Samarcanda! As cúpulas de mosaico turquesa e os altos arcos de azulejos da Praça Registan brilhavam como joias ao longo da antiga Rota da Seda. Até as renas pararam para admirar a vista!"
   },
   "postcard_note_saint-denis": {
     "message": "\"Commen i le\" de Saint-Denis! As varandas em tons pastel ao longo da orla de Barachois, repleta de palmeiras, brilhavam sob os penhascos vulcânicos íngremes de La Montagne, juntinho ao Oceano Índico!"
@@ -381,7 +369,7 @@
     "message": "Olhando para o vale do moinho de vento Montefiore e das casas de telhado vermelho de Mishkenot Sha'ananim, as antigas muralhas de calcário dourado e as torres quadradas da Cidadela brilhavam na noite!"
   },
   "postcard_note_alexandria": {
-    "message": "Que vista incrível do Porto de Alexandria! O telhado em disco inclinado da Bibliotheca Alexandrina e a Cidadela de Qaitbay brilhavam na baía, além dos barcos de pesca de madeira balançando sobre as ondas."
+    "message": "Que vista no Porto Oriental de Alexandria! As muralhas de pedra dourada da Cidadela de Qaitbay brilhavam na ponta da península, além dos barcos de pesca de madeira balançando."
   },
   "postcard_note_lagos": {
     "message": "\"Ẹ kú ọdún\" de Lagos! O clima de fim de ano estava no ar enquanto nosso trenó voava sobre os cabos dourados da ponte Lekki-Ikoyi, que liga Ikoyi e Lekki em direção ao horizonte iluminado da Ilha Victoria."
@@ -423,7 +411,7 @@
     "message": "Boa noite de Lisboa! Vimos luzes nas varandas e mirantes de calcário esculpido da Torre de Belém, na margem do rio Tejo, com a ponte 25 de Abril brilhando ao fundo."
   },
   "postcard_note_bilbao": {
-    "message": "Boas festas de Bilbao! Ao longo do Rio Nervión, passamos voando pelo marcante portal vermelho da Ponte de La Salve e pelas curvas cintilantes de titânio à beira do rio."
+    "message": "Boas festas de Bilbao! Ao longo do rio Nervión, planamos diante dos grandes arcos iluminados do Teatro Arriaga e das luzes de Natal cintilantes do Centro Histórico."
   },
   "postcard_note_swansea": {
     "message": "\"Nadolig Llawen\" do País de Gales! Na ponta da Baía de Swansea, o farol de Mumbles e o píer vitoriano guiaram nosso trenó sobre o calçadão."
@@ -444,7 +432,7 @@
     "message": "Nos confins da Patagônia, em Punta Arenas! As casas coloridas com telhado de zinco na encosta e as pilastras de madeira desgastadas do antigo píer Loreto brilhavam nas águas do Estreito de Magalhães, sob o céu estrelado."
   },
   "postcard_note_buenos_aires": {
-    "message": "\"Buenas noches\" de Buenos Aires! Ao longo das docas de Puerto Madero, o elegante mastro branco da Puente de la Mujer se inclinava sobre as águas calmas do porto."
+    "message": "¡Feliz Navidad de Buenos Aires! Sobrevoamos a cúpula turquesa iluminada do Congresso Nacional enquanto fogos de artifício de verão e jacarandás roxos iluminavam a Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "O Parque Sarmiento, em Córdoba, estava radiante hoje! O Faro del Bicentenario se erguia como uma árvore festiva gigante e cintilante ao lado dos jacarandás, da ponte de arco branco e da lagoa serena."
@@ -474,7 +462,7 @@
     "message": "O jazz e o clima de fim de ano tomaram conta do Bairro Francês em Nova Orleans! As varandas de ferro forjado brilhavam com suas lâmpadas a gás vendo o antigo bonde passar."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, não é à toa que chamam de Cidade dos Ventos! Voamos baixinho sobre as pontes do gelado Rio Chicago enquanto eu segurava meu gorro com as duas mãos. Ainda bem que o Rodolfo não se importa com a ventania!"
+    "message": "Brrr, não é à toa que chamam de Cidade dos Ventos! Voamos baixinho sobre as pontes do gelado Rio Chicago enquanto eu segurava meu gorro com as duas mãos. Ainda bem que as renas não se importam com a ventania!"
   },
   "postcard_note_monterrey": {
     "message": "\"Feliz Navidad\" de Monterrey! As luzes do calçadão seguiram as curvas do canal Paseo Santa Lucia, passando pela antiga fundição do Parque Fundidora, aos pés do Cerro de la Silla."
@@ -495,10 +483,10 @@
     "message": "Uma noite gelada nas Montanhas Rochosas em Colorado Springs! As formações de arenito vermelho cobertas de neve do Garden of the Gods brilhavam diante do majestoso Pikes Peak."
   },
   "postcard_note_boulder": {
-    "message": "Ar fresco da montanha em Boulder, Colorado! Luzinhas de Natal decoravam a varanda de madeira do histórico Chautauqua Dining Hall, no pé das montanhas Flatirons, cobertas de neve."
+    "message": "Boas festas da nevada Boulder! Do Parque Chautauqua avistamos aquela estrela gigante brilhando em Flagstaff Mountain bem ao lado dos Flatirons—que farol incrível para o trenó!"
   },
   "postcard_note_phoenix": {
-    "message": "Fomos recebidos pela brisa quente do deserto em Phoenix, Arizona! Lanternas de papel dourado e grandes cactos saguaro brilhavam junto às trilhas ao lado do Papago Park, de rochas vermelhas."
+    "message": "Saudações calorosas do deserto de Phoenix! Só no Arizona para empilhar mil arbustos rolantes brancos e brilhantes numa árvore natalina gigante sob as palmeiras—nem as renas conseguiam parar de rir!"
   },
   "postcard_note_tucson": {
     "message": "Vendo as estrelas no deserto de Sonora em Tucson! Cactos saguaro se erguiam como gigantes nas encostas rochosas abaixo das cúpulas brancas dos telescópios na cordilheira."
@@ -507,22 +495,22 @@
     "message": "Oi de Los Angeles! Acenei para o grande observatório de cúpula verde nas colinas cheias de palmeiras — tomara que ninguém tenha visto nosso trenó pelo telescópio! As luzes da cidade se estendem a perder de vista."
   },
   "postcard_note_las_vegas": {
-    "message": "Las Vegas foi um espetáculo! Vimos fontes de águas dançantes com iluminação dourada, palmeiras do deserto cheias de luzinhas e uma roda-gigante cheia de brilho."
+    "message": "Que boas-vindas deslumbrantes em Las Vegas! O clássico letreiro de neon brilhava sob as estrelas do deserto e palmeiras iluminadas — até as renas quiseram tirar uma foto!"
   },
   "postcard_note_yosemite": {
     "message": "Que vista incrível do vale de Yosemite! O El Capitan iluminado pela lua, o Half Dome coberto de neve e a cachoeira de Bridalveil Fall se erguiam no horizonte sobre um chalé iluminado e o rio Merced."
   },
   "postcard_note_san_francisco": {
-    "message": "Uma linda noite de céu limpo em São Francisco! Sobrevoamos a ponte Golden Gate em direção à Ilha de Alcatraz, à Coit Tower e aos arranha-céus iluminados da cidade às margens da baía escura."
+    "message": "Sem neblina em São Francisco hoje à noite — que sorte a nossa! As renas adoraram rasar bem por cima da ponte Golden Gate, e aquele farol brilhante em Alcatraz foi um ótimo guia rumo à Torre Coit!"
   },
   "postcard_note_redding": {
-    "message": "Boas Festas do rio Sacramento, em Redding! A elegante torre branca e o deck de vidro turquesa da ponte Sundial brilhavam ao pé do Monte Shasta, coberto de neve."
+    "message": "Boas festas de Redding! As renas quase frearam no ar para assistir a um trenzinho natalino serpenteando pelas luzes brilhantes na beira do rio aos pés do nevado Monte Shasta!"
   },
   "postcard_note_portland": {
-    "message": "Uma vista das colinas de West Hills em Portland, Oregon! As lanternas da ponte do Jardim Japonês e os arcos verdes da ponte de St. Johns brilhavam aos pés do Monte Hood."
+    "message": "Boas festas de Portland, Oregon! Cada casinha estilo Tudor de conto de fadas na Peacock Lane brilhava na rua molhada pela chuva sob os abetos altos—parecia que estávamos voando por uma pista de bengalas doces!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha de Lihue, em Kauai! O Rodolfo desacelerou para ver as quedas gêmeas de Wailua Falls desaguando na piscina natural cercada de palmeiras. Acho que vou precisar de um cochilo na praia depois dessa viagem!"
+    "message": "Aloha de Lihue, em Kauai! As renas desaceleraram para ver as quedas gêmeas de Wailua Falls desaguando na piscina natural cercada de palmeiras. Acho que vou precisar de um cochilo na praia depois dessa viagem!"
   },
   "postcard_note_wellington": {
     "message": "Não tem nem um ventinho hoje em Wellington! As renas apostaram corrida com o bondinho vermelho até as colinas verdes acima do porto. Ganhamos por um triz!"
@@ -531,7 +519,7 @@
     "message": "Parece que estou em casa na Antártida! Deixamos um chocolate quente na Estação McMurdo enquanto as renas olhavam para os icebergs gigantes."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir! Estamos em Nouméa! Os altos pavilhões de madeira do Centro Cultural Tjibaou pareciam lamparinas gigantes. Até as renas se inclinaram para ver!"
+    "message": "Bonsoir de Nouméa! A Place des Cocotiers brilhava sob os coqueiros, com luzinhas cintilando ao redor do antigo coreto e uma árvore de Natal gigante na praça!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Sobrevoando a gelada Ilha Sacalina! Bem na fronteira de Yuzhno-Sakhalinsk, as gôndolas de esqui subiam a montanha acima dos quarteirões da cidade. Deve ser muito legal descer de trenó ali."
@@ -593,9 +581,6 @@
   "postcard_note_ashgabat": {
     "message": "Passamos por antigas pegadas de dinossauros e pelo lendário país dos cavalos e chegamos em Ashgabat! Sobrevoamos avenidas de mármore branco, fontes douradas e uma roda-gigante emoldurada por estrelas perto das montanhas Kopet Dag."
   },
-  "postcard_note_samara": {
-    "message": "Acabei de voar pelo rio Volga coberto de neve em Samara! O monumento Ladya, em formato de veleiro branco, estava iluminado por luzinhas aconchegantes em frente às colinas Zhiguli, cobertas de neve."
-  },
   "postcard_note_baghdad": {
     "message": "Céu limpo no deserto sobre Bagdá! Sobrevoamos os arcos de tijolos iluminados e a alta torre do relógio de Al-Qishla, com jardins de palmeiras e uma ponte reluzindo sobre o rio Tigre."
   },
@@ -609,13 +594,10 @@
     "message": "Eu conseguia sentir o cheiro de limões frescos vindo das falésias de Sorrento! Na pequena enseada de Marina Grande, casas em tons pastel e barcos de pesca nos receberam."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale! Chegamos em Roma. Passamos entre o Arco de Constantino e as ruínas rochosas do Coliseu. As renas se sentiram como imperadores romanos!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste da Cidade do Vaticano! Voamos devagar pela Basílica de São Pedro e a grande praça, avistando a alta árvore de Natal ao lado do obelisco."
+    "message": "Buon Natale de Roma! Deslizamos bem por cima das guirlandas de estrelas brilhantes e das vielas aconchegantes de paralelepípedos, e o cheirinho quente das trattorias lá embaixo quase distraiu o trenó inteiro!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike! Estamos em Liubliana! A neve cobria os três arcos de pedra da Ponte Tripla sobre o rio Ljubljanica, que nos levou direto à Praça Prešeren."
+    "message": "Vesele praznike de Liubliana! A neve cobriu os famosos dragões verdes da Ponte dos Dragões, bem ao lado dos postes iluminados e de uma árvore de Natal cintilante no centro histórico."
   },
   "postcard_note_lucerne": {
     "message": "Nada como o ar fresco da Suíça em Lucerna! Com o Monte Pilatus coberto de neve atrás de nós, voamos sobre a Ponte da Capela, de madeira e iluminada, e a Torre de Água octogonal no rio Reuss."
@@ -651,7 +633,7 @@
     "message": "Acabei de passar pela Victoria Row coberta de neve em Charlottetown! Fachadas de tijolos, o arco iluminado e uma árvore de Natal brilhante deixaram essa pequena rua da ilha muito acolhedora."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy! Estamos em Dartmouth, Nova Escócia! As renas apostaram corrida com a balsa do porto, bem embaixo da ponte Macdonald. Nosso trenó venceu, e o capitão acenou para nós!"
+    "message": "Ahoy e Feliz Natal de Dartmouth! As cabanas de pesca coloridas de Fisherman's Cove brilhavam sobre o porto gelado enquanto um pequeno barco iluminado balançava ao lado do cais!"
   },
   "postcard_note_st_john": {
     "message": "Música no ar nevado sobre a King's Square de Saint John! Demos a volta no coreto de dois andares com uma pequena corneta de latão no topo, cercado por árvores de inverno e postes de luz verdes em forma de árvore."
@@ -669,7 +651,7 @@
     "message": "Muitos sorrisos no Lago Eola em Orlando! Passamos pela fonte colorida, por uma árvore de Natal gigante à beira do lago e por pedalinhos em forma de cisne branco usando pequenos gorros vermelhos como o meu!"
   },
   "postcard_note_atlanta": {
-    "message": "Agora entendo por que Atlanta é chamada de \"Cidade na Floresta\"! Mesmo à noite, tudo lá embaixo é muito verde. Sobrevoamos a cúpula de vidro no Piedmont Park antes de seguir para o centro da cidade."
+    "message": "Agora entendi por que chamam Atlanta de Cidade na Floresta! Ainda bem que minhas renas são craques em desviar da copa das árvores — passamos voando pelo Piedmont Park e quase paramos naquele coreto aconchegante da ponte para um chocolate quente!"
   },
   "postcard_note_raleigh": {
     "message": "As renas adoraram o Pullen Park em Raleigh! Tem um trenzinho de Natal lá embaixo, e elas queriam parar para dar uma volta no carrossel. Talvez no ano que vem, meninos!"
@@ -696,16 +678,16 @@
     "message": "Hello! Estamos em Detroit. A árvore de Natal no Campus Martius Park é enorme, e a pista de gelo parecia tão divertida que quase troquei minhas botas por patins. Preciso me concentrar nas entregas!"
   },
   "postcard_note_columbus": {
-    "message": "Que recepção calorosa em Columbus! Grandes globos brilhantes se alinham ao longo do parque Scioto Mile, e o arco da ponte reluz sobre o rio. Ficou muito fácil encontrar o caminho!"
+    "message": "Que boas-vindas luminosas em Columbus! A torre Art Déco LeVeque e os arcos da ponte Broad Street brilharam em vermelho e verde sobre o rio Scioto, enquanto árvores iluminadas cintilavam pela Scioto Mile coberta de neve!"
   },
   "postcard_note_indianapolis": {
-    "message": "Meus pés congelaram aqui em Indianápolis! Atravessamos o rio White pela ponte da Washington Street e avistamos a cúpula do Capitólio à frente. Hora do chocolate quente!"
+    "message": "Ho ho ho de uma Indianápolis nevada! Eles cobriram todo o monumento do centro com fios gigantes de luzes para transformá-lo numa árvore de Natal enorme—avistamos o Monument Circle de bem longe!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho da minha própria cidade, Santa Claus, em Indiana! As renas sempre insistem em dar uma volta extra sobre o castelo festivo de conto de fadas da cidade. E eu não tiro a razão delas!"
   },
   "postcard_note_louisville": {
-    "message": "Já ouço o apito! Chegamos em Louisville! O barco Belle of Louisville está todo enfeitado com guirlandas, e a ponte Big Four está iluminada em vermelho e verde para o Natal."
+    "message": "Fom-fom de Louisville! Acenei bem animado para o barco a vapor Belle of Louisville navegando lá embaixo, e as renas quase dançaram quando a ponte Big Four acendeu de vermelho e verde!"
   },
   "postcard_note_st_louis": {
     "message": "Cheguei em St. Louis! As renas imploraram para passar pelo meio do Gateway Arch, então demos uma volta rápida ao redor dele. Não se preocupem, eu segurei meu gorro."
@@ -717,7 +699,7 @@
     "message": "Que noite agradável em Jackson, Mississippi! A águia brilhante na cúpula verde e dourada do Capitólio reluzia ao lado da torre do relógio, vermelha e iluminada para o Natal no centro da cidade. Todas as meias estão cheias!"
   },
   "postcard_note_milwaukee": {
-    "message": "Aproveitem a vista do Lago Michigan, em Milwaukee! O Museu de Arte parece ter asas brancas gigantes. As renas acharam que o prédio iria decolar e voar bem ao nosso lado!"
+    "message": "Ho ho ho da nevada Milwaukee! A alta torre do sino da histórica Prefeitura badalou bem na hora em que passamos voando pelos telhados cobertos de neve do centro—ainda bem que estou certinho no horário esta noite!"
   },
   "postcard_note_minneapolis": {
     "message": "Coloquem um casaco, está congelando aqui em Minneapolis! Atravessamos o rio Mississippi pela Ponte Stone Arch. Meu nariz está quase tão vermelho quanto as minhas roupas hoje!"
@@ -729,13 +711,13 @@
     "message": "Terminamos nossas paradas em Lincoln, Nebraska! Acenamos para a cúpula dourada do Capitólio e demos uma olhada no antigo trem a vapor e no vagão vermelho estacionados no Haymarket, todos cobertos de luzes."
   },
   "postcard_note_lawrence": {
-    "message": "Na Massachusetts Street, em Lawrence, centenas de árvores estão envoltas em luzes vermelhas, verdes e brancas! Parecia que eu estava voando sobre uma estrada natalina."
+    "message": "Ho ho ho de uma Lawrence nevada! A torre do relógio no centro brilhou como um castelo de inverno bem em frente ao cintilante túnel dourado de luzes e às árvores festivas coloridas de South Park!"
   },
   "postcard_note_tulsa": {
     "message": "Estou no centro de Tulsa! As altas torres em estilo art déco brilham em verde e dourado, e há uma grande árvore de Natal na praça lá embaixo."
   },
   "postcard_note_dallas": {
-    "message": "Tudo é mesmo grandioso em Dallas! Sobrevoamos o enorme arco branco da Ponte Margaret Hunt Hill e acenamos para o globo geodésico iluminado que se destaca no horizonte."
+    "message": "Saudações de Dallas! Tudo realmente é gigante no Texas—a esfera iluminada da Reunion Tower e os prédios contornados de neon brilharam logo acima das copas douradas das árvores enquanto cruzávamos a cidade!"
   },
   "postcard_note_easter_island": {
     "message": "Estamos no Pacífico Sul, em Rapa Nui! Saudei com um toque no meu gorro os cinco antigos moais de pedra esculpida, que repousavam em silêncio em sua plataforma costeira sob as estrelas."
@@ -810,7 +792,7 @@
     "message": "Que paz na nevada Quioto! Lanternas acolhedoras iluminavam os telhados de madeira cobertos de neve fresca e os jardins com lagos lá embaixo — quase parei para tomar um chá quentinho!"
   },
   "postcard_note_sendai": {
-    "message": "Noite cintilante sobre Sendai, a Cidade das Árvores! Centenas de árvores zelkova iluminadas na nevada Avenida Jozenji-dori quase ofuscaram o nariz vermelho do Rodolfo bem abaixo do nosso trenó!"
+    "message": "Noite cintilante sobre Sendai, a Cidade das Árvores! Centenas de árvores zelkova iluminadas na nevada Avenida Jozenji-dori iluminaram todo o céu de inverno bem abaixo do nosso trenó!"
   },
   "postcard_note_hakodate": {
     "message": "Espere só até ver Hakodate daqui de cima! Sob o nosso trenó, o nevado Forte Goryokaku brilha como uma estrela dourada gigante aos pés do Monte Hakodate. A parada mais fácil do meu mapa!"
@@ -822,7 +804,7 @@
     "message": "Noite movimentada em Jacarta! Acima das fontes iluminadas da Praça Merdeka, todo o horizonte da cidade cintilava no ar tropical da noite. Ainda bem que as renas adoram uma brisa!"
   },
   "postcard_note_pelambang": {
-    "message": "Um abraço caloroso do largo Rio Musi, em Palembang! Lanternas brilhantes iluminavam os barcos tradicionais de madeira e as antigas muralhas brancas do forte à beira d'água. O Rodolfo não parava de espiar as ondinhas!"
+    "message": "Um abraço caloroso do largo Rio Musi, em Palembang! Lanternas brilhantes iluminavam os barcos tradicionais de madeira e as antigas muralhas brancas do forte à beira d'água. As renas não paravam de espiar as ondinhas!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee de Bangcoc! Voamos baixinho sobre o iluminado Rio Chao Phraya, rente ao antigo Forte Phra Sumen, todo branco, enquanto barcos cheios de lanternas navegavam lá embaixo!"
@@ -912,7 +894,7 @@
     "message": "Maresia na Baía de Douglas, na Ilha de Man! Passamos voando pela antiga Torre do Refúgio de pedra, na Rocha Conister, rumo ao calçadão colorido e iluminado à beira-mar."
   },
   "postcard_note_akureyri": {
-    "message": "A aurora boreal dançava bem sobre Akureyri! Sobrevoamos casinhas coloridas de madeira cobertas de neve e a estrada sobre o fiorde, aos pés das montanhas de topo plano da Islândia. Que lugar aconchegante!"
+    "message": "Gleðileg jól da nevada Akureyri! Auroras boreais verdes dançavam sobre o fiorde enquanto os famosos semáforos vermelhos em forma de coração nos pediam para diminuir o ritmo e admirar a vista!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoy pela costa de Georgetown! O farol com listras vermelhas e brancas e as varandas brancas com venezianas ao longo do paredão do Atlântico facilitaram muito nosso caminho."
@@ -930,7 +912,7 @@
     "message": "É hora de se agasalhar sobre Labrador City! Seguimos trilhas de esqui iluminadas por lanternas junto ao congelado Lago Little Wabush, sob a aurora boreal verde e abetos carregados de neve."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches de Caracas! Bem acima do vale, passamos rente às encostas verdejantes do Cerro El Ávila, observando lá embaixo um mar cintilante de luzes da cidade!"
+    "message": "¡Feliz Navidad de Caracas! Abaixo do Cerro El Ávila, o calçadão iluminado da Plaza Altamira já está pronto para a patinação de Natal—as renas quase experimentaram os patins esperando perto dos bancos!"
   },
   "postcard_note_guayaquil": {
     "message": "Clima festivo bem quentinho em Guayaquil! No animado Malecón à beira do rio, a roda-gigante iluminada cintilava bem ao lado das casas coloridas subindo o Cerro Santa Ana!"
@@ -993,7 +975,7 @@
     "message": "Avante, turma, avante! Acabamos de sobrevoar o famoso arco de chegada de abeto em Nome, no Alasca, com a aurora boreal verde dançando no céu e blocos de gelo flutuando no mar."
   },
   "postcard_note_molokai": {
-    "message": "Aloha de Molokaʻi! O Rodolfo respondeu acendendo seu nariz vermelho para o alto farol branco da Península de Kalaupapa enquanto sobrevoávamos os verdes penhascos costeiros."
+    "message": "Aloha de Molokaʻi! Acenamos de volta para o alto farol branco da Península de Kalaupapa enquanto sobrevoávamos os verdes penhascos costeiros."
   },
   "postcard_note_hilo": {
     "message": "Aloha de Hilo, nossa última parada! Até o Mauna Kea tem neve no topo hoje, bem atrás da ponte vermelha e das palmeiras. Coloque a chaleira no fogo, querida, estou voltando para casa!"
