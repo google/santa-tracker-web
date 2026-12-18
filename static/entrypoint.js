@@ -402,15 +402,31 @@ chromeElement.addEventListener('action', (ev) => {
 
 /**
  * Tracks and forwards host-document fullscreen state to the active scene.
+ *
+ * Intentionally ignores `matchMedia('(display-mode: fullscreen)')` (macOS
+ * native fullscreen / F11) because JS cannot exit OS/browser-level fullscreen,
+ * whereas `requestFullscreen()` can still enter DOM fullscreen (hiding browser
+ * chrome) from a macOS fullscreen window.
  */
-const fullscreenMedia = window.matchMedia && window.matchMedia('(display-mode: fullscreen)');
 const getFullscreenElement = () =>
   document.fullscreenElement || document.webkitFullscreenElement || null;
+let manualFullscreen = false;
+let fullscreenFallbackTimer = 0;
+const clearFullscreenFallbackTimer = () => {
+  if (fullscreenFallbackTimer) {
+    window.clearTimeout(fullscreenFallbackTimer);
+    fullscreenFallbackTimer = 0;
+  }
+};
 const isDocumentFullscreen = () =>
-  Boolean(getFullscreenElement() || (fullscreenMedia && fullscreenMedia.matches));
+  Boolean(getFullscreenElement() || manualFullscreen);
 
 let lastFullscreen = isDocumentFullscreen();
 const syncFullscreen = () => {
+  if (getFullscreenElement()) {
+    clearFullscreenFallbackTimer();
+    manualFullscreen = false;
+  }
   const fullscreen = isDocumentFullscreen();
   if (fullscreen === lastFullscreen) {
     return;
@@ -423,9 +439,12 @@ const syncFullscreen = () => {
 };
 document.addEventListener('fullscreenchange', syncFullscreen);
 document.addEventListener('webkitfullscreenchange', syncFullscreen);
-if (fullscreenMedia) {
-  fullscreenMedia.addEventListener('change', syncFullscreen);
-}
+window.addEventListener('keydown', (ev) => {
+  if (ev.key === 'Escape' && manualFullscreen && !getFullscreenElement()) {
+    manualFullscreen = false;
+    syncFullscreen();
+  }
+});
 
 
 /**
@@ -649,21 +668,47 @@ async function runner(control, route) {
         continue;
 
       case 'toggle-fullscreen': {
-        try {
-          if (getFullscreenElement()) {
-            const exit = document.exitFullscreen || document.webkitExitFullscreen;
-            if (exit) {
-              Promise.resolve(exit.call(document)).catch(() => {});
-            }
-          } else if (!isDocumentFullscreen()) {
-            const el = document.documentElement;
-            const request = el.requestFullscreen || el.webkitRequestFullscreen;
-            if (request) {
-              Promise.resolve(request.call(el)).catch(() => {});
+        const exitOnly = payload === false;
+        clearFullscreenFallbackTimer();
+        if (getFullscreenElement()) {
+          manualFullscreen = false;
+          const exit = document.exitFullscreen || document.webkitExitFullscreen;
+          if (exit) {
+            try {
+              Promise.resolve(exit.call(document)).catch(() => {
+                syncFullscreen();
+              });
+            } catch (err) {
+              syncFullscreen();
             }
           }
-        } catch (err) {
-          // Ignore fullscreen API errors when disallowed.
+        } else if (manualFullscreen) {
+          manualFullscreen = false;
+          syncFullscreen();
+        } else if (!exitOnly) {
+          const enterFallback = () => {
+            fullscreenFallbackTimer = 0;
+            if (!getFullscreenElement()) {
+              manualFullscreen = true;
+              syncFullscreen();
+            }
+          };
+          const el = document.documentElement;
+          const request = el.requestFullscreen || el.webkitRequestFullscreen;
+          if (request) {
+            try {
+              const result = request.call(el);
+              if (result && typeof result.catch === 'function') {
+                result.catch(enterFallback);
+              } else if (!getFullscreenElement()) {
+                fullscreenFallbackTimer = window.setTimeout(enterFallback, 150);
+              }
+            } catch (err) {
+              enterFallback();
+            }
+          } else {
+            enterFallback();
+          }
         }
         continue;
       }
@@ -689,6 +734,9 @@ loaderElement.addEventListener(gameloader.events.load, async (ev) => {
   interludeElement.show();
   tutorialOverlayElement.reset();
   chromeElement.navOpen = false;
+  clearFullscreenFallbackTimer();
+  manualFullscreen = false;
+  lastFullscreen = isDocumentFullscreen();
 
   global.setState({
     control: null,
