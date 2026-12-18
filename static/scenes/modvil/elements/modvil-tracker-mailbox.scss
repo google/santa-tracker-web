@@ -46,7 +46,7 @@
   }
 
   &.receiving {
-    animation: mailbox-bounce 0.6s ease 1.4s;
+    animation: mailbox-bounce 0.6s ease;
   }
 }
 
@@ -62,59 +62,44 @@
   }
 }
 
-.unread-dot {
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: #ffeb3b;
-  color: #212121;
-  font-size: 11px;
-  font-weight: 800;
-  min-width: 20px;
-  height: 20px;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 4px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-}
-
 .fly-in-preview {
+  appearance: none;
+  border: none;
   position: fixed;
-  top: 50%;
-  left: 50%;
-  width: 240px;
-  aspect-ratio: 4 / 3;
-  background: #fff;
+  top: 122px;
+  right: 92px;
+  background: #dc1e23;
   padding: 6px;
-  border-radius: 10px;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #9b1519, 4px 4px 0 rgba(0, 0, 0, 0.1);
   z-index: 900;
   pointer-events: auto;
   cursor: pointer;
   opacity: 0;  // animated via Web Animations in _triggerFlyIn()
-  transform: translate(-50%, -50%);
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+  text-align: left;
+  --postcard-width: min(300px, calc(100vw - 140px));
+
+  &:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+  }
 
   @media (max-width: 600px) {
-    width: 180px;
+    top: 88px;
+    right: 14px;
+    padding: 5px;
+    border-radius: 11px;
+    --postcard-width: min(200px, calc(100vw - 110px));
   }
 
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 6px;
-  }
-
-  span {
-    position: absolute;
-    bottom: 12px;
-    left: 14px;
-    color: #fff;
-    font-family: 'Lobster', cursive, sans-serif;
-    font-size: 20px;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  @media (max-height: 520px) {
+    top: 76px;
+    right: 84px;
+    padding: 5px;
+    border-radius: 11px;
+    --postcard-width: min(210px, calc((100vh - 180px) * 4 / 3));
   }
 }
 
@@ -123,10 +108,10 @@
     transform: scale(1);
   }
   40% {
-    transform: scale(1.22);
+    transform: scale(1.14);
   }
   70% {
-    transform: scale(0.93);
+    transform: scale(0.96);
   }
 }
 

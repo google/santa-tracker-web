@@ -261,10 +261,10 @@ export class ModvilTrackerPostcard extends LitElement {
     return html`
       <div class="postcard-wrapper">
         <div
-          class="postcard-scene ${this.flipped ? 'is-flipped' : ''}"
-          role="button"
-          tabindex="0"
-          aria-label=${flipLabel}
+          class="postcard-scene ${this.flipped ? 'is-flipped' : ''} ${this.interactive ? '' : 'non-interactive'}"
+          role=${this.interactive ? 'button' : 'presentation'}
+          tabindex=${this.interactive ? '0' : '-1'}
+          aria-label=${this.interactive ? flipLabel : ''}
           @click=${this._toggleFlip}
           @keydown=${this._onKeyDown}
         >

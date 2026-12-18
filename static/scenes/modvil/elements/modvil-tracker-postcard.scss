@@ -31,7 +31,7 @@
   container-type: inline-size;  // enables cqw units on the back side
   // Leaves room for the carousel arrows on both sides and keeps the card + Flip button
   // inside the 720px-tall tracker map above the bottom divider on desktop/TV screens.
-  width: min(640px, calc(100vw - 200px), calc((100vh - 220px) * 4 / 3));
+  width: var(--postcard-width, min(640px, calc(100vw - 200px), calc((100vh - 220px) * 4 / 3)));
   aspect-ratio: 4 / 3;
   perspective: 1200px;
   cursor: pointer;
@@ -40,23 +40,23 @@
 
   // Mobile portrait: prev/next move below the card, freeing full width for legibility.
   @media (max-width: 600px) {
-    width: min(calc(100vw - 44px), calc((100vh - 170px) * 4 / 3));
+    width: var(--postcard-width, min(calc(100vw - 44px), calc((100vh - 170px) * 4 / 3)));
   }
 
   // Mobile landscape / short viewports: keep card and footer comfortably inside viewport height.
   @media (max-height: 520px) {
-    width: min(calc(100vw - 140px), calc((100vh - 96px) * 4 / 3));
+    width: var(--postcard-width, min(calc(100vw - 140px), calc((100vh - 96px) * 4 / 3)));
   }
 
   // Fullscreen map mode (e.g. TV / big screen): no 720px map ceiling, so scale up for 2400w WebP
   // while leaving generous breathing room around the card and Flip button.
   :host([fullscreen]) & {
     @media (min-width: 1400px) {
-      width: min(800px, calc(100vw - 240px), calc((100vh - 260px) * 4 / 3));
+      width: var(--postcard-width, min(800px, calc(100vw - 240px), calc((100vh - 260px) * 4 / 3)));
     }
 
     @media (min-width: 2200px) {
-      width: min(1280px, calc(100vw - 360px), calc((100vh - 360px) * 4 / 3));
+      width: var(--postcard-width, min(1280px, calc(100vw - 360px), calc((100vh - 360px) * 4 / 3)));
     }
   }
 
@@ -66,6 +66,10 @@
 
   &.note-only {
     cursor: default;
+  }
+
+  &.non-interactive {
+    cursor: inherit;
   }
 }
 
