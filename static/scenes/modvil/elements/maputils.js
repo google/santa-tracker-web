@@ -387,7 +387,8 @@ export class DataManager {
         location: northpoleLocation,
         presents: 0,
         distance: 0,
-        heading: 0,
+        heading: this._destinations.length > 1 ?
+            spherical.computeHeading(northpoleLocation, this._destinations[1].location) : 180,
         stop: true,
         home: true,
         next: Math.max(0, this._destinations[0].departure - this._time),

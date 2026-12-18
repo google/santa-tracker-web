@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "Þvílíkt tignarlegt útsýni yfir Avacha-flóa! Við svifum fram hjá snævi þöktum eldfjöllum Kamtsjatka undir glitrandi stjörnuhimni."
   },
-  "postcard_note_bikini": {
-    "message": "Úr snjósköflunum í hlý, grænblá lón! Stjörnuljósið skein milt á kyrrláta kóralhringinn og pálmastrendurnar fyrir neðan sleðann."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe frá Majuro! Við fylgjum ljósaborðanum meðfram mjóu kóralhringrifinu á milli kyrrláta lónsins og Kyrrahafsins víðfeðma."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri frá Tarawa! Pálmablöðin bærast í hlýrri miðbaugsgolunni á meðan Rúdolf leiðir sleðann yfir litskrúðug kóralrifin"
+    "message": "Mauri frá Tarawa! Pálmablöðin bærast í hlýrri miðbaugsgolunni á meðan hreindýrin leiða sleðann yfir litskrúðug kóralrifin."
   },
   "postcard_note_funafuti": {
     "message": "Talofa frá litlu Funafuti! Lónið er svo kyrrt í kvöld að stjörnurnar á himninum virðast fljóta á vatninu."
@@ -93,7 +90,7 @@
     "message": "{city} var svo friðsæll staður í kvöld! Ég læddist á tánum með hverja gjöf og hafði svo hljótt að ég þorði ekki að smella af myndavélinni. Engar áhyggjur – staðurinn er efstur á póstkortalistanum á næsta ári!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} var algjör snilld! Við elskuðum að svífa yfir húsþökin með gjafirnar, en Rúdólf varð svo spenntur að hann stökk inn á póstkortamyndina! Vonandi gengur myndatakan betur á næsta ári!"
+    "message": "{city} var algjör snilld! Við elskuðum að svífa yfir húsþökin með gjafirnar, en eitt hreindýranna varð svo spennt að það stökk inn á póstkortamyndina! Vonandi gengur myndatakan betur á næsta ári!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} þaut hjá á augabragði í allri gleðinni! Hreindýrin flugu á fullri ferð til að skila öllum gjöfunum í tæka tíð, svo ég hafði ekki sekúndu til að senda póstkort. Ég geymi sérstakt frímerki fyrir næsta ár!"
@@ -156,10 +153,7 @@
     "message": "Howzit frá Höfðaborg! Borðfjallið flata gnæfði tignarlega undir sumarstjörnunum bak við rauða viktoríanska klukkuturninn, upplýsta parísarhjólið og bátana við iðandi höfnina."
   },
   "postcard_note_palermo": {
-    "message": "Stórkostlegt sikileyskt kvöld í Palermo! Súlur og hvolfþak Teatro Massimo í nýklassískum stíl skína í gylltum flóðljósum og klettahöfði Monte Pellegrino rís við sjóinn."
-  },
-  "postcard_note_venice": {
-    "message": "Svifið yfir Canal Grande í Feneyjum! Hvíti steinboginn á Rialto-brúnni og litríkar feneyskar gotneskar hallir glitra í vatninu á meðan gondólar með ljóskerum fljóta undir."
+    "message": "Ciao frá Palermó! Við sveigðum fram hjá háu klettunum við Monte Pellegrino og veifuðum til fiskibátanna sem vögguðu við pálmahöfnina—hreindýrin elskuðu hlýja sikileyska hafgoluna!"
   },
   "postcard_note_split": {
     "message": "Meðfram pálmaklæddri Riva-göngugötunni í Split endurspeglast fornar, hvítar kalksteinsbogagöng Diocletian-hallarinnar og viðarbátar í höfninni eins og gull í kyrrum Adríahafssjónum!"
@@ -213,7 +207,7 @@
     "message": "Hátt uppi í Andesfjöllum Perú, yfir Machu Picchu! Fornir stallar Inkanna úr hlöðnum steini og brattur, grænn tindur Huayna Picchu virtust töfrum líkastir undir stjörnubjörtum fjallahimninum."
   },
   "postcard_note_washington": {
-    "message": "Friðsæl vetrarnótt yfir Tidal Basin í Washington, D.C.! Hvítar marmarasúlur Jefferson Memorial speglast í kyrru vatninu við hliðina á kirsuberjatrjám með ævintýraljósum."
+    "message": "Uss, hvað það er hljótt yfir Tidal Basin í Washington, D.C. í nótt! Ég hægði á sleðanum fram hjá Jefferson-minnisvarðanum svo hreindýrin gætu kíkt á spegilmyndir sínar hjá tindrandi kirsuberjatrjánum."
   },
   "postcard_note_asbury_park": {
     "message": "Svalt loft á snævi þakinni Jersey Shore í Asbury Park! Gamaldags hnattlaga lampar lýsa upp viðargöngustíginn sem liggur að spilasalnum í Convention Hall með koparþakinu, fyrir ofan öldur Atlantshafsins."
@@ -225,7 +219,7 @@
     "message": "Öldur skella á snævi þöktum Cliff Walk í Newport á Rhode Island! Hátt uppi á klettunum við sjóinn skína stóru kalksteinsbogarnir á höllinni The Breakers í hlýju, gylltu ljósi."
   },
   "postcard_note_boston": {
-    "message": "Notalegur hátíðarandi í Boston! Snævi þaktar hellur á Acorn Street í Beacon Hill glóðu undir gaslömpum úr steypujárni, raðhúsum úr rauðum múrsteinum og hátíðlegum hurðarkrönsum."
+    "message": "Þvílíkt notalegt snjókvöld í Boston! Ég sá gljáandi gullhvelfingu State House úr mikilli fjarlægð og stóra jólatréð fyrir framan tók á móti sleðanum með hlýjustu kveðjum á Beacon Hill."
   },
   "postcard_note_burlington": {
     "message": "Hreinir vetrartöfrar í Vermont nálægt Burlington! Klassísk, rauð viðarbrú með þaki lýst upp með hlýrri ljóskerabirtu yfir frosnum læk undir snævi þöktum Grænfjöllum."
@@ -246,7 +240,7 @@
     "message": "Frostnótt þar sem Ontario-vatn mætir St. Lawrence í Kingston! Hringlaga kalksteinsveggir hins sögulega Murney Tower skína á snævi þakinni hæðinni við hliðina á ísilagðri vatnsströndinni."
   },
   "postcard_note_roswell": {
-    "message": "Erum við þau einu sem fljúga yfir Roswell í kvöld? Hreindýrin flissuðu að byggingunni sem líkist fljúgandi diski og grænu geimverugötuljósunum fyrir neðan. Best að halda áfram!"
+    "message": "Erum við þau einu á flugi yfir Roswell í nótt? Við tókum ofan fyrir grænglóandi geimverugötuljósunum og neonplánetunum í gluggunum við Main Street—jafnvel hreindýrin blikkuðu þeim kátlega!"
   },
   "postcard_note_seattle": {
     "message": "Vökul og glitrandi nótt í Seattle! Upplýsti turninn með diskinum á toppnum, tignarlegu hvítu bogarnir og grænhvít ferja ljómuðu yfir Elliott-flóa."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Við urðum auðvitað að heimsækja Jólaey! Skærrauðir krabbar skriðu hratt eftir stígnum sem var lýstur upp með ljóskerum fyrir ofan Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Hlýjar kveðjur frá Ho Chi Minh-borg! Við sveigðum lágt meðfram bökkum Saigon-árinnar í golunni til að dást að lótuslagaða turninum og ljómandi þyrlupallinum hátt yfir borgarmyndinni."
-  },
   "postcard_note_lhasa": {
     "message": "Hátt uppi í Himalajafjöllunum yfir Lhasa, undir stjörnubjörtum himni! Hallandi hvítir og rauðir veggir Potala-hallarinnar risu yfir snævi stráðu Potala-torginu og fjallstindum í fjarska."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam frá Bishkek! Við svifum lágt yfir snævi stráðu Ala-Too-torginu, þar sem upplýsta Manas-minnismerkið og safnið úr hvítum marmara stóðu undir gnæfandi tindum Kyrgyz Ala-Too-fjallgarðsins."
   },
   "postcard_note_dushanbe": {
     "message": "Salom frá Dúsjanbe! Við flugum fram hjá glæsilegum, súlnaprýddum hringsal Navruz-hallarinnar og breiðri, rifjaðri og grænblárri hvelfingu hennar, sem ljómaði við hliðina á skálum hallarinnar við vatnið og snævi stráðum Hissar-hæðunum!"
@@ -330,10 +318,7 @@
     "message": "Adaab frá Islamabad! Við rætur grænna Margalla-hæðanna gnæfðu útsprungin granítkrónublöð minnisvarðans um Pakistan yfir kyrrlátt Rawal-vatnið."
   },
   "postcard_note_samarkand": {
-    "message": "Salom frá Samarkand! Túrkísbláu mósaíkkúplarnir og háreistu, flísalögðu bogarnir á Registan-torgi glitruðu eins og gimsteinar meðfram gamla Silkiveginum. Jafnvel Rúdólf stansaði til að virða þetta fyrir sér!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba frá Abú Dabí! Ekki eitt einasta snjókorn í sjónmáli – bara hlýr blær af flóanum, tignarlegar gullnar hvelfingar og háir bláir glerturnar við sjávarsíðuna. Hreindýrin nutu þess að fá frí frá snjónum!"
+    "message": "Salom frá Samarkand! Túrkísbláu mósaíkkúplarnir og háreistu, flísalögðu bogarnir á Registan-torgi glitruðu eins og gimsteinar meðfram gamla Silkiveginum. Jafnvel hreindýrin stönsuðu til að virða þetta fyrir sér!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le frá Saint-Denis! Pastellitaðar kreólaverandir meðfram pálmaprýddri strönd Barachois glóðu í hlýjum bjarma undir bröttum eldfjallaklettum La Montagne við Indlandshaf!"
@@ -381,7 +366,7 @@
     "message": "Þegar horft var yfir dalinn frá Montefiore-vindmyllunni úr hvítum steini og bústöðunum með rauðu þökunum í Mishkenot Sha'ananim skinu fornu, gylltu kalksteinsmúrar virkisins og ferköntuðu turnar þess í næturmyrkrinu!"
   },
   "postcard_note_alexandria": {
-    "message": "Þvílík sjón við austurhöfn Alexandríu! Lýsandi og hallandi skífa Bibliotheca Alexandrina og gyllta virkið Citadel of Qaitbay skinu yfir flóann fram hjá fiskibátum úr tré sem vögguðu á öldunum."
+    "message": "Þvílík sjón við Austurhöfn Alexandríu! Gullnu steinveggir Qaitbay-virkisins ljómuðu út á nesinu handan ruggandi tréfiskibáta."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún frá Lagos! Hátíðarstemningin var allsráðandi þegar sleðinn okkar sveif yfir gyllta strengi Lekki-Ikoyi Link-brúarinnar, sem tengir Ikoyi og Lekki, í átt að upplýstum byggingum Viktoríueyjar sem báru við himin."
@@ -423,7 +408,7 @@
     "message": "Boa noite frá Lissabon! Útskornar kalksteinssvalir og varðturnar Belem-turnsins glóðu í hlýju, gylltu ljósi á bakka Tagus-árinnar og 25 de Abril-brúin skein í bakgrunni."
   },
   "postcard_note_bilbao": {
-    "message": "Gleðilega hátíð frá Bilbao! Meðfram Nervion-ánni svifum við fram hjá áberandi rauða hliði La Salve-brúarinnar og glitrandi títanbogunum sem ljómuðu við árbakkann."
+    "message": "Gleðilega hátíð frá Bilbao! Meðfram Nervión-ánni svifum við fram hjá upplýstum stórbogum Teatro Arriaga og glitrandi jólaljósum gamla bæjarins."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen frá Wales! Yst við Swansea-flóa vísuðu hvítkalkaði átthyrndi Mumbles-vitinn og viktoríanska bryggjan sleðanum okkar veginn eftir sveigðu göngugötunni."
@@ -444,7 +429,7 @@
     "message": "Á jaðri Patagóníu í Punta Arenas! Litrík hús með blikkþökum í hlíðinni og veðraðir viðarstólpar gömlu Loreto-bryggjunnar glóðu meðfram stjörnubjörtu Magellansundi."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches frá Buenos Aires! Niðri við múrsteinsbryggjurnar í Puerto Madero teygði slétt og hvítt mastur Puente de la Mujer sig tignarlega á ská yfir kyrrt vatnið í höfninni."
+    "message": "¡Feliz Navidad frá Buenos Aires! Við svifum yfir ljómandi túrkísbláa hvelfingu þinghússins þegar sumarflugeldar og fjólublá jakarandatré lýstu upp Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Parque Sarmiento í Córdoba ljómaði skært í kvöld! Faro del Bicentenario gnæfði eins og risastórt, glitrandi hátíðartré við hlið jakarandatrjáa, hvítu bogabrúarinnar og lygna lónsins."
@@ -474,7 +459,7 @@
     "message": "Djass og hátíðargleði bárust upp frá franska hverfinu í New Orleans! Svalir úr smíðajárni með blúndumynstri, prýddar hangandi burknum og gaslömpum, skinu þegar gamaldags sporvagn rann fram hjá."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, það er sko ekkert grín að kalla hana Vindaborgina! Við flugum lágt yfir brýrnar á ísilagðri Chicago-ánni á meðan ég hélt í húfuna með báðum höndum. Gott að Rúdólf kippir sér ekki upp við smá golu!"
+    "message": "Brrr, það er sko ekkert grín að kalla hana Vindaborgina! Við flugum lágt yfir brýrnar á ísilagðri Chicago-ánni á meðan ég hélt í húfuna með báðum höndum. Gott að hreindýrin kippa sér ekki upp við smá golu!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad frá Monterrey! Hlýleg ljósker við göngustíginn fylgdu hlykkjóttu Paseo Santa Lucia-síkinu fram hjá sögulegum múrsteinsháofni í Parque Fundidora undir Cerro de la Silla."
@@ -495,10 +480,10 @@
     "message": "Svöl Klettafjallanótt yfir Colorado Springs! Rauðu sandsteinsdrangarnir í Garden of the Gods, þaktir þunnu snjólagi, glóðu í hlýjum bjarma með tignarlega fjallið Pikes Peak í baksýn."
   },
   "postcard_note_boulder": {
-    "message": "Ferskt fjallaloft yfir Boulder í Colorado! Hátíðarljósaseríur skreyttu viðarveröndina sem umlykur sögulega Chautauqua Dining Hall rétt fyrir neðan Flatirons-klettana, sem voru þaktir þunnu snjólagi."
+    "message": "Gleðilega hátíð frá snævi þaktri Boulder! Frá Chautauqua-garði sáum við risastóru ljómandi stjörnuna skína í Flagstaff-fjalli rétt við hlið Flatirons—þvílíkur viti fyrir sleðann!"
   },
   "postcard_note_phoenix": {
-    "message": "Hlýjar eyðimerkurgolur tóku á móti okkur í Phoenix í Arizona! Gylltar pappírsluktir og háir saguaro-kaktusar ljómuðu meðfram garðstígunum við Papago Park, sem einkennist af rauðum klettum."
+    "message": "Hlýjar eyðimerkurkveðjur frá Phoenix! Það er sko líkt Arizona að stafla þúsund glitrandi hvítum þyrnirunnum í risajólatré undir pálmatrjánum—jafnvel hreindýrin gátu ekki hætt að flissa!"
   },
   "postcard_note_tucson": {
     "message": "Stjörnuskoðun í Sonora-eyðimörkinni í Tucson! Risastórir saguaro-kaktusar með marga arma gnæfðu í klettóttum hlíðunum fyrir neðan glóandi hvítar hvelfingar stjörnukíkjanna á hryggnum."
@@ -507,22 +492,22 @@
     "message": "Hæ frá Los Angeles! Ég veifaði til stóru stjörnustöðvarinnar með grænu hvelfingunni uppi í pálmaklæddu hæðunum – vonandi sá enginn sleðann okkar í sjónauka! Borgarljósin teygja sig endalaust þarna niðri."
   },
   "postcard_note_las_vegas": {
-    "message": "Þvílík glæsileg sýning í Las Vegas! Dansandi gosbrunnar í gullnu ljósi sprautuðu vatni hátt upp úr lóninu við hliðina á eyðimerkurpálmum skreyttum ljósaseríum og glóandi útsýnishjólinu."
+    "message": "Þvílíkar glæsilegar móttökur í Las Vegas! Glóandi gamaldags neonskiltið glitraði undir eyðimerkurstjörnunum og upplýstum pálmatrjám – jafnvel hreindýrin vildu eina snögga mynd!"
   },
   "postcard_note_yosemite": {
     "message": "Þvílíkt útsýni yfir Yosemite-dalinn! El Capitan í tunglsljósi, snævi þakinn Half Dome og silfurlitaður Bridalveil Fall gnæfðu yfir bjart upplýsta skálanum og Merced-ánni."
   },
   "postcard_note_san_francisco": {
-    "message": "Heiðskírt í kvöld yfir Golden Gate í San Francisco! Við svifum yfir Golden Gate-brúna í átt að Alcatraz-eyju, Coit-turninum og glitrandi útlínum borgarinnar fyrir ofan dimman flóann."
+    "message": "Engin þoka í San Francisco í nótt – þvílík heppni! Hreindýrin elskuðu að svífa beint yfir Golden Gate-brúna og bjarti vitinn á Alcatraz var frábært leiðarljós í átt að Coit-turninum!"
   },
   "postcard_note_redding": {
-    "message": "Hátíðarkveðjur yfir Sacramento-ánni í Redding! Rennilegi, hvíti útskagandi turninn og blágræna glergólfið á Sundial-brúnni glóðu undir snævi þöktu Shasta-fjalli."
+    "message": "Jólakveðjur frá Redding! Hreindýrin stöðvuðust næstum í miðju lofti til að horfa á litla jólalest sniglast um glitrandi ljósin við árbakkann undir snæviþöktu Shasta-fjalli!"
   },
   "postcard_note_portland": {
-    "message": "Útsýni frá West Hills í Portland í Oregon! Ljósker við tunglbrúna í japanska garðinum og grænir bogar St. Johns-brúarinnar skinu fyrir neðan Hood-fjall."
+    "message": "Gleðilega hátíð frá Portland í Oregon! Hvert einasta ævintýralega Tudor-hús við Peacock Lane ljómaði á regnblautri götunni undir háu þinunum—eins og að fljúga niður brjóstsykursflugbraut!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha frá Lihue á Kauai! Rúdólf hægði verulega á sér til að horfa á tvíburafossana í Wailua Falls steypast ofan í frumskógarlón umkringt pálmatrjám. Ég gæti þurft stuttan strandblund eftir þessa ferð!"
+    "message": "Aloha frá Lihue á Kauai! Hreindýrin hægðu verulega á sér til að horfa á tvíburafossana í Wailua Falls steypast ofan í frumskógarlón umkringt pálmatrjám. Ég gæti þurft stuttan strandblund eftir þessa ferð!"
   },
   "postcard_note_wellington": {
     "message": "Það er ekki einu sinni vindur í kvöld í Wellington! Hreindýrin kepptu við litla, rauða kláfinn upp grænu hæðirnar fyrir ofan höfnina. Við unnum með naumindum!"
@@ -531,7 +516,7 @@
     "message": "Nú líður mér eins og heima á Suðurskautslandinu! Við skildum eftir heitt hátíðarnammi á McMurdo-stöðinni á meðan hreindýrin störðu á risastóra borgarísjaka."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir frá Nouméa! Háir viðarskálar Tjibaou-menningarmiðstöðvarinnar líktust risastórum, ofnum ljóskerum. Jafnvel hreindýrin hölluðu undir flatt!"
+    "message": "Bonsoir frá Nouméa! Place des Cocotiers glitraði undir kókospálmunum, með ljósaseríum í kringum gamla tónlistarskálann og risastóru jólatré á torginu!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Yfir snævi þakinni Sakhalin-eyju núna! Við jaðar Yuzhno-Sakhalinsk klifu skíðakláfar upp fjallið fyrir ofan borgina. Þetta lítur út fyrir að vera frábært sleðafæri!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba frá Yangon! Ég sá gylltan konungsbát Karaweik Hall úti á Kandawgyi-vatni á meðan hlý ljósker lýstu upp viðargöngustíginn fyrir neðan."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Róleg hafgola yfir Diego Garcia! Hreindýrin nutu þess að teygja úr sér í rólegheitunum yfir grænbláu kóralrifinu og kókospálmunum sem svignuðu í vindinum."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan frá Galle! Hvíti vitinn efst á gömlum steinveggjum Galle Fort vísaði sleðanum okkar veginn meðfram hlýlegum, leirrauðum þökum við ströndina."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Framhjá fornum risaeðluslóðum og goðsagnakenndu hestalandi til Ashgabat! Við flugum yfir breiðgötur úr hvítum marmara, gyllta gosbrunna og stjörnulaga parísarhjól við Kopet Dag-fjöllin."
-  },
-  "postcard_note_samara": {
-    "message": "Svifum meðfram snævi þakinni Volgu í Samara! Hár, hvítur minnisvarði um Ladya-seglbátinn stóð upplýstur af hlýjum ljósum gegnt frostbitnum Zhiguli-hæðunum."
   },
   "postcard_note_baghdad": {
     "message": "Heiðskír eyðimerkurhiminn yfir Bagdad! Við flugum yfir upplýsta múrsteinsboga og háan klukkuturn Al-Qishla, með pálmagörðum og bjartri brú sem liggur yfir Tígrisfljót."
@@ -609,13 +588,10 @@
     "message": "Ég fann lyktina af ferskum sítrónum berast upp frá klettum Sorrento! Niðri í litlu víkinni Marina Grande tóku pastellituð hús og fiskibátar á móti okkur."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale frá Róm! Við þutum á milli Konstantínusarbogans og stóru steinboganna á hringleikahúsinu. Hreindýrin voru eins og rómverskir keisarar í kvöld!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste frá Vatíkaninu! Við flugum lágt yfir Péturskirkjuna og stóra torgið og sáum hátt jólatréð sem stendur við hliðina á einsteinungnum."
+    "message": "Buon Natale frá Róm! Við svifum rétt yfir glóandi stjörnuseríum og hlýlegum hellulögðum götum, og dásamlegur ilmurinn frá trattoríunum fyrir neðan truflaði næstum allan sleðann!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike frá Ljubljana! Snjór þakti allar þrjár bogabrýrnar sem mynda Þreföldu brúna yfir Ljubljanica-ánni og leiða okkur beint inn á Prešeren-torgið."
+    "message": "Vesele praznike frá Ljubljana! Snjór þakti frægu grænu drekana á Drekabrúnni, rétt hjá hlýjum glóandi ljósastaurum og glitrandi jólatré í gamla bænum."
   },
   "postcard_note_lucerne": {
     "message": "Ferskt svissneskt loft í Lucerne! Með snævi þakið Pilatus-fjall að baki flugum við beint yfir upplýsta Chapel-viðarbrúna og átthyrnda vatnsturninn við Reuss-ána."
@@ -651,7 +627,7 @@
     "message": "Flaug rétt í þessu niður snævi þakta Victoria Row í Charlottetown! Múrsteinsverslanir, upplýstur bogagangurinn og bjart jólatréð gerðu þessa litlu eyjargötu svo aðlaðandi."
   },
   "postcard_note_dartmouth": {
-    "message": "Halló frá Dartmouth í Nova Scotia! Hreindýrin reyndu að keppa við hafnarferjuna undir grænu Macdonald-brúnni. Sleðinn okkar vann og skipstjórinn veifaði okkur!"
+    "message": "Ahoy og gleðileg jól frá Dartmouth! Litríku fiskikofarnir við Fisherman's Cove ljómuðu yfir ískaldri höfninni á meðan lítill ljósaskreyttur fiskibátur vaggaði við bryggjuna!"
   },
   "postcard_note_st_john": {
     "message": "Tónlist í snjókomunni yfir King's Square í Saint John! Við gengum í hringi í kringum tveggja hæða hljómsveitarpallinn með litla koparkornettinu á toppnum, sem er staðsettur á milli vetrartrjáa og grænna ljósastaura í laginu eins og tré."
@@ -669,7 +645,7 @@
     "message": "Breið bros yfir Eola-vatni í Orlando! Við flugum fram hjá litríka gosbrunninum, risastóru jólatré við vatnið og hvítum svanabátum með litlar, rauðar húfur, alveg eins og mína!"
   },
   "postcard_note_atlanta": {
-    "message": "Nú skil ég hvers vegna Atlanta er kölluð borgin í skóginum! Það er svo grænt þarna niðri, jafnvel á nóttunni. Við flugum yfir glerhvelfinguna í Piedmont Park áður en við héldum í átt að miðbænum."
+    "message": "Nú skil ég hvers vegna fólk kallar Atlanta borgina í skóginum! Gott að hreindýrin mín eru snillingar í að sveigja fram hjá trjátoppum – við þutum yfir Piedmont Park og stoppuðum næstum við notalega skálann á brúnni í kakópásu!"
   },
   "postcard_note_raleigh": {
     "message": "Ó, hreindýrinu fannst Pullen Park í Raleigh æðislegur! Það er lítil jólastjarna þar niðri og þau vildu stoppa til að fara í hringekjuna. Kannski á næsta ári, strákar!"
@@ -696,16 +672,16 @@
     "message": "Halló frá Detroit! Jólatréð í Campus Martius Park er risastórt og skautasvellið leit svo skemmtilega út að ég skipti næstum því á stígvélunum mínum og skautum. Aftur í sendingarnar!"
   },
   "postcard_note_columbus": {
-    "message": "Hvílíkar móttökur í Columbus! Stórar glóandi kúlur liggja meðfram Scioto Mile og brúarboginn skín yfir ána. Gerði okkur mjög auðvelt að rata!"
+    "message": "Þvílíkar bjartar hátíðarmóttökur í Columbus! Art Deco-turninn LeVeque og bogar Broad Street-brúarinnar ljómuðu rauðir og grænir yfir Scioto-ánni á meðan ljósaskreytt tré glitruðu við snævi þakta Scioto Mile!"
   },
   "postcard_note_indianapolis": {
-    "message": "Mér er kalt á tánum yfir Indianapolis! Við fórum yfir White River um Washington Street-brúna og sáum hvolfþak Statehouse fram undan. Tími fyrir heitt kakó!"
+    "message": "Ho ho ho frá snævi þaktri Indianapolis! Þeir klæddu allt minnismerkið í miðbænum í risavaxnar ljósaseríur og breyttu því í risajólatré—við sáum Monument Circle langar leiðir!"
   },
   "postcard_note_santa_claus": {
     "message": "Hó hó hó frá mínum eigin bæ, Santa Claus í Indiana! Hreindýrin heimta alltaf einn aukahring yfir ævintýralegu hátíðarhöllinni í bænum. Ég get ekki láð þeim það!"
   },
   "postcard_note_louisville": {
-    "message": "Tút-tút frá Louisville! Fljótabáturinn Belle of Louisville er skreyttur krönsum í kvöld og Big Four-brúin er lýst upp í rauðum og grænum litum í tilefni jólanna."
+    "message": "Tútt-tútt frá Louisville! Ég veifaði duglega til hjólagufuskipsins Belle of Louisville sem sigldi fyrir neðan okkur og hreindýrin dönsuðu næstum því þegar Big Four-brúin lýstist upp í rauðu og grænu!"
   },
   "postcard_note_st_louis": {
     "message": "Komst til St. Louis! Hreindýrin grátbáðu um að fá að fljúga í gegnum Gateway Arch, svo við flugum einn hring í kringum hann. Engar áhyggjur, elskan, ég hélt í hattinn minn!"
@@ -717,7 +693,7 @@
     "message": "Hlý desembernótt í Jackson, Mississippi! Gullörninn á grænni og gylltri hvelfingu þinghússins skein skært við hliðina á rauðum og upplýstum jóla-klukkuturni í miðbænum. Allir sokkar eru fullir!"
   },
   "postcard_note_milwaukee": {
-    "message": "Líttu niður við Michigan-vatn í Milwaukee! Listasafnið lítur út fyrir að vera með risastóra hvíta vængi. Hreindýrið hélt að það gæti tekið á rás og hlaupið við hliðina á okkur!"
+    "message": "Hó hó hó frá snæviþöktu Milwaukee! Hái klukkuturninn á gamla ráðhúsinu sló einmitt þegar við þutum yfir snæviþakin þökin í miðbænum—gott að ég er nákvæmlega á áætlun í nótt!"
   },
   "postcard_note_minneapolis": {
     "message": "Klæddu þig vel, það er fimbulkuldi hér í Minneapolis! Við fórum yfir ískalt Mississippi-fljótið, beint yfir Stone Arch-brúna. Nefið á mér er næstum jafn rautt og kápunni minni í kvöld!"
@@ -729,13 +705,13 @@
     "message": "Við höfum lokið við stopp okkar í Lincoln, Nebraska! Við veifuðum til gylltrar hvelfingar Capitol og gægðumst á gömlu gufulestina og rauða vöruvagninn sem lagt var á Haymarket, allt þakið ljósum."
   },
   "postcard_note_lawrence": {
-    "message": "Niðri á Massachusetts Street í Lawrence eru hundruð trjáa vafin rauðum, grænum og hvítum ljósum! Það var eins og að fljúga beint niður hátíðarflugbraut."
+    "message": "Ho ho ho frá snævi þaktri Lawrence! Klukkuturninn í miðbænum ljómaði eins og vetrarkastali beint á móti glitrandi gullnu ljósagöngunum og litríku hátíðartrjánum í South Park!"
   },
   "postcard_note_tulsa": {
     "message": "Kveðja frá miðbæ Tulsa! Háir Art Deco-turnarnir eru lýstir upp í grænum og gylltum litum í kvöld og það er stórt jólatré á torginu fyrir neðan."
   },
   "postcard_note_dallas": {
-    "message": "Allt er virkilega stórt í Dallas! Við flugum yfir risastóran hvítan boga Margaret Hunt Hill-brúarinnar og veifuðum til ljómandi ljósakúlunnar sem gnæfir yfir borginni."
+    "message": "Kveðjur frá Dallas! Allt er svo sannarlega stórt í Texas—glóandi kúlan á Reunion Tower og neonlýstur sjóndeildarhringurinn skein rétt yfir gullnum jólaljósum í trjákrónunum þegar við þutum yfir borgina!"
   },
   "postcard_note_easter_island": {
     "message": "Langt úti á Suður-Kyrrahafi, á Rapa Nui! Ég lyfti hattinum til fimm fornra, útskorinna moai-steina sem stóðu hljóðir á strandpalli sínum undir stjörnunum."
@@ -810,7 +786,7 @@
     "message": "Friðsæl sjón í snævi þakinni Kýótó! Hlý ljósker og nýfallinn snjór prýddu kyrrlátu viðarþökin og upplýstu tjarnargarðana hér fyrir neðan – mig langaði næstum að stoppa fyrir heitan tebolla!"
   },
   "postcard_note_sendai": {
-    "message": "Glitrandi nótt yfir Sendai, borg trjánna! Hundruð upplýstra zelkovatrjáa meðfram snævi þakinni Jozenji-dori-breiðgötunni skyggðu næstum á rautt trýni Rúdólfs rétt undir sleðanum okkar!"
+    "message": "Glitrandi nótt yfir Sendai, borg trjánna! Hundruð upplýstra zelkovatrjáa meðfram snævi þakinni Jozenji-dori-breiðgötunni lýstu upp allan vetrarhimininn rétt undir sleðanum okkar!"
   },
   "postcard_note_hakodate": {
     "message": "Bíddu bara þar til þú sérð Hakodate héðan að ofan! Fyrir neðan sleðann glóir snævi þakið Goryokaku-virkið eins og risastór gullin stjarna rétt undir Hakodate-fjalli. Auðveldasta stoppið á kortinu mínu!"
@@ -822,7 +798,7 @@
     "message": "Annasamt kvöld í Jakarta! Fyrir ofan upplýstu gosbrunnana á Merdeka-torgi glitraði öll borgarmyndin hlýlega í hitabeltisnóttinni. Gott að hreindýrin elska smá golu!"
   },
   "postcard_note_pelambang": {
-    "message": "Hlýjar kveðjur við breiðu Musi-ána í Palembang! Ljósker lýstu upp hefðbundna trébáta og gömlu hvítu virkisveggina við árbakkann. Rúdólf hætti ekki að kíkja niður á gárurnar!"
+    "message": "Hlýjar kveðjur við breiðu Musi-ána í Palembang! Ljósker lýstu upp hefðbundna trébáta og gömlu hvítu virkisveggina við árbakkann. Hreindýrin hættu ekki að kíkja niður á gárurnar!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee frá Bangkok! Við svifum yfir ljómandi Chao Phraya-ána rétt fram hjá gamla hvíta Phra Sumen-virkinu á meðan líflegir, ljóskeralýstir árbátar liðu fyrir neðan!"
@@ -912,7 +888,7 @@
     "message": "Saltur sjávarúði yfir Douglas-flóa á Mön! Við þutum fram hjá gamla steinbyggða Tower of Refuge á Conister-kletti í átt að litríku, upplýstu strandgötunni."
   },
   "postcard_note_akureyri": {
-    "message": "Norðurljósin dönsuðu beint yfir Akureyri! Við flugum yfir litrík, snævi þakin timburhús og vegfyllinguna yfir fjörðinn undir flötum fjöllum Íslands. Hér er svo notalegt!"
+    "message": "Gleðileg jól frá snævi þaktri Akureyri! Græn norðurljós dönsuðu yfir firðinum á meðan frægu rauðu hjartalaga umferðarljósin í bænum minntu okkur á að hægja á og njóta útsýnisins!"
   },
   "postcard_note_georgetown": {
     "message": "Ahój við ströndina í Georgetown! Rauð- og hvítröndótti vitinn og hvítu verandirnar með hlerunum við sjóvarnargarð Atlantshafsins gerðu okkur auðvelt fyrir að rata."
@@ -930,7 +906,7 @@
     "message": "Best að kappklæða sig yfir Labrador City! Við fylgdum ljóskeralýstum skíðabrautum við frosið Little Wabush-vatn undir grænum norðurljósum og snjóþungum grenitrjám."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches frá Caracas! Hátt yfir dalnum svifum við rétt fram hjá gróskumiklum, grænum hlíðum Cerro El Ávila og horfðum niður yfir glitrandi haf borgarljósa!"
+    "message": "¡Feliz Navidad frá Caracas! Undir Cerro El Ávila er ljósaskreytt torg Plaza Altamira tilbúið fyrir jólahjólaskautana—hreindýrin máttu næstum skautana sem biðu við bekkina!"
   },
   "postcard_note_guayaquil": {
     "message": "Hlý hátíðargleði í Guayaquil! Meðfram líflegu göngugötunni Malecón við árbakkann glitraði risastóra upplýsta parísarhjólið rétt við litríku húsin sem klifra upp hlíðar Cerro Santa Ana!"
@@ -993,7 +969,7 @@
     "message": "Áfram, strákar, áfram! Við flugum rétt í þessu yfir fræga markbogann úr greni í Nome í Alaska, á meðan græn norðurljós dönsuðu yfir okkur og hafís var á reki úti á sjónum."
   },
   "postcard_note_molokai": {
-    "message": "Aloha frá Molokaʻi! Rúdólf lýsti rauða trýninu sínu á móti háa hvíta vitanum á Kalaupapa-skaga þegar við svifum fram hjá grænu sjávarklettunum."
+    "message": "Aloha frá Molokaʻi! Við veifuðum til baka til háa hvíta vitans á Kalaupapa-skaga þegar við svifum fram hjá grænu sjávarklettunum."
   },
   "postcard_note_hilo": {
     "message": "Aloha frá Hilo, allra síðasta stoppinu okkar! Jafnvel Mauna Kea er með snjó á toppnum í kvöld, rétt bak við rauðu brúna og pálmatrén. Settu ketilinn yfir, elskan, ég er á leiðinni heim!"

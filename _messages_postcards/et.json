@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "Milline majesteetlik vaade Avatša lahele! Liuglesime mööda Kamtšatka lumistest vulkaanidest sädelevate tähtede all."
   },
-  "postcard_note_bikini": {
-    "message": "Vahetasime lumehanged soojade türkiissiniste laguunide vastu! Tähevalgus helkis pehmelt saani all asuval vaiksel korallirahul ja palmidega ääristatud randadel."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe Majurost! Liikudes üle valgusriba, mis kulgeb piki kitsast korallatolli rahuliku laguuni ja laia Vaikse ookeani vahel."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri Tarawalt! Palmilehed sahisevad soojas ekvatoriaalses tuules ja Rudolf veab saani eresiniste korallriffide kohal."
+    "message": "Mauri Tarawalt! Palmilehed sahisevad soojas ekvatoriaalses tuules ja põhjapõdrad veavad saani eresiniste korallriffide kohal."
   },
   "postcard_note_funafuti": {
     "message": "Talofa tillukeselt Funafutilt! Laguun on täna õhtul nii rahulik, et taevatähed näivad hõljuvat otse vee peal."
@@ -93,7 +90,7 @@
     "message": "{city} oli täna õhtul nii rahulik! Hiilisin kõigi kinkidega kikivarvul sisse ja pidin olema nii tasa, et ei julgenud kaameraga klõpsu teha. Ära muretse – järgmise aasta postkaartide nimekirjas on see esikohal!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} oli tõeliselt vahva! Meile meeldis kinke jagades katuste kohal liuelda, aga Rudolf läks nii elevile, et trügis postkaardipildile ette! Järgmisel aastal läheb fotoga paremini!"
+    "message": "{city} oli tõeliselt vahva! Meile meeldis kinke jagades katuste kohal liuelda, aga üks põhjapõtradest läks nii elevile, et trügis postkaardipildile ette! Järgmisel aastal läheb fotoga paremini!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} tuhises rõõmsa hooga mööda! Põhjapõdrad lendasid täiskiirusel, et kõik kingid õigeks ajaks kohale viia, nii et mul polnud hetkegi aega postkaarti saata. Hoian erilise margi järgmiseks aastaks alles!"
@@ -156,10 +153,7 @@
     "message": "Howzit Kaplinnast! Lameda tipuga Laudmägi kerkis suvetähtede all uhkelt punase viktoriaanliku kellatorni, valgustatud vaateratta ja elava sadamakai paatide taga."
   },
   "postcard_note_palermo": {
-    "message": "Suursugune Sitsiilia õhtu Palermos! Teatro Massimo neoklassikalised sambad ja kuppel särasid prožektorite kuldsetes vihkudes ning mere ääres kõrgus Monte Pellegrino kaljune neem."
-  },
-  "postcard_note_venice": {
-    "message": "Liuglesime Veneetsia Suurel kanalil! Laternatega valgustatud gondlid sõelusid Rialto silla valge kivikaare ja värviliste Veneetsia gooti stiilis paleede sillerdavas peegelduses."
+    "message": "Ciao Palermost! Tiirutasime ümber Monte Pellegrino kõrgete kaljude ja lehvitasime palmidega ääristatud sadamas õõtsuvatele kalapaatidele—põhjapõtradele meeldis soe Sitsiilia meretuul!"
   },
   "postcard_note_split": {
     "message": "Spliti palmidega ääristatud Riva promenaadil peegeldusid Diocletianuse palee iidsed valged lubjakiviarkaadid ja Aadria mere äärses sadamas õõtsusid puidust jahid."
@@ -213,7 +207,7 @@
     "message": "Kõrgel Peruu Andides Machu Picchu kohal! Iidsed astmelised inkade kiviterrassid ja Huayna Picchu järsk roheline tipp näisid tähistaeva all maagilised."
   },
   "postcard_note_washington": {
-    "message": "Rahulik talveöö Washingtoni Tidal Basini kohal! Jeffersoni memoriaali valgest marmorist sammaskäik peegeldus siledas vees ääristatuna tuledesärast kirsipuudest."
+    "message": "Tss, täna öösel on Washingtonis Tidal Basini kohal nii vaikne! Võtsin Jeffersoni memoriaalist möödudes saanil hoo maha, et põhjapõdrad saaksid säravate kirsipuude kõrval oma peegelpilti piiluda."
   },
   "postcard_note_asbury_park": {
     "message": "Asbury Park ja lumine Jersey Shore! Vanamoelised keralambid valgustasid puidust laudteed, mis viib Atlandi ookeani äärse vaskkatusega Convention Halli kultuurikeskuse juurde."
@@ -225,7 +219,7 @@
     "message": "Laintemäng Newporti lumisel Cliff Walkil Rhode Islandil! Kõrgel ookeaniäärsel kaljul särasid The Breakersi häärberi suursugused paekivikaared soojas kuldses valguses."
   },
   "postcard_note_boston": {
-    "message": "Õdus pühadeaeg Bostonis! Acorn Streeti lumised munakivid helkisid Beacon Hilli malmpostidega gaasilampide, punasest tellisest ridaelamute ja pidulike uksepärgade taustal."
+    "message": "Milline hubane lumine öö Bostonis! Märkasin State House'i säravat kuldset kuplit juba kaugelt ning see suur jõulupuu maja ees pakkus saanile Beacon Hillil kõige soojema vastuvõtu."
   },
   "postcard_note_burlington": {
     "message": "Puhas Vermonti talv Burlingtoni lähedal! Klassikaline punane puidust kaetud sild helendas soojas laternavalguses külmunud oja kohal lumiste Green Mountainsi mägede all."
@@ -246,7 +240,7 @@
     "message": "Külm öö Kingstonis, kus Ontario järv kohtub St. Lawrence'i jõega! Ajaloolise Murney Toweri ümarad paekivimüürid särasid lumisel künkal jäise järve kaldal."
   },
   "postcard_note_roswell": {
-    "message": "Kas me oleme täna ainsad, kes Roswelli kohal lendavad? Põhjapõder itsitas allpool asuva lendava taldriku kujulise hoone ja roheliste tulnukasilmsete tänavalampide üle. Parem mitte seisma jääda!"
+    "message": "Kas oleme täna öösel ainsad, kes Roswelli kohal lendavad? Kergitasime mütsi Main Streeti roheliselt helendavate tulnuka-tänavalampide ja neoonplaneetidega akende ees—isegi põhjapõdrad pilgutasid neile rõõmsalt silma!"
   },
   "postcard_note_seattle": {
     "message": "Unetu ja särav öö Seattle'is! Helendav taldrikukujulise tipuga torn, graatsilised valged kaared ning rohevalge praam särasid üle Elliotti lahe."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Muidugi pidime külastama Jõulusaart! Erkpunased krabid sibasid mööda laternatega valgustatud rada Flying Fish Cove'i kohal."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Soojad tervitused Ho Chi Minhist! Laskusime tuulise Saigoni jõe kalda kohal madalale, et imetleda kauni vormiga lootosekujulist torni ja selle kõrgel öise silueti kohal helendavat kopteriplatsi."
-  },
   "postcard_note_lhasa": {
     "message": "Kõrgel tähistaevas Himaalajas Lhasa kohal! Potala palee kaldus valged ja punased seinad kõrgusid lumega kaetud Potala väljaku ja kaugete mäetippude kohal."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam Bishkekist! Lendasime üle lumise Ala-Too väljaku, kus valgustatud Manase monument ja valgest marmorist muuseum asusid kõrguvate Kõrgõzstani Ala-Too tippude all."
   },
   "postcard_note_dushanbe": {
     "message": "Salom Dušanbest! Lendasime mööda Navruzi palee suurest sammastega rotundist ja laiast ribilisest türkiissinisest kuplist, mis säras järveäärsete lehtlate ja lumiste Hissari mägede kõrval!"
@@ -330,10 +318,7 @@
     "message": "Adaab Islamabadist! Roheliste Margalla mägede jalamil asuvast graniidist õielehtedega Pakistani monumendilt avanes vaade rahulikule Rawali järvele."
   },
   "postcard_note_samarkand": {
-    "message": "Salom Samarkandist! Registani väljaku türkiissinised mosaiikkuplid ja kõrguvad plaaditud kaared sätendasid vana Siiditee ääres nagu kalliskivid. Isegi Rudolf peatus hetkeks, et seda imetleda!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba Abu Dhabist! Mitte ühtegi lumehelvest silmapiiril – ainult soe meretuul lahelt, uhked kuldsed kuplid ja kõrged sinised klaastornid kaldapealsel. Põhjapõdrad nautisid puhkust lumest!"
+    "message": "Salom Samarkandist! Registani väljaku türkiissinised mosaiikkuplid ja kõrguvad plaaditud kaared sätendasid vana Siiditee ääres nagu kalliskivid. Isegi põhjapõdrad peatusid hetkeks, et seda imetleda!"
   },
   "postcard_note_saint-denis": {
     "message": "Tervitused Saint-Denis'st! Pastelsed kreooli verandad piki palmidega ääristatud Barachois' rannajoont särasid soojalt La Montagne'i järskude vulkaaniliste kaljude all India ookeani ääres!"
@@ -381,7 +366,7 @@
     "message": "Vaadates üle oru Mishkenot Sha'ananimi valgest kivist Montefiore tuuleveski ja punaste katustega majakeste poole, särasid öös tsitadelli iidsed kuldsed lubjakivist vallid ja kandilised tornid!"
   },
   "postcard_note_alexandria": {
-    "message": "Milline vaade Alexandria idasadamale! Bibliotheca Alexandrina helendav kaldus ketas ja Qaitbay kuldne tsitadell särasid üle lahe, õõtsuvate puidust kalapaatide kohal."
+    "message": "Milline vaade Aleksandria idasadamas! Qaitbay tsitadelli kuldsed kivimüürid särasid neemetipul õõtsuvate puidust kalapaatide taga."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún Lagosest! Pühademeeleolu täitis õhu, kui meie saan liugles üle Ikoyit ja Lekkit ühendava Lekki-Ikoyi Link Bridge'i kuldsete trosside Victoria saare särava silueti poole."
@@ -423,7 +408,7 @@
     "message": "Boa noite Lissabonist! Belemi torni nikerdatud lubjakivist rõdud ja vahitornid särasid Taguse jõe kaldal soojas kuldses valguses, taamal paistis 25. aprilli sild."
   },
   "postcard_note_bilbao": {
-    "message": "Häid pühi Bilbaost! Piki Nervióni jõge tuhisesime La Salve silla julgest punasest väravakaarest ja kaldapealsel säravatest titaanist kaarjoontest mööda."
+    "message": "Häid pühi Bilbaost! Piki Nervióni jõge liuglesime mööda Teatro Arriaga säravatest võlvidest ja vanalinna vilkuvatest jõulutuledest."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen Walesist! Swansea lahe tipus asuv valgeks lubjatud kaheksanurkne Mumblesi tuletorn ja viktoriaanlik kai juhatasid meie saani lookleva promenaadi kohal."
@@ -444,7 +429,7 @@
     "message": "Patagoonia serval Punta Arenases! Värvilised plekk-katusega majad mäenõlval ja vana Loreto kai kulunud puidust vaiad särasid tähistaeva all Magalhaesi väina ääres."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches Buenos Airesest! Puerto Madero telliskividest dokkide ääres kõrgus Puente de la Mujeri elegantne valge mast, mis oli graatsiliselt kaldu üle rahuliku sadamavee."
+    "message": "¡Feliz Navidad Buenos Airesest! Lendasime üle Rahvuskongressi särava türkiissinise kupli, kui suvine ilutulestik ja lillad jakarandad valgustasid Plaza del Congresot!"
   },
   "postcard_note_cordoba": {
     "message": "Córdoba Parque Sarmiento säras täna õhtul eredalt! Faro del Bicentenario kõrgus hiiglasliku sädeleva pühadepuuna jakarandade, valge kaarsilla ja rahuliku laguuni kõrval."
@@ -474,7 +459,7 @@
     "message": "New Orleansi Prantsuse kvartalist kostus džässi ja pühademeeleolu! Sõnajalgade ja gaasilampidega kaunistatud sepistatud pitsilised rõdud särasid, kui vanaaegne tramm mööda sõitis."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, Tuulte Linna nimi pole tõesti nali! Vuhisesime madalalt üle jäise Chicago jõe sildade, samal ajal kui hoidsin kahe käega mütsist kinni. Hea, et Rudolf tuult ei pelga!"
+    "message": "Brrr, Tuulte Linna nimi pole tõesti nali! Vuhisesime madalalt üle jäise Chicago jõe sildade, samal ajal kui hoidsin kahe käega mütsist kinni. Hea, et põhjapõdrad tuult ei pelga!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad Monterreyst! Soojad promenaadilambid heitsid valgust piki looklevat Paseo Santa Lucia kanalit, kui lendasime üle Parque Fundidora ajaloolise tellistest kõrgahju ning taamal kõrgus Cerro de la Silla."
@@ -495,10 +480,10 @@
     "message": "Karge Kaljumäestiku öö Colorado Springsi kohal! Garden of the Godsi lumega kaetud punased liivakivikaljud särasid majesteetliku Pikes Peaki ees soojalt."
   },
   "postcard_note_boulder": {
-    "message": "Karge mägiõhk Colorado osariigis Boulderis! Pühadevalgustid kaunistasid ajaloolise Chautauqua Dining Halli puidust verandat, mis asus otse lumiste Flatironsi mägede all."
+    "message": "Häid pühi lumisest Boulderist! Chautauqua pargist nägime seda hiiglaslikku säravat tähte Flagstaffi mäel kohe Flatironsi kõrval—milline imeline majakas saanile!"
   },
   "postcard_note_phoenix": {
-    "message": "Phoenixis Arizonas tervitasid meid soojad kõrbetuuled! Kuldsed paberist valgustid ja kõrged saguaro kaktused helendasid piki aiateid punaste kaljudega Papago pargi kõrval."
+    "message": "Soojad kõrbe-tervitused Phoenixist! Ainult Arizonas laotakse tuhat sädelevat valget veerpõõsast palmide alla hiiglaslikuks jõulupuuks—isegi põhjapõdrad ei suutnud naeru pidada!"
   },
   "postcard_note_tucson": {
     "message": "Tähevaatlus Sonora kõrbes Tucsonis! Hiiglaslikud mitmeharulised saguaro-kaktused seisid kõrgel kivistel nõlvadel, mille kohal mäeharjal kõrgusid helendavad valged teleskoobikuplid."
@@ -507,22 +492,22 @@
     "message": "Tere Los Angelesest! Lehvitasin palmidega kaetud küngastel asuvale suurele rohelise kupliga observatooriumile – loodan, et keegi meid teleskoobiga ei märganud! Linnatuled ulatuvad seal all lõpmatusse."
   },
   "postcard_note_las_vegas": {
-    "message": "Milline pimestav etendus Las Vegases! Kuldselt valgustatud tantsivad purskkaevud kerkisid laguunist haldjavalgustusega kõrbepalmide ja helendava vaateratta kõrval."
+    "message": "Milline särav vastuvõtt Las Vegases! Helendav vanaaegne neoonsilt sädeles kõrbetähtede ja valguskettidega palmide all – isegi põhjapõdrad tahtsid kiire pildi teha!"
   },
   "postcard_note_yosemite": {
     "message": "Milline hingemattev vaade Yosemite'i orule! Kuuvalguses El Capitan, lumine Half Dome ja hõbedane Bridalveil Fall kõrgusid helendava majakese ja Mercedi jõe kohal."
   },
   "postcard_note_san_francisco": {
-    "message": "Täna on San Franciscos Golden Gate'i kohal selge taevas! Lendasime tumeda lahe kohal üle Golden Gate'i silla Alcatrazi saare, Coit Toweri ja särava linnasilueti poole."
+    "message": "Täna öösel pole San Franciscos üldse udu — küll meil vedas! Põhjapõtradele meeldis nii väga otse üle Golden Gate'i silla liuelda ja see ere Alcatrazi tuletorn näitas meile suurepäraselt teed Coit Toweri poole!"
   },
   "postcard_note_redding": {
-    "message": "Pühadetervitused Reddingist Sacramento jõe kohalt! Sundial Bridge'i elegantne valge konsooltorn ja türkiissinine klaasist sild helendasid lumise Mount Shasta jalamil."
+    "message": "Pühadetervitused Reddingist! Põhjapõdrad jäid peaaegu õhus seisma, et vaadata, kuidas väike pühadetramm lumise Mount Shasta all säravate jõekalda tulede vahel lookleb!"
   },
   "postcard_note_portland": {
-    "message": "Vaade West Hillsist Portlandis, Oregonis! Jaapani aia kuusilla laternad ja St. Johnsi silla rohelised kaared särasid Mount Hoodi all."
+    "message": "Häid pühi Portlandist Oregonis! Iga muinasjutuline Tudori-stiilis majake Peacock Lane'il peegeldus vihmamärjal tänaval kõrgete nulgude all—tundus, nagu lendaksime mööda pulgakommide lennurada!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha Lihuest Kauail! Rudolf võttis hoo täitsa maha, et vaadata, kuidas Wailua kaksikjoad palmide keskel džunglitiiki pahisevad. Pärast seda ringi kuluks küll väike rannauinak ära!"
+    "message": "Aloha Lihuest Kauail! Põhjapõdrad võtsid hoo täitsa maha, et vaadata, kuidas Wailua kaksikjoad palmide keskel džunglitiiki pahisevad. Pärast seda ringi kuluks küll väike rannauinak ära!"
   },
   "postcard_note_wellington": {
     "message": "Wellingtonis pole täna õhtul isegi tuuline! Põhjapõder võistles väikese punase köisraudteevaguniga, mis ronis sadama kohal kõrguvatel rohelistel mägedel. Võitsime napilt!"
@@ -531,7 +516,7 @@
     "message": "Antarktikas on tunne nagu kodus! Jätsime McMurdo jaama soojad pühademaiused, samal ajal kui põhjapõder vaatas hiiglaslikke jäämägesid."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir Nouméast! Tjibaou kultuurikeskuse kõrged puidust paviljonid nägid välja nagu hiiglaslikud kootud laternad. Isegi põhjapõder kallutas pead!"
+    "message": "Bonsoir Nouméast! Place des Cocotiers säras kookospalmide all, tulukesed helkimas vana muusikapaviljoni ümber ja väljakul seisis hiiglaslik jõulupuu!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Nüüd lendame üle lumise Sahhalini saare! Otse Južno-Sahhalinski serval tõusid suusatõstukid mäest üles linnakvartalite kohale. Näib, et siin saab hästi kelgutada!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba Yangonist! Märkasin Kandawgyi järvel Karaweik Halli kuldset kuninglikku praami, samal ajal kui soojad laternad valgustasid puidust laudteed."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Vaikne ookeanituul Diego Garcias! Põhjapõder nautis rahulikku sirutust üle türkiissinise korallilaguuni ja õõtsuvate kookospalmide."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan Gallest! Galle'i kindluse vanade kivimüüride kohal asuv valge tuletorn juhatas meie saani mööda rannikuäärseid sooje terrakotakatuseid."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Mööda iidsetest dinosauruste radadest ja legendaarsest hobuste maast Ašgabati! Lendasime üle valgest marmorist puiesteede, kuldsete purskkaevude ja tähekujulise vaateratta Kopet Dagi mägede kõrval."
-  },
-  "postcard_note_samara": {
-    "message": "Lendasime just üle lumise Volga jõe Samaras! Kõrge valge Ladja purjekamonument seisis soojade laternate valguses ning selle vastas kumasid härmas Žiguli mäed."
   },
   "postcard_note_baghdad": {
     "message": "Bagdadi kohal oli selge kõrbetaevas! Lendasime üle Al-Qishla valgustatud telliskivikaarte ja kõrge kellatorni, kus olid palmiaiad ja Tigrise jõge ületav särav sild."
@@ -609,13 +588,10 @@
     "message": "Tundsin Sorrento kaljudelt tõusvat värskete sidrunite lõhna! Marina Grande väikeses lahesopis tervitasid meid pastelsed majad ja kalapaadid."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale Roomast! Sööstsime otse Constantinuse triumfikaare ja Colosseumi suurte kivikaarte vahelt läbi. Põhjapõdrad tundsid end täna nagu Rooma keisrid!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste Vatikanist! Lendasime rahulikult üle Püha Peetri basiilika ja suure väljaku, märgates kõrget jõulupuud, mis seisis otse obeliski kõrval."
+    "message": "Buon Natale Roomast! Liuglesime otse säravate tähevanikute ja hubaste munakivitänavate kohal ning trattoriatest tõusvad soojad aroomid oleksid peaaegu kogu saani tähelepanu hajutanud!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike Ljubljanast! Lumi kattis Ljubljanica jõe kohal asuva Kolmiksilla kõiki kolme kaarjat kivist ületusteed, mis viisid meid otse Prešereni väljakule."
+    "message": "Vesele praznike Ljubljanast! Lumi kattis Draakonisillal valvavaid kuulsaid rohelisi draakoneid, kohe soojalt säravate laternate ja vanalinna sädeleva jõulupuu kõrval."
   },
   "postcard_note_lucerne": {
     "message": "Karge Šveitsi õhk Luzernis! Kui lumine Pilatuse mägi jäi selja taha, lendasime otse üle valgustatud puidust Kapellsillast ja kaheksanurksest veetornist Reussi jõel."
@@ -651,7 +627,7 @@
     "message": "Lendasime just üle lumise Victoria Row Charlottetownis! Telliskivist poefassaadid, valgustatud võlvkäik ja särav jõulupuu muutsid selle väikese saare tänava nii kutsuvaks."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahhoi Dartmouthist, Nova Scotiast! Põhjapõder üritas rohelise Macdonaldi silla all oleva sadamapraamiga võidu joosta. Meie saan võitis ja kapten lehvitas meile!"
+    "message": "Ahoi ja häid jõule Dartmouthist! Fisherman's Cove'i erksavärvilised kalurionnid särasid jäise sadama kohal, samal ajal kui tilluke tulukestega kalapaat kiikus kai ääres!"
   },
   "postcard_note_st_john": {
     "message": "Muusika lumises õhus Saint Johni King's Square'il! Tegime tiiru ümber kahekorruselise laululava, mille tipus oli väike messingist kornet, mis oli peidetud talviste puude ja roheliste puukujuliste tänavalaternate vahele."
@@ -669,7 +645,7 @@
     "message": "Suured naeratused Eola järve kohalt Orlandos! Lendasime mööda värvilisest purskkaevust, hiiglaslikust järveäärsest jõulupuust ja valgetest luigepaatidest, mis kandsid selliseid pisikesi punaseid mütse nagu minu oma!"
   },
   "postcard_note_atlanta": {
-    "message": "Nüüd ma saan aru, miks Atlantat nimetatakse metsalinnaks! Isegi öösel on seal all nii roheline. Lendasime üle Piedmont Parki klaaskupli, enne kui suundusime kesklinna poole."
+    "message": "Nüüd saan aru, miks Atlantat kutsutakse linnaks metsa sees! Hea, et mu põhjapõdrad on puulatvade vahel põiklemise meistrid — vuhisesime üle Piedmont Parki ja peaaegu peatusime sel hubasel sillapaviljonil kakaopausiks!"
   },
   "postcard_note_raleigh": {
     "message": "Põhjapõtradele meeldis väga Raleigh's asuv Pulleni park! Seal all on väike jõulurong ja nad tahtsid karussellisõiduks peatuda. Võib-olla järgmisel aastal, poisid!"
@@ -696,16 +672,16 @@
     "message": "Tervitused Detroitist! Campus Martius Parki jõulupuu on tohutu ja liuväli nägi nii lõbus välja, et oleksin peaaegu oma saapad uiskude vastu vahetanud. Tagasi kinkide kohaletoimetamise juurde!"
   },
   "postcard_note_columbus": {
-    "message": "Nii soe vastuvõtt Columbuses! Scioto Mile'i ääristasid suured helendavad gloobused ja silla kaar säras otse jõe kohal. Tänu sellele oli väga lihtne õiget teed leida!"
+    "message": "Milline särav pühadetervitus Columbuses! Art déco stiilis LeVeque'i torn ja Broad Streeti silla kaared kumasid Scioto jõe kohal punaselt ja roheliselt, samal ajal kui tulukestega puud sädelesid lumisel Scioto Mile'il!"
   },
   "postcard_note_indianapolis": {
-    "message": "Indianapolise kohal hakkasid mu varbad külmetama! Ületasime White Riveri jõe Washington Streeti silla kaudu ja märkasime ees Statehouse'i kuplit. Aeg sooja kakao jaoks!"
+    "message": "Ho-ho-ho lumisest Indianapolisest! Kogu kesklinna monument mähiti hiiglaslikesse valguskettidesse, muutes selle tohutuks jõulupuuks—märkasime Monument Circle'it juba kaugelt!"
   },
   "postcard_note_santa_claus": {
     "message": "Hoo-hoo-hoo minu enda linnast Santa Clausist Indianas! Põhjapõdrad nõuavad alati lisatiiru linna muinasjutulise pühadelossi kohal. Ega ma saa neile seda pahaks panna!"
   },
   "postcard_note_louisville": {
-    "message": "Tuut-tuut Louisville'ist! Belle of Louisville'i jõelaev on täna õhtul pärgadega kaunistatud ja Big Four Bridge on jõulude puhul punaselt ja roheliselt valgustatud."
+    "message": "Tuut-tuut Louisville'ist! Lehvitasin hoogsalt meie all liuglevale Belle of Louisville'i aurikule ja põhjapõdrad hakkasid lausa tantsima, kui Big Four Bridge punaselt ja roheliselt särama lõi!"
   },
   "postcard_note_st_louis": {
     "message": "Jõudsime St. Louisi! Põhjapõder palus lennata otse läbi Gateway Archi, nii et tegime selle ümber ühe kiire ringi. Kallis, ära muretse – ma hoidsin oma mütsist kinni!"
@@ -717,7 +693,7 @@
     "message": "Soe detsembriöö Jacksonis, Mississippis! Rohelise-kuldse Kapitooliumi kupli kuldne kotkas säras otse kesklinna helendava punase jõulukellatorni kõrval. Iga sokk sai täidetud!"
   },
   "postcard_note_milwaukee": {
-    "message": "Vaadake alla Michigani järve äärde Milwaukees! Kunstimuuseum näeb välja, nagu sel oleksid hiiglaslikud valged tiivad. Põhjapõder arvas, et see võib õhku tõusta ja lennata otse meie kõrval!"
+    "message": "Ho-ho-ho lumisest Milwaukeest! Ajaloolise raekoja kõrge kellatorn lõi just siis, kui kihutasime üle lumiste kesklinna katuste—hea, et olen täna öösel täpselt graafikus!"
   },
   "postcard_note_minneapolis": {
     "message": "Pange soojalt riidesse, Minneapolises on praegu külm! Ületasime jäise Mississippi otse üle Stone Arch Bridge'i. Mu nina on täna peaaegu sama punane kui mu mantel!"
@@ -729,13 +705,13 @@
     "message": "Meie peatused Lincolnis, Nebraskas on lõppenud! Lehvitasime kuldsele Kapitooliumi kuplile ja piilusime Haymarketis seisvat vana auruvedurit ja punast kaubavagunit, mis olid kõik tuledega kaetud."
   },
   "postcard_note_lawrence": {
-    "message": "Lawrence'is Massachusetts Streetil on sadu puid mähitud punastesse, rohelistesse ja valgetesse tuledesse! See oli nagu lendamine otse pühade lennurajale."
+    "message": "Ho-ho-ho lumisest Lawrence'ist! Kesklinna kellatorn kumas nagu talveloss otse South Parki särava kuldse valgustunneli ja värviliste pühadepuude vastas!"
   },
   "postcard_note_tulsa": {
     "message": "Tervitused Tulsa kesklinnast! Kõrged Art Deco tornid on täna õhtul valgustatud roheliselt ja kuldselt ning all väljakul on suur jõulupuu."
   },
   "postcard_note_dallas": {
-    "message": "Dallases on tõesti kõik suur! Lendasime üle Margaret Hunt Hilli silla hiiglasliku valge kaare ja lehvitasime silueti kohale kerkivale helendavale geodeetilisele kerale."
+    "message": "Tervitused Dallasest! Texases on tõesti kõik suur—Reunion Toweri helendav kera ja neoonvalguses siluett särasid otse kuldsete tuledega puulatvade kohal, kui me üle linna vuhisesime!"
   },
   "postcard_note_easter_island": {
     "message": "Vaikse ookeani lõunaosas asuval Rapa Nuil! Kergitasin kaabut viiele iidsele kivist moaile, kes seisid vaikselt rannikuplatvormil tähtede all."
@@ -810,7 +786,7 @@
     "message": "Milline rahulik vaatepilt lumises Kyotos! Soojad laternad valgustasid ja värske lumi kattis vaikseid puukatuseid ning helendavaid tiigiaedu – tekkis lausa tahtmine tassikeseks kuumaks teeks peatuda!"
   },
   "postcard_note_sendai": {
-    "message": "Särav öö puude linna Sendai kohal! Sajad otse meie saani all helendavad tselkvapuud lumisel Jozenji-dori puiesteel jätsid peaaegu Rudolfi punase nina varju!"
+    "message": "Särav öö puude linna Sendai kohal! Sajad helendavad tselkvapuud lumisel Jozenji-dori puiesteel valgustasid otse meie saani all kogu talvise taeva!"
   },
   "postcard_note_hakodate": {
     "message": "Oota vaid, kuni sa Hakodatet siit ülevalt näed! Meie saani all särab lumine Goryokaku kindlus Hakodate mäe jalamil nagu hiiglaslik kuldtäht. Lihtsaim peatus minu kaardil!"
@@ -822,7 +798,7 @@
     "message": "Tegus õhtu Jakartas! Merdeka väljaku helendavate purskkaevude kohal sädeles kogu linna siluett soojas troopilises ööõhus. Hea, et põhjapõdrad tuuleiile armastavad!"
   },
   "postcard_note_pelambang": {
-    "message": "Soojad tervitused laia Musi jõe äärest Palembangist! Helendavad laternad valgustasid traditsioonilisi puust jõepaate ja vana valge kindluse müüre veepiiril. Rudolf muudkui piilus virvendust!"
+    "message": "Soojad tervitused laia Musi jõe äärest Palembangist! Helendavad laternad valgustasid traditsioonilisi puust jõepaate ja vana valge kindluse müüre veepiiril. Põhjapõdrad muudkui piilusid virvendust!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee Bangkokist! Liuglesime üle särava Chao Phraya jõe otse vanast valgest Phra Sumeni kindlusest mööda, samal ajal kui all triivisid laternatega jõepaadid!"
@@ -912,7 +888,7 @@
     "message": "Soolased merepritsmed Mani saare Douglase lahe kohal! Vuhisesime Conisteri kaljul seisvast vanast kivist Tower of Refuge'ist mööda värvikalt särava rannapromenaadi poole."
   },
   "postcard_note_akureyri": {
-    "message": "Virmalised tantsisid otse Akureyri kohal! Lendasime üle värviliste lumiste puumajade ja fjorditammi Islandi lameda tipuga mägede all. Siin on nii hubane!"
+    "message": "Gleðileg jól lumisest Akureyrist! Rohelised virmalised tantsisid fjordi kohal, samal ajal kui linna kuulsad punase südamega valgusfoorid palusid meil hoogu maha võtta ja vaadet nautida!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoi Georgetowni rannikult! Puna-valgetriibuline tuletorn ja Atlandi meretammi äärsed valgete luukidega verandad aitasid meil hõlpsalt teed leida."
@@ -930,7 +906,7 @@
     "message": "Pane Labrador City kohal soojalt riidesse! Lendasime piki laternatega valgustatud suusaradu jäätunud Little Wabushi järve ääres roheliste virmaliste ja lumest raskete kuuskede all."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches Caracasest! Kõrgel oru kohal liuglesime Cerro El Ávila lopsakatest rohelistest nõlvadest napilt mööda, vaadates alla säravale linnatulede merele!"
+    "message": "¡Feliz Navidad Caracasest! Cerro El Ávila jalamil on Plaza Altamira tulukestega promenaad jõuluaegseks rulluisutamiseks valmis—põhjapõdrad proovisid peaaegu pinkide kõrval ootavaid rulluiske!"
   },
   "postcard_note_guayaquil": {
     "message": "Soe pühademeeleolu Guayaquilis! Elaval jõeäärsel Malecónil sädeles hiiglaslik helendav vaateratas otse Cerro Santa Ana nõlvale ronivate värviliste majade kõrval!"
@@ -993,7 +969,7 @@
     "message": "Edasi, poisid, edasi! Lendasime just üle kuulsa kuusest finišikaare Nome'is Alaskal, pea kohal tantsisid rohelised virmalised ja merel triivis jää."
   },
   "postcard_note_molokai": {
-    "message": "Aloha Molokaʻilt! Rudolf vilgutas oma punase ninaga vastu Kalaupapa poolsaare kõrgele valgele tuletornile, kui rohelistest merekaljudest mööda tuhisesime."
+    "message": "Aloha Molokaʻilt! Lehvitasime vastu Kalaupapa poolsaare kõrgele valgele tuletornile, kui rohelistest merekaljudest mööda tuhisesime."
   },
   "postcard_note_hilo": {
     "message": "Aloha Hilost, meie päris viimasest peatusest! Isegi Mauna Kea tipus on täna õhtul lumi, otse punase silla ja palmipuude taga. Pane kann tulele, kallis, ma tulen koju!"

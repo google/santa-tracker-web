@@ -306,20 +306,26 @@ export const ELVES = [
 
 export const PROPS = {
   sleigh: { w: 125.9, h: 103, file: 'img/sleigh-empty.svg' },
-  rudolph: { w: 260.65, h: 365.5, file: 'img/rudolph.svg' },
+  reindeer: { w: 260.65, h: 365.5, file: 'img/reindeer.svg' },
   snowball: { w: 128, h: 128, file: 'img/snowball.svg' },
   padlock: { w: 24, h: 24, file: 'img/padlock.svg' },
+  guideArrow: { x: -18, y: -32, w: 36, h: 34, file: 'img/guide-arrow.svg' },
   takeoffBg: { w: 912, h: 700, file: 'img/takeoff-bg.svg' },
 };
 
-// Static Rudolph gear overlays in Rudolph's art coordinate space (260.65 x 365.5).
-export const RUDOLPH_GEAR_ART = {
-  hooves: { src: 'img/rudolph-hooves.svg', y: 0, h: 372 },
-  sneakers: { src: 'img/rudolph-sneakers.svg', y: 0, h: 372 },
-  blanket: { src: 'img/rudolph-blanket.svg', y: 0, h: 365.5 },
-  goggles: { src: 'img/rudolph-goggles.svg', y: 0, h: 365.5 },
-  lights: { src: 'img/rudolph-lights.svg', y: -30, h: 395.5 },
-  hat: { src: 'img/rudolph-hat.svg', y: 0, h: 365.5 },
+// Chute funnel SVG viewBox relative to (CHUTE_BX, chuteY(f)).
+export const CHUTE_BOX = { x: -6, y: -34, w: 230, h: 63 };
+export const CHUTE_ART = ['sports', 'vehicles', 'treats', 'books', 'plush'].map(c => `img/chute-${c}.svg`);
+export const CHUTE_LOCKED_ART = 'img/chute-locked.svg';
+
+// Static Reindeer gear overlays in Reindeer's art coordinate space (260.65 x 365.5).
+export const REINDEER_GEAR_ART = {
+  hooves: { src: 'img/reindeer-hooves.svg', y: 0, h: 372 },
+  sneakers: { src: 'img/reindeer-sneakers.svg', y: 0, h: 372 },
+  blanket: { src: 'img/reindeer-blanket.svg', y: 0, h: 365.5 },
+  goggles: { src: 'img/reindeer-goggles.svg', y: 0, h: 365.5 },
+  lights: { src: 'img/reindeer-lights.svg', y: -30, h: 395.5 },
+  hat: { src: 'img/reindeer-hat.svg', y: 0, h: 365.5 },
 };
 
 export const PRESENTS = ['img/present-a.svg', 'img/present-b.svg'];
@@ -444,7 +450,6 @@ export const GEAR = {
   blanket: 4,
   lights: 5,
   hat: 6,
-  nose: 7,
 };
 
 export const ELF_MIN_X = 72, ELF_MAX_X = 598;

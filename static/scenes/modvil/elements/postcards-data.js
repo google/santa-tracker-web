@@ -63,8 +63,8 @@ const POSTCARD_FALLBACK_NOTES = [
     getMessage: () => _msg`postcard_fallback_note_2`,
   },
   {
-    stickerKind: 'rudolph',
-    stickerUrl: _static`img/postcards/sticker_rudolph.svg`,
+    stickerKind: 'reindeer',
+    stickerUrl: _static`img/postcards/sticker_reindeer.svg`,
     getMessage: () => _msg`postcard_fallback_note_3`,
   },
   {
@@ -102,13 +102,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/petropavlovsk-kamchatsky_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_petropavlovsk-kamchatsky`,
-  },
-  bikini: {
-    id: 'bikini',
-    frontUrl: _static`img/postcards/bikini.webp`,
-    frontSmallUrl: _static`img/postcards/bikini_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_bikini`,
   },
   majuro: {
     id: 'majuro',
@@ -565,13 +558,6 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_siem_reap`,
   },
-  ho_chi_minh_city: {
-    id: 'ho_chi_minh_city',
-    frontUrl: _static`img/postcards/ho_chi_minh_city.webp`,
-    frontSmallUrl: _static`img/postcards/ho_chi_minh_city_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_ho_chi_minh_city`,
-  },
   hanoi: {
     id: 'hanoi',
     frontUrl: _static`img/postcards/hanoi.webp`,
@@ -606,13 +592,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/astana_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_astana`,
-  },
-  bishkek: {
-    id: 'bishkek',
-    frontUrl: _static`img/postcards/bishkek.webp`,
-    frontSmallUrl: _static`img/postcards/bishkek_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_bishkek`,
   },
   samarkand: {
     id: 'samarkand',
@@ -662,13 +641,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/yangon_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_yangon`,
-  },
-  diego_garcia: {
-    id: 'diego_garcia',
-    frontUrl: _static`img/postcards/diego_garcia.webp`,
-    frontSmallUrl: _static`img/postcards/diego_garcia_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_diego_garcia`,
   },
   maldives: {
     id: 'maldives',
@@ -733,13 +705,6 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_ashgabat`,
   },
-  samara: {
-    id: 'samara',
-    frontUrl: _static`img/postcards/samara.webp`,
-    frontSmallUrl: _static`img/postcards/samara_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_samara`,
-  },
   tbilisi: {
     id: 'tbilisi',
     frontUrl: _static`img/postcards/tbilisi.webp`,
@@ -781,13 +746,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/doha_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_doha`,
-  },
-  abu_dhabi: {
-    id: 'abu_dhabi',
-    frontUrl: _static`img/postcards/abu_dhabi.webp`,
-    frontSmallUrl: _static`img/postcards/abu_dhabi_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_abu_dhabi`,
   },
   'saint-denis': {
     id: 'saint-denis',
@@ -1054,20 +1012,6 @@ export const POSTCARDS_BY_STOP_ID = {
     frontSmallUrl: _static`img/postcards/rome_1200.webp`,
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_rome`,
-  },
-  vatican_city: {
-    id: 'vatican_city',
-    frontUrl: _static`img/postcards/vatican_city.webp`,
-    frontSmallUrl: _static`img/postcards/vatican_city_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_vatican_city`,
-  },
-  venice: {
-    id: 'venice',
-    frontUrl: _static`img/postcards/venice.webp`,
-    frontSmallUrl: _static`img/postcards/venice_1200.webp`,
-    postmarkDay: 24,
-    getMessage: () => _msg`postcard_note_venice`,
   },
   split: {
     id: 'split',

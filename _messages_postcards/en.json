@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "What a majestic view over Avacha Bay! We glided past the snow-capped volcanoes of Kamchatka under a blanket of sparkling stars."
   },
-  "postcard_note_bikini": {
-    "message": "Trading snowdrifts for warm turquoise lagoons! Starlight gleamed softly across the quiet coral ring and palm-fringed beaches below the sleigh."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe from Majuro! Following the ribbon of lights along the narrow coral atoll between the calm lagoon and the wide Pacific Ocean."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri from Tarawa! The palm fronds are rustling in the warm equatorial breeze while Rudolph leads the sleigh across the bright coral reefs."
+    "message": "Mauri from Tarawa! The palm fronds are rustling in the warm equatorial breeze while the reindeer lead the sleigh across the bright coral reefs."
   },
   "postcard_note_funafuti": {
     "message": "Talofa from tiny Funafuti! The lagoon is so calm tonight that the stars above look like they are floating right on the water."
@@ -93,7 +90,7 @@
     "message": "{city} was so peaceful tonight! I tiptoed in with every gift and had to be so quiet I didn't dare click my camera. Don't worry — it's at the top of my postcard list for next year!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} was a blast! We loved gliding over the rooftops delivering presents, but Rudolph got so excited he photobombed the postcard shot! Better luck with the picture next year!"
+    "message": "{city} was a blast! We loved gliding over the rooftops delivering presents, but one of the reindeer got so excited and photobombed the postcard shot! Better luck with the picture next year!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} went by in a joyful blur! The reindeer were flying at top speed to deliver every present on time, so I didn't have a second to mail a postcard. I'm saving a special stamp for next year!"
@@ -156,10 +153,7 @@
     "message": "Howzit from Cape Town! Flat-topped Table Mountain rose boldly under the summer stars behind the red Victorian Clock Tower, lit Ferris wheel, and boats along the bustling harbourfront."
   },
   "postcard_note_palermo": {
-    "message": "A grand Sicilian evening in Palermo! The neoclassical columns and dome of Teatro Massimo shone under golden floodlights with the rocky promontory of Monte Pellegrino rising by the sea."
-  },
-  "postcard_note_venice": {
-    "message": "Gliding over Venice's Grand Canal! The white stone arch of the Rialto Bridge and colorful Venetian Gothic palazzi shimmered in the water while lantern-lit gondolas drifted below."
+    "message": "Ciao from Palermo! We swooped around the towering cliffs of Monte Pellegrino and waved at the bobbing fishing boats along the palm-lined harbor—the reindeer loved the warm Sicilian sea breeze!"
   },
   "postcard_note_split": {
     "message": "Along Split's palm-lined Riva promenade, the ancient white limestone arcades of Diocletian's Palace and wooden harbor boats reflected like gold in the calm Adriatic Sea!"
@@ -213,7 +207,7 @@
     "message": "High in the Peruvian Andes over Machu Picchu! The ancient stepped Inca stone terraces and the steep green peak of Huayna Picchu looked magical under the starry mountain sky."
   },
   "postcard_note_washington": {
-    "message": "A peaceful winter night over the Tidal Basin in Washington, D.C.! The white marble colonnade of the Jefferson Memorial reflected in the calm water beside fairy-lit cherry trees."
+    "message": "Shhh, it's so quiet over the Tidal Basin in Washington, D.C. tonight! I slowed the sleigh right down past the Jefferson Memorial so the reindeer could peek at their reflections by those twinkling cherry trees."
   },
   "postcard_note_asbury_park": {
     "message": "Breezing up the snowy Jersey Shore at Asbury Park! Vintage globe lamps lit the wooden boardwalk leading to the copper-roofed Convention Hall arcade above the Atlantic surf."
@@ -225,7 +219,7 @@
     "message": "Waves crashed along Newport's snowy Cliff Walk in Rhode Island! High on the oceanfront bluff, the grand limestone arches of The Breakers mansion shone with warm golden light."
   },
   "postcard_note_boston": {
-    "message": "Cozy holiday charm in Boston! Snow-dusted cobblestones on Beacon Hill's Acorn Street glowed beneath cast-iron gas lamps, red-brick rowhouses, and festive door wreaths."
+    "message": "What a cozy snowy night in Boston! I could spot the State House's shiny gold dome from miles away, and that big Christmas tree out front gave the sleigh the warmest welcome on Beacon Hill."
   },
   "postcard_note_burlington": {
     "message": "Pure Vermont winter magic near Burlington! A classic barn-red wooden covered bridge glowed with warm lantern light over a frozen creek beneath the snowy Green Mountains."
@@ -246,7 +240,7 @@
     "message": "A frosty night where Lake Ontario meets the St. Lawrence in Kingston! The round limestone walls of historic Murney Tower shone on its snowy mound beside the icy lakeshore."
   },
   "postcard_note_roswell": {
-    "message": "Are we the only ones flying over Roswell tonight? The silver saucer-shaped museum rotunda and green alien-eye streetlamps gave our reindeer a cheerful wink!"
+    "message": "Are we the only ones flying over Roswell tonight? We tipped our hats to the glowing green alien streetlamps and neon planet windows along Main Street—even the reindeer gave them a cheerful wink!"
   },
   "postcard_note_seattle": {
     "message": "Sleepless and sparkling in Seattle! The glowing saucer-topped tower, graceful white arches, and a green-and-white ferryboat shone across Elliott Bay."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Of course we had to visit Christmas Island! Bright red crabs scuttled along the lantern-lit path above Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Warm wishes from Ho Chi Minh City! We banked low along the breezy Saigon Riverfront to admire the sculpted lotus-shaped tower and its glowing sky-high helipad over the night skyline."
-  },
   "postcard_note_lhasa": {
     "message": "High in the starry Himalayas over Lhasa! The sloped white-and-red walls of the Potala Palace rose above snow-dusted Potala Square and distant mountain peaks."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam from Bishkek! We skimmed above snow-dusted Ala-Too Square, where the illuminated Manas Monument and white marble museum sat beneath the towering Kyrgyz Ala-Too peaks."
   },
   "postcard_note_dushanbe": {
     "message": "Salom from Dushanbe! We flew past Navruz Palace's grand columned rotunda and wide ribbed turquoise dome shining beside its lakeside gazebos and the snow-dusted Hissar hills!"
@@ -330,10 +318,7 @@
     "message": "Adaab from Islamabad! Nestled below the green Margalla Hills, the blooming granite petals of the Pakistan Monument overlooked calm Rawal Lake."
   },
   "postcard_note_samarkand": {
-    "message": "Salom from Samarkand! The turquoise mosaic domes and soaring tiled arches of Registan Square sparkled like jewels along the old Silk Road. Even Rudolph paused to take it in!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba from Abu Dhabi! Not a snowflake in sight—just warm breezes off the bay, grand golden domes, and tall blue glass towers along the waterfront. The reindeer loved the break from snow!"
+    "message": "Salom from Samarkand! The turquoise mosaic domes and soaring tiled arches of Registan Square sparkled like jewels along the old Silk Road. Even the reindeer paused to take it in!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le from Saint-Denis! Pastel Creole verandas along the palm-lined Barachois waterfront glowed warmly beneath La Montagne's steep volcanic cliffs beside the Indian Ocean!"
@@ -381,7 +366,7 @@
     "message": "Looking across the valley from the white stone Montefiore Windmill and red-roofed cottages of Mishkenot Sha'ananim, the ancient golden limestone ramparts and square towers of the Citadel shone in the night!"
   },
   "postcard_note_alexandria": {
-    "message": "What a sight along Alexandria's Eastern Harbour! The glowing tilted disc of the Bibliotheca Alexandrina and golden Citadel of Qaitbay shone across the bay past bobbing wooden fishing boats."
+    "message": "What a sight along Alexandria's Eastern Harbour! The golden stone walls of the Citadel of Qaitbay glowed out on the point past bobbing wooden fishing boats."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún from Lagos! Holiday energy filled the air as our sleigh glided over the golden cables of the Lekki-Ikoyi Link Bridge linking Ikoyi and Lekki toward Victoria Island's bright skyline."
@@ -423,7 +408,7 @@
     "message": "Boa noite from Lisbon! The carved limestone balconies and watchturrets of Belem Tower glowed in warm golden light on the Tagus River bank with the 25 de Abril Bridge shining beyond."
   },
   "postcard_note_bilbao": {
-    "message": "Happy holidays from Bilbao! Along the Nervion River, we swooped past La Salve Bridge's bold red gateway and the shimmering titanium curves gleaming along the waterfront."
+    "message": "Happy holidays from Bilbao! Along the Nervión River, we glided past the glowing grand arches of Teatro Arriaga and the twinkling Christmas lights of Old Town."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen from Wales! Out at the tip of Swansea Bay, the whitewashed octagonal Mumbles Lighthouse and Victorian pier guided our sleigh along the curving promenade."
@@ -444,7 +429,7 @@
     "message": "At the edge of Patagonia in Punta Arenas! Colorful tin-roofed hillside houses and the weathered wooden pilings of the old Loreto Pier glowed along the starry Strait of Magellan."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches from Buenos Aires! Down along Puerto Madero's brick docks, the sleek white mast of Puente de la Mujer angled gracefully across the calm harbor water."
+    "message": "¡Feliz Navidad from Buenos Aires! We swooped over the glowing turquoise dome of the National Congress as summer fireworks and purple jacarandas lit up Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Cordoba's Parque Sarmiento was shining bright tonight! The Faro del Bicentenario towered as a giant sparkling holiday tree beside jacaranda trees, the white arch bridge, and the calm lagoon."
@@ -474,7 +459,7 @@
     "message": "Jazz and holiday cheer drifted up from the French Quarter in New Orleans! Lacy wrought-iron balconies hung with ferns and gas lamps shone as a vintage streetcar glided by."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, they aren't kidding about the Windy City! We buzzed low over the bridges on the icy Chicago River while I held onto my hat with both hands. Good thing Rudolph doesn't mind a breeze!"
+    "message": "Brrr, they aren't kidding about the Windy City! We buzzed low over the bridges on the icy Chicago River while I held onto my hat with both hands. Good thing the reindeer don't mind a breeze!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad from Monterrey! Warm promenade lamps followed the winding Paseo Santa Lucia canal past the historic brick blast furnace of Parque Fundidora beneath Cerro de la Silla."
@@ -495,10 +480,10 @@
     "message": "A crisp Rocky Mountain night over Colorado Springs! The snow-dusted red sandstone fins of Garden of the Gods glowed warmly in front of majestic Pikes Peak."
   },
   "postcard_note_boulder": {
-    "message": "Crisp mountain air over Boulder, Colorado! Holiday string lights trimmed the wraparound wooden porch of historic Chautauqua Dining Hall right beneath the snow-dusted Flatirons."
+    "message": "Season's greetings from snowy Boulder! From Chautauqua Park we spotted that giant glowing star shining on Flagstaff Mountain right beside the Flatirons—what a beacon for the sleigh!"
   },
   "postcard_note_phoenix": {
-    "message": "Warm desert breezes greeted us in Phoenix, Arizona! Golden paper luminarias and tall saguaro cacti glowed along the garden trails beside red-rock Papago Park."
+    "message": "Warm desert greetings from Phoenix! Leave it to Arizona to stack a thousand glittering white tumbleweeds into a giant holiday tree under the palms—even the reindeer couldn't stop giggling!"
   },
   "postcard_note_tucson": {
     "message": "Stargazing over the Sonoran Desert in Tucson! Giant multi-armed saguaro cacti stood tall on the rocky slopes below the glowing white telescope domes on the ridge."
@@ -507,22 +492,22 @@
     "message": "Hey from Los Angeles! I waved at the big green-domed observatory up in the palm-covered hills—hope nobody spotted our sleigh through a telescope! The city lights go on forever down there."
   },
   "postcard_note_las_vegas": {
-    "message": "What a dazzling show in Las Vegas! Golden-lit dancing water fountains soared from the lagoon beside fairy-lit desert palms and the glowing observation wheel."
+    "message": "What a dazzling welcome in Las Vegas! The glowing vintage neon sign sparkled beneath the desert stars and fairy-lit palms—even the reindeer wanted a quick photo!"
   },
   "postcard_note_yosemite": {
     "message": "What a breathtaking view over Yosemite Valley! Moonlit El Capitan, snowy Half Dome, and silvery Bridalveil Fall towered above the glowing lodge and Merced River."
   },
   "postcard_note_san_francisco": {
-    "message": "Clear skies tonight over the Golden Gate in San Francisco! We soared over the Golden Gate bridge toward Alcatraz Island, Coit Tower, and the sparkling city skyline above the dark bay."
+    "message": "No fog in San Francisco tonight—lucky us! The reindeer loved swooping right over the Golden Gate Bridge, and that bright lighthouse on Alcatraz made a great beacon toward Coit Tower!"
   },
   "postcard_note_redding": {
-    "message": "Season's greetings over the Sacramento River in Redding! The sleek white cantilever spire and turquoise glass deck of the Sundial Bridge glowed beneath snow-covered Mount Shasta."
+    "message": "Season's greetings from Redding! The reindeer nearly stopped mid-air to watch a little holiday train wind through the glowing riverside lights beneath snowy Mount Shasta!"
   },
   "postcard_note_portland": {
-    "message": "Looking out from the West Hills in Portland, Oregon! Lanterns by the Japanese Garden moon bridge and the green arches of the St. Johns Bridge shone below Mount Hood."
+    "message": "Season's greetings from Portland, Oregon! Every storybook Tudor cottage down Peacock Lane was glowing in the rain-slicked street beneath the tall firs—felt just like flying down a candy-cane runway!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha from Lihue on Kauai! Rudolph slowed right down to watch the twin waterfalls of Wailua Falls splashing into a jungle pool surrounded by palms. Might need a quick beach nap after this route!"
+    "message": "Aloha from Lihue on Kauai! The reindeer slowed right down to watch the twin waterfalls of Wailua Falls splashing into a jungle pool surrounded by palms. Might need a quick beach nap after this route!"
   },
   "postcard_note_wellington": {
     "message": "Not even windy tonight in Wellington! The reindeer raced the little red cable car right up the green hills above the harbor. We won by a nose!"
@@ -531,7 +516,7 @@
     "message": "Now this feels just like home in Antarctica! We dropped off warm holiday treats at McMurdo Station while the reindeer stared at the giant icebergs."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir from Nouméa! Those tall wooden pavilions at the Tjibaou Cultural Centre looked like giant woven lanterns. Even the reindeer tilted their heads!"
+    "message": "Bonsoir from Nouméa! Place des Cocotiers sparkled under the coconut palms, with fairy lights glowing around the old music gazebo and a giant Christmas tree in the square!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Over snowy Sakhalin Island now! Right at the edge of Yuzhno-Sakhalinsk, ski gondolas climbed up the mountain above the city blocks. Looks like great sledding!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba from Yangon! I spotted the gold royal barge of Karaweik Hall out on Kandawgyi Lake while warm lanterns lined the wooden boardwalk below."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Quiet ocean breeze over Diego Garcia! The reindeer enjoyed a peaceful stretch across the turquoise coral lagoon and swaying coconut palms."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan from Galle! The white lighthouse atop the old stone walls of Galle Fort guided our sleigh right along the warm terracotta roofs by the coast."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Past ancient dinosaur tracks and legendary horse country into Ashgabat! We flew over white-marble boulevards, gold fountains, and a star-framed Ferris wheel by the Kopet Dag mountains."
-  },
-  "postcard_note_samara": {
-    "message": "Just swept along the snowy Volga in Samara! The tall white Ladya sailboat monument stood lit by warm lanterns across from the frosty Zhiguli Hills."
   },
   "postcard_note_baghdad": {
     "message": "Clear desert sky over Baghdad! We flew above the lit brick arches and tall clock tower of Al-Qishla, with palm gardens and a bright bridge crossing the Tigris River."
@@ -609,13 +588,10 @@
     "message": "I could smell fresh lemons drifting right up from Sorrento's cliffs! Down in the little cove of Marina Grande, pastel houses and fishing boats welcomed us."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale from Rome! We zipped right between the Arch of Constantine and the big stone arches of the Colosseum. The reindeer felt like Roman emperors tonight!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste from Vatican City! We flew gently over St. Peter's Basilica and the big square, spotting the tall holiday tree standing right next to the obelisk."
+    "message": "Buon Natale from Rome! We glided right over glowing star garlands and cozy cobblestone lanes, and the warm trattoria smells drifting up from below nearly distracted the whole sleigh!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike from Ljubljana! Snow dusted all three curved stone spans of the Triple Bridge over the Ljubljanica River, leading us straight into Prešeren Square."
+    "message": "Vesele praznike from Ljubljana! Snow dusted the famous green dragons perched on Dragon Bridge, right beside warm glowing lamps and a sparkling Old Town Christmas tree."
   },
   "postcard_note_lucerne": {
     "message": "Crisp Swiss air in Lucerne! With snowy Mount Pilatus behind us, we flew right over the lit wooden Chapel Bridge and octagonal Water Tower on the Reuss River."
@@ -651,7 +627,7 @@
     "message": "Just flew down snowy Victoria Row in Charlottetown! Brick storefronts, the lit archway, and a bright holiday tree made this little island lane feel so welcoming."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy from Dartmouth, Nova Scotia! The reindeer tried racing the harbour ferry right under green Macdonald Bridge. Our sleigh won, and the captain gave us a big wave!"
+    "message": "Ahoy and merry Christmas from Dartmouth! The brightly painted fishing huts along Fisherman's Cove glowed across the icy harbor while a tiny string-lit fishing boat bobbed beside the wharf!"
   },
   "postcard_note_st_john": {
     "message": "Music in the snowy air over Saint John's King's Square! We circled the two-storey bandstand with its little brass cornet on top, tucked between winter trees and green tree-shaped lampposts."
@@ -669,7 +645,7 @@
     "message": "Big smiles over Lake Eola in Orlando! We flew past the colorful fountain, a giant lakeside holiday tree, and white swan boats wearing tiny red hats just like mine!"
   },
   "postcard_note_atlanta": {
-    "message": "Now I see why they call Atlanta the City in a Forest! Even at night it's so green down there. We flew over the glass dome in Piedmont Park before heading toward downtown."
+    "message": "Now I see why folks call Atlanta the City in a Forest! Good thing my reindeer are pros at dodging treetops—we zipped over Piedmont Park and almost stopped by that cozy bridge gazebo for a cocoa break!"
   },
   "postcard_note_raleigh": {
     "message": "Oh, the reindeer loved Pullen Park in Raleigh! There's a little holiday train down there, and they wanted to stop for a ride on the carousel. Maybe next year, boys!"
@@ -696,16 +672,16 @@
     "message": "Hello from Detroit! The holiday tree in Campus Martius Park is huge, and the ice rink looked so fun I almost traded my boots for skates. Back to deliveries!"
   },
   "postcard_note_columbus": {
-    "message": "Such a warm welcome in Columbus! Big glowing globes line the Scioto Mile, and the bridge arch shines right over the river. Made it very easy to find our way!"
+    "message": "Such a bright holiday welcome in Columbus! The Art Deco LeVeque Tower and Broad Street Bridge arches glowed red and green over the Scioto River while fairy-lit trees sparkled along the snowy Scioto Mile!"
   },
   "postcard_note_indianapolis": {
-    "message": "My toes are chilly over Indianapolis! We crossed the White River over the Washington Street Bridge and spotted the Statehouse dome ahead. Time for warm cocoa!"
+    "message": "Ho ho ho from snowy Indianapolis! They draped the whole downtown monument in giant glowing light strands to turn it into a 284-foot Christmas tree—we spotted Monument Circle from miles away!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho from my very own town, Santa Claus, Indiana! The reindeer always insist on doing an extra lap over the storybook holiday castle in town. I can't say I blame them!"
   },
   "postcard_note_louisville": {
-    "message": "Toot-toot from Louisville! The Belle of Louisville riverboat is all dressed up in wreaths tonight, and the Big Four Bridge is lit up red and green for the holidays."
+    "message": "Toot-toot from Louisville! I gave a big wave to the Belle of Louisville paddling below us, and the reindeer practically danced when the Big Four Bridge lit up red and green!"
   },
   "postcard_note_st_louis": {
     "message": "Made it to St. Louis! The reindeer begged to fly right through the Gateway Arch, so we did one quick loop around it. Don't worry, dear, I held onto my hat!"
@@ -717,7 +693,7 @@
     "message": "Warm December night in Jackson, Mississippi! The golden eagle on the green-and-gold Capitol dome was shining bright right next to downtown's glowing red holiday clock tower. Every stocking is stuffed!"
   },
   "postcard_note_milwaukee": {
-    "message": "Look down by Lake Michigan in Milwaukee! The Art Museum looks like it has giant white wings. The reindeer thought it might take off and fly right beside us!"
+    "message": "Ho ho ho from snowy Milwaukee! Historic City Hall's tall bell tower chimed right as we zipped over the snowy downtown rooftops—good thing I'm right on schedule tonight!"
   },
   "postcard_note_minneapolis": {
     "message": "Bundle up, it's freezing here in Minneapolis! We crossed the icy Mississippi right over the Stone Arch Bridge. My nose is almost as red as my coat tonight!"
@@ -729,13 +705,13 @@
     "message": "Finished our stops in Lincoln, Nebraska! We waved at the gold Capitol dome and peeked at the old steam train and red boxcar parked in the Haymarket, all covered in lights."
   },
   "postcard_note_lawrence": {
-    "message": "Down on Massachusetts Street in Lawrence, hundreds of trees are wrapped in red, green, and white lights! It felt like flying right down a holiday runway."
+    "message": "Ho ho ho from snowy Lawrence! The downtown clocktower glowed like a winter castle right across from South Park's sparkling golden light tunnel and colorful holiday trees!"
   },
   "postcard_note_tulsa": {
     "message": "Checking in from downtown Tulsa! The tall Art Deco towers are lit up green and gold tonight, and there's a big holiday tree right in the square below."
   },
   "postcard_note_dallas": {
-    "message": "Everything really is big in Dallas! We flew over the huge white arch of the Margaret Hunt Hill Bridge and waved at the glowing geodesic globe rising above the skyline."
+    "message": "Howdy from Dallas! Everything really is big in Texas—Reunion Tower's glowing sphere and the neon-lit skyline shone right above the golden fairy-lit treetops as we zoomed across town!"
   },
   "postcard_note_easter_island": {
     "message": "Way out in the South Pacific at Rapa Nui! I tipped my hat to five ancient carved stone moai standing quietly on their coastal platform under the stars."
@@ -810,7 +786,7 @@
     "message": "What a peaceful sight in snowy Kyoto! Warm lanterns and fresh snow dusted the quiet wooden roofs and glowing pond gardens below—almost made me want to pause for hot tea!"
   },
   "postcard_note_sendai": {
-    "message": "Sparkling night over Sendai, the City of Trees! Hundreds of glowing zelkova trees along snowy Jozenji-dori Avenue almost outshone Rudolph's red nose right beneath our sleigh!"
+    "message": "Sparkling night over Sendai, the City of Trees! Hundreds of glowing zelkova trees along snowy Jozenji-dori Avenue lit up the whole winter sky right beneath our sleigh!"
   },
   "postcard_note_hakodate": {
     "message": "Wait until you see Hakodate from up here! Down below our sleigh, snowy Goryokaku Fort glows like a giant golden star right beneath Mount Hakodate. Easiest stop on my map!"
@@ -822,7 +798,7 @@
     "message": "Busy evening in Jakarta! Above the glowing fountains of Merdeka Square, the whole city skyline sparkled warmly in the tropical night air. Good thing the reindeer love a breeze!"
   },
   "postcard_note_pelambang": {
-    "message": "Warm wishes along the wide Musi River in Palembang! Glowing lanterns lit up traditional wooden riverboats and the old white fort walls along the water's edge. Rudolph kept peeking at the ripples!"
+    "message": "Warm wishes along the wide Musi River in Palembang! Glowing lanterns lit up traditional wooden riverboats and the old white fort walls along the water's edge. The reindeer kept peeking at the ripples!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee from Bangkok! We swooped over the glowing Chao Phraya River right past old white Phra Sumen Fort while busy lantern-lit riverboats drifted down below!"
@@ -912,7 +888,7 @@
     "message": "Salty sea spray over Douglas Bay on the Isle of Man! We zipped past the old stone Tower of Refuge on Conister Rock toward the colorful glowing seafront promenade."
   },
   "postcard_note_akureyri": {
-    "message": "Northern lights danced right over Akureyri! We flew above colorful snowy timber houses and the fjord causeway under Iceland's flat-topped mountains. Feels cozy here!"
+    "message": "Gleðileg jól from snowy Akureyri! Green northern lights danced over the fjord while the town's famous glowing red heart traffic lights told us to slow down and admire the view!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoy along the coast in Georgetown! The red-and-white striped lighthouse and white shuttered verandas along the Atlantic seawall made it easy to spot our way."
@@ -930,7 +906,7 @@
     "message": "Bundle up over Labrador City! We followed lantern-lit ski trails beside frozen Little Wabush Lake under green northern lights and snow-heavy spruce trees."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches from Caracas! High above the valley, we skimmed past the lush green slopes of Cerro El Ávila looking down on a twinkling sea of city lights below!"
+    "message": "¡Feliz Navidad from Caracas! Below Cerro El Ávila, Plaza Altamira's fairy-lit promenade is all set for Christmas roller-skating—the reindeer nearly tried on the skates waiting by the benches!"
   },
   "postcard_note_guayaquil": {
     "message": "Warm holiday cheer in Guayaquil! Along the lively riverfront Malecón, the giant glowing Ferris wheel sparkled right beside the colorful hillside houses climbing Cerro Santa Ana!"
@@ -993,7 +969,7 @@
     "message": "Mush, boys, mush! We just flew over the famous spruce finish arch in Nome, Alaska, with green northern lights dancing overhead and sea ice drifting out on the water."
   },
   "postcard_note_molokai": {
-    "message": "Aloha from Molokaʻi! Rudolph lit up his red nose right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs."
+    "message": "Aloha from Molokaʻi! We waved right back at the tall white lighthouse on Kalaupapa Peninsula as we soared past the green sea cliffs."
   },
   "postcard_note_hilo": {
     "message": "Aloha from Hilo, our very last stop! Even Mauna Kea has snow on top tonight, right behind the red bridge and palm trees. Put the kettle on, dear, I'm heading home!"

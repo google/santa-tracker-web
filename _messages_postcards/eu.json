@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "A zer ikuspegi zoregarria, Avacha badiakoa! Kamtxatkako sumendi elurtuen ondotik igaro gara, izarrez beteriko zeru-sabaiaren azpian."
   },
-  "postcard_note_bikini": {
-    "message": "Elur-piletatik aintzira turkesa epeletara joan gara! Izarren argiak leunki distiratzen du lera azpian koralezko eraztun lasaia eta palmondoz inguratutako hondartzak daudela."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe Majurotik! Argi-zerrendari jarraituz, aintzira lasaiaren eta Ozeano Bare zabalaren arteko koral-atoloi estuan zehar."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri, Tarawatik! Palmondoen hostoak haize ekuatorial beroaren eraginez kulunkatzen dira, Rudolfek lera koral-hesi distiratsuen artean gidatzen duen bitartean."
+    "message": "Mauri, Tarawatik! Palmondoen hostoak haize ekuatorial beroaren eraginez kulunkatzen dira, elur-oreinek lera koral-hesi distiratsuen gainetik gidatzen duten bitartean."
   },
   "postcard_note_funafuti": {
     "message": "Talofa, Funafuti txikitik! Aintzira hain dago lasai gaur gauean, izarrak uretan flotatzen ari direla baitirudi."
@@ -93,7 +90,7 @@
     "message": "{city} oso lasai zegoen gaur gauean! Oin-puntetan sartu naiz opari guztiekin, eta hain isilik ibili naiz, ez bainaiz kamerarekin klik egitera ausartu. Lasai, datorren urteko postalen zerrendan lehena dago!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} zoragarria izan da! Teilatuen gainetik hegan opariak banatzen gozatu dugu, baina Rudolph hainbeste poztu da, ezen postaleko argazkian tartean sartu baita! Zorte hobea argazkiarekin datorren urtean!"
+    "message": "{city} zoragarria izan da! Teilatuen gainetik hegan opariak banatzen gozatu dugu, baina elur-oreinetako bat hainbeste poztu da, ezen postaleko argazkian tartean sartu baita! Zorte hobea argazkiarekin datorren urtean!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} ziztu bizian eta alai igaro da! Elur-oreinak abiadura betean zihoazen opari guztiak garaiz banatzeko, eta ez dut postalik bidaltzeko tarterik izan. Datorren urterako zigilu berezi bat gordeko dut!"
@@ -156,10 +153,7 @@
     "message": "Howzit, Lurmutur Hiritik! Gainalde lauko Table Mountain dotore altxatzen zen udako izarren azpian, erloju-dorre viktoriar gorriaren, noria argiztatuaren eta portu biziko itsasontzien atzean."
   },
   "postcard_note_palermo": {
-    "message": "Arratsalde siziliar bikaina Palermon! Teatro Massimoren zutabe neoklasikoak eta urre-koloreko argipean distiratzen duen kupula ikusi ditugu. Atzean, Monte Pellegrinoko itsaslabarra zegoen, itsasoaren ertzean."
-  },
-  "postcard_note_venice": {
-    "message": "Veneziako Ubide Handiaren gainetik! Rialto zubiaren harrizko arku zuria eta Veneziako jauregi gotiko koloretsuak uretan islatzen dira, farolez argiztatutako gondolak haien azpitik darabilten bitartean."
+    "message": "Ciao Palermotik! Monte Pellegrinoko labar garaien inguruan hegan egin dugu eta palmondoz betetako portuko arrantza-ontziei agur esan diegu—elur-oreinek asko maite izan dute Siziliako itsas brisa epela!"
   },
   "postcard_note_split": {
     "message": "Spliteko Riva pasealekuko palmondoen artean, Dioklezianoren jauregiko kareharri zurizko arkupe zaharrak eta portuko egurrezko itsasontziak urre-koloreko distiraz islaturik ageri dira Itsaso Adriatiko barean."
@@ -213,7 +207,7 @@
     "message": "Peruko Andeetan, Machu Picchu gainean! Inken harrizko terraza mailakatuak eta Huayna Picchuko gailur berde malkartsua ikusgarriak dira mendiko zeru izartsuaren azpian."
   },
   "postcard_note_washington": {
-    "message": "Neguko gau lasaia Washington D. C.ko Tidal arroan! Jefferson Memorialeko marmolezko zutabe zuriak ur bareetan islatzen dira, gereziondo argiztatuen ondoan."
+    "message": "Xixt, ze isil dagoen gaur gauean Washington D.C.-ko Tidal Basin! Lera moteldu dut Jefferson memorialaren ondotik pasatzean, elur-oreinek gereziondo argiztatuen ondoan beren isla ikus zezaten."
   },
   "postcard_note_asbury_park": {
     "message": "Asbury Parkeko Jersey Shore elurtuan haize freskoa dabil! Globo-itxurako farol vintage-ek egurrezko pasealekua argiztatzen dute. Pasealekuak Convention Halleko arkupeetara eramaten du, Atlantikoko olatuen gainean. Arkupeek kobre-koloreko teilatu polita dute."
@@ -225,7 +219,7 @@
     "message": "Olatuak Newporteko (Rhode Island) Cliff Walk elurtuaren kontra hausten dira! Itsasertzeko labarraren goialdean, The Breakers jauregiko kareharrizko arku handiek urre-koloreko argi beroa islatzen dute."
   },
   "postcard_note_boston": {
-    "message": "Oporretako giro goxoa Bostonen! Beacon Hilleko Acorn kaleko galtzada-harri elur-hautseztatuak distira egiten zuten burdinurtuzko gas-farolen azpian, adreilu gorrizko etxebizitza-ilaren eta jai-koroaz apaindutako ateen artean."
+    "message": "Ze gau elurtsu eta goxoa Bostonen! Urrutitik ikusi dut State House eraikinaren urrezko kupula distiratsua, eta aurreko Gabonetako zuhaitz handiak ongi-etorri beroena eman dio lerari Beacon Hillen."
   },
   "postcard_note_burlington": {
     "message": "Vermonteko neguko magia, Burlington inguruan! Green Mountains mendikate elurtuaren azpian, ukuilu-gorri koloreko egurrezko zubi estali klasiko bat ikus daiteke, farolen argi epelarekin nabarmentzen den erreka izoztuaren gainean."
@@ -246,7 +240,7 @@
     "message": "Kingstonen, gau izoztua Ontario aintzira eta San Laurendi ibaia elkartzen diren tokian! Murney dorre historikoaren kareharrizko horma biribilak distira egiten dute elurrez estalitako muinoan, aintziraren ertz izoztuaren ondoan."
   },
   "postcard_note_roswell": {
-    "message": "Gu bakarrik al gabiltza hegan Roswellen gainetik gaur gauean? Elur-oreinek barre egin dute plater hegalari baten itxura duen eraikina eta estralurtarren begiak diruditen farola berdeak ikustean. Baina hobe dugu mugitzen jarraitzea!"
+    "message": "Gu al gara gaur gauean Roswell gainetik hegan gabiltzan bakarrak? Txapela erantzi diegu Main Streeteko estralurtar-farola berde argitsuei eta neon planetadun leihoei—elur-oreinek ere keinu alaia egin diete!"
   },
   "postcard_note_seattle": {
     "message": "Lo egin gabe eta dir-dirka Seattlen! Plater itxurako gaina duen dorre argiztatua, arku zuri dotoreak eta ferry zuri-berde bat distiratsu ageri ziren Elliott badiaren beste aldean."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Nola ez ginen joango Christmas uhartera! Karramarro gorri distiratsuak Flying Fish Cove-ren gainean farolek argiztatutako bidetik doaz."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Agur bero bat Ho Chi Minh hiritik! Saigon ibaiertz haizetsuan behetik biratu dugu loto itxurako dorre zizelkatua eta gaueko zeruertzaren gaineko heliportu argiztatua miresteko."
-  },
   "postcard_note_lhasa": {
     "message": "Himalaia izartsuan, Lhasa gainean! Potala jauregiko horma zuri-gorri inklinatuak elurrez estalitako Potala plazaren eta urruneko mendi-gailurren gainetik altxatzen dira."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam Bishkeketik! Elurrez estalitako Ala-Too plazaren gainetik igaro gara. Bertan, Manas monumentu argiztatua eta marmolezko museo zuria Kyrgyz Ala-Too mendilerroko gailur garaien azpian daude."
   },
   "postcard_note_dushanbe": {
     "message": "Salom Duxanbetik! Navruz jauregiaren zutabe handiko biribilgunearen eta kupula turkesa zabalaren gainetik hegan egin dugu, lakuaren ondoko begiratokiak eta elurrez estalitako Hissar muinoak alboan daudela!"
@@ -330,10 +318,7 @@
     "message": "Adaab Islamabadetik! Margalla Hills mendi berdeen azpian, Pakistango monumentuaren granitozko lore-hostoek Rawal laku lasaia dute aurrean."
   },
   "postcard_note_samarkand": {
-    "message": "Salom, Samarkandatik! Antzinako Zetaren Bidean, Registan plazako mosaikozko kupula turkesek eta azulejuzko arku garaiek harribitxien gisa dirdira egin dute. Rudolph bera ere gelditu egin da dena miresteko!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba, Abu Dhabitik! Elur-malutarik ere ez: badiako haize epela, urre-koloreko kupula handiak eta kristalezko dorre urdin garaiak itsasertzean. Elur-oreinei izugarri gustatu zaie elurretik atseden hartzea!"
+    "message": "Salom, Samarkandatik! Antzinako Zetaren Bidean, Registan plazako mosaikozko kupula turkesek eta azulejuzko arku garaiek harribitxien gisa dirdira egin dute. Elur-oreinak ere gelditu egin dira dena miresteko!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le Saint-Denisetik! Palmondoz inguratutako Barachois-eko itsas pasealekuan dauden pastel-koloreko veranda kreolek distira beroa egiten dute La Montagne-ko itsaslabar bolkaniko aldapatsuen azpian, Indiako ozeanoaren ondoan!"
@@ -381,7 +366,7 @@
     "message": "Mishkenot Sha'ananimeko harri zurizko Montefiore errotatik eta teilatu gorriko txaboletatik harana zeharkatuz, Zitadelako antzinako kareharri urreztatuaren harresiak eta dorre karratuak distira egiten ari dira gauez!"
   },
   "postcard_note_alexandria": {
-    "message": "Zer ikuspegi ederra Alexandriako ekialdeko portuan! Alexandriako Liburutegiaren disko distiratsu eta inklinatua eta Qaitbay-ko zitadela urreztatua badiaren beste aldean distiratzen, egurrezko arrantza-ontzi kulunkarien atzean."
+    "message": "Zer-nolako ikuspegia Alexandriako Ekialdeko Portuan! Qaitbay zitadelako harrizko horma urreztatuak distiratsu zeuden lurmuturrean, kulunkatzen ziren egurrezko arrantza-ontzien atzean."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún Lagosetik! Jai-giroa zegoen gure lera Ikoyi eta Lekki lotzen dituen Lekki-Ikoyi zubiko kable urreztatuen gainetik Victoria Island-eko zeruertz distiratsurantz lerratzen zen bitartean."
@@ -423,7 +408,7 @@
     "message": "Boa noite Lisboatik! Belemgo dorreko kareharrizko balkoi eta talaia landuek urre-koloreko argi epel batekin distiratzen dute Tajo ibaiaren ertzean, eta 25 de Abril zubia dir-dirka ageri da atzealdean."
   },
   "postcard_note_bilbao": {
-    "message": "Jai zoriontsuak Bilbotik! Nerbioi ibaian zehar, Salbeko zubiaren ate gorri deigarriaren eta ibaiertzean dir-dir egiten duten titaniozko kurben ondotik igaro gara."
+    "message": "Zorionak eta urte berri on Bilbotik! Nerbioi ibaian barrena, Arriaga Antzokiko arku handi argiztatuen eta Alde Zaharreko Gabonetako argi distiratsuen ondotik hegan egin genuen."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen Galesetik! Swansea badiaren muturrean, Mumbles-eko itsasargi oktogonal zurituak eta kai viktoriarrak gure lera gidatu dute pasealeku kurbatuan zehar."
@@ -444,7 +429,7 @@
     "message": "Patagoniaren ertzean, Punta Arenasen! Magallanes itsasarte izartsuan zehar, latazko teilatua duten mendi-hegaleko etxe koloretsuak eta Loreto kai zaharraren egurrezko pilote zaharkituak distiratzen."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches Buenos Airestik! Puerto Maderoko adreiluzko kaietan, Puente de la Mujer zubiaren masta zuri dotorea portuko ur bareen gainean dago, dotoreki okertuta."
+    "message": "¡Feliz Navidad Buenos Airestik! Kongresu Nazionalaren kupula turkesa distiratsuaren gainetik hegan egin genuen, udako su artifizialek eta jakaranda moreek Plaza del Congreso argitzen zuten bitartean!"
   },
   "postcard_note_cordoba": {
     "message": "Córdobako Sarmiento parkea distiratsu zegoen gaur gauean! Faro del Bicentenario dorrea jaietako zuhaitz erraldoi distiratsu baten gisa altxatzen zen jakaranden, arku zuriko zubiaren eta aintzira barearen ondoan."
@@ -474,7 +459,7 @@
     "message": "Jazza eta jaietako alaitasuna New Orleansko French Quarter-en! Iratzez eta gas-lanparaz apaindutako burdin forjatuzko balkoiak distiratsu ageri dira antzinako tranbia bat igarotzen den bitartean."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, ez da txantxa Haizearen Hiriarena! Chicago ibai izoztuko zubien gainetik behetik igaro gara, nik txapelari bi eskuz eusten nion bitartean. Eskerrak Rudolphi ez zaion haizea axola!"
+    "message": "Brrr, ez da txantxa Haizearen Hiriarena! Chicago ibai izoztuko zubien gainetik behetik igaro gara, nik txapelari bi eskuz eusten nion bitartean. Eskerrak elur-oreinei ez zaien haizea axola!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz navidad Monterreytik! Pasealekuko argi beroek Paseo Santa Lucia kanal bihurgunetsuari jarraitzen diote, Parque Fundidora-ko adreiluzko labe garai historikoaren ondotik igarota, Cerro de la Silla-ren azpian."
@@ -495,10 +480,10 @@
     "message": "Mendi Harritsuen gau fresko bat Colorado Springsen! Garden of the Gods-eko hareharri gorrizko hegats elurtuek distira atsegina egiten dute Pikes Peak dotorearen aurrean."
   },
   "postcard_note_boulder": {
-    "message": "Mendiko aire freskoa Boulderren (Colorado)! Jaietako argi-kateatuek Chautauqua Dining Hall historikoaren egurrezko atari inguratzailea apaintzen dute, elurrez estalitako Flatirons mendien azpian."
+    "message": "Jai zoriontsuak Boulder elurtutik! Chautauqua parketik Flagstaff mendian Flatironsen ondoan distira egiten duen izar erraldoi hori ikusi genuen—zelako itsasargia lerarentzat!"
   },
   "postcard_note_phoenix": {
-    "message": "Basamortuko haize epelak egin digu harrera Phoenixen (Arizona)! Urre-koloreko paperezko faroltxoak eta saguaro kaktus garaiak distiratzen lorategiko bideetan, Papago Park-eko harri gorrien ondoan."
+    "message": "Basamortuko agur beroak Phoenixetik! Arizonan bakarrik pilatzen dituzte mila sasi biribil zuri eta distiratsu palmondoen azpian Gabonetako zuhaitz erraldoi bat egiteko—elur-oreinek ere ezin zuten barreari eutsi!"
   },
   "postcard_note_tucson": {
     "message": "Izarrei begira Sonorako basamortuan (Tucson)! Hainbat adar dituzten saguaro kaktus erraldoiak tente daude mendi-hegal harritsuetan, gailurreko teleskopio-kupula zuri distiratsuen azpian."
@@ -507,22 +492,22 @@
     "message": "Kaixo Los Angelesetik! Palmondoz betetako muinoetako kupula berdeko behatoki handiari agur egin diot; espero dut inork ez duela gure lera teleskopiotik ikusi! Hiriko argiak amaigabeak dira hor behean."
   },
   "postcard_note_las_vegas": {
-    "message": "A zer ikuskizun liluragarria Las Vegasen! Urrez argiztatutako ur-iturri dantzariak aintziratik gora jaurtitzen dira, argiztatutako basamortuko palmondoen eta behatoki-gurpil distiratsuaren ondoan."
+    "message": "Zer-nolako ongietorri liluragarria Las Vegasen! Neonezko kartel klasiko distiratsua basamortuko izarren eta argiztatutako palmondoen azpian dirdiratzen zuen; elur-oreinek ere argazki bat atera nahi izan zuten!"
   },
   "postcard_note_yosemite": {
     "message": "A ze ikuspegi zoragarria Yosemiteko haranaren gainean! Ilargiak argitutako El Capitan, Half Dome elurtua eta Bridalveil ur-jauzi zilarkara ostatu distiratsuaren eta Merced ibaiaren gainean altxatzen dira."
   },
   "postcard_note_san_francisco": {
-    "message": "Gaur gauean zerua oskarbi dago San Frantziskoko Golden Gate-ren gainean! Golden Gate zubiaren gainetik hegan egin genuen Alcatraz uharterantz, Coit dorrerantz eta badia ilunaren gaineko hiriaren silueta distiratsurantz."
+    "message": "Gaur gauean ez dago lainorik San Frantziskon, ze zorte ona! Elur-oreinei asko gustatu zaie Golden Gate zubiaren gainetik hegan egitea, eta Alcatrazeko itsasargi argitsuak bide ederra erakutsi digu Coit dorrerantz!"
   },
   "postcard_note_redding": {
-    "message": "Eguberri on Redding-eko Sacramento ibaiaren gainetik! Sundial Bridge zubiaren habe-orratz zuri dotorea eta beirazko plataforma turkesa Shasta mendi elurtuaren azpian distiratzen."
+    "message": "Jai zoriontsuak Reddingetik! Elur-oreinak ia airean gelditu dira Shasta mendi elurtuaren azpian ibaiertzeko argi distiratsuen artean zebilen gabonetako trentxoari begira!"
   },
   "postcard_note_portland": {
-    "message": "Portlandeko (Oregon) West Hills-etik begira! Lorategi japoniarreko ilargi-zubiaren ondoko farolak eta St. Johns zubiaren arku berdeak Hood mendiaren azpian distiratzen."
+    "message": "Jai zoriontsuak Portlandetik, Oregon! Peacock Lane kaleko Tudor estiloko etxetxo bakoitza euriak bustitako kalean islatzen zen izei garaien azpian—gozoki-makilen pista batean hegan egitea bezala zen!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha, Kauaiko Lihuetik! Rudolph moteldu egin da Wailua ur-jauzi bikiak palmondoz inguratutako oihaneko putzuan zipriztinka ikusteko. Ibilbide honen ondoren hondartzan siesta txiki bat egin beharko dut!"
+    "message": "Aloha, Kauaiko Lihuetik! Elur-oreinak moteldu egin dira Wailua ur-jauzi bikiak palmondoz inguratutako oihaneko putzuan zipriztinka ikusteko. Ibilbide honen ondoren hondartzan siesta txiki bat egin beharko dut!"
   },
   "postcard_note_wellington": {
     "message": "Ez dago haizerik ere gaur gauean Wellingtonen! Elur-oreinak funikular gorri txikiaren aurka aritu dira lasterka, portuaren gainaldeko muino berdeetan barrena. Ozta-ozta irabazi dugu!"
@@ -531,7 +516,7 @@
     "message": "Etxean bezala sentitzen gara Antartikan! McMurdo basean, oporretako gozoki beroak utzi ditugu, elur-oreinek izozmendi erraldoiei begira zeuden bitartean."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir, Nouméatik! Tjibaou kultura-etxearen zurezko pabiloi garaiek farola ehundu erraldoien antza dute. Elur-oreinek ere burua okertu dute!"
+    "message": "Bonsoir Nouméatik! Place des Cocotiers dirdiratsu zegoen kokondoen azpian, argi-girlandak antzinako musika-kioskoaren inguruan eta Gabonetako zuhaitz erraldoi bat plazan!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Sakhalin uharte elurtsuaren gainean gaude! Juzhno-Sakhalinsken ertzean, igogailu-mekanikoek mendian gora egiten dute hiriko etxe-blokeen gainetik. Primerakoa dirudi leran irristatzeko!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba, Yangondik! Karaweik Hall-eko urre-koloreko errege-txalupa ikusi dut Kandawgyi lakuan, eta farola beroak egurrezko pasealekuan lerrokatuta zeuden."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Ozeanoko haize leuna Diego Garcíaren gainean! Elur-oreinek une lasai batez gozatu dute aintzira koral turkesaren ertzean, kulunkan zebiltzan koko-palmondoen artean."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan, Galletik! Galleko gotorlekuko harrizko harresi zaharren gainean dagoen itsasargi zuriak kostaldeko terrakota-koloreko teilatuen artetik gidatu gaitu."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Dinosauroen aztarna zaharrak eta zaldi-herrialde ospetsua atzean utzi ondoren, Ashgabaterantz goaz! Marmol zurizko bulebar, urre-koloreko iturri eta izar-formako noria baten gainetik hegan egin dugu, Kopet Dag mendien inguruan."
-  },
-  "postcard_note_samara": {
-    "message": "Samarako Volga elurtuaren gainetik pasatu berri! Ladya belaontziaren monumentu zuri garaia argiontzi beroek argiztatuta dago, Zhiguli mendi izoztuen parean."
   },
   "postcard_note_baghdad": {
     "message": "Basamortuko zeru oskarbia Bagdad gainean! Al-Qishla-ko adreiluzko arku argiztatuen eta erloju-dorre garaiaren gainetik hegan egin dugu, palmondoz betetako lorategiak eta Tigris ibaia zeharkatzen duen zubi distiratsua ikusiz."
@@ -609,13 +588,10 @@
     "message": "Sorrentoko itsaslabarretatik zetorren limoi freskoen usaina sumatu ahal izan dut! Marina Grandeko kala txikian, pastel-koloretako etxeek eta arrantza-ontziek egin digute harrera."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale, Erromatik! Konstantinoren arkutik eta Koliseoko harrizko arku handietatik igaro gara. Gaur gauean, elur-oreinak erromatar enperadoreak balira bezala sentitu dira!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste, Vatikano Hiritik! San Petriren basilikaren eta haren plaza handiaren gainetik hegan egin dugu, eta obeliskoaren ondoan dagoen Gabonetako zuhaitz erraldoia ikusi dugu."
+    "message": "Buon Natale Erromatik! Izar argitsuen girlanden eta harrizko kale goxoen gainetik irristatu gara, eta behetik zetozen trattorien usain epelek ia lera osoa distraitzen dute!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike, Ljubljanatik! Elurrak Ljubljanica ibaiaren gaineko Zubi hirukoitzaren hiru harrizko arku kurbatuak estali dituela ikusi dugu Prešeren plazara zuzenean gindoazenean."
+    "message": "Vesele praznike Ljubljanatik! Elurrak Dragoiaren Zubiko herensuge berde ospetsuak zuritu zituen, farola epelen eta Alde Zaharreko Gabonetako zuhaitz distiratsuaren ondoan."
   },
   "postcard_note_lucerne": {
     "message": "Suitzako aire freskoa Luzernan! Pilatus mendi elurtua atzean utzita, Reuss ibaiaren gaineko Kapellbrücke zurezko zubi argiztatuaren eta Wasserturm dorre oktogonalaren gainetik hegan egin dugu."
@@ -651,7 +627,7 @@
     "message": "Charlottetowneko Victoria Row elurtutik hegan igaro gara! Adreiluzko erakusleihoek, arku argiztatuek eta Gabonetako zuhaitz distiratsu batek uharteko kale txiki hau oso abegikorra egiten dute."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy, Dartmouthetik (Eskozia Berria)! Elur-oreinak portuko ferryarekin lehian aritzen saiatu dira Macdonald zubi berdearen azpitik igarotzean. Gure lera irabazle atera da, eta kapitainak agurtu egin gaitu!"
+    "message": "Ahoi eta Eguberri on Dartmouthetik! Fisherman's Coveko arrantzale-txabola koloretsuek portu izoztuaren gainean distira egiten zuten, argiz apaindutako arrantza-ontzi txiki bat kai ondoan kulunkatzen zen bitartean!"
   },
   "postcard_note_st_john": {
     "message": "Musika Saint Johneko King's Squareko giro elurtuan! Bi solairuko kioskoari bira eman diogu. Goialdean, metalezko korneta txiki bat du, eta neguko zuhaitzen eta zuhaitz itxurako farola berdeen artean dago."
@@ -669,7 +645,7 @@
     "message": "Irribarre zabalak Orlandoko Eola lakuaren gainean! Iturri koloretsuaren, lakuaren ondoko Gabonetako zuhaitz erraldoiaren eta nirea bezalako txano gorri txikiak daramatzaten zisne-itxurako txalupa zurien gainetik hegan egin dugu!"
   },
   "postcard_note_atlanta": {
-    "message": "Orain ulertzen dut zergatik deitzen dioten Atlantari \"basoko hiria\"! Gauez ere, oso toki berdea da. Piedmont Parkeko beirazko kupularen gainetik hegan egin dugu hiriaren erdialderantz joan aurretik."
+    "message": "Orain ulertzen dut zergatik deitzen dioten Atlantari Baso bateko Hiria! Eskerrak nire elur-oreinak adituak diren zuhaitz-adaburuak saihesten: Piedmont Park gainetik ziztu bizian pasatu gara, eta ia zubi gaineko begiratoki goxoan geratu gara kakao bero bat hartzeko!"
   },
   "postcard_note_raleigh": {
     "message": "Ederki pasatu dute elur-oreinek Raleighko Pullen Parken! Gabonetako tren txiki bat dago han, eta karruselean ibiltzeko gelditu nahi zuten. Agian datorren urtean, mutilak!"
@@ -696,16 +672,16 @@
     "message": "Hello, Detroitetik! Campus Martius Parkeko Gabonetako zuhaitza erraldoia da, eta izotz-pista hain dibertigarria iruditu zait, non ia-ia botak patinekin ordezkatu baititut! Baina opariak banatzen jarraitu behar dugu."
   },
   "postcard_note_columbus": {
-    "message": "A zer harrera beroa, Columbusekoa! Globo distiratsu handiak ikusi ditugu Scioto Mile-ren ertzean, baita zubiaren arkua ibaiaren gainean distira egiten ere. Oso erraza izan da bidea aurkitzea!"
+    "message": "Zelako harrera distiratsua Columbusekoa! Art Deco estiloko LeVeque dorrea eta Broad Street zubiaren arkuak gorriz eta berdez argiztatu ziren Scioto ibaiaren gainean, eta argiz betetako zuhaitzek Scioto Mile elurtuan distira egiten zuten!"
   },
   "postcard_note_indianapolis": {
-    "message": "Behatzak hoztu zaizkit Indianapolisen! White River ibaia zeharkatu dugu Washington Street Bridge zubiaren gainetik, eta Statehouse-ko kupula ikusi dugu aurrean. Kakao beroa hartzeko unea da!"
+    "message": "Ho ho ho Indianapolis elurtutik! Hiriguneko monumentu osoa argi-kate erraldoiekin estali dute Gabonetako zuhaitz itzel bihurtzeko—urrutitik ikusi genuen Monument Circle!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho, ho, ho nire herritik bertatik, Indianako Santa Claus-etik! Elur-oreinek beti eskatzen dute herriko ipuinetako jai-gazteluaren gainetik beste itzuli bat egitea. Ezin diet errua bota!"
   },
   "postcard_note_louisville": {
-    "message": "Pooo, pooo, Louisvilletik! Belle of Louisville ibai-ontzia koroa batez apainduta dago gaur gauean, eta Big Four Bridge zubia gorriz eta berdez argiztatu dute, Gabonak ospatzeko."
+    "message": "Tut-tut Louisvilletik! Agur handi bat egin diot gure azpitik zihoan Belle of Louisville ontziari, eta elur-oreinak dantzan hasteko zorian jarri dira Big Four zubia gorriz eta berdez argiztatu denean!"
   },
   "postcard_note_st_louis": {
     "message": "Saint Louisera iritsi gara! Elur-oreinek Gateway Arch-etik hegan egiteko erregutu didate; beraz, buelta azkar bat eman dugu handik. Ez kezkatu, maitea, txanoari eutsi diot!"
@@ -717,7 +693,7 @@
     "message": "Abenduko gau epela Jacksonen (Mississippi)! Kapitolioko kupula berde eta urreztatuaren gaineko urre-koloreko arranoa distiratsu ageri da, hiriguneko Gabonetako erloju-dorre gorriaren ondoan. Galtzerdi guztiak bete ditut jada!"
   },
   "postcard_note_milwaukee": {
-    "message": "A zer ikuspegia Milwaukeeko Michigan lakuarena! Arte museoak hego zuri erraldoiak dituela dirudi. Elur-oreinek aireratu eta gure parean hegan hasiko zela pentsatu dute."
+    "message": "Ho ho ho Milwaukee elurtutik! Udaletxe historikoaren kanpandorre altuak jo du erdiguneko teilatu elurtuen gainetik ziztu bizian pasatzean—eskerrak gaur gauean garaiz nabilen!"
   },
   "postcard_note_minneapolis": {
     "message": "A zer eguraldi hotza Minneapolisekoa! Mississippi izoztua zeharkatu dugu, Stone Arch Bridge-ren gainetik. Sudurra berokia bezain gorria dut!"
@@ -729,13 +705,13 @@
     "message": "Amaitu ditugu Lincolneko (Nebraska) geldialdiak! Kapitolioko urre-koloreko kupulari agur egin diogu, eta Haymarket-en aparkatutako lurrun-tren zaharrari eta bagoi gorriari begiratu diegu. Argiz bete-beteta zeuden!"
   },
   "postcard_note_lawrence": {
-    "message": "Lawrenceko Massachusetts Streeten, ehunka zuhaitz daude argi gorri, berde eta zuriz apainduta! Gabonetako pista batetik hegan egiteren modukoa izan da."
+    "message": "Ho ho ho Lawrence elurtutik! Hiriguneko erloju-dorreak neguko gaztelu bat bezala distiratzen zuen South Parkeko urrezko argi-tunel distiratsuaren eta Gabonetako zuhaitz koloretsuen parean!"
   },
   "postcard_note_tulsa": {
     "message": "Kaixo, Tulsako hirigunetik! Art Déco estiloko dorre garaiak berdez eta urrez argituta zeuden gaur gauean, eta Gabonetako zuhaitz handi bat ikusi dugu beheko plazan."
   },
   "postcard_note_dallas": {
-    "message": "Dena benetan handia da Dallasen! Margaret Hunt Hill zubiaren arku zuri erraldoiaren gainetik hegan egin dugu, eta zeruertzaren gainean altxatzen den globo geodesiko argiztatuari agur egin diogu."
+    "message": "Kaixo Dallastik! Texasen dena handia da benetan—Reunion Towerren esfera argitsuak eta neon argizko zeruertza zuhaitz-adaburu urreztatuen gainean distiratzen zuten hiria zeharkatzean!"
   },
   "postcard_note_easter_island": {
     "message": "Ozeano Barearen hegoaldean, Rapa Nuin! Txanoa kendu dut kostaldeko plataforman izarren azpian isilik zeuden harrizko bost moai zaharren aurrean."
@@ -810,7 +786,7 @@
     "message": "A zer ikuspegi lasaia Kyoto elurtuan! Farol epelek eta elur berriak egurrezko teilatu isilak eta urmael-lorategi argiztatuak apaintzen zituzten; ia gelditu naiz te bero bat hartzeko!"
   },
   "postcard_note_sendai": {
-    "message": "Gau distiratsua Sendain, Zuhaitzen Hirian! Jozenji-dori etorbide elurtuko ehunka zelkova argiztatuk ia Rudolphen sudur gorriari ere itzala egin diote gure leraren azpian!"
+    "message": "Gau distiratsua Sendain, Zuhaitzen Hirian! Jozenji-dori etorbide elurtuko ehunka zelkova argiztatuk neguko zeru osoa argitu dute gure leraren azpian!"
   },
   "postcard_note_hakodate": {
     "message": "Ikusiko bazenu Hakodate goi honetatik! Gure leraren azpian, Goryokaku gotorleku elurtuak urre-koloreko izar erraldoi bat bezala distiratzen du Hakodate mendiaren oinean. Nire mapako geldialdi errazena!"
@@ -822,7 +798,7 @@
     "message": "Gau lanpetua Jakartan! Merdeka plazako iturri argiztatuen gainean, hiriko zeruertz osoak distira epela zuen gau tropikalean. Eskerrak elur-oreinek haizea maite duten!"
   },
   "postcard_note_pelambang": {
-    "message": "Agur bero bat Palembangeko Musi ibai zabaletik! Farol argiztatuek ibaiertzeko egurrezko ontzi tradizionalak eta gotorleku zuri zaharraren hormak argitzen zituzten. Rudolph uretako uhinei begira aritu da!"
+    "message": "Agur bero bat Palembangeko Musi ibai zabaletik! Farol argiztatuek ibaiertzeko egurrezko ontzi tradizionalak eta gotorleku zuri zaharraren hormak argitzen zituzten. Elur-oreinak uretako uhinei begira aritu dira!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee, Bangkoketik! Chao Phraya ibai distiratsuaren gainetik behetik igaro gara Phra Sumen gotorleku zuri zaharraren ondotik, behean farolez argiztatutako ontziak zebiltzan bitartean!"
@@ -912,7 +888,7 @@
     "message": "Itsas zipriztin gaziak Man uharteko Douglas badian! Ziztu bizian igaro gara Conister haitzeko Tower of Refuge harrizko dorre zaharraren ondotik itsas pasealeku koloretsu argiztaturantz."
   },
   "postcard_note_akureyri": {
-    "message": "Aurora borealek dantza egiten zuten Akureyriren gainean! Egurrezko etxe koloretsu elurtuen eta fiordoko galtzadaren gainetik hegan egin dugu, Islandiako mendi lauen azpian. Goxo gaude hemen!"
+    "message": "Gleðileg jól Akureyri elurtutik! Aurora boreal berdeek fiordoaren gainean dantza egiten zuten, eta herriko bihotz gorri formako semaforo ospetsuek abiadura moteldu eta ikuspegiaz gozatzeko esan ziguten!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoy, Georgetowneko kostaldetik! Marra gorri-zuriko itsasargiak eta Atlantikoko dikeko balkoi zuriek bidea aurkitzea erraztu digute."
@@ -930,7 +906,7 @@
     "message": "Berokia ondo jantzi Labrador Cityn! Farolez argiztatutako eski-bideei jarraitu diegu Little Wabush aintzira izoztuaren ertzean, aurora boreal berdeen eta elurrez betetako izeien azpian."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches, Caracastik! Haranetik oso gora, El Ávila mendiaren magal berde oparoen ondotik igaro gara, beheko hiriko argi-itsaso distiratsuari begira!"
+    "message": "¡Feliz Navidad Caracasetik! Cerro El Ávilaren azpian, Plaza Altamirako argiz betetako pasealekua prest dago Gabonetako patinajeetarako—elur-oreinek ia bankuen ondoan zeuden patinak probatu zituzten!"
   },
   "postcard_note_guayaquil": {
     "message": "Jai-alaitasun epela Guayaquilen! Ibaiertzeko Malecón bizian, noria erraldoi argiztatuak distira egiten zuen Santa Ana muinoan gora doazen etxe koloretsuen ondoan!"
@@ -993,7 +969,7 @@
     "message": "Aurrera, mutilak, aurrera! Alaskako Nomeko izeizko helmuga-arku ospetsuaren gainetik igaro berri gara, aurora boreal berdeak gainean dantzan zeudela eta itsas izotza uretan zebilela."
   },
   "postcard_note_molokai": {
-    "message": "Aloha, Molokaʻitik! Rudolphek bere sudur gorria piztu dio erantzun gisa Kalaupapa penintsulako itsasargi zuri garaiari, itsas labar berdeen ondotik hegan egitean."
+    "message": "Aloha, Molokaʻitik! Eskua altxatuz agurtu dugu Kalaupapa penintsulako itsasargi zuri garaia, itsas labar berdeen ondotik hegan egitean."
   },
   "postcard_note_hilo": {
     "message": "Aloha, Hilotik, gure azken geldialditik! Mauna Keak ere elurra du gailurrean gaur gauean, zubi gorriaren eta palmondoen atzean. Jarri ura berotzen, maitea, etxera noa!"

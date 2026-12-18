@@ -50,6 +50,7 @@ export class SantaCountdownElement extends LitElement {
     this.until = 0;
     this._interval = 0;
     this._hideOffset = 0;
+    this._finaleAnimation = null;
   }
 
   static get styles() {
@@ -77,18 +78,106 @@ export class SantaCountdownElement extends LitElement {
     }
   }
 
+  disconnectedCallback() {
+    super.disconnectedCallback();
+    this._cancelFinaleAnimation();
+  }
+
+  _cancelFinaleAnimation() {
+    if (this._finaleAnimation) {
+      this._finaleAnimation.cancel();
+      this._finaleAnimation = null;
+    }
+  }
+
+  _animateFinaleEnter(first, last) {
+    if (typeof this.animate !== 'function' || last.width === 0 || last.height === 0) {
+      return;
+    }
+
+    const reducedMotion = Boolean(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+    let keyframes;
+    let options;
+    if (reducedMotion) {
+      keyframes = [{opacity: 0}, {opacity: 1}];
+      options = {duration: 150, easing: 'ease-out'};
+    } else if (first.width > 0 && first.height > 0) {
+      const dx = (first.left + first.width / 2) - (last.left + last.width / 2);
+      const dy = (first.top + first.height / 2) - (last.top + last.height / 2);
+      const scale = first.height / last.height;
+      keyframes = [
+        {
+          transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(${scale})`,
+          opacity: 0.75,
+        },
+        {
+          transform: 'translate(-50%, -50%) scale(1)',
+          opacity: 1,
+        },
+      ];
+      options = {
+        duration: 580,
+        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      };
+    } else {
+      keyframes = [
+        {
+          transform: 'translate(-50%, -50%) scale(0.85)',
+          opacity: 0,
+        },
+        {
+          transform: 'translate(-50%, -50%) scale(1)',
+          opacity: 1,
+        },
+      ];
+      options = {
+        duration: 450,
+        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      };
+    }
+
+    const animation = this.animate(keyframes, options);
+    this._finaleAnimation = animation;
+    const clear = () => {
+      if (this._finaleAnimation === animation) {
+        this._finaleAnimation = null;
+      }
+    };
+    animation.onfinish = clear;
+    animation.oncancel = clear;
+  }
+
   update(changedProperties) {
     if (changedProperties.has('until')) {
       const now = +new Date;
 
-      if (this.until < now) {
-        window.clearInterval(this._interval);
-        this._interval = 0;
+      window.clearInterval(this._interval);
+      this._interval = 0;
+
+      if (this.until <= now) {
         this._currentSplit = {count: 0};
-      } else if (!this._interval) {
+        this.removeAttribute('aria-label');
+      } else {
         this._tick();
         this._interval = window.setInterval(() => this._tick(), 1000);
       }
+    }
+
+    const split = this._currentSplit;
+    const isFinale = split.count === 1 && split.seconds > 0 && split.seconds <= 10;
+    const wasFinale = this.hasAttribute('finale');
+
+    if (isFinale && !wasFinale) {
+      this._cancelFinaleAnimation();
+      const first = this.getBoundingClientRect();
+      this.setAttribute('finale', '');
+      const last = this.getBoundingClientRect();
+      this._animateFinaleEnter(first, last);
+    } else if (!isFinale && wasFinale) {
+      this._cancelFinaleAnimation();
+      this.removeAttribute('finale');
     }
 
     super.update(changedProperties);

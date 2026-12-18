@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "Thật là một khung cảnh hùng vĩ nhìn ra Vịnh Avacha! Chúng tôi lướt qua những ngọn núi lửa phủ tuyết trắng của Kamchatka dưới thảm sao lấp lánh."
   },
-  "postcard_note_bikini": {
-    "message": "Rời xa những đụn tuyết trắng để đến với những đầm phá màu ngọc lam ấm áp! Ánh sao lung linh dịu dàng toả rạng vòng đai san hô tĩnh lặng và những bãi biển rợp bóng cọ ngay bên dưới cỗ xe trượt tuyết."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe từ Majuro! Lướt theo dải sáng dọc đảo san hô vòng hẹp nằm giữa đầm phá tĩnh lặng và Thái Bình Dương bao la."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri từ Tarawa! Những tán lá cọ xào xạc trong làn gió ấm áp vùng xích đạo, trong khi Rudolph dẫn lối cỗ xe trượt tuyết băng qua những rạn san hô rực rỡ."
+    "message": "Mauri từ Tarawa! Những tán lá cọ xào xạc trong làn gió ấm áp vùng xích đạo, trong khi đàn tuần lộc dẫn lối cỗ xe trượt tuyết băng qua những rạn san hô rực rỡ."
   },
   "postcard_note_funafuti": {
     "message": "Talofa từ Funafuti nhỏ bé! Mặt đầm đêm nay tĩnh lặng đến mức những vì sao trên cao trông như đang lững lờ trôi ngay trên mặt nước."
@@ -93,7 +90,7 @@
     "message": "{city} đêm nay thật yên bình! Tôi nhón chân mang từng món quà vào và phải giữ im lặng đến nỗi chẳng dám bấm máy ảnh. Đừng lo nhé — nơi này đứng đầu danh sách bưu thiếp năm sau của tôi đấy!"
   },
   "postcard_fallback_note_3": {
-    "message": "{city} vui hết cỡ! Chúng tôi thích mê khi lướt qua những mái nhà phát quà, nhưng Rudolph phấn khích quá nên chen vào làm hỏng mất bức ảnh bưu thiếp! Đành hẹn một tấm ảnh đẹp hơn vào năm sau vậy!"
+    "message": "{city} vui hết cỡ! Chúng tôi thích mê khi lướt qua những mái nhà phát quà, nhưng một chú tuần lộc phấn khích quá nên chen vào làm hỏng mất bức ảnh bưu thiếp! Đành hẹn một tấm ảnh đẹp hơn vào năm sau vậy!"
   },
   "postcard_fallback_note_4": {
     "message": "{city} lướt qua thật rộn ràng trong chớp mắt! Đàn tuần lộc bay hết tốc lực để giao hết quà đúng giờ nên tôi chẳng kịp gửi bưu thiếp. Tôi đang để dành một con tem đặc biệt cho năm sau rồi!"
@@ -156,10 +153,7 @@
     "message": "Howzit từ Cape Town! Núi Bàn đỉnh phẳng sừng sững dưới bầu trời sao mùa hè, phía sau Tháp Đồng hồ thời Victoria màu đỏ, vòng đu quay rực sáng và những con thuyền dọc bến cảng nhộn nhịp."
   },
   "postcard_note_palermo": {
-    "message": "Một đêm Sicily lộng lẫy tại Palermo! Những hàng cột và mái vòm tân cổ điển của Nhà hát Massimo rực sáng dưới ánh đèn rọi vàng óng, quyện cùng bóng hình mũi đá Monte Pellegrino sừng sững vươn mình bên bờ biển."
-  },
-  "postcard_note_venice": {
-    "message": "Lướt trên Kênh đào Grand Canal của Venice! Mái vòm đá trắng của Cầu Rialto cùng những dinh thự Venetian Gothic rực rỡ soi bóng lung linh trên mặt nước, trong khi những chiếc thuyền gondola thắp đèn lồng khẽ khàng lướt bên dưới."
+    "message": "Ciao từ Palermo! Chúng ta vòng qua vách đá sừng sững của Monte Pellegrino và vẫy chào những chiếc thuyền đánh cá dập dềnh dọc bến cảng rợp bóng cọ—đàn tuần lộc mê tít làn gió biển Sicily ấm áp!"
   },
   "postcard_note_split": {
     "message": "Dọc theo lối đi dạo Riva rợp bóng cọ của Split, những dãy vòm bằng đá vôi trắng cổ kính của Cung điện Diocletian cùng những con thuyền gỗ trong bến cảng soi bóng lung linh như dát vàng trên mặt biển Adriatic êm đềm!"
@@ -213,7 +207,7 @@
     "message": "Vút cao trên dãy Andes của Peru, phía trên Machu Picchu! Những bậc thang đá Inca cổ kính xếp tầng và đỉnh núi Huayna Picchu xanh mướt, hiểm trở hiện lên thật huyền ảo dưới bầu trời đêm đầy sao trên đỉnh núi."
   },
   "postcard_note_washington": {
-    "message": "Một đêm đông thanh bình trên mặt hồ Tidal Basin ở Washington, D.C.! Dãy cột đá cẩm thạch trắng của Đài tưởng niệm Jefferson soi bóng xuống mặt hồ tĩnh lặng, bên những hàng cây anh đào lung linh ánh đèn thần tiên."
+    "message": "Suỵt, đêm nay trên hồ Tidal Basin ở Washington, D.C. yên tĩnh quá chừng! Ta cho xe trượt tuyết chậm lại khi lướt qua Đài tưởng niệm Jefferson để đàn tuần lộc ngắm bóng mình bên những hàng cây anh đào lấp lánh ánh đèn."
   },
   "postcard_note_asbury_park": {
     "message": "Lướt gió qua bờ biển Jersey phủ tuyết trắng tại Asbury Park! Những ánh đèn tròn cổ điển toả sáng trên lối đi lát gỗ, dẫn đến dãy hành lang mái đồng của Convention Hall sừng sững giữa những con sóng vỗ của Đại Tây Dương."
@@ -225,7 +219,7 @@
     "message": "Sóng vỗ dọc theo con đường Cliff Walk phủ tuyết trắng ở Newport, Rhode Island! Toạ lạc trên vách đá cao sát mặt biển, những mái vòm đá vôi tráng lệ của dinh thự The Breakers bừng sáng trong ánh vàng ấm áp."
   },
   "postcard_note_boston": {
-    "message": "Vẻ đẹp mùa lễ hội đầy ấm cúng tại Boston! Những lối nhỏ lát đá cuội phủ bụi tuyết trên Phố Acorn thuộc Đồi Beacon lấp lánh dưới ánh đèn gas bằng gang, bên những dãy nhà gạch đỏ san sát và những vòng hoa lễ hội treo trên cửa."
+    "message": "Đêm tuyết ở Boston ấm cúng quá chừng! Ta nhìn thấy mái vòm vàng óng ánh của Tòa nhà Quốc hội bang từ cách xa cả dặm, còn cây thông Noel lớn phía trước thì chào đón xe trượt tuyết nồng nhiệt nhất trên đồi Beacon Hill."
   },
   "postcard_note_burlington": {
     "message": "Mùa đông Vermont kỳ diệu gần Burlington! Cây cầu gỗ có mái che mang sắc đỏ đặc trưng của nhà kho rực rỡ ánh đèn lồng ấm áp, soi bóng xuống con lạch đóng băng dưới chân dãy núi Green Mountains phủ tuyết trắng."
@@ -246,7 +240,7 @@
     "message": "Một đêm buốt giá nơi Hồ Ontario hoà vào dòng St. Lawrence tại Kingston! Những bức tường đá vôi tròn trịa của Tháp Murney lịch sử bừng sáng trên gò đất phủ tuyết trắng bên bờ hồ băng giá."
   },
   "postcard_note_roswell": {
-    "message": "Đêm nay chỉ có mỗi chúng tôi lướt bay trên bầu trời Roswell thôi sao? Đàn tuần lộc khúc khích cười khi nhìn thấy toà nhà hình đĩa bay và những cột đèn đường màu xanh lá tựa như mắt người ngoài hành tinh bên dưới. Phải đi tiếp thôi!"
+    "message": "Đêm nay có phải chỉ có chúng ta bay qua Roswell không nhỉ? Chúng ta ngả mũ chào những chiếc đèn đường người ngoài hành tinh xanh rực và ô cửa hành tinh đèn neon dọc phố Main—đến cả đàn tuần lộc cũng nháy mắt vui vẻ!"
   },
   "postcard_note_seattle": {
     "message": "Một đêm không ngủ lấp lánh ở Seattle! Ngọn tháp đỉnh hình đĩa bay rực rỡ, những vòm trắng thanh thoát và chiếc phà xanh trắng toả sáng trên Vịnh Elliott."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Tất nhiên là chúng tôi phải ghé thăm Đảo Christmas rồi! Những chú cua đỏ rực nhanh nhẹn bò dọc con đường lung linh ánh đèn lồng phía trên Vịnh Flying Fish."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Gửi những lời chúc ấm áp từ Thành phố Hồ Chí Minh! Chúng tôi bay lượn tầm thấp dọc bờ sông Sài Gòn lộng gió để ngắm toà tháp hình búp sen độc đáo cùng sân đỗ trực thăng trên cao rực sáng giữa đường chân trời đêm."
-  },
   "postcard_note_lhasa": {
     "message": "Trên dãy Himalaya đầy sao, cao vút trên bầu trời Lhasa! Những bức tường dốc màu trắng đỏ của Cung điện Potala vươn cao trên Quảng trường Potala lấm tấm tuyết và những đỉnh núi xa xăm."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam từ Bishkek! Chúng tôi lướt nhẹ trên Quảng trường Ala-Too lấm tấm tuyết, nơi Tượng đài Manas rực rỡ và bảo tàng đá cẩm thạch trắng nằm dưới những đỉnh núi Kyrgyz Ala-Too cao chót vót."
   },
   "postcard_note_dushanbe": {
     "message": "Salom từ Dushanbe! Chúng tôi bay qua toà nhà tròn có hàng cột tráng lệ và mái vòm màu ngọc lam có gân nổi của Cung điện Navruz, toả sáng bên những vọng lâu ven hồ và những ngọn đồi Hissar lấm tấm tuyết!"
@@ -330,10 +318,7 @@
     "message": "Adaab từ Islamabad! Nằm dưới chân Đồi Margalla xanh mướt, những cánh hoa bằng đá granite nở rộ của Đài tưởng niệm Pakistan hướng ra Hồ Rawal tĩnh lặng."
   },
   "postcard_note_samarkand": {
-    "message": "Salom từ Samarkand! Những mái vòm khảm màu xanh ngọc lam và các vòm cung ốp gạch cao vút của Quảng trường Registan lấp lánh như những viên đá quý dọc theo Con đường Tơ lụa cổ xưa. Ngay cả Rudolph cũng phải nán lại để chiêm ngưỡng!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba từ Abu Dhabi! Chẳng thấy một bông tuyết nào—chỉ có làn gió ấm từ vịnh thổi vào, những mái vòm vàng tráng lệ và các toà tháp kính xanh cao vút dọc bờ biển. Đàn tuần lộc thích mê khi được tạm xa tuyết lạnh!"
+    "message": "Salom từ Samarkand! Những mái vòm khảm màu xanh ngọc lam và các vòm cung ốp gạch cao vút của Quảng trường Registan lấp lánh như những viên đá quý dọc theo Con đường Tơ lụa cổ xưa. Ngay cả đàn tuần lộc cũng phải nán lại để chiêm ngưỡng!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le từ Saint-Denis! Những mái hiên kiểu Creole màu pastel dọc bờ sông Barachois rợp bóng cọ toả sáng ấm áp dưới những vách đá núi lửa dốc đứng của La Montagne bên bờ Ấn Độ Dương!"
@@ -381,7 +366,7 @@
     "message": "Phóng tầm mắt qua thung lũng từ Cối xay gió Montefiore bằng đá trắng và những ngôi nhà mái đỏ của Mishkenot Sha'ananim, những thành luỹ bằng đá vôi cổ kính rực sắc vàng cùng các toà tháp vuông của Thành cổ bừng sáng giữa đêm đen!"
   },
   "postcard_note_alexandria": {
-    "message": "Cảng phía Đông của Alexandria mới tuyệt diệu làm sao! Chiếc đĩa nghiêng rực sáng của Thư viện Bibliotheca Alexandrina cùng Thành cổ Qaitbay ánh vàng lung linh soi bóng xuống mặt vịnh, vượt qua cả những con thuyền đánh cá bằng gỗ đang dập dềnh sóng nước."
+    "message": "Khung cảnh thật tuyệt dọc theo Cảng Đông Alexandria! Những bức tường đá vàng rực của Thành cổ Qaitbay tỏa sáng trên mũi đất phía sau những chiếc thuyền đánh cá bằng gỗ dập dềnh."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún từ Lagos! Không khí lễ hội rộn ràng lan toả khắp không gian khi cỗ xe trượt tuyết của chúng tôi lướt nhẹ trên những sợi cáp ánh vàng của cầu nối Lekki-Ikoyi, nối liền hai khu Ikoyi và Lekki, hướng về phía đường chân trời rực rỡ của Đảo Victoria."
@@ -423,7 +408,7 @@
     "message": "Boa noite từ Lisbon! Những ban công bằng đá vôi chạm trổ cùng các tháp canh của Tháp Belem bừng sáng trong ánh vàng ấm áp bên bờ sông Tagus, xa xa là cây cầu 25 de Abril đang toả sáng."
   },
   "postcard_note_bilbao": {
-    "message": "Chúc mừng mùa lễ hội từ Bilbao! Dọc theo sông Nervion, chúng tôi sà xuống lướt qua cổng đỏ nổi bật của Cầu La Salve và những đường cong bằng titan lấp lánh ánh sáng dọc bờ sông."
+    "message": "Chúc mừng mùa lễ hội từ Bilbao! Dọc theo dòng sông Nervión, chúng tôi lướt qua những mái vòm lớn rực sáng của Nhà hát Arriaga và ánh đèn Giáng sinh lung linh của Khu Phố Cổ."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen từ xứ Wales! Nơi đầu mũi Vịnh Swansea, Ngọn hải đăng Mumbles hình bát giác trắng muốt cùng bến tàu thời Victoria dẫn lối cho cỗ xe trượt tuyết của chúng tôi dọc con đường đi dạo uốn lượn."
@@ -444,7 +429,7 @@
     "message": "Nơi rìa Patagonia, tại Punta Arenas! Những ngôi nhà mái tôn rực rỡ trên sườn đồi và những hàng cọc gỗ nhuốm màu thời gian của Cầu tàu Loreto cổ kính toả sáng dọc eo biển Magellan đầy sao."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches từ Buenos Aires! Dưới những bến tàu gạch cổ kính của Puerto Madero, cột trụ trắng muốt thanh thoát của cầu Puente de la Mujer vươn mình duyên dáng trên mặt nước cảng tĩnh lặng."
+    "message": "¡Feliz Navidad từ Buenos Aires! Chúng tôi lượn qua mái vòm màu ngọc lam rực sáng của Tòa nhà Quốc hội khi pháo hoa mùa hè và hoa phượng tím thắp sáng Quảng trường Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Công viên Parque Sarmiento ở Cordoba đêm nay bừng sáng rực rỡ! Tháp Faro del Bicentenario sừng sững như một cây đèn lễ hội khổng lồ lấp lánh bên hàng phượng tím, cây cầu vòm trắng và hồ nước êm đềm."
@@ -474,7 +459,7 @@
     "message": "Nhạc Jazz và không khí lễ hội rộn ràng lan toả từ Khu phố Pháp ở New Orleans! Những ban công sắt uốn tinh xảo treo đầy dương xỉ và đèn khí đốt sáng rực khi chiếc xe điện cổ điển lướt qua."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, gọi nơi này là Thành phố Gió đúng chẳng sai chút nào! Chúng tôi bay tầm thấp qua những cây cầu trên sông Chicago băng giá trong khi tôi phải giữ chặt mũ bằng cả hai tay. May mà Rudolph chẳng ngại gió!"
+    "message": "Brrr, gọi nơi này là Thành phố Gió đúng chẳng sai chút nào! Chúng tôi bay tầm thấp qua những cây cầu trên sông Chicago băng giá trong khi tôi phải giữ chặt mũ bằng cả hai tay. May mà đàn tuần lộc chẳng ngại gió!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad từ Monterrey! Những ánh đèn đường ấm áp trải dài theo dòng kênh Paseo Santa Lucia uốn lượn, dẫn lối qua lò cao bằng gạch cổ kính của Công viên Parque Fundidora ngay dưới chân núi Cerro de la Silla."
@@ -495,10 +480,10 @@
     "message": "Một đêm se lạnh ở Dãy núi Rocky, phía trên Colorado Springs! Những phiến đá sa thạch đỏ lấm tấm tuyết của Garden of the Gods toả sáng ấm áp trước đỉnh Pikes Peak hùng vĩ."
   },
   "postcard_note_boulder": {
-    "message": "Không khí núi rừng trong lành ở Boulder, Colorado! Những dải đèn lễ hội trang hoàng cho dãy hiên gỗ bao quanh Nhà hàng Chautauqua cổ kính, ngay dưới chân những ngọn núi Flatirons lấm tấm tuyết trắng."
+    "message": "Chúc mừng mùa lễ hội từ Boulder tuyết trắng! Từ Công viên Chautauqua, chúng tôi nhìn thấy ngôi sao khổng lồ tỏa sáng trên núi Flagstaff ngay bên cạnh dãy Flatirons—thật là ngọn hải đăng tuyệt vời cho cỗ xe trượt tuyết!"
   },
   "postcard_note_phoenix": {
-    "message": "Những làn gió sa mạc ấm áp chào đón chúng tôi tại Phoenix, Arizona! Những chiếc đèn lồng giấy ánh vàng và những cây xương rồng saguaro cao vút toả sáng dọc những con đường mòn trong vườn, bên cạnh Công viên Papago với những rặng đá đỏ."
+    "message": "Lời chào ấm áp từ sa mạc Phoenix! Đúng là chỉ ở Arizona mới xếp hàng nghìn bụi cỏ lăn trắng lấp lánh thành cây thông lễ hội khổng lồ dưới hàng cọ—ngay cả đàn tuần lộc cũng cười khúc khích mãi không thôi!"
   },
   "postcard_note_tucson": {
     "message": "Ngắm sao trên Sa mạc Sonoran ở Tucson! Những cây xương rồng saguaro khổng lồ với nhiều nhánh vươn cao sừng sững trên sườn núi đá, bên dưới những mái vòm kính thiên văn trắng rực rỡ trên đỉnh núi."
@@ -507,22 +492,22 @@
     "message": "Chào từ Los Angeles! Tôi vẫy tay chào đài thiên văn mái vòm xanh lớn trên những ngọn đồi rợp bóng cọ—mong là không ai nhìn thấy cỗ xe trượt tuyết của chúng tôi qua kính thiên văn! Ánh đèn thành phố bên dưới trải dài bất tận."
   },
   "postcard_note_las_vegas": {
-    "message": "Một màn trình diễn rực rỡ ở Las Vegas! Những đài phun nước nhảy múa trong ánh vàng rực rỡ vút lên từ mặt đầm, bên cạnh những hàng cọ sa mạc lung linh ánh đèn cổ tích và vòng đu quay quan sát toả sáng rực rỡ."
+    "message": "Một màn chào đón thật rực rỡ ở Las Vegas! Tấm biển đèn neon cổ điển lấp lánh dưới bầu trời sao sa mạc và hàng cọ giăng đèn — đến cả các chú tuần lộc cũng muốn chụp nhanh một tấm ảnh!"
   },
   "postcard_note_yosemite": {
     "message": "Thung lũng Yosemite nhìn từ đây thật ngoạn mục! Núi El Capitan dưới ánh trăng, đỉnh Half Dome phủ tuyết và Thác Bridalveil lấp lánh ánh bạc sừng sững phía trên khu nhà nghỉ rực rỡ và sông Merced."
   },
   "postcard_note_san_francisco": {
-    "message": "Bầu trời đêm nay quang đãng trên Cầu Cổng Vàng ở San Francisco! Chúng tôi lướt qua Cầu Cổng Vàng về phía Đảo Alcatraz, Tháp Coit và đường chân trời thành phố lấp lánh trên mặt vịnh tối."
+    "message": "Đêm nay San Francisco chẳng có chút sương mù nào — may quá! Đàn tuần lộc mê tít cảm giác sà sát qua cầu Cổng Vàng, còn ngọn hải đăng sáng rực trên đảo Alcatraz thì dẫn đường tuyệt vời về phía Tháp Coit!"
   },
   "postcard_note_redding": {
-    "message": "Lời chúc mùa lễ trên sông Sacramento ở Redding! Ngọn tháp vươn hẫng trắng muốt thanh thoát và mặt cầu kính màu xanh ngọc của Cầu Sundial lung linh dưới chân Núi Shasta phủ tuyết."
+    "message": "Chúc mừng mùa lễ hội từ Redding! Đàn tuần lộc suýt nữa dừng giữa không trung để ngắm đoàn tàu lễ hội nhỏ xíu uốn lượn qua những ánh đèn rực rỡ ven sông dưới chân núi Shasta phủ tuyết!"
   },
   "postcard_note_portland": {
-    "message": "Phóng tầm mắt từ West Hills ở Portland, Oregon! Những chiếc đèn lồng bên cây cầu trăng trong Vườn Nhật Bản cùng những nhịp cầu xanh ngọc của Cầu St. Johns toả sáng dưới chân Núi Hood."
+    "message": "Chúc mừng mùa lễ hội từ Portland, Oregon! Từng ngôi nhà kiểu Tudor như trong truyện cổ tích dọc Peacock Lane tỏa sáng trên mặt đường ướt mưa dưới những tán linh sam cao vút—cảm giác như bay dọc đường băng kẹo gậy vậy!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha từ Lihue trên đảo Kauai! Rudolph bay chậm hẳn lại để ngắm thác đôi Wailua tung bọt trắng xoá xuống hồ nước giữa rừng cây rợp bóng cọ. Xong chuyến này có lẽ tôi cần chợp mắt một lát ngoài bãi biển!"
+    "message": "Aloha từ Lihue trên đảo Kauai! Đàn tuần lộc bay chậm hẳn lại để ngắm thác đôi Wailua tung bọt trắng xoá xuống hồ nước giữa rừng cây rợp bóng cọ. Xong chuyến này có lẽ tôi cần chợp mắt một lát ngoài bãi biển!"
   },
   "postcard_note_wellington": {
     "message": "Đêm nay ở Wellington thậm chí còn không có gió! Đàn tuần lộc đua cùng chiếc cáp treo nhỏ màu đỏ lên những ngọn đồi xanh phía trên bến cảng. Chúng tôi đã thắng sát nút!"
@@ -531,7 +516,7 @@
     "message": "Giờ thì nơi này mang lại cảm giác như nhà mình ở Nam Cực vậy! Chúng tôi đã ghé qua Trạm McMurdo để tặng những món quà Giáng sinh ấm áp, trong khi đàn tuần lộc mải mê ngắm nhìn những tảng băng trôi khổng lồ."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir từ Nouméa! Những toà nhà bằng gỗ cao vút tại Trung tâm Văn hoá Tjibaou trông giống như những chiếc đèn lồng đan khổng lồ. Ngay cả tuần lộc cũng phải nghiêng đầu!"
+    "message": "Bonsoir từ Nouméa! Quảng trường Place des Cocotiers lấp lánh dưới hàng dừa, với ánh đèn lung linh quanh nhà bát giác âm nhạc cổ và cây thông Noel khổng lồ giữa quảng trường!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Đang lướt qua đảo Sakhalin tuyết trắng rồi! Ngay sát rìa Thành phố Yuzhno-Sakhalinsk, những khoang cáp treo trượt tuyết đang lướt dần lên núi, băng qua những dãy phố bên dưới. Nơi này mà trượt tuyết thì tuyệt phải biết!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba từ Yangon! Tôi thoáng thấy chiếc thuyền rồng hoàng gia mạ vàng của Cung điện Karaweik trên Hồ Kandawgyi, trong khi những chiếc đèn lồng toả ánh sáng ấm áp xếp dọc theo lối đi lát gỗ bên dưới."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Làn gió biển nhẹ nhàng lướt qua Diego Garcia! Đàn tuần lộc thong dong lướt qua đầm san hô xanh ngắt và những rặng dừa đung đưa trong gió."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan từ Galle! Ngọn hải đăng trắng muốt trên đỉnh những bức tường đá cổ của Pháo đài Galle dẫn lối cho cỗ xe trượt tuyết của chúng tôi lướt dọc theo những mái nhà màu cam nâu ấm áp ven biển."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Băng qua những dấu tích khủng long cổ đại và vùng đất của loài ngựa huyền thoại để tiến vào Ashgabat! Chúng tôi lướt qua những đại lộ lát đá cẩm thạch trắng, những đài phun nước vàng rực và vòng đu quay hình ngôi sao bên dãy núi Kopet Dag."
-  },
-  "postcard_note_samara": {
-    "message": "Vừa lướt qua sông Volga phủ tuyết trắng ở Samara! Tượng đài thuyền buồm Ladya trắng muốt cao vút rực sáng dưới ánh đèn lồng ấm áp, đối diện với Đồi Zhiguli phủ đầy sương giá."
   },
   "postcard_note_baghdad": {
     "message": "Bầu trời sa mạc Baghdad đêm nay thật quang đãng! Chúng tôi bay qua những mái vòm gạch rực sáng và tháp đồng hồ cao vút của Al-Qishla, ngắm nhìn những vườn cọ cùng một cây cầu lung linh bắc ngang sông Tigris."
@@ -609,13 +588,10 @@
     "message": "Tôi có thể ngửi thấy hương chanh tươi thoang thoảng từ những vách đá của Sorrento! Dưới vịnh nhỏ Marina Grande, những ngôi nhà màu pastel và thuyền đánh cá chào đón chúng tôi."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale từ Rome! Chúng tôi lướt nhanh qua khoảng không giữa Khải hoàn môn Constantine và những vòm đá đồ sộ của Đấu trường La Mã. Đêm nay, đàn tuần lộc cảm thấy mình như những hoàng đế La Mã!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste từ Thành Vatican! Chúng tôi nhẹ nhàng bay qua Vương cung thánh đường Thánh Phêrô và quảng trường lớn, ngắm nhìn cây thông Giáng sinh cao vút ngay cạnh tháp bút."
+    "message": "Buon Natale từ Rome! Chúng ta lướt ngay qua những dải đèn ngôi sao lung linh và con ngõ lát đá ấm cúng, còn hương thơm ngào ngạt từ các quán trattoria bên dưới suýt nữa làm cả cỗ xe trượt tuyết phân tâm!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike từ Ljubljana! Tuyết phủ trắng cả ba nhịp cầu đá uốn cong của cầu Ba trên sông Ljubljanica, dẫn lối chúng tôi thẳng vào Quảng trường Prešeren."
+    "message": "Vesele praznike từ Ljubljana! Tuyết phủ nhẹ lên những chú rồng xanh nổi tiếng trên Cầu Rồng, ngay bên cạnh những ngọn đèn ấm áp và cây thông Noel lấp lánh ở Khu Phố Cổ."
   },
   "postcard_note_lucerne": {
     "message": "Không khí Thụy Sĩ se lạnh ở Lucerne! Để Núi Pilatus phủ tuyết lại phía sau, chúng tôi bay thẳng qua cầu Chapel bằng gỗ rực rỡ ánh đèn và Tháp Nước hình bát giác trên sông Reuss."
@@ -651,7 +627,7 @@
     "message": "Vừa lướt qua con phố Victoria Row phủ đầy tuyết ở Charlottetown! Những dãy cửa hàng bằng gạch, cổng vòm rực rỡ và cây thông Giáng sinh lung linh khiến con hẻm nhỏ trên đảo này trở nên thật ấm cúng."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy từ Dartmouth, Nova Scotia! Đàn tuần lộc đã thử đua với chiếc phà ngay dưới Cầu Macdonald màu xanh lá. Cỗ xe của chúng tôi đã thắng và vị thuyền trưởng vẫy tay chào chúng tôi thật nồng nhiệt!"
+    "message": "A-hôi và Giáng sinh vui vẻ từ Dartmouth! Những ngôi nhà gỗ rực rỡ sắc màu của ngư dân ở Fisherman's Cove tỏa sáng bên bến cảng băng giá, còn chiếc thuyền đánh cá nhỏ giăng đèn nhẹ nhàng dập dềnh bên cầu cảng!"
   },
   "postcard_note_st_john": {
     "message": "Giai điệu âm nhạc hoà trong làn tuyết tại Quảng trường King's Square ở Saint John! Chúng tôi bay vòng quanh sân khấu ngoài trời hai tầng với chiếc kèn cornet nhỏ bằng đồng trên đỉnh, nép mình giữa những hàng cây mùa đông và những cột đèn xanh lá hình tán cây."
@@ -669,7 +645,7 @@
     "message": "Những nụ cười rạng rỡ trên Hồ Eola ở Orlando! Chúng tôi lướt qua đài phun nước rực rỡ sắc màu, một cây thông Giáng sinh khổng lồ bên hồ và những chiếc thuyền thiên nga trắng đang đội những chiếc mũ đỏ nhỏ xíu giống hệt mũ của tôi!"
   },
   "postcard_note_atlanta": {
-    "message": "Giờ thì tôi đã hiểu vì sao Atlanta được mệnh danh là Thành phố trong rừng! Ngay cả vào ban đêm, nhìn từ trên cao xuống nơi đây vẫn thật xanh mát. Chúng tôi bay qua mái vòm kính ở Công viên Piedmont trước khi tiến về phía trung tâm thành phố."
+    "message": "Giờ thì ta hiểu vì sao mọi người gọi Atlanta là Thành phố trong rừng rồi! May mà đàn tuần lộc nhà ta lách qua ngọn cây cực điêu luyện — cả đội lướt vèo qua công viên Piedmont và suýt nữa thì ghé chòi nghỉ ấm cúng trên cầu làm một tách ca cao nóng!"
   },
   "postcard_note_raleigh": {
     "message": "Ôi, đàn tuần lộc rất thích Công viên Pullen ở Raleigh! Dưới đó có một đoàn tàu Giáng sinh nhỏ và chúng còn muốn dừng lại để chơi vòng quay ngựa gỗ. Sang năm nhé, các nhóc!"
@@ -696,16 +672,16 @@
     "message": "Xin chào từ Detroit! Cây thông Giáng sinh ở Công viên Campus Martius thật đồ sộ, còn sân băng thì trông thú vị đến mức tôi suýt nữa đã đổi đôi bốt của mình lấy giày trượt băng. Tiếp tục đi giao quà nào!"
   },
   "postcard_note_columbus": {
-    "message": "Columbus chào đón chúng tôi thật nồng nhiệt! Những quả cầu phát sáng lớn xếp dọc theo công viên ven sông Scioto Mile và vòm cầu toả sáng rực rỡ ngay trên dòng sông. Nhờ vậy mà chúng tôi tìm đường rất dễ dàng!"
+    "message": "Thật là một lời chào đón rực rỡ ở Columbus! Tháp LeVeque phong cách Art Deco và những vòm cầu Broad Street tỏa sáng sắc đỏ và xanh lá trên sông Scioto, còn hàng cây giăng đèn lấp lánh dọc Scioto Mile phủ tuyết!"
   },
   "postcard_note_indianapolis": {
-    "message": "Đến Indianapolis là chân tôi lạnh giá rồi! Chúng tôi băng qua sông White trên cầu Washington Street và nhìn thấy mái vòm của Toà nhà Quốc hội bang ở phía trước. Đã đến lúc nhâm nhi ca cao nóng rồi!"
+    "message": "Hô hô hô từ Indianapolis phủ đầy tuyết! Họ đã phủ kín tượng đài trung tâm thành phố bằng những dải đèn khổng lồ để biến nó thành cây thông Noel cao vút—chúng tôi nhìn thấy Monument Circle từ rất xa!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho từ chính thị trấn mang tên tôi, Santa Claus ở bang Indiana! Đàn tuần lộc lúc nào cũng đòi bay thêm một vòng qua lâu đài lễ hội như bước ra từ truyện cổ tích trong thị trấn. Tôi cũng chẳng trách chúng được!"
   },
   "postcard_note_louisville": {
-    "message": "Toot-toot từ Louisville! Con tàu hơi nước Belle of Louisville đêm nay được kết những vòng hoa lộng lẫy, còn Cầu Big Four thì rực rỡ trong sắc đỏ và xanh lá dành riêng cho mùa Giáng sinh."
+    "message": "Tu tu từ Louisville! Ta vẫy tay thật to chào con tàu hơi nước Belle of Louisville đang rẽ sóng bên dưới, còn đàn tuần lộc thì mừng như muốn nhảy múa khi cầu Big Four bừng sáng ánh đèn đỏ xanh!"
   },
   "postcard_note_st_louis": {
     "message": "Đã đến St. Louis! Mấy chú tuần lộc cứ nài nỉ được bay xuyên qua Gateway Arch, nên chúng tôi đã lượn một vòng thật nhanh quanh đó. Đừng lo, tôi đã giữ chặt mũ rồi!"
@@ -717,7 +693,7 @@
     "message": "Đêm tháng 12 ấm áp ở Jackson, Mississippi! Hình ảnh chú đại bàng vàng trên mái vòm xanh vàng của Toà nhà Quốc hội toả sáng rực rỡ, ngay cạnh tháp đồng hồ Giáng sinh đỏ lung linh ở trung tâm thành phố. Tất cả những chiếc tất đều đã đầy ắp quà!"
   },
   "postcard_note_milwaukee": {
-    "message": "Hãy nhìn xuống Hồ Michigan ở Milwaukee kìa! Bảo tàng Nghệ thuật trông cứ như đang mang một đôi cánh trắng khổng lồ vậy. Đàn tuần lộc cứ ngỡ là toà nhà ấy có thể cất cánh và bay ngay bên cạnh chúng tôi!"
+    "message": "Hô hô hô từ Milwaukee phủ tuyết trắng! Tháp chuông cao của Tòa thị chính lịch sử ngân vang đúng lúc chúng ta vụt qua những mái nhà trung tâm phủ tuyết—may mà đêm nay ta vẫn đúng lịch trình!"
   },
   "postcard_note_minneapolis": {
     "message": "Mặc ấm vào nhé, ở Minneapolis lạnh cóng đấy! Chúng tôi băng qua sông Mississippi băng giá ngay trên Cầu Stone Arch. Mũi tôi đêm nay đỏ chẳng kém gì chiếc áo khoác đang mặc!"
@@ -729,13 +705,13 @@
     "message": "Đã hoàn thành các điểm dừng tại Lincoln, Nebraska! Chúng tôi vẫy tay chào mái vòm vàng của Toà nhà Quốc hội và ngắm nhìn đoàn tàu hơi nước cũ cùng toa xe màu đỏ rực rỡ ánh đèn đang đậu ở Haymarket."
   },
   "postcard_note_lawrence": {
-    "message": "Dọc theo phố Massachusetts ở Lawrence, hàng trăm cây xanh đều được quấn những dải đèn rực rỡ với đủ sắc đỏ, xanh và trắng! Cảm giác như đang lướt trên một đường băng rực rỡ ánh đèn lễ hội."
+    "message": "Hô hô hô từ Lawrence phủ tuyết trắng! Tháp đồng hồ trung tâm thành phố tỏa sáng như một tòa lâu đài mùa đông ngay đối diện đường hầm ánh sáng vàng lấp lánh và những hàng cây lễ hội rực rỡ ở South Park!"
   },
   "postcard_note_tulsa": {
     "message": "Gửi lời chào từ trung tâm thành phố Tulsa! Những toà tháp Art Deco cao vút đêm nay rực rỡ trong sắc xanh và vàng kim, còn ngay dưới quảng trường là một cây thông Giáng sinh thật lớn."
   },
   "postcard_note_dallas": {
-    "message": "Ở Dallas đúng là thứ gì cũng to lớn! Chúng tôi bay qua vòm trắng khổng lồ của Cầu Margaret Hunt Hill và vẫy tay chào quả cầu khung lưới rực sáng vươn cao trên đường chân trời."
+    "message": "Chào từ Dallas! Mọi thứ ở Texas quả thật đều hoành tráng—khối cầu phát sáng của tháp Reunion cùng đường chân trời rực ánh đèn neon tỏa sáng ngay phía trên những tán cây rực đèn vàng khi chúng ta lướt ngang thành phố!"
   },
   "postcard_note_easter_island": {
     "message": "Tận ngoài khơi Nam Thái Bình Dương, tại đảo Rapa Nui! Tôi ngả mũ chào năm bức tượng moai bằng đá cổ xưa đang lặng lẽ đứng trên bệ đá ven biển dưới bầu trời đầy sao."
@@ -810,7 +786,7 @@
     "message": "Khung cảnh ở Kyoto phủ tuyết thật thanh bình! Ánh đèn lồng ấm áp soi rọi cùng lớp tuyết mới phủ nhẹ lên những mái gỗ tĩnh lặng và khu vườn hồ nước lung linh bên dưới—suýt khiến tôi muốn dừng lại nhấp chén trà nóng!"
   },
   "postcard_note_sendai": {
-    "message": "Một đêm lấp lánh trên Sendai, Thành phố của những hàng cây! Hàng trăm cây cử Nhật rực sáng ánh đèn dọc Đại lộ Jozenji-dori phủ tuyết trắng, ngay bên dưới cỗ xe của chúng tôi, suýt làm lu mờ cả chiếc mũi đỏ của Rudolph!"
+    "message": "Một đêm lấp lánh trên Sendai, Thành phố của những hàng cây! Hàng trăm cây cử Nhật rực sáng ánh đèn dọc Đại lộ Jozenji-dori phủ tuyết trắng đã thắp sáng cả bầu trời mùa đông ngay bên dưới cỗ xe của chúng tôi!"
   },
   "postcard_note_hakodate": {
     "message": "Phải nhìn Hakodate từ trên cao này mới thấy tuyệt! Ngay dưới cỗ xe trượt tuyết, Pháo đài Goryokaku phủ tuyết toả sáng như một ngôi sao vàng khổng lồ dưới chân Núi Hakodate. Điểm dừng dễ tìm nhất trên bản đồ của tôi!"
@@ -822,7 +798,7 @@
     "message": "Một buổi tối sôi động ở Jakarta! Phía trên những đài phun nước rực sáng của Quảng trường Merdeka, cả đường chân trời thành phố lấp lánh ấm áp trong màn đêm nhiệt đới. May mà đàn tuần lộc rất thích làn gió mát!"
   },
   "postcard_note_pelambang": {
-    "message": "Gửi những lời chúc ấm áp bên dòng sông Musi rộng lớn ở Palembang! Những chiếc đèn lồng rực sáng soi rọi những con thuyền gỗ truyền thống và tường pháo đài trắng cổ kính ven bờ. Rudolph cứ ngoái nhìn sóng nước mãi!"
+    "message": "Gửi những lời chúc ấm áp bên dòng sông Musi rộng lớn ở Palembang! Những chiếc đèn lồng rực sáng soi rọi những con thuyền gỗ truyền thống và tường pháo đài trắng cổ kính ven bờ. Đàn tuần lộc cứ ngoái nhìn sóng nước mãi!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee từ Bangkok! Chúng tôi sà xuống dòng sông Chao Phraya lấp lánh, lướt ngay qua Pháo đài Phra Sumen màu trắng cổ kính trong khi những con thuyền rực rỡ ánh đèn lồng tấp nập trôi bên dưới!"
@@ -912,7 +888,7 @@
     "message": "Làn sương biển mặn mòi trên Vịnh Douglas thuộc Đảo Man! Chúng tôi lướt qua Tháp Trú ẩn bằng đá cổ trên mỏm đá Conister hướng về con đường dạo ven biển sáng rực sắc màu."
   },
   "postcard_note_akureyri": {
-    "message": "Cực quang nhảy múa ngay trên bầu trời Akureyri! Chúng tôi bay qua những ngôi nhà gỗ đầy màu sắc phủ tuyết và con đường đắp qua vịnh hẹp dưới những ngọn núi đỉnh phẳng của Iceland. Ở đây thật ấm cúng!"
+    "message": "Gleðileg jól từ Akureyri tuyết trắng! Cực quang xanh lục nhảy múa trên vịnh hẹp trong khi những chiếc đèn giao thông hình trái tim đỏ nổi tiếng của thị trấn như nhắc chúng tôi bay chậm lại để ngắm cảnh!"
   },
   "postcard_note_georgetown": {
     "message": "Xin chào dọc bờ biển Georgetown! Ngọn hải đăng sọc đỏ trắng cùng những hàng hiên cửa chớp trắng dọc đê chắn sóng Đại Tây Dương giúp chúng tôi tìm đường dễ dàng vô cùng."
@@ -930,7 +906,7 @@
     "message": "Mặc thật ấm khi qua Labrador City nhé! Chúng tôi men theo những đường trượt tuyết sáng ánh đèn lồng bên Hồ Little Wabush đóng băng, dưới dải cực quang xanh và những tán vân sam trĩu tuyết."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches từ Caracas! Bay cao phía trên thung lũng, chúng tôi lướt qua những sườn đồi xanh mướt của đỉnh Cerro El Ávila, ngắm xuống biển đèn thành phố lấp lánh bên dưới!"
+    "message": "¡Feliz Navidad từ Caracas! Dưới chân núi Cerro El Ávila, lối đi giăng đèn ở Plaza Altamira đã sẵn sàng cho lễ hội trượt patin Giáng sinh—đàn tuần lộc suýt nữa thì xỏ thử những đôi giày trượt đặt cạnh băng ghế!"
   },
   "postcard_note_guayaquil": {
     "message": "Không khí lễ hội ấm áp ở Guayaquil! Dọc con đường ven sông Malecón nhộn nhịp, vòng đu quay khổng lồ rực sáng lấp lánh ngay cạnh những ngôi nhà đủ sắc màu xếp tầng trên sườn đồi Cerro Santa Ana!"
@@ -993,7 +969,7 @@
     "message": "Tiến lên nào các cậu ơi! Chúng tôi vừa bay qua cổng đích bằng gỗ vân sam nổi tiếng ở Nome, Alaska, phía trên là dải cực quang xanh nhảy múa còn ngoài khơi là những mảng băng trôi trên mặt nước."
   },
   "postcard_note_molokai": {
-    "message": "Aloha từ Molokaʻi! Rudolph thắp sáng chiếc mũi đỏ để chào lại ngọn hải đăng trắng cao vút trên Bán đảo Kalaupapa khi chúng tôi bay lướt qua những vách đá xanh ven biển."
+    "message": "Aloha từ Molokaʻi! Chúng tôi vẫy tay chào lại ngọn hải đăng trắng cao vút trên Bán đảo Kalaupapa khi bay lướt qua những vách đá xanh ven biển."
   },
   "postcard_note_hilo": {
     "message": "Aloha từ Hilo, điểm dừng chân cuối cùng của chúng tôi! Đêm nay ngay cả đỉnh Mauna Kea cũng phủ tuyết, sừng sững phía sau cây cầu đỏ và những hàng cọ. Đun sẵn ấm nước nhé mình ơi, tôi đang về nhà đây!"

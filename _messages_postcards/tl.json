@@ -38,14 +38,11 @@
   "postcard_note_petropavlovsk-kamchatsky": {
     "message": "Napakaganda ng tanawin sa Avacha Bay! Nag-glide kami sa ibabaw ng mga bulkan ng Kamchatka na natatabunan ng niyabe sa ilalim ng mga kumukutitap na bituin."
   },
-  "postcard_note_bikini": {
-    "message": "Ipagpapalit ang mga snowdrift para sa mga warm na turquoise lagoon! Banayad na nagniningning ang starlight sa tahimik na coral ring at mga palm-fringed na beach sa ibaba ng sleigh."
-  },
   "postcard_note_majuro": {
     "message": "Yokwe mula sa Majuro! Sinusundan ang ribbon ng mga ilaw sa kahabaan ng makitid na coral atoll sa pagitan ng kalmadong lagoon at malawak na Pacific Ocean."
   },
   "postcard_note_tarawa": {
-    "message": "Mauri mula sa Tarawa! Kumakaluskos ang mga dahon ng palm tree sa mainit na ihip ng hangin sa equator habang pinangungunahan ni Rudolph ang sleigh sa ibabaw ng matitingkad na coral reef."
+    "message": "Mauri mula sa Tarawa! Kumakaluskos ang mga dahon ng palm tree sa mainit na ihip ng hangin sa equator habang pinangungunahan ng mga reindeer ang sleigh sa ibabaw ng matitingkad na coral reef."
   },
   "postcard_note_funafuti": {
     "message": "Talofa mula sa munting Funafuti! Kalmadong-kalmado ang lagoon ngayong gabi kaya parang lumulutang sa tubig ang mga bituin sa itaas."
@@ -93,7 +90,7 @@
     "message": "Napakapayapa sa {city} ngayong gabi! Patingkayad at tahimik akong pumasok dala ang bawat regalo kaya hindi ko pinindot ang camera ko. Huwag mag-alala — una ito sa listahan ko ng postcard sa susunod na taon!"
   },
   "postcard_fallback_note_3": {
-    "message": "Ang saya sa {city}! Nag-enjoy kaming lumipad sa ibabaw ng mga bubong habang naghahatid ng regalo, pero sa sobrang tuwa ni Rudolph ay nag-photobomb siya sa postcard! Bawi na lang sa litrato sa susunod na taon!"
+    "message": "Ang saya sa {city}! Nag-enjoy kaming lumipad sa ibabaw ng mga bubong habang naghahatid ng regalo, pero sa sobrang tuwa ng isa sa mga reindeer ay nag-photobomb siya sa postcard! Bawi na lang sa litrato sa susunod na taon!"
   },
   "postcard_fallback_note_4": {
     "message": "Ang bilis at saya ng pagdaan sa {city}! Todo-bilis ang lipad ng mga reindeer para maihatid sa oras ang bawat regalo, kaya hindi ako nakapagpadala ng postcard. Magtatabi ako ng espesyal na selyo sa susunod na taon!"
@@ -156,10 +153,7 @@
     "message": "Howzit mula sa Cape Town! Matayog ang patag na tuktok ng Table Mountain sa ilalim ng mga bituin ng tag-init sa likod ng pulang Victorian Clock Tower, maliwanag na Ferris wheel, at mga bangka sa masiglang daungan."
   },
   "postcard_note_palermo": {
-    "message": "Isang magarbong gabing Sicilian-style sa Palermo! Nagniningning ang mga neoclassical na column at dome ng Teatro Massimo sa ilalim ng mga dilaw na floodlight habang nakatayo sa tabi ng dagat ang mabatong promontory ng Monte Pellegrino."
-  },
-  "postcard_note_venice": {
-    "message": "Nagga-glide sa Grand Canal ng Venice! Kumikinang sa tubig ang puting batong arko ng Rialto Bridge at makukulay na Venetian Gothic palazzi habang lumulutang sa ibaba ang mga gondola na naiilawan ng mga lantern."
+    "message": "Ciao mula sa Palermo! Umikot kami sa matataas na bangin ng Monte Pellegrino at kumaway sa mga bangkang pangisda sa daungang puno ng palma—tuwang-tuwa ang mga reindeer sa mainit-init na simoy ng dagat sa Sicilia!"
   },
   "postcard_note_split": {
     "message": "Sa kahabaan ng Riva promenade ng Split na may hanay ng mga palm tree, tila gintong nagre-reflect sa kalmadong Adriatic Sea ang mga sinaunang puting limestone arcade ng Diocletian's Palace at mga kahoy na bangka sa daungan!"
@@ -213,7 +207,7 @@
     "message": "Nasa itaas ng Peruvian Andes, sa ibabaw ng Machu Picchu! Tila mahiwaga ang mga sinaunang hagdan-hagdang terrace na bato ng mga Inca at ang matarik at luntiang tuktok ng Huayna Picchu sa ilalim ng mabituing kalangitan sa bundok."
   },
   "postcard_note_washington": {
-    "message": "Isang mapayapang gabi ng taglamig sa Tidal Basin sa Washington, D.C.! Bumabakas ang puting marmol na colonnade ng Jefferson Memorial sa kalmadong tubig sa tabi ng mga puno ng cherry na napapalamutian ng mga fairy light."
+    "message": "Shhh, ang tahimik ngayong gabi sa ibabaw ng Tidal Basin sa Washington, D.C.! Binagalan ko ang paragos pagdaan sa Jefferson Memorial para masilip ng mga usa ang repleksiyon nila sa tabi ng mga kumikislap na punong seresa."
   },
   "postcard_note_asbury_park": {
     "message": "Naglilibot sa maniyebeng Jersey Shore sa Asbury Park! Nagliliwanag ang mga vintage na globe lamp sa kahoy na boardwalk patungo sa arcade ng Convention Hall na may bubong na tanso sa ibabaw ng mga alon ng Atlantic."
@@ -225,7 +219,7 @@
     "message": "Humahampas ang mga alon sa maniyebeng Cliff Walk ng Newport sa Rhode Island! Mataas sa bangin sa tapat ng dagat, nagniningning sa dilaw na liwanag ang mga maringal na limestone arch ng The Breakers mansion."
   },
   "postcard_note_boston": {
-    "message": "Maaliwalas na holiday charm sa Boston! Nagniningning ang mga cobblestone na nababalutan ng niyebe sa Acorn Street ng Beacon Hill sa ilalim ng mga cast-iron na gas lamp, mga rowhouse na gawa sa pulang brick, at mga pamaskong wreath sa pinto."
+    "message": "Ang sarap at aliwalas ng maniyebeng gabi sa Boston! Tanaw ko na mula sa malayo ang kumikinang na gintong simboryo ng State House, at binigyan ng malaking Christmas tree sa harap ang paragos ng pinakamainit na pagbati sa Beacon Hill."
   },
   "postcard_note_burlington": {
     "message": "Tunay na winter magic ng Vermont malapit sa Burlington! Nagniningning sa dilaw na liwanag ng lantern ang isang klasikong barn-red na may bubong na tulay na gawa sa kahoy sa ibabaw ng nagyelong sapa sa paanan ng maniyebeng Green Mountains."
@@ -246,7 +240,7 @@
     "message": "Isang napakalamig na gabi sa Kingston kung saan nagtatagpo ang Lake Ontario at St. Lawrence! Nagniningning ang mga bilog na pader na limestone ng makasaysayang Murney Tower sa maniyebeng punso nito sa tabi ng nagyeyelong pampang ng lawa."
   },
   "postcard_note_roswell": {
-    "message": "Tayo lang ba ang lumilipad sa Roswell ngayong gabi? Humagikhik ang mga reindeer sa gusaling mukhang flying-saucer at mga berdeng alien na streetlamp sa ibaba. Mas mabuting magpatuloy!"
+    "message": "Kami lang ba ang lumilipad sa ibabaw ng Roswell ngayong gabi? Sumaludo kami sa mga berdeng alien streetlamp at neon na planeta sa mga bintana sa Main Street—pati ang mga reindeer ay masiglang kumindat sa kanila!"
   },
   "postcard_note_seattle": {
     "message": "Gising at kumikinang sa Seattle! Nagniningning sa ibabaw ng Elliott Bay ang nagliliwanag na toreng may hugis-platito sa tuktok, ang magagandang puting arko, at isang berde-at-puting ferryboat."
@@ -305,14 +299,8 @@
   "postcard_note_the_settlement": {
     "message": "Siyempre, kailangan naming bisitahin ang Christmas Island! May mga matingkad na pulang alimangong nagtatakbuhan sa daanang naiilawan ng mga lantern sa itaas ng Flying Fish Cove."
   },
-  "postcard_note_ho_chi_minh_city": {
-    "message": "Mainit na pagbati mula sa Ho Chi Minh City! Mababa kaming lumiko sa mahanging pampang ng Saigon River para hangaan ang hugis-lotus na tore at ang nagliliwanag nitong helipad sa itaas ng skyline sa gabi."
-  },
   "postcard_note_lhasa": {
     "message": "Mataas sa mabituing Himalayas sa ibabaw ng Lhasa! Ang mga naka-slope na puti at pulang pader ng Potala Palace ay nangingibabaw sa Potala Square na may kaunting niyebe at mga tuktok ng bundok sa malayo."
-  },
-  "postcard_note_bishkek": {
-    "message": "Salam mula sa Bishkek! Nag-skim kami sa itaas ng Ala-Too Square na may kaunting niyebe, kung saan nakatayo ang Manas Monument na may ilaw at ang puting marble na museo sa ibaba ng matatayog na Kyrgyz Ala-Too peak."
   },
   "postcard_note_dushanbe": {
     "message": "Salom mula sa Dushanbe! Lumipad kami lampas sa malaking columned rotunda at malawak na ribbed turquoise dome ng Navruz Palace na nagniningning sa tabi ng mga lakeside gazebo nito at ng mga burol ng Hissar na may kaunting niyebe!"
@@ -330,10 +318,7 @@
     "message": "Adaab mula sa Islamabad! Nasa ibaba ng berdeng Margalla Hills, tanaw ng mga namumukadkad na granite petal ng Pakistan Monument ang kalmadong Rawal Lake."
   },
   "postcard_note_samarkand": {
-    "message": "Salom mula sa Samarkand! Kumislap na parang mga hiyas ang mga turquoise na mosaic dome at matatayog na tiled arch ng Registan Square sa kahabaan ng lumang Silk Road. Kahit si Rudolph ay huminto saglit para pagmasdan ito!"
-  },
-  "postcard_note_abu_dhabi": {
-    "message": "Marhaba mula sa Abu Dhabi! Walang kahit isang bakas ng niyebe—puro mainit na simoy ng hangin mula sa bay, malalaking gintong simboryo, at matataas na asul na salaming tore sa baybayin. Nagustuhan ng mga reindeer ang pahinga mula sa niyebe!"
+    "message": "Salom mula sa Samarkand! Kumislap na parang mga hiyas ang mga turquoise na mosaic dome at matatayog na tiled arch ng Registan Square sa kahabaan ng lumang Silk Road. Kahit ang mga reindeer ay huminto saglit para pagmasdan ito!"
   },
   "postcard_note_saint-denis": {
     "message": "Commen i le mula sa Saint-Denis! Ang mga pastel na Creole veranda sa kahabaan ng Barachois waterfront na may hanay ng mga palm tree ay nagbibigay ng warm na liwanag sa ilalim ng matatarik na volcanic cliff ng La Montagne sa tabi ng Indian Ocean!"
@@ -381,7 +366,7 @@
     "message": "Tanaw ang lambak mula sa puting batong Montefiore Windmill at mga cottage na may pulang bubong ng Mishkenot Sha'ananim, nagniningning sa gabi ang mga sinaunang golden limestone rampart at mga kuwadradong tore ng Citadel!"
   },
   "postcard_note_alexandria": {
-    "message": "Napakagandang tanawin sa Eastern Harbour ng Alexandria! Ang kumikinang na naka-tilt na disc ng Bibliotheca Alexandrina at ang gintong Citadel of Qaitbay ay nagniningning sa kabila ng baybayin lampas sa mga lumulutang na wooden na fishing boat."
+    "message": "Napakagandang tanawin sa Eastern Harbour ng Alexandria! Kumikinang ang ginintuang batong pader ng Citadel of Qaitbay sa dulo ng tangway lampas sa mga umuugoy na bangkang pangisda."
   },
   "postcard_note_lagos": {
     "message": "Ẹ kú ọdún mula sa Lagos! Napuno ng holiday energy ang paligid habang nag-glide ang aming sleigh sa mga golden cable ng Lekki-Ikoyi Link Bridge na nag-uugnay sa Ikoyi at Lekki patungo sa maliwanag na skyline ng Victoria Island."
@@ -423,7 +408,7 @@
     "message": "Boa noite mula sa Lisbon! Ang mga inukit na limestone na balkonahe at watchturret ng Belem Tower ay nagliwanag sa warm na golden light sa pampang ng Tagus River habang nagniningning ang 25 de Abril Bridge sa likod."
   },
   "postcard_note_bilbao": {
-    "message": "Maligayang holiday mula sa Bilbao! Sa kahabaan ng Nervion River, lumipad kami lampas sa matingkad na pulang arko ng La Salve Bridge at sa kumikinang na mga kurba ng titanium sa tabi ng tubig."
+    "message": "Maligayang pista opisyal mula sa Bilbao! Sa kahabaan ng Ilog Nervión, lumipad kami sa tapat ng maliliwanag na arko ng Teatro Arriaga at kumikislap na ilaw ng Pasko sa Old Town."
   },
   "postcard_note_swansea": {
     "message": "Nadolig Llawen mula sa Wales! Sa dulo ng Swansea Bay, ginabayan ng whitewashed at octagonal na Mumbles Lighthouse at Victorian pier ang aming sleigh sa kahabaan ng pakurbang promenade."
@@ -444,7 +429,7 @@
     "message": "Sa dulo ng Patagonia sa Punta Arenas! Nagniningning ang makukulay na bahay na may bubong na yero sa gilid ng burol at ang mga lumang posteng wooden ng Loreto Pier sa kahabaan ng Strait of Magellan na puno ng bituin."
   },
   "postcard_note_buenos_aires": {
-    "message": "Buenas noches mula sa Buenos Aires! Sa kahabaan ng mga brick dock ng Puerto Madero, ang makinis na puting mast ng Puente de la Mujer ay nakaanggulo nang maganda sa kalmadong tubig ng daungan."
+    "message": "¡Feliz Navidad mula sa Buenos Aires! Lumipad kami sa ibabaw ng kumikinang na turkesang simboryo ng National Congress habang pinapaliwanag ng mga paputok sa tag-init at lilang jacaranda ang Plaza del Congreso!"
   },
   "postcard_note_cordoba": {
     "message": "Nagniningning ngayong gabi ang Parque Sarmiento ng Cordoba! Matayog ang Faro del Bicentenario na parang higanteng kumikinang na holiday tree katabi ng mga punong jacaranda, puting tulay na arko, at tahimik na lagoon."
@@ -474,7 +459,7 @@
     "message": "Pumapaibabaw ang jazz at holiday cheer mula sa French Quarter sa New Orleans! Nagniningning ang mga lacy wrought-iron na balkonaheng may mga nakasabit na fern at gas lamp habang nag-glide ang isang vintage na streetcar."
   },
   "postcard_note_chicago": {
-    "message": "Brrr, hindi nga sila nagbibiro tungkol sa Windy City! Mababa kaming lumipad sa ibabaw ng mga tulay ng nagyeyelong Chicago River habang hawak ko nang dalawang kamay ang sombrero ko. Buti na lang hindi iniinda ni Rudolph ang hangin!"
+    "message": "Brrr, hindi nga sila nagbibiro tungkol sa Windy City! Mababa kaming lumipad sa ibabaw ng mga tulay ng nagyeyelong Chicago River habang hawak ko nang dalawang kamay ang sombrero ko. Buti na lang hindi iniinda ng mga reindeer ang hangin!"
   },
   "postcard_note_monterrey": {
     "message": "Feliz Navidad mula sa Monterrey! Sinundan ng mga warm na ilaw sa promenade ang paliku-likong kanal ng Paseo Santa Lucia lampas sa makasaysayang brick blast furnace ng Parque Fundidora sa ibaba ng Cerro de la Silla."
@@ -495,10 +480,10 @@
     "message": "Isang malamig na gabi sa Rocky Mountain sa Colorado Springs! Warm na nagliwanag ang mga pulang sandstone fin ng Garden of the Gods na may kaunting niyebe sa harap ng majestic na Pikes Peak."
   },
   "postcard_note_boulder": {
-    "message": "Preskong hangin sa bundok sa ibabaw ng Boulder, Colorado! Pinalamutian ng mga holiday string light ang wraparound na wooden porch ng makasaysayang Chautauqua Dining Hall sa ibaba mismo ng mga Flatiron na may kaunting snow."
+    "message": "Maligayang kapaskuhan mula sa maniyebeng Boulder! Mula sa Chautauqua Park, natanaw namin ang higanteng maningning na bituin sa Flagstaff Mountain katabi mismo ng Flatirons—napakagandang tanglaw para sa paragos!"
   },
   "postcard_note_phoenix": {
-    "message": "Sinalubong kami ng warm na simoy ng disyerto sa Phoenix, Arizona! Nagniningning ang mga gintong papel na luminaria at matataas na saguaro cacti sa kahabaan ng mga trail sa hardin sa tabi ng red-rock na Papago Park."
+    "message": "Mainit na pagbati mula sa disyerto ng Phoenix! Sa Arizona mo lang makikita ang sanlibong kumikislap na puting tumbleweed na isinalansan bilang higanteng punong pamasko sa ilalim ng mga palma—hindi mapigilan ng mga reindeer ang pagtawa!"
   },
   "postcard_note_tucson": {
     "message": "Stargazing sa Sonoran Desert sa Tucson! Matatayog ang mga higanteng saguaro cacti na maraming sanga sa mababatong slope sa ibaba ng mga kumikinang na puting telescope dome sa ridge."
@@ -507,22 +492,22 @@
     "message": "Kumusta mula sa Los Angeles! Kumaway ako sa malaking observatory na may berdeng simboryo sa burol na puno ng palm tree—sana walang nakakita sa sleigh namin sa teleskopyo! Walang katapusan ang mga ilaw ng lungsod sa ibaba."
   },
   "postcard_note_las_vegas": {
-    "message": "Napakagandang palabas sa Las Vegas! Pumaitaas mula sa lagoon ang mga sumasayaw na water fountain na may gintong ilaw sa tabi ng mga desert palm na may mga fairy light at ng nagniningning na observation wheel."
+    "message": "Napakasilaw na pagbati sa Las Vegas! Kumikislap ang klasikong neon sign sa ilalim ng mga bituin sa disyerto at mga palmang may ilaw—pati ang mga reindeer gusto ng mabilisang litrato!"
   },
   "postcard_note_yosemite": {
     "message": "Napakagandang tanawin sa Yosemite Valley! Ang El Capitan na nasisinagan ng buwan, Half Dome na may niyebe, at silvery na Bridalveil Fall ay nakatayo sa itaas ng nagliliwanag na lodge at Merced River."
   },
   "postcard_note_san_francisco": {
-    "message": "Maaliwalas ang kalangitan ngayong gabi sa ibabaw ng Golden Gate sa San Francisco! Lumipad kami nang mataas sa ibabaw ng Golden Gate bridge papunta sa Alcatraz Island, Coit Tower, at sa kumikinang na skyline ng lungsod sa ibabaw ng dark bay."
+    "message": "Walang hamog sa San Francisco ngayong gabi—ang suwerte natin! Tuwang-tuwa ang mga usa sa paglipad nang mababa sa ibabaw ng Golden Gate Bridge, at naging mahusay na gabay papuntang Coit Tower ang maliwanag na parola sa Alcatraz!"
   },
   "postcard_note_redding": {
-    "message": "Maligayang pagbati sa ibabaw ng Sacramento River sa Redding! Ang sleek na puting cantilever spire at turquoise glass deck ng Sundial Bridge ay nagliwanag sa ilalim ng Mount Shasta na nababalutan ng niyebe."
+    "message": "Maligayang pagbati mula sa Redding! Muntik nang huminto sa ere ang mga reindeer para panoorin ang munting holiday train na lumilibot sa maningning na mga ilaw sa tabi ng ilog sa paanan ng maniyebeng Mount Shasta!"
   },
   "postcard_note_portland": {
-    "message": "Nakatanaw mula sa West Hills sa Portland, Oregon! Nagniningning ang mga lantern sa tabi ng moon bridge ng Japanese Garden at ang mga berdeng arko ng St. Johns Bridge sa ibaba ng Mount Hood."
+    "message": "Maligayang kapaskuhan mula sa Portland, Oregon! Bawat tila-kuwentong Tudor cottage sa Peacock Lane ay nagningning sa basang kalsada sa ilalim ng matataas na puno ng pino—parang lumilipad sa isang runway ng candy cane!"
   },
   "postcard_note_lihue": {
-    "message": "Aloha mula sa Lihue sa Kauai! Nagbagal si Rudolph para panoorin ang kambal na talon ng Wailua Falls na bumabagsak sa lawa sa gubat na napapalibutan ng mga palm tree. Baka kailangan ko ng sandaling idlip sa dalampasigan pagkatapos ng biyaheng ito!"
+    "message": "Aloha mula sa Lihue sa Kauai! Nagbagal ang mga reindeer para panoorin ang kambal na talon ng Wailua Falls na bumabagsak sa lawa sa gubat na napapalibutan ng mga palm tree. Baka kailangan ko ng sandaling idlip sa dalampasigan pagkatapos ng biyaheng ito!"
   },
   "postcard_note_wellington": {
     "message": "Hindi man lang mahangin ngayong gabi sa Wellington! Nakipagkarera ang mga reindeer sa maliit na pulang cable car paakyat sa mga berdeng burol sa itaas ng daungan. Muntik na, pero nanalo tayo!"
@@ -531,7 +516,7 @@
     "message": "Ngayon, parang nasa bahay lang sa Antarctica! Nag-drop off kami ng mga warm na holiday treat sa McMurdo Station habang nakatingin ang mga reindeer sa malalaking iceberg."
   },
   "postcard_note_noumea": {
-    "message": "Bonsoir mula sa Nouméa! Mukhang mga higanteng hinabing lantern ang matataas na kahoy na pavilion sa Tjibaou Cultural Centre. Kahit ang mga reindeer, napalingon!"
+    "message": "Bonsoir mula sa Nouméa! Kumikinang ang Place des Cocotiers sa ilalim ng mga niyog, may mga ilaw sa paligid ng lumang music gazebo at isang higanteng Christmas tree sa plaza!"
   },
   "postcard_note_yuzhno-sakhalinsk": {
     "message": "Nasa itaas na ngayon ng maniyebeng Sakhalin Island! Sa mismong gilid ng Yuzhno-Sakhalinsk, umaakyat ang mga ski gondola sa bundok sa itaas ng mga city block. Mukhang magandang mag-sledding!"
@@ -581,9 +566,6 @@
   "postcard_note_yangon": {
     "message": "Mingalaba mula sa Yangon! Nakita ko ang gintong royal barge ng Karaweik Hall sa Kandawgyi Lake habang nakahilera ang mga warm na lantern sa kahoy na boardwalk sa ibaba."
   },
-  "postcard_note_diego_garcia": {
-    "message": "Tahimik na simoy ng dagat sa Diego Garcia! Nag-enjoy ang mga reindeer sa mapayapang pag-uunat sa turquoise na coral lagoon at mga sumasayaw na coconut palm."
-  },
   "postcard_note_galle": {
     "message": "Ayubowan mula sa Galle! Ginabayan ng puting lighthouse sa ibabaw ng mga lumang stone wall ng Galle Fort ang aming sleigh sa kahabaan ng mga warm na terracotta na bubong sa baybayin."
   },
@@ -592,9 +574,6 @@
   },
   "postcard_note_ashgabat": {
     "message": "Lampas sa mga sinaunang dinosaur track at legendary horse country papuntang Ashgabat! Lumipad kami sa ibabaw ng mga white-marble na boulevard, mga gintong fountain, at isang Ferris wheel na may star frame sa tabi ng mga bundok ng Kopet Dag."
-  },
-  "postcard_note_samara": {
-    "message": "Kadadaan lang sa maniyebeng Volga sa Samara! Nakatayo ang mataas na puting Ladya sailboat monument na naiilawan ng mga warm na lantern sa tapat ng nagyeyelong Zhiguli Hills."
   },
   "postcard_note_baghdad": {
     "message": "Maaliwalas na kalangitan sa disyerto sa ibabaw ng Baghdad! Lumipad kami sa ibabaw ng mga naiilawang brick arch at mataas na clock tower ng Al-Qishla, na may mga palm garden at maliwanag na tulay na tumatawid sa Tigris River."
@@ -609,13 +588,10 @@
     "message": "Naaamoy ko ang mga sariwang lemon na nagmumula mismo sa mga bangin ng Sorrento! Sa ibaba sa maliit na cove ng Marina Grande, sinalubong kami ng mga pastel na bahay at fishing boat."
   },
   "postcard_note_rome": {
-    "message": "Buon Natale mula sa Rome! Mabilis kaming dumaan sa mismong pagitan ng Arch of Constantine at ng malalaking stone arch ng Colosseum. Parang mga Roman emperor ang mga reindeer ngayong gabi!"
-  },
-  "postcard_note_vatican_city": {
-    "message": "Buone Feste mula sa Vatican City! Dahan-dahan kaming lumipad sa ibabaw ng St. Peter's Basilica at ng malaking square, at nakita namin ang mataas na Christmas tree na nakatayo sa tabi mismo ng obelisk."
+    "message": "Buon Natale mula sa Roma! Lumipad kami mismo sa ibabaw ng maningning na mga parol na bituin at maaliwalas na eskinitang may bato, at muntik nang maabala ang buong paragos sa mababangong amoy mula sa mga trattoria sa ibaba!"
   },
   "postcard_note_ljubljana": {
-    "message": "Vesele praznike mula sa Ljubljana! May kaunting niyebe sa lahat ng tatlong nakakurbang stone span ng Triple Bridge sa ibabaw ng Ljubljanica River, na nagdala sa amin nang diretso sa Prešeren Square."
+    "message": "Vesele praznike mula sa Ljubljana! Binalot ng niyebe ang sikat na berdeng dragon sa Dragon Bridge, katabi mismo ng maliliwanag na lampara at kumikislap na Christmas tree sa Old Town."
   },
   "postcard_note_lucerne": {
     "message": "Sariwang hangin ng Swiss sa Lucerne! Habang nasa likod namin ang maniyebeng Mount Pilatus, lumipad kami sa ibabaw ng naiilawang kahoy na Chapel Bridge at octagonal na Water Tower sa Reuss River."
@@ -651,7 +627,7 @@
     "message": "Lumipad lang sa maniyebeng Victoria Row sa Charlottetown! Dahil sa mga brick na storefront, may ilaw na archway, at maliwanag na Christmas tree, naging napaka-welcoming ng maliit na island lane na ito."
   },
   "postcard_note_dartmouth": {
-    "message": "Ahoy mula sa Dartmouth, Nova Scotia! Sinubukan ng mga reindeer na makipagkarera sa ferry sa daungan sa ilalim mismo ng berdeng Macdonald Bridge. Nanalo ang sleigh namin, at kinawayan kami ng captain!"
+    "message": "Ahoy at maligayang Pasko mula sa Dartmouth! Nagningning ang makukulay na kubo ng mga mangingisda sa Fisherman's Cove sa ibabaw ng malamig na daungan habang marahang umuugoy ang maliit na bangkang may ilaw sa tabi ng pantalan!"
   },
   "postcard_note_st_john": {
     "message": "Musika sa malamig na hangin sa ibabaw ng King's Square ng Saint John! Inikutan namin ang dalawang palapag na bandstand na may maliit na brass cornet sa itaas, na nasa pagitan ng mga puno ng taglamig at ng mga berdeng lamppost na hugis puno."
@@ -669,7 +645,7 @@
     "message": "Malalaking ngiti sa Lake Eola sa Orlando! Lumipad kami lampas sa makulay na fountain, isang higanteng Christmas tree sa tabi ng lawa, at mga puting swan boat na nakasuot ng maliliit na pulang sumbrero na katulad ng sa akin!"
   },
   "postcard_note_atlanta": {
-    "message": "Ngayon, alam ko na kung bakit tinatawag nilang Lungsod sa Kagubatan ang Atlanta! Kahit sa gabi, napakaberde sa ibaba. Lumipad kami sa ibabaw ng glass dome sa Piedmont Park bago kami pumunta sa downtown."
+    "message": "Ngayon ko gets kung bakit tinatawag ang Atlanta na Lungsod sa Gubat! Buti na lang magaling umiwas sa tuktok ng mga puno ang mga usa ko—lumipad kami sa ibabaw ng Piedmont Park at muntik na kaming tumigil sa maaliwalas na gazebo sa tulay para uminom ng mainit na tsokolate!"
   },
   "postcard_note_raleigh": {
     "message": "Talagang nagustuhan ng mga reindeer ang Pullen Park sa Raleigh! May maliit na Christmas train doon, at gusto nilang huminto para sumakay sa carousel. Baka sa susunod na taon na, boys!"
@@ -696,16 +672,16 @@
     "message": "Kumusta mula sa Detroit! Napakalaki ng Christmas tree sa Campus Martius Park, at mukhang napakasaya sa ice rink kaya muntik ko nang ipagpalit ang boots ko para sa skates. Bumalik sa mga delivery!"
   },
   "postcard_note_columbus": {
-    "message": "Napakainit na pagtanggap sa Columbus! Nakalinya ang malalaking kumikinang na globo sa Scioto Mile, at nagniningning ang arch ng tulay sa ibabaw ng ilog. Napakadaling mahanap ang aming daan!"
+    "message": "Napakaliwanag ng pagbati sa Columbus! Nagningning sa pula at berde ang Art Deco LeVeque Tower at ang mga arko ng Broad Street Bridge sa ibabaw ng Scioto River habang kumikislap ang mga punong may ilaw sa maniyebeng Scioto Mile!"
   },
   "postcard_note_indianapolis": {
-    "message": "Nalalamigan ang mga daliri ko sa paa sa Indianapolis! Tinawid namin ang White River sa Washington Street Bridge at nakita namin ang dome ng Statehouse sa unahan. Oras na para sa mainit na cocoa!"
+    "message": "Ho ho ho mula sa maniyebeng Indianapolis! Binalot nila ang buong monumento sa sentro ng lungsod ng malalaking hilera ng ilaw upang maging higanteng Christmas tree—kitang-kita namin ang Monument Circle mula sa malayo!"
   },
   "postcard_note_santa_claus": {
     "message": "Ho ho ho mula sa sarili kong bayan, ang Santa Claus, Indiana! Laging iginigiit ng mga reindeer na umikot pa nang isang beses sa ibabaw ng mala-kuwentong holiday castle sa bayan. Hindi ko sila masisisi!"
   },
   "postcard_note_louisville": {
-    "message": "Toot-toot mula sa Louisville! Ang Belle of Louisville riverboat ay napapalamutian ng mga wreath ngayong gabi, at ang Big Four Bridge ay may ilaw na pula at berde para lang sa Pasko."
+    "message": "Tut-tut mula sa Louisville! Kumaway ako nang masigla sa barkong Belle of Louisville na naglalayag sa ibaba namin, at halos sumayaw ang mga usa nang magliwanag nang pula at berde ang Big Four Bridge!"
   },
   "postcard_note_st_louis": {
     "message": "Nakarating na sa St. Louis! Nakiusap ang mga reindeer na lumipad sa Gateway Arch, kaya mabilis kaming umikot doon. Huwag kang mag-alala, anak, hindi ko binitawan ang sumbrero ko!"
@@ -717,7 +693,7 @@
     "message": "Warm na gabi ng Disyembre sa Jackson, Mississippi! Maliwanag na nagniningning ang golden eagle sa berde at gintong Capitol dome sa tabi mismo ng nagliliwanag na pulang Christmas clock tower ng downtown. May laman ang bawat medyas!"
   },
   "postcard_note_milwaukee": {
-    "message": "Tumingin sa ibaba sa tabi ng Lake Michigan sa Milwaukee! Mukhang may malalaking puting pakpak ang Art Museum. Inisip ng mga reindeer na baka lumipad ito sa tabi namin!"
+    "message": "Ho ho ho mula sa maniyebeng Milwaukee! Tumunog ang mataas na tore ng kampana ng makasaysayang City Hall sakto nang dumaan kami sa ibabaw ng maniyebeng mga bubong ng downtown—buti na lang sakto ako sa oras ngayong gabi!"
   },
   "postcard_note_minneapolis": {
     "message": "Magbalot-balot, sobrang lamig dito sa Minneapolis! Tinawid namin ang nagyeyelong Mississippi sa ibabaw mismo ng Stone Arch Bridge. Halos kasingpula na ng coat ko ang ilong ko ngayong gabi!"
@@ -729,13 +705,13 @@
     "message": "Natapos na ang aming mga stop sa Lincoln, Nebraska! Kumaway kami sa gintong Capitol dome at sumilip sa lumang steam train at pulang boxcar na naka-park sa Haymarket, na puno ng mga ilaw."
   },
   "postcard_note_lawrence": {
-    "message": "Sa ibaba sa Massachusetts Street sa Lawrence, daan-daang puno ang nababalutan ng mga pula, berde, at puting ilaw! Parang lumilipad kami pababa sa holiday runway."
+    "message": "Ho ho ho mula sa maniyebeng Lawrence! Nagningning na parang palasyo sa taglamig ang clocktower sa sentro ng bayan sa tapat mismo ng kumikislap na gintong tunnel ng ilaw at makukulay na puno ng kapaskuhan sa South Park!"
   },
   "postcard_note_tulsa": {
     "message": "Nasa downtown Tulsa ako! May berde at gintong ilaw ang matatayog na Art Deco tower ngayong gabi, at may malaking Christmas tree sa mismong square sa ibaba."
   },
   "postcard_note_dallas": {
-    "message": "Malaki nga talaga ang lahat sa Dallas! Lumipad kami sa ibabaw ng dambuhalang puting arko ng Margaret Hunt Hill Bridge at kumaway sa nagliliwanag na geodesic globe na nakatayo sa skyline."
+    "message": "Howdy mula sa Dallas! Malaki nga talaga ang lahat sa Texas—nagningning ang maliwanag na globo ng Reunion Tower at ang neon na skyline sa ibabaw mismo ng gintong mga ilaw sa tuktok ng mga puno habang lumilipad kami sa lungsod!"
   },
   "postcard_note_easter_island": {
     "message": "Malayo sa South Pacific sa Rapa Nui! Nagbigay-pugay ako sa limang sinaunang inukit na batong moai na tahimik na nakatayo sa kanilang platform sa baybayin sa ilalim ng mga bituin."
@@ -810,7 +786,7 @@
     "message": "Napakapayapang tanawin sa maniyebeng Kyoto! Banayad na liwanag ng mga lantern at sariwang niyebe ang bumabalot sa tahimik na mga kahoy na bubong at nagliliwanag na harding may lawa sa ibaba—muntik na akong huminto para uminom ng mainit na tsaa!"
   },
   "postcard_note_sendai": {
-    "message": "Kumikinang na gabi sa Sendai, ang Lungsod ng mga Puno! Daan-daang nagliliwanag na punong zelkova sa maniyebeng Jozenji-dori Avenue ang muntik nang tumalo sa liwanag ng pulang ilong ni Rudolph sa ilalim mismo ng sleigh namin!"
+    "message": "Kumikinang na gabi sa Sendai, ang Lungsod ng mga Puno! Daan-daang nagliliwanag na punong zelkova sa maniyebeng Jozenji-dori Avenue ang nagpaliwanag sa buong kalangitan ng taglamig sa ilalim mismo ng sleigh namin!"
   },
   "postcard_note_hakodate": {
     "message": "Hintayin mo lang na makita ang Hakodate mula rito sa itaas! Sa ibaba ng sleigh namin, nagliliwanag na parang higanteng gintong bituin ang maniyebeng Goryokaku Fort sa paanan ng Mount Hakodate. Pinakamadaling stop sa mapa ko!"
@@ -822,7 +798,7 @@
     "message": "Abalang gabi sa Jakarta! Sa itaas ng nagliliwanag na mga fountain ng Merdeka Square, maaliwalas na kumikinang ang buong skyline ng lungsod sa tropikal na hanging panggabi. Buti na lang mahilig sa simoy ng hangin ang mga reindeer!"
   },
   "postcard_note_pelambang": {
-    "message": "Mainit na pagbati sa kahabaan ng malawak na Musi River sa Palembang! Pinaliwanag ng mga nagliliwanag na lantern ang mga tradisyonal na kahoy na bangka at ang lumang puting pader ng kuta sa tabi ng tubig. Panay ang silip ni Rudolph sa maliliit na alon!"
+    "message": "Mainit na pagbati sa kahabaan ng malawak na Musi River sa Palembang! Pinaliwanag ng mga nagliliwanag na lantern ang mga tradisyonal na kahoy na bangka at ang lumang puting pader ng kuta sa tabi ng tubig. Panay ang silip ng mga reindeer sa maliliit na alon!"
   },
   "postcard_note_bangkok": {
     "message": "Sawasdee mula sa Bangkok! Lumipad kami sa ibabaw ng nagliliwanag na Chao Phraya River lampas mismo sa lumang puting Phra Sumen Fort habang dahan-dahang lumulutang sa ibaba ang abalang mga bangkang may mga lantern!"
@@ -912,7 +888,7 @@
     "message": "Maalat na tilamsik ng dagat sa Douglas Bay sa Isle of Man! Mabilis kaming lumipad lampas sa lumang batong Tower of Refuge sa Conister Rock patungo sa makulay at nagliliwanag na promenade sa baybayin."
   },
   "postcard_note_akureyri": {
-    "message": "Sumayaw ang northern lights sa itaas mismo ng Akureyri! Lumipad kami sa ibabaw ng makukulay at maniyebeng bahay na kahoy at daanan sa fjord sa ilalim ng mga bundok ng Iceland na may patag na tuktok. Ang sarap ng pakiramdam dito!"
+    "message": "Gleðileg jól mula sa maniyebeng Akureyri! Sumasayaw ang berdeng northern lights sa ibabaw ng fjord habang ang sikat na pulang hugis-pusong traffic lights ng bayan ay nagpaalalang magdahan-dahan at hangaan ang tanawin!"
   },
   "postcard_note_georgetown": {
     "message": "Ahoy sa baybayin ng Georgetown! Madali naming nakita ang daan dahil sa parolang may pula-at-puting guhit at mga puting berandang may bintanang kahoy sa tabi ng seawall ng Atlantic."
@@ -930,7 +906,7 @@
     "message": "Magbalot nang mabuti sa lamig sa Labrador City! Sinundan namin ang mga ski trail na naiilawan ng mga lantern sa tabi ng nagyeyelong Little Wabush Lake sa ilalim ng berdeng northern lights at mga punong spruce na puno ng niyebe."
   },
   "postcard_note_caracas": {
-    "message": "Buenas noches mula sa Caracas! Mataas sa ibabaw ng lambak, dumaan kami sa malalagong berdeng dalisdis ng Cerro El Ávila na nakatanaw sa kumikislap na dagat ng mga ilaw ng lungsod sa ibaba!"
+    "message": "¡Feliz Navidad mula sa Caracas! Sa paanan ng Cerro El Ávila, handa na ang maliwanag na promenade ng Plaza Altamira para sa pamaskong roller-skating—halos isukat na ng mga reindeer ang mga skates na nakahanda sa tabi ng mga bangko!"
   },
   "postcard_note_guayaquil": {
     "message": "Mainit at masayang diwa ng holiday sa Guayaquil! Sa masiglang Malecón sa pampang ng ilog, kumikinang ang higanteng nagliliwanag na Ferris wheel katabi mismo ng makukulay na bahay na umaakyat sa burol ng Cerro Santa Ana!"
@@ -993,7 +969,7 @@
     "message": "Mush, mga kasama, mush! Kalilipad lang namin sa ibabaw ng sikat na spruce finish arch sa Nome, Alaska, habang sumasayaw sa itaas ang berdeng northern lights at lumulutang ang yelo sa dagat."
   },
   "postcard_note_molokai": {
-    "message": "Aloha mula sa Molokaʻi! Pinailaw rin ni Rudolph ang pula niyang ilong bilang tugon sa matangkad na puting parola sa Kalaupapa Peninsula habang lumilipad kami lampas sa mga berdeng bangin sa dagat."
+    "message": "Aloha mula sa Molokaʻi! Kumaway rin kami pabalik sa matangkad na puting parola sa Kalaupapa Peninsula habang lumilipad kami lampas sa mga berdeng bangin sa dagat."
   },
   "postcard_note_hilo": {
     "message": "Aloha mula sa Hilo, ang pinakahuling stop namin! Pati ang Mauna Kea ay may niyebe sa tuktok ngayong gabi, sa likod mismo ng pulang tulay at mga palm tree. Magpakulo ka na ng tubig, mahal, pauwi na ako!"
