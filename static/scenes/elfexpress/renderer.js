@@ -243,25 +243,9 @@ function gearA(g2, S) {
 }
 
 function gearB(g2, S) {
-  const t = S.t;
   if (has(S, 'goggles')) drawReindeerGear(g2, 'goggles');
   if (has(S, 'lights')) drawReindeerGear(g2, 'lights');
   if (has(S, 'hat')) drawReindeerGear(g2, 'hat');
-  if (has(S, 'nose')) {
-    g2.save();
-    const p = 0.6 + 0.4 * Math.abs(Math.sin(t * 4));
-    // Golden halo around the (brown) nose; the nose itself is left uncovered.
-    const glow = g2.createRadialGradient(10.3, 125, 10.3, 10.3, 125, 40 * p);
-    glow.addColorStop(0, 'rgba(255,215,0,' + (0.95 * p) + ')');
-    glow.addColorStop(0.4, 'rgba(255,193,7,' + (0.6 * p) + ')');
-    glow.addColorStop(1, 'rgba(255,193,7,0)');
-    g2.fillStyle = glow;
-    g2.beginPath(); g2.arc(10.3, 125, 40 * p, 0, Math.PI * 2);
-    g2.moveTo(20.6, 125); g2.arc(10.3, 125, 10.3, 0, Math.PI * 2); g2.fill('evenodd');
-    g2.fillStyle = 'rgba(255,255,255,.9)';
-    g2.beginPath(); g2.arc(6, 121, 4, 0, 7); g2.fill();
-    g2.restore();
-  }
 }
 
 function drawReindeer(g2, S) {
