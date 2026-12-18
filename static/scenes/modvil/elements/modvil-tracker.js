@@ -484,8 +484,6 @@ class ModvilTrackerElement extends LitElement {
       <modvil-tracker-photos .destination=${destination}></modvil-tracker-photos>
     </div>
   </div>
-  <div class="buttons">
-    <modvil-tracker-mailbox .destinations=${this.destinations} .stops=${this._stops} .atStop=${Boolean(this._details && this._details.stop && !this._details.home)} .fullscreen=${this.fullscreen} .originProvider=${this._getSantaScreenPoint}></modvil-tracker-mailbox>
   <div class="buttons ${countdownShown ? 'countdown-shown' : ''}">
     <modvil-tracker-mailbox ?hidden=${countdownShown} .destinations=${this.destinations} .stops=${this._stops} .atStop=${!countdownShown && Boolean(this._details && this._details.stop && !this._details.home)} .fullscreen=${this.fullscreen} .originProvider=${this._getSantaScreenPoint}></modvil-tracker-mailbox>
     <santa-button
