@@ -22,7 +22,7 @@ goog.require('Controls');
 goog.require('SB.Assets');
 goog.require('SB.Object.MarkerLine');
 goog.require('SB.Object.Renderable');
-goog.require('SB.Object.Rudolf');
+goog.require('SB.Object.Reindeer');
 goog.require('SB.Object.Santa');
 goog.require('SB.Object.Scenery');
 goog.require('SB.Object.Text');
@@ -62,7 +62,7 @@ SB.Game = function(elem, componentDir) {
   this.santa = new SB.Object.Santa(
     {x: window.worldWidth * 0.5, y: 400}
   );
-  this.rudolf = new SB.Object.Rudolf(
+  this.reindeer = new SB.Object.Reindeer(
     {x: window.worldWidth * 0.5, y: 300}
   );
   this.scenery = new SB.Object.Scenery();
@@ -98,13 +98,13 @@ SB.Game = function(elem, componentDir) {
 SB.Game.prototype.setup_ = function() {
   this.world.addChild(this.markerLine);
   this.world.addChild(this.scenery);
-  this.world.addChild(this.rudolf);
+  this.world.addChild(this.reindeer);
   this.world.addChild(this.santa);
 
   this.world.position.x = 10;
   this.markerLine.position.y = -1000;
 
-  this.santa.connectTo(this.rudolf);
+  this.santa.connectTo(this.reindeer);
   this.scenery.connectTo(this.world);
 };
 
@@ -160,11 +160,11 @@ SB.Game.prototype.update_ = function() {
     this.renderer.clear();
     this.renderer.addShadowLine();
 
-    // update Rudolf's acceleration
-    this.updateRudolfFromInputs_();
+    // update Reindeer's acceleration
+    this.updateReindeerFromInputs_();
     this.checkForCollisions_();
 
-    // follow Rudolf and check if
+    // follow Reindeer and check if
     // he's crossed the line
     this.updateCameraPosition_();
     this.checkMarkerLine_();
@@ -187,11 +187,11 @@ SB.Game.prototype.update_ = function() {
 };
 
 /**
- * Check if Rudolf or Santa have hit the scenery or presents.
+ * Check if Reindeer or Santa have hit the scenery or presents.
  * @private
  */
 SB.Game.prototype.checkForCollisions_ = function() {
-  if (this.scenery.test(this.rudolf) || this.scenery.test(this.santa)) {
+  if (this.scenery.test(this.reindeer) || this.scenery.test(this.santa)) {
     var multiplier = 1 + 0.1 * (this.level - 1);
     var score = Math.floor(Constants.PRESENT_HIT_SCORE * multiplier);
     this.scoreboard.addScore(score);
@@ -226,31 +226,31 @@ SB.Game.prototype.watchSceneSize_ = function() {
 };
 
 /**
- * Moves the notional camera to track Rudolf.
+ * Moves the notional camera to track Reindeer.
  * @private
  */
 SB.Game.prototype.updateCameraPosition_ = function() {
-  this.world.position.y = ((this.rudolf.position.y * -1) + 400);
+  this.world.position.y = ((this.reindeer.position.y * -1) + 400);
 };
 
 /**
- * Updates Rudolf's acceleration based on the
+ * Updates Reindeer's acceleration based on the
  * last known keyboard events.
  * @private
  */
-SB.Game.prototype.updateRudolfFromInputs_ = function() {
+SB.Game.prototype.updateReindeerFromInputs_ = function() {
   if (this.inputVector.x !== 0) {
-    this.rudolf.turn(this.inputVector.x * 0.07);
+    this.reindeer.turn(this.inputVector.x * 0.07);
   } else {
-    this.rudolf.turn(-this.rudolf.targetRotation * 0.07);
+    this.reindeer.turn(-this.reindeer.targetRotation * 0.07);
   }
 
   if (this.inputVector.y < 0) {
-    this.rudolf.accelerate(-this.inputVector.y * 0.1);
+    this.reindeer.accelerate(-this.inputVector.y * 0.1);
   } else if (this.inputVector.y > 0) {
-    this.rudolf.decelerate(this.inputVector.y * 0.1);
+    this.reindeer.decelerate(this.inputVector.y * 0.1);
   } else {
-    this.rudolf.decelerate(0.1);
+    this.reindeer.decelerate(0.1);
   }
 };
 
@@ -342,13 +342,13 @@ SB.Game.prototype.restart = function() {
   this.santa.velocity.x = 0;
   this.santa.velocity.y = 0;
 
-  // rudolf
-  this.rudolf.position.x = window.worldWidth * 0.5;
-  this.rudolf.position.y = 300;
-  this.rudolf.targetRotation = 0;
-  this.rudolf.rotation = 0;
-  this.rudolf.targetVelocity = 0;
-  this.rudolf.velocity = 0;
+  // reindeer
+  this.reindeer.position.x = window.worldWidth * 0.5;
+  this.reindeer.position.y = 300;
+  this.reindeer.targetRotation = 0;
+  this.reindeer.rotation = 0;
+  this.reindeer.targetVelocity = 0;
+  this.reindeer.velocity = 0;
 
   // game stats
   this.level = 0;

@@ -1,0 +1,977 @@
+{
+  "postcard_mailbox_label": {
+    "message": "Pocztówki Świętego Mikołaja"
+  },
+  "postcard_flip": {
+    "message": "Odwróć"
+  },
+  "postcard_flip_to_back": {
+    "message": "Odwróć, by przeczytać"
+  },
+  "postcard_flip_to_front": {
+    "message": "Odwróć na przód"
+  },
+  "postcard_download": {
+    "message": "Pobierz pocztówkę"
+  },
+  "postcard_share": {
+    "message": "Udostępnij pocztówkę"
+  },
+  "postcard_recipient_name": {
+    "message": "Pani Mikołajowa"
+  },
+  "postcard_recipient_street": {
+    "message": "ul. Elfów 123"
+  },
+  "postcard_santa_signature": {
+    "message": "Święty Mikołaj"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Nie ma jeszcze pocztówek! Zajrzyj tu, gdy Święty Mikołaj odwiedzi kolejne miejsca."
+  },
+  "postcard_note_provideniya": {
+    "message": "Nasz pierwszy przystanek tej nocy – zaśnieżona Prowidienija. Renifery pomknęły nad Zatoką Emmy, a światła portu migotały na lodzie."
+  },
+  "postcard_note_anadyr": {
+    "message": "Nawet w mroźną zimową noc kolorowe domy Anadyru aż promienieją świąteczną radością. Fircyk i Tancerz już złapali rytm."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Majestatyczny widok nad Zatoką Awaczyńską. Przemknęliśmy obok ośnieżonych wulkanów Kamczatki pod rozgwieżdżonym niebem."
+  },
+  "postcard_note_majuro": {
+    "message": "Yokwe z Majuro! Pasmo świateł rozlewa się wzdłuż wąskiego atolu koralowego między spokojną laguną a rozległym Oceanem Spokojnym."
+  },
+  "postcard_note_tarawa": {
+    "message": "Mauri z Tarawy. Liście palm szeleszczą na ciepłym równikowym wietrze, a renifery prowadzą sanie nad barwnymi rafami koralowymi."
+  },
+  "postcard_note_funafuti": {
+    "message": "Talofa z maleńkiego Funafuti. Laguna jest dziś tak spokojna, że gwiazdy na niebie zdają się unosić na powierzchni wody."
+  },
+  "postcard_note_atafu": {
+    "message": "Mālō ni z malutkiej wyspy Atafu! Ten koralowy pierścień palm kokosowych otacza najspokojniejszą lagunę w Tokelau – renifery zwinnie okrążyły całą wioskę."
+  },
+  "postcard_note_apia": {
+    "message": "Talofa z Apii. Gdy krążyliśmy nad górą Vaea i portem, powitało nas ciepłe tropikalne powietrze i świąteczne pieśni wyspiarzy."
+  },
+  "postcard_note_suva": {
+    "message": "Bula z Suvy! Bujne zielone wzgórza i portowe światła Fidżi wyglądały magicznie, gdy rozwoziliśmy prezenty po całej wyspie."
+  },
+  "postcard_previous": {
+    "message": "Poprzednia pocztówka"
+  },
+  "postcard_next": {
+    "message": "Następna pocztówka"
+  },
+  "postcard_view_all": {
+    "message": "Zobacz wszystkie pocztówki"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Wróć do pocztówki"
+  },
+  "postcard_close_mailbox": {
+    "message": "Zamknij skrzynkę"
+  },
+  "postcard_recipient_city": {
+    "message": "88-888 Biegun Północny"
+  },
+  "postcard_journal_title": {
+    "message": "Dziennik podróży Mikołaja"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Stworzono z Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Następny przystanek: {city}!"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city} – co za słodki przystanek! Rozwiozłem wszystkie prezenty, a potem tak skusiły mnie pyszne smakołyki, że zapomniałem o pocztówce. Za rok zrobię zdjęcie, zanim sięgnę po ciastko!"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city} – co za spokojna noc! Wkradałem się na palcach z każdym prezentem i nie śmiałem nawet pstryknąć aparatem. Nie martw się – za rok to miejsce będzie na szczycie mojej listy pocztówek!"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city} – ależ tu było wesoło! Wspaniale się szybowało nad dachami z prezentami, ale jeden z reniferów był tak podekscytowany, że wszedł mi w kadr! Oby za rok zdjęcie wyszło lepiej!"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} – ten przystanek minął w radosnym pędzie! Renifery mknęły co sił, by zdążyć ze wszystkimi prezentami, więc zabrakło chwili na wysłanie pocztówki. Trzymam wyjątkowy znaczek na przyszły rok!"
+  },
+  "postcard_fallback_note_5": {
+    "message": "{city} – na liście było tyle prezentów, że mój aparat zniknął na samym dnie sań! Wszystkie podarki dotarły bezpiecznie, a za rok będę trzymać aparat w kieszeni płaszcza!"
+  },
+  "postcard_note_brisbane": {
+    "message": "G'day z rozgwieżdżonego Brisbane! Stalowe kratownice mostu Story Bridge mieniły się świąteczną czerwienią i zielenią nad rzeką, gdy mijaliśmy Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "G'day ze słonecznego – a właściwie rozgwieżdżonego – Sydney! Renifery próbowały ścigać się z promem pod wielkim mostem Harbour Bridge, a słynne białe żagle dachu rozświetlały zatokę. Zdecydowanie lepiej niż w zaspach!"
+  },
+  "postcard_note_wollongong": {
+    "message": "Lecimy wzdłuż wybrzeża Illawarra do Wollongong. Nic nie dorówna widokowi mostu Sea Cliff Bridge, który szerokim łukiem biegnie wzdłuż stromego klifu tuż nad falami oceanu."
+  },
+  "postcard_note_hobart": {
+    "message": "Ruszamy na południe, do przytulnego Hobart na Tasmanii. U stóp skalistych zboczy góry Wellington magazyny z piaskowca przy Salamanca Place i jachty w porcie spowijał ciepły blask."
+  },
+  "postcard_note_darwin": {
+    "message": "Ciepła bryza z północnego krańca Australii nad portem w Darwin. Tej łagodnej nocy na Terytorium Północnym łodzie wycieczkowe kołysały się na wodzie obok rozświetlonych hal przy nabrzeżu Stokes Hill Wharf."
+  },
+  "postcard_note_singapore": {
+    "message": "Co za ciepły, tropikalny przystanek w Singapurze! Renifery nie mogły oderwać wzroku od gigantycznych wież zwieńczonych statkiem i świecących konstrukcji w kształcie drzew nad zatoką. Prawie zapomniałem, że w domu jest zima!"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Wesołych świąt z Kuala Lumpur! Co za panorama – słynne bliźniacze wieże, wieża widokowa na wzgórzu i smukły, strzelisty wieżowiec wznosiły się ponad zielonymi parkami miasta."
+  },
+  "postcard_note_astana": {
+    "message": "Salem z Astany. Dziś w nocy po drugiej stronie zamarzniętej rzeki Iszym migoczą złota kula na szczycie białej wieży Bajterek i okazały namiot Chan Szatyr."
+  },
+  "postcard_note_mumbai": {
+    "message": "Namaskar z ciepłego Mumbaju! Śmignęliśmy tuż obok wielkiego kamiennego łuku Bramy Indii, podczas gdy drewniane łodzie portowe dryfowały po zatoce. Prawie zamieniłem swój gruby czerwony płaszcz na letnią koszulę!"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Widok w Agrze aż zapiera dech w piersiach. Marmurowe kopuły Tadź Mahal w kolorze kości słoniowej delikatnie lśnią pod gwiazdami i odbijają się w spokojnej tafli basenu, wzdłuż którego rosną cyprysy."
+  },
+  "postcard_note_tbilisi": {
+    "message": "Gamarjoba z Tbilisi. Drewniane balkony z rzeźbionymi zdobieniami na urwiskach, ceglane kopuły łaźni siarkowych o ciepłej barwie i świetlisty Most Pokoju wyglądają magicznie nad rzeką Kurą."
+  },
+  "postcard_note_tehran": {
+    "message": "Salam z Teheranu. U stóp ośnieżonych gór Elburs biały łuk wieży Azadi, wysoka wieża Milad i most Tabiat na wzgórzu rozświetlały zimową panoramę miasta."
+  },
+  "postcard_note_moscow": {
+    "message": "Priwiet z zaśnieżonej Moskwy. Złote łuki świątecznych lampek otaczały jasne kolumny Teatru Bolszoj – niemal słyszeliśmy, jak muzyka z baletu „Dziadek do orzechów” rozbrzmiewa w zimową noc."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "Priwiet z zaśnieżonego Petersburga. Nad zamarzniętym Kanałem Gribojedowa cztery gryfy o złotych skrzydłach strzegły Mostu Bankowego obok żółtego gmachu Banku Asygnacyjnego – nawet renifery podziwiały ich skrzydła."
+  },
+  "postcard_note_thessaloniki": {
+    "message": "Kalispera z Salonik! Przelecieliśmy wzdłuż nadmorskiej promenady obok starej kamiennej Białej Wieży i wypatrzyliśmy na zatoce drewnianą łódź ubraną w świąteczne lampki. Uwielbiam tę grecką tradycję!"
+  },
+  "postcard_note_istanbul": {
+    "message": "Merhaba ze Stambułu, gdzie spotykają się dwa kontynenty. Szybowaliśmy nad Bosforem obok stożkowego kamiennego szczytu Wieży Galata, Wieży Leandra na wysepce, klasycznego zielono-białego promu i mostu w blasku świateł."
+  },
+  "postcard_note_johannesburg": {
+    "message": "Sawubona z Johannesburga. Letnie drzewa o bujnych zielonych koronach rosły wzdłuż ulic centrum, a nasze sanie sunęły nad dwoma pylonami podwieszanego Mostu Nelsona Mandeli i świetlistą panoramą miasta."
+  },
+  "postcard_note_cape_town": {
+    "message": "Howzit z Kapsztadu! Płaski szczyt Góry Stołowej wznosił się dumnie pod letnimi gwiazdami za czerwoną wiktoriańską Wieżą Zegarową, rozświetlonym diabelskim młynem i łodziami w tętniącym życiem porcie."
+  },
+  "postcard_note_palermo": {
+    "message": "Ciao z Palermo! Okrążyliśmy wysokie klify Monte Pellegrino i pomachaliśmy kołyszącym się łodziom rybackim w porcie otoczonym palmami—renifery były zachwycone ciepłą sycylijską bryzą!"
+  },
+  "postcard_note_split": {
+    "message": "Przy wysadzanej palmami promenadzie Riva w Splicie starożytne arkady Pałacu Dioklecjana z białego wapienia i drewniane łodzie w porcie odbijały się złotym blaskiem w spokojnym Adriatyku."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Reniferom bardzo spodobał się lot nad zamkiem Bory w Székesfehérvárze. Tej mroźnej nocy na Węgrzech romantyczne kamienne arkady zamku i wieżyczki z terakotową dachówką lśniły wśród zimozielonych drzew, które uginały się pod ciężarem śniegu."
+  },
+  "postcard_note_bratislava": {
+    "message": "Szybujemy nad Dunajem w Bratysławie. Cztery narożne wieże białego zamku w Bratysławie lśniły na ośnieżonym wzgórzu tuż obok futurystycznego pylonu mostu UFO z konstrukcją w kształcie latającego spodka."
+  },
+  "postcard_note_prague": {
+    "message": "Praga, miasto stu wież, zachwycała świątecznym blaskiem. Stylowe latarnie rzucały złote światło na łuki Mostu Karola z piaskowca i gotycką Staromiejską Wieżę Mostową nad lodowatą Wełtawą."
+  },
+  "postcard_note_katowice": {
+    "message": "Spójrz – kolejny latający spodek na nocnym niebie. Kultowy katowicki Spodek o pochyłej konstrukcji mienił się intensywnym złotem, turkusem i fioletem tuż obok lekko ośnieżonych placów Strefy Kultury."
+  },
+  "postcard_note_berlin": {
+    "message": "Frohe Weihnachten z Berlina. Na zaśnieżonym Pariser Platz ciepłe światło reflektorów padało na sześć kolumn z piaskowca i zieloną kwadrygę Bramy Brandenburskiej obok lip ze świątecznymi lampkami."
+  },
+  "postcard_note_hamburg": {
+    "message": "Moin z Hamburga nad Łabą. Szklana korona Filharmonii nad Łabą w kształcie fali oraz kanały wśród magazynów z czerwonej cegły w dzielnicy Speicherstadt rozświetlały rześką zimową noc."
+  },
+  "postcard_note_copenhagen": {
+    "message": "Glædelig jul z Kopenhagi, gdzie zimowe hygge czuć na każdym kroku. Nad kanałem Nyhavn kolorowe XVII-wieczne kamienice o szczytowych fasadach i klasyczne drewniane statki lśniły w ciepłym blasku świątecznych lampek."
+  },
+  "postcard_note_netherlands": {
+    "message": "Vrolijk kerstfeest z Amsterdamu. Wzdłuż ceglanego mostu nad kanałem, w blasku świątecznych lampek, stały rowery, a pod naszymi saniami migotały wąskie kamienice ze schodkowymi szczytami i łodzie pełne świateł."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir z Paryża! Pomknęliśmy tuż nad kamiennymi mostami Sekwany, ominęliśmy strzelistą, ciemną Wieżę Eiffla i poczuliśmy unoszący się znad dachów zapach ciepłych wypieków. Nie mów elfom, że zerknąłem!"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Jak zamek, który wyrasta spośród gwiazd. Średniowieczne kamienne mury Mont Saint-Michel i skupisko łupkowych dachów odbijały się pod naszymi saniami w normandzkiej zatoce pływowej jak w lustrze."
+  },
+  "postcard_note_london": {
+    "message": "Wesołych świąt z Londynu! Nawet renifer Dasher zwolnił, by podziwiać Tower Bridge rozświetlony błękitem i złotem nad Tamizą, tuż obok wiekowych kamiennych murów Tower of London."
+  },
+  "postcard_note_belfast": {
+    "message": "Wesołych świąt z Belfastu! Na zabytkowych pochylniach nad zatoką Belfast Lough kanciaste srebrne dzioby budynków na nabrzeżu lśniły ciepłym złotem i zimowym błękitem."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "São Paulo wie, jak rozświetlić letnią noc. Charakterystyczny pylon w kształcie litery X oraz dwie jezdnie mostu Estaiada, które krzyżują się nad rzeką Pinheiros, mieniły się świątecznymi kolorami."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Lecimy nad Cudownym Miastem – Rio de Janeiro. Rozświetlone kolejki linowej sunęły w stronę Głowy Cukru, a białe żaglówki i zatoka Botafogo, wzdłuż której rosły palmy, migotały pod gwiazdami."
+  },
+  "postcard_note_manaus": {
+    "message": "W samym sercu Amazonii – w Manaus. Koraloworóżowy Teatro Amazonas i jego kopuła z zielono-złotych płytek lśniły nad placem z mozaiką o falistym wzorze i olbrzymimi liliami wodnymi z rodzaju wiktoria."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Wysoko w peruwiańskich Andach, nad Machu Picchu. Starożytne kamienne tarasy schodkowe Inków i stromy zielony szczyt Huayna Picchu wyglądały magicznie pod rozgwieżdżonym górskim niebem."
+  },
+  "postcard_note_washington": {
+    "message": "Ciii, jak cicho dziś w nocy nad Tidal Basin w Waszyngtonie! Zwolniłem sanie przy Mauzoleum Jeffersona, żeby renifery mogły zerknąć na swoje odbicia w wodzie obok migoczących drzewek wiśniowych."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Mijamy zaśnieżone wybrzeże New Jersey w Asbury Park. Stylowe kuliste latarnie oświetlały drewnianą promenadę prowadzącą do pasażu Convention Hall z miedzianym dachem, tuż nad falami Atlantyku."
+  },
+  "postcard_note_new_york": {
+    "message": "Cześć z Nowego Jorku! Uchyliłem czapki przed płonącą pochodnią Statuy Wolności w porcie, a cała panorama Manhattanu rozbłysła przed nami czerwienią i zielenią. Pracowita noc w Wielkim Jabłku!"
+  },
+  "postcard_note_newport": {
+    "message": "Fale rozbijały się wzdłuż zaśnieżonej trasy Cliff Walk w Newport w stanie Rhode Island. Wysoko na nadmorskim urwisku imponujące wapienne łuki rezydencji The Breakers lśniły ciepłym złotym światłem."
+  },
+  "postcard_note_boston": {
+    "message": "Co za przytulna, śnieżna noc w Bostonie! Lśniącą złotą kopułę State House wypatrzyłem już z daleka, a ta wielka choinka przed wejściem zgotowała saniom najcieplejsze powitanie na Beacon Hill."
+  },
+  "postcard_note_burlington": {
+    "message": "Prawdziwa magia zimy w stanie Vermont, niedaleko Burlington. Klasyczny drewniany kryty most w głębokim odcieniu czerwieni lśnił w ciepłym świetle latarni nad zamarzniętym strumieniem u stóp ośnieżonych Gór Zielonych."
+  },
+  "postcard_note_maine": {
+    "message": "Ahoj z ośnieżonej dzielnicy Old Port w Portland w stanie Maine! Na brukowanym nabrzeżu ułożono prawdziwe pułapki na homary z kolorowymi bojami i migoczącymi światełkami w gigantyczną świąteczną choinkę – ze świecącym czerwonym homarem na samym czubku!"
+  },
+  "postcard_note_quebec_city": {
+    "message": "Wesołych świąt z zaśnieżonego Quebecu! Okazałe zielone miedziane wieżyczki nad Starym Quebekiem i oświetlona drewniana zjeżdżalnia saneczkowa na tarasie Dufferin lśniły wysoko nad skutą lodem Rzeką Świętego Wawrzyńca."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noël z Montrealu. W parku Jean-Drapeau gigantyczna stalowa kula Biosphère o konstrukcji kratowej lśniła szmaragdową zielenią i złotem obok zamarzniętego stawu, który służy za lodowisko, i Mostu Jacques'a Cartiera."
+  },
+  "postcard_note_iqaluit": {
+    "message": "Wracamy na daleką północ Arktyki, nad Iqaluit. Kamienny inuksuk stał na straży na grzbiecie wśród śniegu, pod zielonymi wstęgami zorzy polarnej, ponad kolorowymi domami i lodem morskim Zatoki Frobishera."
+  },
+  "postcard_note_kingston": {
+    "message": "Mroźna noc w Kingston, gdzie jezioro Ontario łączy się z Rzeką Świętego Wawrzyńca. Okrągłe wapienne mury zabytkowej Murney Tower lśniły na ośnieżonym pagórku tuż przy oblodzonym brzegu jeziora."
+  },
+  "postcard_note_roswell": {
+    "message": "Czy tej nocy tylko my latamy nad Roswell? Uchyliliśmy czapki przed zielonymi latarniami z kosmitami i neonowymi planetami w witrynach przy Main Street—nawet renifery puściły do nich wesołe oczko!"
+  },
+  "postcard_note_seattle": {
+    "message": "Bezsenne i roziskrzone Seattle! Rozświetlona wieża ze spodkiem na szczycie, smukłe białe łuki oraz biało-zielony prom lśniły nad zatoką Elliott."
+  },
+  "postcard_note_auckland": {
+    "message": "Kia ora z Tāmaki Makaurau! Poprowadziliśmy sanie obok wysokiej, rozświetlonej na czerwono i zielono miejskiej iglicy, iskrzącej się panoramy i gwarnej zatoki Waitematā pełnej zakotwiczonych jachtów."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Rześkie morskie powietrze we Władywostoku. Mała biała latarnia morska Tokarevsky świeciła na końcu pokrytej śniegiem mierzei, a odległe wieże Mostu Rosyjskiego migotały daleko za cieśniną."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "Konbanwa z subtropikalnej wyspy Chichi-jima! Kometek dostrzegł parę humbaków wynurzających się w zatoce Futami pod drewnianym punktem widokowym na szczycie wzgórza."
+  },
+  "postcard_note_melbourne": {
+    "message": "Pędzimy wzdłuż rzeki Yarra w Melbourne. Zielony zabytkowy tramwaj przemknął ze stukotem przez Princes Bridge od stacji Flinders Street w kierunku rozświetlonej iglicy Arts Centre."
+  },
+  "postcard_note_ambon": {
+    "message": "Selamat malam z wyspy przypraw – Ambon! Jaskrawoczerwone wieże mostu Merah Putih lśniły nad zatoką Ambon ponad drewnianymi łodziami z pływakami."
+  },
+  "postcard_note_fuji": {
+    "message": "Co za zapierająca dech w piersiach zimowa noc nad górą Fudżi! Jej ośnieżony szczyt odbijał się do góry nogami jako Sakasa-Fuji w spokojnej wodzie jeziora Kawaguchiko obok przytulnych zajazdów nad brzegiem."
+  },
+  "postcard_note_yokohama": {
+    "message": "Szybujemy nad nabrzeżem Minato Mirai w Jokohamie. Wielki diabelski młyn, magazyn z czerwonej cegły i hotel w kształcie żagla rozświetlały zatokę spowitą zimową aurą."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Mkniemy nad Pjongjangiem w rześką, mroźną noc. Wzdłuż zamarzniętej rzeki Taedong rozpościerają się pokryte śniegiem zakrzywione dachy zabytkowej bramy Taedong i lampy mostu Okryu."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr – nawet renifery odczuły syberyjski, 40-stopniowy mróz w Jakucku. Oszronione drzewa, drewniane wieże Starego Miasta i jasno oświetlona wieża telewizyjna lśniły nad ośnieżonymi miejskimi blokami."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Co za przytulna zimowa noc w Irkucku! Z okien zabytkowych drewnianych domów wzdłuż zaśnieżonej, oświetlonej latarniami uliczki 130 dzielnicy bije ciepły blask oświetlający białe ażurowe okiennice."
+  },
+  "postcard_note_chongqing": {
+    "message": "Chongqing to zachwycające górskie miasto! Wyrastająca ze stromego klifu nad rzeką Jialing kaskada drewnianych domów Hongya Cave lśniła obok czerwonego mostu Qiansimen, gdy przelatywaliśmy nad miastem."
+  },
+  "postcard_note_shanghai": {
+    "message": "Szybujemy wysoko nad rzeką Huangpu w Szanghaju. Zabytkowe kamienice na bulwarze Bund i futurystyczne wieżowce Pudongu mieniły się światłami w lustrze wody."
+  },
+  "postcard_note_changsha": {
+    "message": "Lecimy nad rzeką Xiang w Changsha w mroźną zimową noc. W dole, na tle góry Yuelu i rozświetlonego fajerwerkami nieba, z pawilonów Du Fu oraz Wangjiang na wyspie Orange Isle bije złoty blask."
+  },
+  "postcard_note_kowloon": {
+    "message": "Sing Daan Faai Lok w Koulun. Tradycyjna dżonka z czerwonymi żaglami sunęła po wodach Portu Wiktorii, tuż obok zabytkowej ceglanej wieży zegarowej na nabrzeżu."
+  },
+  "postcard_note_taipei": {
+    "message": "Pozdrowienia z Tajpej! Unosząc się nad bujnymi paprociami drzewiastymi na Górze Słonia, podziwialiśmy 8 rozświetlonych, bambusowych segmentów wieżowca Taipei 101 górującego nad miastem."
+  },
+  "postcard_note_denpasar": {
+    "message": "Selamat Hari Natal z Bali! Ciepłe światło kamiennych latarni rozświetlało rzeźbioną bramę Candi Bentar, tworzącą malowniczą ramę dla spokojnego szczytu góry Agung pod gwiaździstym niebem wyspy."
+  },
+  "postcard_note_broome": {
+    "message": "Co za magiczny widok nad zatoką Roebuck w Broome! „Schody do Księżyca” mieniły się wzdłuż tafli wody niczym złota drabina, tuż obok czerwonych klifów i łodzi poławiaczy pereł."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Oczywiście musieliśmy odwiedzić Wyspę Bożego Narodzenia. Jaskrawoczerwone kraby przemykały oświetloną latarniami ścieżką nad zatoką Flying Fish Cove."
+  },
+  "postcard_note_lhasa": {
+    "message": "Wysoko w rozświetlonych gwiazdami Himalajach nad Lhasą. Spadziste, biało-czerwone mury pałacu Potala wznosiły się nad pokrytym śniegiem placem Potala i odległymi szczytami gór."
+  },
+  "postcard_note_dushanbe": {
+    "message": "Salom z Duszanbe! Przelecieliśmy obok okazałej rotundy z kolumnadą i szerokiej, żebrowanej turkusowej kopuły pałacu Navruz, lśniących tuż przy ogrodowych altanach nad jeziorem na tle oprószonych śniegiem wzgórz Hissar."
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namaste z Dachu Świata! Nawet Pyszałek musiał wzbić się bardzo wysoko, aby przelecieć nad ośnieżonym Mount Everestem i maleńkimi żółtymi namiotami bazy ekspedycyjnej."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "Sawasdee z Chiang Mai! Papierowe lampiony unosiły się ku północnym wzgórzom, a małe świece w kształcie lotosu przepływały obok zbudowanej z czerwonej cegły bramy Tha Phae."
+  },
+  "postcard_note_karachi": {
+    "message": "Adaab z Karaczi! Ciepłe latarnie ogrodowe rozświetlały różowo-żółte kamienne kopuły pałacu Mohatta pośród palmowych alejek i zacisznych trawników w Clifton."
+  },
+  "postcard_note_islamabad": {
+    "message": "Adaab z Islamabadu! Położony u podnóża zielonych wzgórz Margalla pomnik Pakistanu, przypominający rozłożyste granitowe płatki kwiatu, górował nad spokojnym jeziorem Rawal."
+  },
+  "postcard_note_samarkand": {
+    "message": "Salom z Samarkandy! Turkusowe mozaikowe kopuły i strzeliste łuki wyłożone kaflami na placu Registan lśniły jak klejnoty na dawnym Jedwabnym Szlaku. Nawet renifery przystanęły, żeby podziwiać ten widok!"
+  },
+  "postcard_note_saint-denis": {
+    "message": "Commen i le z Saint-Denis! Kreolskie werandy w pastelowych kolorach wzdłuż wysadzanej palmami promenady Barachois lśniły ciepłym blaskiem u stóp stromych, wulkanicznych klifów La Montagne nad Oceanem Indyjskim."
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Pozdrowienia z subantarktycznych Wysp Księcia Edwarda! Pod ośnieżonym szczytem Mascarin bije ciepło z jaskrawopomarańczowych domków badawczych połączonych drewnianymi kładkami."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "Salama z Taolagnaro! Wachlarzowate palmy podróżnika i biała latarnia na cyplu tworzyły malowniczą oprawę dla drewnianych pirogów u stóp zielonego wzgórza Pic Saint-Louis."
+  },
+  "postcard_note_antananarivo": {
+    "message": "Manahoana z Antananarywy! Wysoko na grzbiecie wzgórza stał kamienny pałac Rova z 4 wieżami, z którego roztaczał się widok na kaskadowo położone ceglane domy i drzewa jakaranda nad jeziorem Anosy."
+  },
+  "postcard_note_nairobi": {
+    "message": "Jambo z Nairobi! Na sawannie w Parku Narodowym Nairobi 2 żyrafy zatrzymały się pod akacjami, a tuż za nimi widać wieżę KICC w ceglastym kolorze i panoramę miasta."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Nie ma to jak w domu za kołem podbiegunowym! Zielona zorza polarna rozświetlała niebo nad ośnieżonym lasem w Laponii, gdy Fircyk prowadził nas obok stromych, stożkowych drewnianych dachów, przytulnych chat z bali i latarni na placu w Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Port Południowy w Helsinkach iskrzył się świąteczną radością! Rozświetlone stragany na Placu Targowym i przystrojony świerk lśniły obok podświetlonego diabelskiego młyna i żółtego fińskiego lodołamacza w skutej lodem zatoce."
+  },
+  "postcard_note_tartu": {
+    "message": "Co za przytulna zimowa noc na zaśnieżonym placu Raekoja w Tartu! Łososioworóżowy ratusz z wieżą zegarową rzucał ciepły blask na świąteczne drewniane pawilony jarmarczne i rozświetloną choinkę na Starym Mieście."
+  },
+  "postcard_note_riga": {
+    "message": "Ziemassvētku – pozdrowienia z Rygi! Plac Ratuszowy wyglądał jak ze świątecznej bajki – oświetlone, schodkowe szczyty Domu Bractwa Czarnogłowych w ceglastym kolorze wznosiły się tuż obok ozdobionej choinki."
+  },
+  "postcard_note_kaunas": {
+    "message": "U zbiegu Niemna i Wilii okrągła, ceglana baszta zamku w Kownie oraz oprószone śniegiem szczyty Starego Miasta tliły się niczym rozżarzone węgle w litewską zimową noc."
+  },
+  "postcard_note_gomel": {
+    "message": "Górujący nad zamarzniętą rzeką Soż złocisty, neoklasycystyczny pałac Rumiancewów i Paskiewiczów wraz z wieżą zegarową lśnił nad ośnieżonymi tarasami parku i łukowym mostem w Homlu."
+  },
+  "postcard_note_odessa": {
+    "message": "Zimowe pozdrowienia z Odessy! Cicho mknęliśmy nad placem Teatralnym, podczas gdy świeży śnieg prószył na sklepienia i zieloną miedzianą kopułę teatru operowego."
+  },
+  "postcard_note_beirut": {
+    "message": "Zimowa magia tuż za Bejrutem! Minęliśmy ośnieżone szczyty Libanu i przelecieliśmy nad Baalbek, gdzie 6 strzelistych rzymskich kolumn i Świątynia Bachusa górowały nad pokrytymi śniegiem dachami gęstej zabudowy."
+  },
+  "postcard_note_damascus": {
+    "message": "Marhaba z Damaszku! Z dziedzińca zbudowanego z pasiastego kamienia ablaq i ośmiobocznej fontanny unosiła się woń pomarańczy, a w tle na górze Qasioun migotały tysiące ciepłych świateł."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Kiedy spogląda się przez dolinę od strony białego, kamiennego wiatraka Montefiore i krytych czerwoną dachówką domków w Mishkenot Sha’ananim, starożytne mury ze złocistego wapienia oraz kwadratowe wieże Cytadeli wspaniale lśnią w nocy."
+  },
+  "postcard_note_alexandria": {
+    "message": "Cóż za widok nad Wschodnim Portem w Aleksandrii! Złote kamienne mury Cytadeli Kajtbaja lśniły na cyplu za kołyszącymi się drewnianymi łodziami rybackimi."
+  },
+  "postcard_note_lagos": {
+    "message": "Ẹ kú ọdún z Lagos! Świąteczna atmosfera wypełniała powietrze, kiedy nasze sanie mknęły nad złotymi linami mostu łączącego Lekki z Ikoyi w kierunku rozświetlonej panoramy wyspy Victoria."
+  },
+  "postcard_note_abuja": {
+    "message": "Potężna granitowa kopuła Aso Rock górowała pod gwiazdami, gdy przelatywaliśmy nad elegancką białą Bramą Miejską w Abudży w kształcie litery H i rozświetlonymi fontannami w Millennium Park."
+  },
+  "postcard_note_tirana": {
+    "message": "Gezuar Krishtlindjet z Tirany! Świąteczne lampki rozświetlały schody Piramidy w Tiranie, oświetlone latarniami bulwary i pokrytą śniegiem górę Dajti."
+  },
+  "postcard_note_belgrade": {
+    "message": "Pozdrowienia z pokrytego śniegiem Belgradu! Przelecieliśmy obok oświetlonej barokowej wieży zegarowej i ceglanych murów twierdzy Kalemegdan, górujących nad rzeką Sawą i rozświetloną iglicą mostu Ada."
+  },
+  "postcard_note_salzburg": {
+    "message": "Cicha noc, śnieżna noc w Salzburgu! Wysoko ponad pastelowym nabrzeżem rzeki Salzach bielone mury twierdzy Hohensalzburg odznaczały się blaskiem na tle alpejskich szczytów."
+  },
+  "postcard_note_stockholm": {
+    "message": "Lecimy nad lodowatymi wodami Sztokholmu! Złote Trzy Korony zwieńczające wieżę ratusza z czerwonej cegły rzucały blask przez kamienny most, w stronę ciepłych fasad Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Co za bajkowa dolina w Luksemburgu! Kamienne łuki Kazamatów Bock lśniły wysoko na ośnieżonym klifie nad domami z łupkowymi dachami w dzielnicy Grund nad rzeką Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir z Monte Carlo! Przelecieliśmy tuż nad starym pałacem wzniesionym na wielkim skalistym klifie i policzyliśmy dziesiątki białych łodzi kołyszących się w Port Hercule. Ani jednego sopla lodu!"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira naprawdę zasłużyła dziś na miano Wietrznego Miasta – te atlantyckie podmuchy sprawiły, że lądowanie było pełne wrażeń. Pod naszymi saniami lśniła złota Sqala du Port, a obok niej rzędy jasnoniebieskich drewnianych łodzi rybackich."
+  },
+  "postcard_note_koudougou": {
+    "message": "Ciepła, sahelska noc w Koudougou. Gliniane domy z dziedzińcami, zdobione geometrycznymi wzorami burkińskimi, oraz wiekowe baobaby o potężnych pniach roztaczały blask wzdłuż oświetlonych latarniami alei z czerwonej gliny."
+  },
+  "postcard_note_accra": {
+    "message": "Afehyia Pa z Akry! Na placu Czarnej Gwiazdy, obok wysadzanych palmami alei i malowanych łodzi rybackich, w złotym świetle reflektorów lśniła biała arkada Łuku Niepodległości."
+  },
+  "postcard_note_dakar": {
+    "message": "Co za ciepła noc nad Atlantykiem w Dakarze! Domy w odcieniach pastelowej ochry i terakoty, stojące wzdłuż półkolistej zatoki na wyspie Gorée, lśniły tuż obok barwnych, drewnianych pirog senegalskich na spokojnym morzu."
+  },
+  "postcard_note_lisbon": {
+    "message": "Boa noite z Lizbony! Kunsztownie rzeźbione wapienne balkony i strażnice Wieży Belém roztaczały ciepły, złoty blask na brzegu Tagu, a w tle lśnił most 25 Kwietnia."
+  },
+  "postcard_note_bilbao": {
+    "message": "Wesołych świąt z Bilbao! Wzdłuż rzeki Nervión sunęliśmy obok rozświetlonych wielkich łuków Teatro Arriaga i migoczących świątecznych światełek Starego Miasta."
+  },
+  "postcard_note_swansea": {
+    "message": "Nadolig Llawen z Walii! Na końcu zatoki Swansea biała, ośmiokątna latarnia morska Mumbles i wiktoriańskie molo prowadziły nasze sanie wzdłuż krętej promenady."
+  },
+  "postcard_note_liverpool": {
+    "message": "Nabrzeże Liverpoolu lśniło nad rzeką Mersey. Kolumnady z czerwonej cegły w Royal Albert Dock i wspaniałe kamienne fasady Pier Head odbijały się ciepłym blaskiem w basenie portowym."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Mroźna szkocka noc w Edynburgu! Wysoko na wulkanicznej skale Castle Rock oświetlone kamienne mury zamku w Edynburgu górowały nad bajkowo ozdobionymi drzewami w Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Wesołych świąt z Dublina! Trzy stylowe latarnie wieńczyły biały żeliwny łuk mostu Ha'penny, łączącego zabytkowe uliczki Temple Bar z drugim brzegiem rzeki Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "W subantarktycznej Georgii Południowej stacja polarna z czerwonym dachem w Grytviken i statek badawczy w King Edward Cove lśniły pod poszarpanymi, pokrytymi lodowcem szczytami górskimi."
+  },
+  "postcard_note_punta_arenas": {
+    "message": "Na skraju Patagonii, w Punta Arenas. Kolorowe domy z blaszanymi dachami na zboczach i nadgryzione zębem czasu pale starego mola Loreto roztaczały blask nad rozgwieżdżoną Cieśniną Magellana."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "¡Feliz Navidad z Buenos Aires! Przelecieliśmy nad lśniącą turkusową kopułą Kongresu Narodowego, gdy letnie fajerwerki i fioletowe jakarandy rozświetlały Plaza del Congreso!"
+  },
+  "postcard_note_cordoba": {
+    "message": "Parque Sarmiento w Córdobie lśnił dziś wyjątkowo jasno! Wieża Faro del Bicentenario górowała niczym wielka migocząca choinka obok drzew jakarandy, białego mostu łukowego i spokojnej laguny."
+  },
+  "postcard_note_bogota": {
+    "message": "Wysoko w Andach nad Bogotą! Szybowaliśmy nad kolorowymi balkonami La Candelarii i migoczącymi świątecznymi iluminacjami, gdy kolejka linowa na Monserrate wspinała się ku rozświetlonemu szczytowi."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Obserwujemy statki przepływające przez Kanał Panamski w Coco Solo. Złote girlandy jasnych świateł ciągnęły się wzdłuż potężnych komór śluzy, za którymi nad kanałem górował smukły Most Atlantycki."
+  },
+  "postcard_note_charleston": {
+    "message": "Ciepły wieczór w krainie Lowcountry w Charleston. Pastelowe kamieniczki Rainbow Row w stylu georgiańskim roztaczały blask zza drzew palmowych i zabytkowych latarni przy historycznej, brukowanej ulicy."
+  },
+  "postcard_note_ottawa": {
+    "message": "Wesołych świąt ze stolicy Kanady! Wieża Pokoju i zielone miedziane dachy Wzgórza Parlamentarnego lśniły wysoko nad zamarzniętą rzeką Ottawą. Czas na ciepłe zimowe ciastko, zanim polecimy dalej!"
+  },
+  "postcard_note_toronto": {
+    "message": "Mroźna noc nad Toronto! Kierowaliśmy się światłami wielkiej iglicy i świecącej na niebiesko kopuły stadionu tuż nad jeziorem Ontario. Każdy dach jest przyprószony śniegiem – idealna pogoda dla mnie!"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Tam, gdzie Jezioro Górne łączy się z jeziorem Huron, w Sault Ste. Marie. Zabytkowy budynek kanału z czerwonego piaskowca i oświetlone stalowe łuki International Bridge lśniły nad zamarzniętą rzeką."
+  },
+  "postcard_note_nashville": {
+    "message": "Spokojna noc nad Centennial Park w Nashville. Skąpane złotym blaskiem klasyczne kolumny Partenonu odbijały się w spokojnej wodzie jeziora Watauga obok ozdobionych lampkami drzew w parku."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Z Dzielnicy Francuskiej w Nowym Orleanie dobiegały dźwięki jazzu i świąteczny gwar. Ozdobione paprociami i lampami gazowymi ażurowe balkony z kutego żelaza lśniły w mroku, podczas gdy obok przejeżdżał zabytkowy tramwaj."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, nie żartowali z tym Wietrznym Miastem! Lecieliśmy nisko nad mostami na lodowatej rzece Chicago, a ja trzymałem czapkę obiema rękami. Dobrze, że reniferom wiatr niestraszny!"
+  },
+  "postcard_note_monterrey": {
+    "message": "Feliz Navidad z Monterrey! Ciepłe latarnie promenady wyznaczały bieg krętego kanału Paseo Santa Lucia, prowadząc obok zabytkowego pieca hutniczego z cegły w Parque Fundidora u stóp Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Z Guadalajary dobiegały ciepłe melodie mariachi. Ochrowe łuki Hospicio Cabañas i kunsztowna altana z kutego żelaza na placu lśniły obok rzędów błękitnej agawy."
+  },
+  "postcard_note_mexico_city": {
+    "message": "Feliz Navidad z Meksyku! Zbudowany z białego marmuru Palacio de Bellas Artes oraz jego pokryta nagietkowo-szmaragdowymi płytkami kopuła lśniły obok poinsecji i rozświetlonego latarniami parku Alameda Central."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "Buenas noches z miejsca, gdzie Pacyfik spotyka się z Morzem Corteza! W Cabo San Lucas złocisty piasek plaży Lover’s Beach prowadził do El Arco i kaktusów cardon na klifach."
+  },
+  "postcard_note_el_paso": {
+    "message": "Spójrz na gwiazdę na górze rozświetlającą niebo nad El Paso! Ciepłe papierowe lampiony oświetlały pustynne ściany z cegły adobe pod skalistym grzbietem Gór Franklina."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Rześka noc w Górach Skalistych nad Colorado Springs. Pokryte śniegiem skały z czerwonego piaskowca w Ogrodzie Bogów lśniły ciepłym blaskiem na tle majestatycznego Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Wesołych świąt ze śnieżnego Boulder! Z parku Chautauqua wypatrzyliśmy tę ogromną świecącą gwiazdę na zboczu Flagstaff Mountain tuż obok Flatirons—co za wspaniała latarnia dla sań!"
+  },
+  "postcard_note_phoenix": {
+    "message": "Ciepłe pustynne pozdrowienia z Phoenix! Tylko w Arizonie układają tysiąc błyszczących białych biegaczy stepowych w ogromną świąteczną choinkę pod palmami—nawet renifery nie mogły powstrzymać śmiechu!"
+  },
+  "postcard_note_tucson": {
+    "message": "Obserwujemy gwiazdy nad pustynią Sonora w Tucson. Olbrzymie wieloramienne kaktusy saguaro stały dumnie na skalistych zboczach poniżej lśniących białych kopuł teleskopów na grani."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Cześć z Los Angeles! Pomachałem do wielkiego obserwatorium z zieloną kopułą na wzgórzach porośniętych palmami – oby nikt nie wypatrzył naszych sań przez teleskop! Światła miasta ciągną się tam bez końca."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Cóż za olśniewające powitanie w Las Vegas! Świecący neon w stylu vintage lśnił pod pustynnymi gwiazdami i rozświetlonymi palmami — nawet renifery chciały szybkie zdjęcie!"
+  },
+  "postcard_note_yosemite": {
+    "message": "Co za zapierający dech w piersiach widok na dolinę Yosemite! Oświetlony księżycem El Capitan, ośnieżony Half Dome i srebrzysty wodospad Bridalveil górowały nad rozświetlonym schroniskiem i rzeką Merced."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Dziś w nocy w San Francisco nie ma ani odrobiny mgły – ale mamy szczęście! Renifery uwielbiały szybować tuż nad mostem Golden Gate, a jasna latarnia na Alcatraz świetnie wskazała nam drogę w stronę Coit Tower!"
+  },
+  "postcard_note_redding": {
+    "message": "Świąteczne pozdrowienia z Redding! Renifery o mało nie zatrzymały się w locie, żeby popatrzeć na małą świąteczną kolejkę sunącą wśród lśniących nadrzecznych światełek u stóp ośnieżonej góry Shasta!"
+  },
+  "postcard_note_portland": {
+    "message": "Wesołych świąt z Portland w stanie Oregon! Każdy bajkowy domek w stylu Tudorów przy Peacock Lane odbijał się w mokrej od deszczu ulicy pod wysokimi jodłami—czuliśmy się, jakbyśmy lecieli nad cukierkowym pasem startowym!"
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha z Lihue na Kauaʻi! Renifery aż zwolniły, żeby popatrzeć na bliźniacze kaskady wodospadu Wailua wpadające do jeziorka w dżungli otoczonego palmami. Po tej trasie przydałaby się krótka drzemka na plaży!"
+  },
+  "postcard_note_wellington": {
+    "message": "Dziś wieczorem w Wellington ani trochę nie wieje! Renifery ścigały się z małym czerwonym tramwajem linowym aż na zielone wzgórza nad portem. Wygraliśmy o włos!"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Na Antarktydzie poczuliśmy się jak w domu! Zostawiliśmy ciepłe świąteczne smakołyki w Stacji McMurdo, podczas gdy renifery podziwiały ogromne góry lodowe."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir z Numei! Place des Cocotiers lśnił pod palmami kokosowymi, ze światełkami wokół starej altany muzycznej i ogromną choinką na placu!"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Teraz lecimy nad zaśnieżoną wyspą Sachalin. Na samym skraju Jużnosachalińska wagoniki kolejki linowej suną w górę nad miejskimi blokami. Wygląda na to, że można tu nieźle pojeździć na sankach!"
+  },
+  "postcard_note_port_moresby": {
+    "message": "Pomachajcie na powitanie Port Moresby! Otoczony wysokimi palmami w Waigani skośny dach budynku parlamentu wyglądał majestatycznie na tle nocnego nieba."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo z Pusanu! Ogromny dwupoziomowy Most Gwangan oświetlał dla nas całą zatokę, od plaży Gwangalli po wieże Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "Konbanwa z Tokio! Ta wysoka pomarańczowoczerwona wieża rozświetliła całą panoramę niczym wielka świąteczna świeca ponad drzewami parku. Miliony dachów do odwiedzenia – dobrze, że renifery są szybkie!"
+  },
+  "postcard_note_seoul": {
+    "message": "Annyeonghaseyo z zaśnieżonego Seulu! Przelecieliśmy obok świecącej wieży widokowej na wzgórzu i podążaliśmy wzdłuż starej kamiennej twierdzy wijącej się po porośniętej sosnami górze Namsan nad miastem."
+  },
+  "postcard_note_hohhot": {
+    "message": "W Hohhot wieje lodowaty północny wiatr! Minęliśmy okrągłe białe jurty i przypominające skrzydła Muzeum Mongolii Wewnętrznej u stóp ośnieżonych szczytów. Żałowaliśmy, że nie mamy czasu na ciepłą herbatę z mlekiem i pierogi shumai."
+  },
+  "postcard_note_xian": {
+    "message": "W zabytkowym Xi'an wszędzie wiszą czerwone papierowe lampiony! Przelecieliśmy wzdłuż gigantycznych kamiennych murów miejskich aż do Wieży Dzwonu. Trudno ją przeoczyć z powietrza!"
+  },
+  "postcard_note_baguio": {
+    "message": "Górskie powietrze w Baguio jest przyjemne i rześkie. Sosny wokół jeziora w Parku Burnhama są owinięte świątecznymi lampkami. Renifery wpatrywały się w małe łódki w kształcie łabędzi!"
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko z Manili! Wielkie świąteczne lampiony w kształcie gwiazd, nazywane parol, oświetlały nam drogę nad Intramuros, a w dole po bruku toczył się kolorowy jeepney."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko z Cebu! Zauważyliśmy świąteczne lampiony w kształcie gwiazd, nazywane parol, wiszące na ogromnych akacjach na Plaza Independencia, tuż przed wejściem do starego Fortu San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Dziś wieczorem w pobliżu Muara w Brunei jest ciepło i przyjemnie. Pędziliśmy wzdłuż ogromnego Mostu Sultan Haji Omar 'Ali Saifuddien nad zatoką Brunei. Reniferom bardzo podobał się przelot obok tylu świateł na moście!"
+  },
+  "postcard_note_perth": {
+    "message": "Cudowny letni wieczór w Perth. Zatoczyliśmy pętlę nad białymi łukami Mostu Elizabeth Quay, na tle rozświetlonej panoramy centrum miasta."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Noc w Siĕm Réab jest ciepła i tropikalna. Przelecieliśmy tuż nad pięcioma kamiennymi wieżami Angkor Wat i podziwialiśmy ich odbicie w nieruchomej wodzie fosy. Co za widok!"
+  },
+  "postcard_note_kunming": {
+    "message": "Pozdrowienia z Kunming, miasta wiecznej wiosny! Nawet w grudniu klimat jest tu łagodny, a my właśnie przelatujemy nad rzeźbionymi Bramami Złotego Konia i Nefrytowego Koguta."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar z Kolkaty! Gdy przelatywaliśmy nad rzeką Hugli, mijając Prinsep Ghat i drewniane barki rzeczne, w dole lśniły światła ogromnego stalowego Mostu Howrah."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba z Rangunu! Dostrzegłem złotą królewską barkę z Pałacu Karaweik na jeziorze Kandawgyi, a także latarnie oświetlające ciepłym blaskiem drewnianą promenadę."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan z Galle! Biała latarnia morska na szczycie starych kamiennych murów Fortu Galle prowadziła nasze sanie wzdłuż wybrzeża, tuż nad dachami z rudej terakoty."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Odwiedziliśmy zimne górskie Mussoorie! Nad przytulnymi domkami na zboczu góry i kolejką linową wznoszą się ośnieżone szczyty Himalajów Garhwalu. Przypominają mi naszą wioskę na północy!"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Minęliśmy ślady dinozaurów i legendarną krainę koni, aby dotrzeć do Aszchabadu. Przelecieliśmy nad bulwarami z białego marmuru, złotymi fontannami i diabelskim młynem w kształcie gwiazdy u podnóża gór Kopet-dag."
+  },
+  "postcard_note_baghdad": {
+    "message": "Bezchmurne niebo nad Bagdadem. Przelecieliśmy nad oświetlonymi ceglanymi łukami i wysoką wieżą zegarową w zabytkowym kompleksie Al-Qishla, z ogrodami palmowymi i rozświetlonym mostem nad rzeką Tygrys."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "W Rostowie nad Donem noc pełna śniegu. Renifery naprawdę zaskoczył widok białej stacji rzecznej w kształcie statku tuż obok wysokiego Mostu Woroszyłowskiego."
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut z zaśnieżonego Klużu-Napoki! Gdy przelatywaliśmy nad wzgórzem Cetățuia, staranniej owinąłem się szalikiem. Na Placu Unirii wysoka iglica Kościoła św. Michała wskazywała prosto na nasze sanie!"
+  },
+  "postcard_note_sorrento": {
+    "message": "Czułem zapach świeżych cytryn unoszący się nad klifami Sorrento. W małej zatoczce Marina Grande powitały nas pastelowe domy i łodzie rybackie."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale z Rzymu! Sunęliśmy tuż nad świetlnymi girlandami z gwiazdek i przytulnymi brukowanymi uliczkami, a ciepłe zapachy z trattorii na dole o mało nie rozproszyły całych sań!"
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike z Lublany! Śnieg oprószył słynne zielone smoki na Smoczym Moście, tuż obok ciepło świecących latarni i lśniącej choinki na Starym Mieście."
+  },
+  "postcard_note_lucerne": {
+    "message": "W Lucernie odetchnęliśmy rześkim szwajcarskim powietrzem! Mając za plecami ośnieżoną górę Pilatus, przelecieliśmy nad oświetlonym drewnianym Mostem Kapellbrücke i ośmiokątną wieżą wodną na rzece Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, w zimowym powietrzu w Norymberdze unosił się zapach korzennych pierników. Przemknęliśmy obok zamku cesarskiego i skierowaliśmy się prosto do czerwono-białych straganów na jarmarku Christkindlesmarkt. Mało brakowało, a zatrzymałbym się, żeby coś przekąsić!"
+  },
+  "postcard_note_trondheim": {
+    "message": "Śnieżna noc w Trondheim! Przelecieliśmy nad czerwonymi drewnianymi łukami na Moście Gamle Bybro i podziwialiśmy Bryggene, kolorowe magazyny na palach wzdłuż rzeki Nidelvy."
+  },
+  "postcard_note_antwerp": {
+    "message": "Ależ uroczy był jarmark w Antwerpii! Na rynku, nazywanym tu Grote Markt, drewniane stragany i ogromna choinka rozświetlały otoczony kamienicami cechowymi plac, nad którym góruje iglica katedry. Miałem ochotę zatrzymać się na gofry!"
+  },
+  "postcard_note_madrid": {
+    "message": "Cudowna noc w madryckim Parku Retiro! Wielki Pałac Kryształowy wyglądał jak gigantyczna złota latarnia odbijająca się w stawie pod naszymi saniami."
+  },
+  "postcard_note_shannon": {
+    "message": "Jesteśmy w pobliżu ujścia rzeki Shannon w Irlandii. Zatoczyliśmy krąg wokół czterech kamiennych wież Zamku Bunratty i bielonych domków krytych strzechą w pobliżu łukowego mostu na rzece."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Przelatujemy nad São Filipe na wyspie Fogo. Powitały nas ciepłe światła pastelowych domów na klifie nad falami oceanu, a nad miastem górował wielki wulkan Pico do Fogo."
+  },
+  "postcard_note_montevideo": {
+    "message": "Ciepła letnia bryza nad rzeką La Plata w Montevideo. Minęliśmy zielone trawniki Rambli i dotarliśmy aż do stojącej na skalistym cyplu latarni morskiej Punta Brava."
+  },
+  "postcard_note_castries": {
+    "message": "Wesołych Świąt z Saint Lucia! Przelecieliśmy obok kolorowych domków z werandami wzdłuż porośniętych palmami brzegów zatoki, z której wynurzały się dwa ogromne szczyty Pitons."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad ze Starego San Juan! Uwielbiam tę ciepłą bryzę. Przelecieliśmy prosto nad Calle de la Fortaleza, mijając mnóstwo kolorowych balkonów i ogromną choinkę."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Właśnie przeleciałem nad zaśnieżoną ulicą targową Victoria Row w Charlottetown. Ceglane witryny sklepowe, oświetlona brama i błyszcząca choinka sprawiły, że ta mała uliczka na wyspie wydawała się tak przyjazna."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Ahoj i wesołych świąt z Dartmouth! Barwne chatki rybackie w Fisherman's Cove lśniły nad lodowatym portem, a przy nabrzeżu kołysała się mała łódź rybacka przystrojona lampkami!"
+  },
+  "postcard_note_st_john": {
+    "message": "W powietrzu nad zaśnieżonym parkiem King's Square w Saint John unosi się muzyka. Okrążyliśmy piętrową estradę z małym mosiężnym kornetem na czubku iglicy, ukrytą między zimowymi drzewami i zielonymi latarniami w kształcie drzew."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas z Mato Grosso w okolicach Cuiabá! Klify z czerwonego piaskowca otaczały białą wstęgę wysokiego wodospadu Véu de Noiva. Nawet renifery wyciągnęły szyje, aby go zobaczyć!"
+  },
+  "postcard_note_lima": {
+    "message": "Wzdłuż wysokich zielonych klifów Miraflores w Limie czuć podmuchy bryzy oceanicznej. Przelecieliśmy obok kolorowych mozaikowych ścian w Parque del Amor i pasiatej latarni morskiej wznoszącej się nad falami."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Tropikalny przystanek w pobliżu Montego Bay! Zniżyliśmy lot nad wapiennymi stopniami wodospadów Dunn's River Falls, które wpadają prosto do spokojnej, oświetlonej księżycem zatoki."
+  },
+  "postcard_note_orlando": {
+    "message": "Nad jeziorem Eola w Orlando widać mnóstwo uśmiechów! Przelecieliśmy obok kolorowej fontanny, gigantycznej choinki nad jeziorem i białych łodzi w kształcie łabędzi w małych czerwonych czapeczkach, zupełnie takich jak moja."
+  },
+  "postcard_note_atlanta": {
+    "message": "Teraz rozumiem, dlaczego na Atlantę mówią „Miasto w lesie”! Dobrze, że moje renifery świetnie omijają czubki drzew – śmignęliśmy nad Piedmont Park i o mało nie zatrzymaliśmy się przy uroczej altance na moście na przerwę na kakao!"
+  },
+  "postcard_note_raleigh": {
+    "message": "Reniferom bardzo podobał się Park Pullen w Raleigh! Mają tam mały świąteczny pociąg, a moje renifery bardzo chciały przejechać się na karuzeli. Może w przyszłym roku, chłopaki!"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Przez wzgórza do Charleston w Wirginii Zachodniej. Złota kopuła Kapitolu Stanowego tak się błyszczy, że dostrzegłem ją z odległości wielu kilometrów. Wszystkie skarpety są już pełne!"
+  },
+  "postcard_note_newport_news": {
+    "message": "Pozdrowienia z Newport News! Ktoś założył kamiennym lwom na Lions Bridge wielkie świąteczne wieńce z czerwonymi kokardami. Zdrowo się uśmiałem! Szkoda, że nie możesz ich zobaczyć."
+  },
+  "postcard_note_baltimore": {
+    "message": "Ahoj z Inner Harbor w Baltimore! Minęliśmy stary żaglowiec obwieszony świątecznymi lampkami i rozświetloną szklaną piramidę akwarium nad wodą. Wyciszyłem dzwonki, żeby błękitne kraby mogły spać!"
+  },
+  "postcard_note_wilmington": {
+    "message": "Co za wspaniały widok w Wilmington! Sześć wielkich rozświetlonych choinek stanęło w rzędzie między marmurowymi kolumnami zabytkowej kolumnady ogrodowej. Elfy na pewno chętnie udekorowałyby tak nasz ganek!"
+  },
+  "postcard_note_hershey": {
+    "message": "W Hershey powietrze naprawdę pachnie czekoladą! Minęliśmy mały świąteczny pociąg jadący przez las i teraz zdecydowanie nabrałem apetytu na mleko i ciasteczka."
+  },
+  "postcard_note_new_haven": {
+    "message": "W Hartford leciutko prószy śnieg. Pomachałem do starego domu Marka Twaina, gdy przelatywaliśmy obok. Czy wiesz, że kiedyś napisał list świąteczny, podszywając się pode mnie? Całkiem nieźle mu to wyszło!"
+  },
+  "postcard_note_detroit": {
+    "message": "Pozdrowienia z Detroit! Choinka w Parku Campus Martius jest ogromna, a lodowisko wyglądało tak zachęcająco, że prawie zamieniłem buty na łyżwy. Trzeba wracać do rozwożenia prezentów!"
+  },
+  "postcard_note_columbus": {
+    "message": "Cóż za pełne blasku świąteczne powitanie w Columbus! Wieża LeVeque w stylu art déco i łuki mostu Broad Street rozbłysły czerwienią i zielenią nad rzeką Scioto, a rozświetlone drzewa mieniły się wzdłuż ośnieżonej Scioto Mile!"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Ho, ho, ho ze śnieżnego Indianapolis! Cały pomnik w centrum miasta opleciono wielkimi sznurami świateł, zamieniając go w gigantyczną choinkę—wypatrzyliśmy Monument Circle już z daleka!"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho, ho, ho z mojego własnego miasteczka – Santa Claus w stanie Indiana! Renifery zawsze upierają się, by zrobić dodatkowe okrążenie nad bajkowym świątecznym zamkiem. Wcale im się nie dziwię!"
+  },
+  "postcard_note_louisville": {
+    "message": "Tu-tu z Louisville! Pomachałem serdecznie parowcowi Belle of Louisville płynącemu pod nami, a renifery o mało nie zaczęły tańczyć, gdy most Big Four rozbłysnął na czerwono i zielono!"
+  },
+  "postcard_note_st_louis": {
+    "message": "Dotarłem do Saint Louis! Renifery błagały, żebyśmy przelecieli pod Gateway Arch, więc zrobiliśmy jedno szybkie okrążenie. Nie martw się, kochanie, nie zgubiłem czapki!"
+  },
+  "postcard_note_montgomery": {
+    "message": "Dobry wieczór z Montgomery! Lecieliśmy wzdłuż rzeki Alabama, mijając rozjaśniony światłami bocznokołowiec, biały amfiteatr i dworzec Union Station. W końcu troszeczkę odtajała mi broda!"
+  },
+  "postcard_note_jackson": {
+    "message": "Ciepła grudniowa noc w Jackson w stanie Missisipi. Złoty orzeł na zielono-złotej kopule Kapitolu lśnił jasno tuż obok świecącej na czerwono świątecznej wieży zegarowej w centrum miasta. Wszystkie skarpety są już wypchane!"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Ho, ho, ho ze śnieżnego Milwaukee! Wysoka wieża zegarowa zabytkowego ratusza wybiła godzinę akurat wtedy, gdy mknęliśmy nad ośnieżonymi dachami śródmieścia—dobrze, że dziś w nocy lecę idealnie zgodnie z planem!"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Ubierz się ciepło, bo w Minneapolis jest mróz. Przelecieliśmy nad zamarzniętą rzeką Missisipi i nad Mostem Stone Arch. Mój nos jest dziś prawie tak czerwony jak mój płaszcz!"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brr, w Winnipeg jest naprawdę rześko! Ciepłe latarnie oświetlały zamarznięty szlak łyżwiarski na rzece w The Forks, tuż pod wysokim białym pylonem Mostu Esplanade Riel. Dobrze, że zabrałem najcieplejsze rękawiczki!"
+  },
+  "postcard_note_lincoln": {
+    "message": "Odwiedziliśmy już wszystkie domy w Lincoln w Nebrasce! Pomachaliśmy złotej kopule Kapitolu i zerknęliśmy na starą lokomotywę i czerwony wagon towarowy stojące w dzielnicy Haymarket i obwieszone światełkami."
+  },
+  "postcard_note_lawrence": {
+    "message": "Ho, ho, ho ze śnieżnego Lawrence! Wieża zegarowa w centrum lśniła jak zimowy zamek tuż naprzeciwko mieniącego się złotego tunelu świetlnego i kolorowych świątecznych drzew w South Park!"
+  },
+  "postcard_note_tulsa": {
+    "message": "Pozdrowienia z centrum Tulsy! Wieżowce w stylu art déco są dziś oświetlone na zielono i złoto, a na placu pod nimi stoi wielka choinka."
+  },
+  "postcard_note_dallas": {
+    "message": "Pozdrowienia z Dallas! W Teksasie naprawdę wszystko jest ogromne—świecąca kula Reunion Tower i rozświetlona neonami panorama miasta błyszczały tuż nad złocistymi od lampek koronami drzew, gdy przelatywaliśmy nad miastem!"
+  },
+  "postcard_note_easter_island": {
+    "message": "Jesteśmy na południowym Pacyfiku, na Wyspie Wielkanocnej! Uchyliłem czapki przed pięcioma starożytnymi kamiennymi posągami moai, które stały spokojnie pod gwiazdami, na platformach nad morzem."
+  },
+  "postcard_note_calgary": {
+    "message": "Mroźna zimowa noc nad Calgary. Lecieliśmy wzdłuż rzeki Bow, tuż obok zakrzywionego czerwonego Mostu Pokoju, a jasna panorama centrum miasta rzucała blask na ośnieżone brzegi."
+  },
+  "postcard_note_edmonton": {
+    "message": "Dziś wieczorem w Edmonton dolina rzeki jest zasypana śniegiem! Przelecieliśmy obok czterech piramid, czyli szklarni Muttart Conservatory, które lśniły złotem, zielenią i czerwienią na tle wieżowców w centrum miasta."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Mroźne pozdrowienia z Saskatoon, Miasta Mostów! Okrążyliśmy przypominający zamek nadrzeczny hotel z zieloną miedzianą iglicą i przelecieliśmy nad łukowym mostem Broadway, spinającym brzegi skutej lodem rzeki."
+  },
+  "postcard_note_boise": {
+    "message": "Wpadliśmy dzisiaj do Boise! Stary dworzec kolejowy z 1925 roku wygląda wspaniale nad zamarzniętym stawem w Platt Gardens na tle ośnieżonych wzgórz. Każdy komin jest tu zadbany!"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "W górach wznoszących się nad Salt Lake City spadł właśnie śnieg. Przelecieliśmy nad stokami narciarskimi i nieruchomym wyciągiem krzesełkowym, a renifery prawie poprosiły o zamianę kopyt na narty."
+  },
+  "postcard_note_san_diego": {
+    "message": "W San Diego nie potrzeba śniegowców! Poluzowałem szalik, gdy przelatywaliśmy nad Parkiem Balboa. Wszystkie czerwone, zielone i złote światła gmachu Botanical Building odbijały się w stawie z liliami."
+  },
+  "postcard_note_tacoma": {
+    "message": "Musiałem zwolnić saniami nad Tacomą. Z góry nad Foss Waterway widać, jak w tle Mostu Murray Morgan jawi się szczyt Mount Rainier. Co za widok!"
+  },
+  "postcard_note_vancouver": {
+    "message": "Wesołych świąt z nabrzeża w Vancouver! Nad zatoką Burrard wiwatowaliśmy na widok pięciu rozświetlonych żagli mieniących się świąteczną czerwienią i zielenią u stóp ośnieżonych szczytów."
+  },
+  "postcard_note_anchorage": {
+    "message": "Fajerwerki nad zamarzniętą Zatoką Cooka w Anchorage. Ominęliśmy szerokim łukiem jasne rozbłyski nad centrum miasta i pomachaliśmy do wielkiej gwiazdy świecącej na zboczu jednej z gór w paśmie Chugach Mountains."
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha z Waipahu! Po wizycie na Alasce przyjemnie jest poczuć ciepłą bryzę na O'ahu. W skansenie Hawaii's Plantation Village ozdobiono świątecznymi lampkami czerwony budynek, stare chaty i palmy."
+  },
+  "postcard_note_maui": {
+    "message": "Ależ plusk na Maui! Humbaki wyskakiwały z fal zatoki tuż pod naszymi saniami! Na brzegu, u stóp wulkanu Mauna Kahalawai, stały oświetlone palmy i choinka. Już niedługo wracamy do domu!"
+  },
+  "postcard_note_christchurch": {
+    "message": "Do Christchurch zawitało lato! Pod naszymi saniami stary tramwaj toczył się przez most nad rzeką Avon, a wzdłuż brzegów kołysały się wierzby."
+  },
+  "postcard_note_queenstown": {
+    "message": "Ach, co za widok w Queenstown! Poszarpane szczyty pasma The Remarkables odbijały się w tafli jeziora Wakatipu. Omal nie zatrzymałem sań, żeby po prostu popatrzeć."
+  },
+  "postcard_note_gizo": {
+    "message": "Spokojny, tropikalny przystanek w Gizo! Przelecieliśmy nad małymi domkami na palach na lagunie, za którymi wznosił się wielki wulkaniczny stożek Kolombangary."
+  },
+  "postcard_note_hagatna": {
+    "message": "Håfa Adai z Hagåtñi! Tu na Guam jest tak ciepło, że prawie zdjąłem rękawice. Wśród palm wypatrzyliśmy podświetlone w nocy starożytne kamienie latte ludu Czamorro."
+  },
+  "postcard_note_cairns": {
+    "message": "G'day z tropikalnego Cairns! Nawet o północy ciepła morska bryza muskała palmy kokosowe wzdłuż nadmorskiej promenady, a nad spokojną zatoką iskrzyły się gwiazdy. Rękawice zupełnie tu zbędne!"
+  },
+  "postcard_note_townsville": {
+    "message": "Łagodna letnia bryza w Townsville! Przelecieliśmy tuż obok wielkich różowych zboczy Castle Hill nad promenadą The Strand, a po drugiej stronie zatoki widniała Magnetic Island."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra lśni dziś niezwykle jasno! Zniżyliśmy lot nad jeziorem Burley Griffin, podczas gdy ciepłe światła nabrzeża i podświetlona fontanna migotały na spokojnej letniej tafli!"
+  },
+  "postcard_note_adelaide": {
+    "message": "Co za świąteczny widok w Adelaide! Na Victoria Square gigantyczna przystrojona choinka iskrzyła się tuż obok zabytkowej wieży zegarowej poczty."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Pod wielkimi gwiazdami australijskiego Outbacku w Alice Springs! Lecieliśmy wzdłuż suchego, piaszczystego koryta rzeki Todd między czerwonymi skalnymi ścianami przełomu Heavitree Gap. Ani jednej chmurki na niebie!"
+  },
+  "postcard_note_naha": {
+    "message": "めんそーれ z Nahy na Okinawie! Wzniesiony wysoko na łukowatych kamiennych murach czerwony zamek Shuri spoglądał na tropikalne palmy i przejrzyste wody wyspy. Zdecydowanie tu łagodniej niż na Biegunie Północnym!"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Co za pełna życia noc w Fukuoce! Jasne neony rozświetlały panoramę dzielnicy Nakasu tuż za rzędami rozjarzonych straganów yatai z makaronem wzdłuż rzeki Naka. Aż tu w górze smakowicie pachniało!"
+  },
+  "postcard_note_kyoto": {
+    "message": "Co za spokojny widok w zaśnieżonym Kioto! Ciepły blask latarni i świeży śnieg otulały ciche drewniane dachy i rozświetlone ogrody ze stawami – aż chciało się zatrzymać na gorącą herbatę!"
+  },
+  "postcard_note_sendai": {
+    "message": "Roziskrzona noc nad Sendai, Miastem Drzew! Setki rozświetlonych drzew zelkova wzdłuż zaśnieżonej alei Jozenji-dori rozjaśniły całe zimowe niebo tuż pod naszymi saniami!"
+  },
+  "postcard_note_hakodate": {
+    "message": "Poczekaj, aż zobaczysz Hakodate z góry! Pod naszymi saniami zaśnieżony fort Goryokaku lśni niczym wielka złota gwiazda u stóp góry Hakodate. Najłatwiejszy przystanek na mojej mapie!"
+  },
+  "postcard_note_beijing": {
+    "message": "Ni hao z Pekinu! Przelecieliśmy wokół okrągłego, niebieskiego dachu Świątyni Nieba wznoszącej się na zaśnieżonych tarasach z białego marmuru. Co za majestatyczny widok w zimową noc!"
+  },
+  "postcard_note_jakarta": {
+    "message": "Gwarny wieczór w Dżakarcie! Ponad podświetlonymi fontannami placu Merdeka cała panorama miasta migotała ciepłym blaskiem w tropikalnym nocnym powietrzu. Dobrze, że renifery lubią wiaterek!"
+  },
+  "postcard_note_pelambang": {
+    "message": "Ciepłe pozdrowienia znad szerokiej rzeki Musi w Palembangu! Świecące lampiony rozjaśniały tradycyjne drewniane łodzie i stare białe mury fortu nad samym brzegiem. Renifery ciągle zerkały na fale!"
+  },
+  "postcard_note_bangkok": {
+    "message": "Sawasdee z Bangkoku! Zniżyliśmy lot nad rozświetloną rzeką Chao Phraya tuż obok starego białego fortu Phra Sumen, podczas gdy w dole płynęły oświetlone lampionami łodzie!"
+  },
+  "postcard_note_hanoi": {
+    "message": "Wszędzie lampiony w samym sercu Hanoi! Zatoczyliśmy łuk nad czerwonym drewnianym mostem The Huc na jeziorze Hoan Kiem, a potem pomknęliśmy nad żółtymi kamieniczkami i dachówkami Starej Dzielnicy."
+  },
+  "postcard_note_urumqi": {
+    "message": "Rześka zimowa noc w Urumczi! Na ośnieżonym urwisku Czerwonego Wzgórza stara ceglana pagoda lśniła ciepłym światłem nad migoczącym miastem, z białymi szczytami gór Tienszan w tle!"
+  },
+  "postcard_note_dhaka": {
+    "message": "Nomoshkar i salam z Dhaki! Pomachaliśmy do rozświetlonego parowca kołowego na rzece Buriganga, płynącego tuż przed pałacem Ahsan Manzil z różową kopułą."
+  },
+  "postcard_note_maldives": {
+    "message": "Ciepła morska bryza nad Malediwami! Lecieliśmy łagodnie nad krytymi strzechą willami na wodzie wzdłuż drewnianego pomostu, gdy w dole dryfowała łódź dhoni. Prawie zapomniałem, że mamy grudzień!"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Wieczorne pozdrowienia z Nowego Delhi! Podążaliśmy wysadzaną drzewami aleją Kartavya Path prosto od kamiennego łuku Bramy Indii aż po wielką kopułę pałacu Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Wietrzna noc nad Morzem Kaspijskim w Baku! Śmignęliśmy wzdłuż rozświetlonego latarniami bakijskiego bulwaru obok starej kamiennej Baszty Dziewiczej i płonących blaskiem wieżowców Flame Towers nad zatoką. Trzymaj czapkę!"
+  },
+  "postcard_note_yerevan": {
+    "message": "Barev z Erywania! Ciepłe świąteczne światła rozjaśniały słynne tarasy i łuki z różowego kamienia, a na tle rześkiego nocnego nieba czuwała nad nami ośnieżona góra Ararat!"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "Marhaba z Kuwejtu! Przelecieliśmy obok lśniących kul Wież Kuwejckich wyłożonych niebieskimi kafelkami i pomachaliśmy tradycyjnej drewnianej łodzi dau płynącej wzdłuż wysadzanego palmami nabrzeża!"
+  },
+  "postcard_note_doha": {
+    "message": "Wietrzna noc nad Dohą! Tradycyjne drewniane łodzie dau sunęły obok schodkowych wapiennych murów nadmorskiego muzeum, a rozświetlone wieżowce West Bay rozjaśniały zatokę. Ani płatka śniegu!"
+  },
+  "postcard_note_zanzibar": {
+    "message": "Jambo z Zanzibaru! Przelecieliśmy nad żaglami drewnianych łodzi dau tuż obok szerokich werand Domu Cudów i Starego Fortu z kamienia koralowego w Kamiennym Mieście."
+  },
+  "postcard_note_bucharest": {
+    "message": "Wspaniała zimowa noc w Bukareszcie! Zatoczyliśmy krąg wokół kopuły i wysokich kolumn Ateneum Rumuńskiego w zaśnieżonym ogrodzie, a potem pomknęliśmy wzdłuż alei Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Śnieżne pozdrowienia z Sofii! Na tle wznoszącego się za miastem masywu Witoszy przelecieliśmy tuż obok Teatru Narodowego im. Iwana Wazowa i fontanny w Ogrodzie Miejskim."
+  },
+  "postcard_note_myra": {
+    "message": "Wyjątkowy dla mnie przystanek – Demre, starożytna Mira! To właśnie tutaj św. Mikołaj zapoczątkował legendę o potajemnym wręczaniu prezentów. Uchyliłem czapki przed starym kamiennym teatrem i skalnymi grobowcami!"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Huk Wodospadu Wiktorii słyszeliśmy wysoko w chmurach! Świetlista księżycowa tęcza wygięła się we mgle Mosi-oa-Tunya tuż obok oświetlonego mostu Victoria Falls."
+  },
+  "postcard_note_luanda": {
+    "message": "Ciepłe nadmorskie powietrze w Luandzie! Znad białych murów twierdzy Fortaleza de São Miguel patrzyliśmy, jak wysadzana palmami Avenida Marginal wije się wokół zatoki Luanda."
+  },
+  "postcard_note_tunis": {
+    "message": "Asslema z Tunisu! Wysoko w Sidi Bou Said śnieżnobiałe domy z błękitnymi balkonami spoglądały na Zatokę Tuniską. Uwielbiam te niebieskie drzwi!"
+  },
+  "postcard_note_gozo": {
+    "message": "Merħba z Gozo! Przelecieliśmy nad lśniącymi, miodowozłotymi murami Cytadeli na wzgórzu i patrzyliśmy, jak tarasowe pola schodzą w stronę Morza Śródziemnego."
+  },
+  "postcard_note_encamp": {
+    "message": "Wysoko w zaśnieżonych Pirenejach w Encamp! Reniferom spodobało się to rześkie górskie powietrze, gdy mijaliśmy domy z kamienia i łupku oraz stary łukowy most nad rzeką."
+  },
+  "postcard_note_barcelona": {
+    "message": "Bones Festes z Barcelony! Z kolorowego, mozaikowego tarasu w Parku Güell wypatrzyliśmy strzeliste złote wieże Sagrady Famílii lśniące na tle morza. Co za widok!"
+  },
+  "postcard_note_seville": {
+    "message": "Buenas noches z ciepłej Sewilli! Zatoczyliśmy koło nad szerokimi ceglanymi arkadami i ceramicznymi mostkami na Plaza de España. Ani jednego płatka śniegu!"
+  },
+  "postcard_note_kiffa": {
+    "message": "Pod kobiercem saharyjskich gwiazd w Kiffie! Przelecieliśmy nad malowanymi dziedzińcami z piaskowca i palmami daktylowymi otaczającymi ciche jeziorko oazy przy wydmach."
+  },
+  "postcard_note_divo": {
+    "message": "Zapach słodkiego kakao w ciepłej bryzie nad Divo! Lecieliśmy obok terakotowych werand, gajów kakaowców i wysokich palm ozdobionych świątecznymi lampkami na wzgórzach."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Nad zielonym pasmem Bong prosto do Gbarngi! Wypatrzyliśmy okrągły, kryty strzechą pawilon palava, przytulne ceglane werandy i łukowy most nad rzeką Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Ciepły, tropikalny wieczór w Bo w Sierra Leone! Pastelowa miejska wieża zegarowa i oświetlone werandy sklepików wzdłuż palmowej alei zgotowały nam radosne powitanie."
+  },
+  "postcard_note_labe": {
+    "message": "Na gwinejskiej wyżynie Futa Dżalon w Labé! Zniżyliśmy lot obok okrągłych, krytych strzechą chat oświetlonych lampionami, tuż przy klifach z piaskowca i rwącym wodospadzie."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "Buenas noches z Santa Cruz de Tenerife! Śmignęliśmy obok białej sali koncertowej w kształcie fali i starego fortu z kamienia wulkanicznego, z potężnymi górami wznoszącymi się za palmami!"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir z Tuluzy, Różowego Miasta! Budynki z ciepłej różowej cegły i stare kamienne łuki mostu Pont Neuf rozświetliły dla nas brzegi Garonny."
+  },
+  "postcard_note_douglas": {
+    "message": "Słona morska bryza nad zatoką Douglas na Wyspie Man! Pomknęliśmy obok starej kamiennej wieży Tower of Refuge na wysepce Conister Rock w stronę kolorowej, rozświetlonej nadmorskiej promenady."
+  },
+  "postcard_note_akureyri": {
+    "message": "Gleðileg jól ze śnieżnego Akureyri! Zielona zorza polarna tańczyła nad fiordem, a słynne miejskie sygnalizatory z czerwonym sercem podpowiadały, by zwolnić i podziwiać ten widok!"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ahoj z wybrzeża w Georgetown! Latarnia morska w biało-czerwone pasy i białe werandy z okiennicami przy atlantyckim falochronie bez trudu wskazały nam drogę."
+  },
+  "postcard_note_kingstown": {
+    "message": "Przelatujemy obok kamiennych łuków Kingstown! Pomachaliśmy staremu fortowi Charlotte, podczas gdy w dole na spokojnej zatoce Saint Vincent cicho kołysały się żaglówki."
+  },
+  "postcard_note_nuuk": {
+    "message": "Znowu w prawdziwym arktycznym śniegu nad Nuuk! Zielona zorza polarna tańczyła nad naszymi głowami, gdy mijaliśmy kolorowe domy w Porcie Kolonialnym, dryfujące góry lodowe i ośnieżony szczyt Sermitsiaq."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Mroźne powitanie na Nowej Fundlandii w Grand Falls-Windsor! Śmignęliśmy nad ośnieżonymi świerkowymi lasami i rozświetlonym mostem ponad lodowatymi, rwącymi wodospadami rzeki Exploits."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Trzeba się ciepło ubrać nad Labrador City! Lecieliśmy wzdłuż oświetlonych lampionami tras narciarskich nad zamarzniętym jeziorem Little Wabush wśród obsypanych śniegiem świerków, pod zieloną zorzą polarną."
+  },
+  "postcard_note_caracas": {
+    "message": "¡Feliz Navidad z Caracas! U stóp Cerro El Ávila rozświetlony deptak Plaza Altamira jest już gotowy na świąteczną jazdę na wrotkach—renifery omal nie przymierzyły wrotek czekających przy ławkach!"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Ciepła, świąteczna atmosfera w Guayaquil! Na tętniącym życiem nadrzecznym bulwarze Malecón gigantyczny rozświetlony diabelski młyn iskrzył się tuż obok kolorowych domów wspinających się po wzgórzu Cerro Santa Ana!"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Lecimy nad Zona Colonial w Santo Domingo! Minęliśmy stare wapienne łuki pałacu Alcázar de Colón nad palmowym placem oraz rozświetlony most na rzece Ozama."
+  },
+  "postcard_note_manchester": {
+    "message": "Śnieżne pozdrowienia z Manchesteru w stanie New Hampshire! Nasze sanie szybowały wzdłuż skutej lodem rzeki Merrimack obok rozświetlonych ceglanych budynków Amoskeag Millyard, drzew przystrojonych lampkami i zwieńczonych zielenią wież w centrum."
+  },
+  "postcard_note_sandusky": {
+    "message": "Co za świąteczne zimowe powitanie w Sandusky w stanie Ohio! Gigantyczna, skrząca się świąteczna choinka i przytulne stragany z czerwonymi dachami rozświetliły ośnieżony rynek w centrum miasta tuż przy molo nad jeziorem Erie!"
+  },
+  "postcard_note_san_jose": {
+    "message": "Pura vida z San José w Kostaryce! Ciepłe światła lśniły na płytkach w szachownicę i kamiennej fontannie na Plaza de la Cultura przed rozświetlonym Teatrem Narodowym."
+  },
+  "postcard_note_fernandina": {
+    "message": "Cichy wyspiarski przystanek na Fernandinie na Galapagos! Olbrzymie żółwie i legwany morskie odpoczywały na lawowych skałach u stóp wulkanu La Cumbre. Uciszyłem dzwonki u sań, jak tylko mogłem!"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Fayetteville wypatrzyliśmy z daleka! Iluminacje Lights of the Ozarks rozświetlają cały miejski rynek. Jest tam tak jasno, że prawie nie musiałem zerkać na mapę!"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Wyspa w samym środku Cedar Rapids! Przelecieliśmy nad dwoma mostami na skutej lodem rzece, by dotrzeć na wyspę Mays. Dzwonki u sań brzmiały cudownie w mroźnym powietrzu."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, ależ dziś mroźno w Fargo! Przelecieliśmy tuż nad czerwoną wieżyczką budynku Old Main i wszystkimi ośnieżonymi drzewami iglastymi. Dobrze, że renifery kochają zimno!"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, mgiełka w Falls Park w Sioux Falls omal nie zmroziła mi wąsów! Lodowate wodospady przy starym kamiennym młynie lśnią zielenią i złotem. Jak dobrze, że lecimy w górze!"
+  },
+  "postcard_note_laramie": {
+    "message": "Wysoko nad Laramie w rześką noc w Wyoming! Świąteczne lampki migotały na zabytkowym ceglanym dworcu kolejowym i starym pociągu śnieżnym, a na równinie rysowały się przyprószone śniegiem granitowe głazy Vedauwoo."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Daleko na północy w Echo Bay nad Wielkim Jeziorem Niedźwiedzim! W dole rozciągały się surowe ośnieżone klify, wyspy porośnięte świerkami i bezkresny błękitny lód, a nad nami tańczyła zorza polarna."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Spokojna noc na Jukonie nad zabytkowym Forty Mile! Lecieliśmy łagodnie nad zasypanymi śniegiem drewnianymi chatami z czasów Klondike, gdzie pod gwiazdami łączą się zamarznięte rzeki Fortymile i Jukon."
+  },
+  "postcard_note_missoula": {
+    "message": "Zaraz, zaraz – renifery omal nie zatrzymały sań w Missouli! Wypatrzyły rozświetloną karuzelę nad rzeką Clark Fork i chciały się przejechać. Obiecałem im w zamian dodatkowe marchewki."
+  },
+  "postcard_note_elko": {
+    "message": "Howdy z Elko w stanie Nevada! Tu, u stóp ośnieżonego pasma Ruby Mountains, niebo jest usiane gwiazdami. Okazały kamienny budynek sądu i oświetlona choinka lśniły w zimowej nocy!"
+  },
+  "postcard_note_eugene": {
+    "message": "Dokładnie według rozkładu nad Eugene w stanie Oregon! Stary dworzec z czerwonej cegły lśnił wzdłuż mokrych od deszczu torów, z wieńcami przy drzwiach i migoczącą jodłą na placu."
+  },
+  "postcard_note_prince_george": {
+    "message": "Tam, gdzie Nechako łączy się z rzeką Fraser w Prince George! Przelecieliśmy nad oświetlonym mostem kolejowym Fort George i zaśnieżonymi świerkami, prosto pod zieloną zorzą polarną."
+  },
+  "postcard_note_sitka": {
+    "message": "W górę wybrzeża do Sitki na Alasce! Pomachałem do rozświetlonych łodzi rybackich wypełniających port, podczas gdy ośnieżone szczyty Three Sisters czuwały za wysokimi świerkami sitkajskimi."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Poznałem nowego przyjaciela w McGrath na Alasce! Mały czerwony samolot na płozach stał zaparkowany tuż przy drewnianej chacie nad zamarzniętą rzeką Kuskokwim. Miło spotkać innego zimowego lotnika!"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "Naprzód, chłopaki, naprzód! Właśnie przelecieliśmy nad słynnym świerkowym łukiem mety w Nome na Alasce, pod tańczącą zieloną zorzą polarną i nad krą dryfującą po wodzie."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha z Molokaʻi! Pomachaliśmy wysokiej białej latarni morskiej na półwyspie Kalaupapa, gdy szybowaliśmy obok zielonych nadmorskich klifów."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha z Hilo – naszego ostatniego przystanku! Nawet na szczycie Mauna Kea leży dziś śnieg, tuż za czerwonym mostem i palmami. Nastaw czajnik, kochanie, wracam do domu!"
+  }
+}

@@ -24,10 +24,11 @@ import {
   MACH_L, MACH_R, BIN_X, BIN_Y, SLEIGH_X, SLEIGH_Y, DEER_X, GEAR,
   ELF_H, ELF_SCALE, GIFT_R, BOX_X, BOX_Y, BOX_W, BOX_H, PAD_TOP, PAD_BOT, PAD_SIDE,
   feetY, beltY, chuteY, carryY, STARS_BG, HILLS_BG,
-  PXS, CWS, CHS, GYS, PXC, SPR_SLEIGH, SPR_DEER_A, SPR_DEER_B,
-  CITY_FAR, CITY, MOON_X, MOON_Y, MOON_R, takeoffPath, TUT, SNOWBALL_TUT_BOX, tutHole,
-  msgSleighCounter,
+  PXS, CWS, CHS, GYS, MOON_X, MOON_Y, takeoffPath, TUT, SNOWBALL_TUT_BOX, tutHole,
+  msgSleighCounter, SNOWMAN_ART, SNOWMAN_ARM_ART, ELF_HAT_ART, SNOWBALL_PLAIN_ART, REINDEER_GEAR_ART,
+  CHUTE_BOX, CHUTE_ART, CHUTE_LOCKED_ART,
 } from './constants.js';
+import { snowmanHeight, snowmanArms, SNOWMAN_BOX, SNOWMAN_ARM_BOX, snowState, snowRollEnd } from './snowman.js';
 
 export const cv = document.getElementById('game');
 cv.setAttribute('aria-label', _msg`scene_elfexpress`);
@@ -46,6 +47,27 @@ export const ELF_IMG = ELVES.map(d => {
   s.src = d.side.src;
   return { front: f, side: s };
 });
+
+// Snowman the elf turns into while slowed by a snowball, with the hat band and scarf in that elf's color
+export const SNOWMAN_IMG = SNOWMAN_ART.map(a => {
+  const f = new Image();
+  f.src = a.front;
+  const s = new Image();
+  s.src = a.side;
+  return { front: f, side: s };
+});
+// Each elf's own hat (worn by its snowman) and the plain white snowball (as it lands and becomes snow)
+const loadImg = (src) => { const im = new Image(); im.src = src; return im; };
+export const HAT_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.src), side: loadImg(a.side.src) }));
+export const HAT_TRIM_IMG = ELF_HAT_ART.map(a => ({ front: loadImg(a.front.trim), side: loadImg(a.side.trim) }));
+export const SNOWBALL_PLAIN_IMG = loadImg(SNOWBALL_PLAIN_ART);
+export const REINDEER_GEAR_IMG = Object.fromEntries(
+  Object.entries(REINDEER_GEAR_ART).map(([k, spec]) => [k, loadImg(spec.src)])
+);
+const CHUTE_IMG = CHUTE_ART.map(loadImg);
+const CHUTE_LOCKED_IMG = loadImg(CHUTE_LOCKED_ART);
+export const SNOWMAN_ARM_IMG = new Image();
+SNOWMAN_ARM_IMG.src = SNOWMAN_ARM_ART;
 
 export const PRESENT_IMG = PRESENTS.map(src => {
   const im = new Image();
@@ -184,56 +206,18 @@ function drawDrift(g2, x0, x1, y, depth, lumpy) {
   g2.restore();
 }
 
-function gearC(g2, S) {
-  g2.save(); g2.lineCap = 'round';
-  if (!has(S, 'sneakers')) for (const x of [76, 227.6, 95.6, 207.5]) {
-    g2.fillStyle = '#5B3A1E'; g2.beginPath(); g2.roundRect(x - 10, 350, 20, 16, 5); g2.fill();
+function drawReindeerGear(g2, key) {
+  const spec = REINDEER_GEAR_ART[key];
+  const im = REINDEER_GEAR_IMG[key];
+  if (spec && im && im.complete && im.naturalWidth) {
+    g2.drawImage(im, 0, spec.y, PROPS.reindeer.w, spec.h);
   }
-  if (has(S, 'sneakers')) for (const [x, far] of [[76, 1], [227.6, 1], [95.6, 0], [207.5, 0]]) {
-    g2.fillStyle = far ? '#D61F45' : '#FF2D55';
-    g2.beginPath(); g2.roundRect(x - 13, 312, 28, 44, 9); g2.fill();
-    g2.beginPath(); g2.roundRect(x - 32, 336, 47, 24, 12); g2.fill();
-    g2.fillStyle = '#FFFFFF';
-    g2.beginPath(); g2.ellipse(x - 25, 350, 10, 9, 0, 0, 7); g2.fill();
-    g2.beginPath(); g2.roundRect(x - 35, 356, 53, 12, 6); g2.fill();
-    g2.strokeStyle = '#22D3EE'; g2.lineWidth = 3;
-    g2.beginPath(); g2.moveTo(x - 31, 362); g2.lineTo(x + 14, 362); g2.stroke();
-    g2.strokeStyle = '#FFFFFF'; g2.lineWidth = 3;
-    for (let y = 318; y < 340; y += 8) {
-      g2.beginPath(); g2.moveTo(x - 9, y); g2.lineTo(x - 1, y + 6);
-      g2.moveTo(x - 1, y); g2.lineTo(x - 9, y + 6); g2.stroke();
-    }
-    g2.fillStyle = '#FFFFFF'; g2.beginPath(); g2.arc(x + 7, 330, 6, 0, 7); g2.fill();
-    g2.fillStyle = '#FF2D55'; g2.beginPath(); g2.arc(x + 7, 330, 2.5, 0, 7); g2.fill();
-  }
-  g2.restore();
-}
-
-function gearD(g2, S) {
-  g2.save();
-  if (has(S, 'blanket')) {
-    g2.fillStyle = '#16A34A'; g2.strokeStyle = '#FDE047'; g2.lineWidth = 6;
-    g2.beginPath(); g2.moveTo(110, 172); g2.lineTo(214, 172); g2.lineTo(214, 228);
-    for (let x = 214; x > 110; x -= 13) g2.quadraticCurveTo(x - 6.5, 242, x - 13, 228);
-    g2.closePath(); g2.fill(); g2.stroke();
-    g2.fillStyle = '#FFFFFF'; g2.fillRect(110, 193, 104, 16);
-    g2.fillStyle = '#FF2D55';
-    for (let x = 118; x < 212; x += 16) {
-      g2.beginPath(); g2.moveTo(x, 201); g2.lineTo(x + 5, 195);
-      g2.lineTo(x + 10, 201); g2.lineTo(x + 5, 207); g2.closePath(); g2.fill();
-    }
-    g2.fillStyle = '#FDE047';
-    for (const x of [110, 214]) {
-      g2.beginPath(); g2.arc(x, 232, 6, 0, 7); g2.fill();
-      g2.fillRect(x - 3, 232, 6, 16);
-    }
-  }
-  g2.restore();
 }
 
 function gearA(g2, S) {
   const t = S.t, gust = S.gustT > 0;
-  gearC(g2, S); gearD(g2, S);
+  drawReindeerGear(g2, has(S, 'sneakers') ? 'sneakers' : 'hooves');
+  if (has(S, 'blanket')) drawReindeerGear(g2, 'blanket');
   g2.save();
   if (!has(S, 'blanket') && S.snowDepth > 0.3) {
     g2.globalAlpha = Math.min(1, (S.snowDepth - 0.3) * 2); g2.fillStyle = '#F1F5F9';
@@ -259,44 +243,14 @@ function gearA(g2, S) {
 }
 
 function gearB(g2, S) {
-  const t = S.t;
-  g2.save();
-  if (has(S, 'goggles')) {
-    g2.strokeStyle = '#FDE047'; g2.lineWidth = 8;
-    g2.beginPath(); g2.moveTo(40, 106); g2.lineTo(97, 103); g2.stroke();
-    g2.fillStyle = '#22D3EE'; g2.strokeStyle = '#FDE047'; g2.lineWidth = 5;
-    g2.beginPath(); g2.ellipse(52, 110, 15, 13, 0, 0, 7); g2.fill(); g2.stroke();
-    g2.fillStyle = '#FFFFFF';
-    g2.beginPath(); g2.ellipse(47, 105, 5, 3.5, 0, 0, 7); g2.fill();
-  }
-  if (has(S, 'lights')) {
-    [[60, 3, '#FF2D55'], [82, 7, '#39FF88']].forEach(([x, y, c]) => {
-      g2.fillStyle = '#9CA3AF'; g2.fillRect(x - 5, y - 2, 10, 8);
-      g2.fillStyle = c; g2.beginPath(); g2.ellipse(x, y - 13, 12, 14, 0, 0, 7); g2.fill();
-      g2.fillStyle = '#FFFFFF';
-      g2.beginPath(); g2.arc(x - 4, y - 18, 4, 0, 7); g2.fill();
-    });
-  }
-  if (has(S, 'hat')) {
-    g2.fillStyle = '#FF2D55';
-    g2.beginPath(); g2.moveTo(60, 94); g2.lineTo(92, 50); g2.lineTo(100, 96); g2.closePath(); g2.fill();
-    g2.fillStyle = '#FFFFFF';
-    g2.beginPath(); g2.roundRect(56, 88, 48, 12, 6); g2.fill();
-    g2.beginPath(); g2.arc(92, 48, 9, 0, 7); g2.fill();
-  }
-  if (has(S, 'nose')) {
-    const p = 0.6 + 0.4 * Math.abs(Math.sin(t * 4));
-    g2.fillStyle = 'rgba(255,45,85,' + (0.6 * p) + ')';
-    g2.beginPath(); g2.arc(10, 125, 40 * p, 0, 7); g2.fill();
-    g2.fillStyle = 'rgba(255,255,255,.9)';
-    g2.beginPath(); g2.arc(6, 121, 4, 0, 7); g2.fill();
-  }
-  g2.restore();
+  if (has(S, 'goggles')) drawReindeerGear(g2, 'goggles');
+  if (has(S, 'lights')) drawReindeerGear(g2, 'lights');
+  if (has(S, 'hat')) drawReindeerGear(g2, 'hat');
 }
 
 function drawReindeer(g2, S) {
   if (!has(S, 'appear')) return;
-  const r = PROPS.rudolph;
+  const r = PROPS.reindeer;
   if (!r.img.complete) return;
   const h = 90, k = h / r.h, w = r.w * k;
   const gy = SLEIGH_Y + 36, cxPos = DEER_X + 12;
@@ -317,154 +271,15 @@ function drawIcon(g2, cat, x, y, s, v = 0) {
   const vIdx = v ? 1 : 0;
   const spec = TOY_ICONS[cat] && TOY_ICONS[cat][vIdx];
   const im = ICON_IMG[cat] && ICON_IMG[cat][vIdx];
-  if (spec && im && im.complete && im.naturalWidth) {
-    const maxDim = spec.size || 32;
-    const fitK = maxDim / Math.max(spec.w, spec.h);
-    const dw = spec.w * fitK;
-    const dh = spec.h * fitK;
-    g2.save();
-    g2.translate(x, y);
-    g2.scale(s, s);
-    g2.drawImage(im, -dw / 2, -dh / 2, dw, dh);
-    g2.restore();
-    return;
-  }
-  g2.save(); g2.translate(x, y); g2.scale(s, s);
-  g2.lineWidth = 2.2; g2.lineJoin = 'round'; g2.lineCap = 'round';
-  if (cat === 0) {
-    if (v === 0) {
-      g2.fillStyle = '#03B4C9'; g2.strokeStyle = '#FFF';
-      g2.beginPath(); g2.arc(0, 0, 13, 0, 7); g2.fill(); g2.stroke();
-      g2.strokeStyle = 'rgba(255,255,255,.85)'; g2.lineWidth = 1.8;
-      g2.beginPath(); g2.moveTo(-13, -3); g2.quadraticCurveTo(0, -9, 13, -3); g2.stroke();
-      g2.beginPath(); g2.moveTo(-13, 4); g2.quadraticCurveTo(0, 10, 13, 4); g2.stroke();
-    } else {
-      g2.save();
-      g2.beginPath(); g2.arc(0, 0, 13, 0, 7);
-      g2.fillStyle = '#FFFFFF'; g2.fill();
-      g2.clip();
-      g2.fillStyle = '#0F172A'; g2.strokeStyle = '#0F172A'; g2.lineWidth = 1.5;
-      g2.beginPath();
-      for (let i = 0; i < 5; i++) {
-        const a = -Math.PI / 2 + i * Math.PI * 2 / 5;
-        const px = Math.cos(a) * 5.2, py = Math.sin(a) * 5.2;
-        if (i === 0) g2.moveTo(px, py); else g2.lineTo(px, py);
-      }
-      g2.closePath(); g2.fill();
-      for (let i = 0; i < 5; i++) {
-        const a = -Math.PI / 2 + i * Math.PI * 2 / 5;
-        g2.beginPath();
-        g2.moveTo(Math.cos(a) * 4.8, Math.sin(a) * 4.8);
-        g2.lineTo(Math.cos(a) * 11, Math.sin(a) * 11);
-        g2.stroke();
-        g2.beginPath();
-        g2.arc(Math.cos(a) * 13.4, Math.sin(a) * 13.4, 3.8, 0, 7);
-        g2.fill();
-      }
-      g2.restore();
-      g2.strokeStyle = '#03B4C9'; g2.lineWidth = 2.0;
-      g2.beginPath(); g2.arc(0, 0, 13, 0, 7); g2.stroke();
-    }
-  } else if (cat === 1) {
-    if (v === 0) {
-      g2.fillStyle = '#FFE14D'; g2.strokeStyle = '#FFF';
-      g2.beginPath();
-      g2.moveTo(-15, 5); g2.lineTo(-15, -1); g2.lineTo(-8, -1); g2.lineTo(-2, -9);
-      g2.lineTo(8, -9); g2.lineTo(12, -1); g2.lineTo(16, -1); g2.lineTo(16, 5);
-      g2.closePath(); g2.fill(); g2.stroke();
-      for (const wx of [-8, 9]) {
-        g2.fillStyle = '#41474C'; g2.beginPath(); g2.arc(wx, 6.5, 4.5, 0, 7); g2.fill();
-        g2.strokeStyle = '#3399FF'; g2.lineWidth = 1.5; g2.stroke();
-      }
-    } else {
-      g2.fillStyle = '#FFE14D'; g2.strokeStyle = '#FFF'; g2.lineWidth = 2;
-      g2.beginPath();
-      g2.moveTo(-14, 5); g2.lineTo(-14, -9); g2.lineTo(-4, -9); g2.lineTo(-4, -3);
-      g2.lineTo(5, -3); g2.lineTo(5, -11); g2.lineTo(10, -11); g2.lineTo(10, -3);
-      g2.lineTo(13, -3); g2.lineTo(15, 5); g2.closePath();
-      g2.fill(); g2.stroke();
-      g2.fillStyle = '#3399FF';
-      g2.fillRect(-11.5, -6.5, 5, 4.5);
-      for (const wx of [-9.5, -1, 7.5]) {
-        g2.fillStyle = '#41474C'; g2.beginPath(); g2.arc(wx, 6.8, 3.6, 0, 7); g2.fill();
-        g2.strokeStyle = '#3399FF'; g2.lineWidth = 1.3; g2.stroke();
-      }
-    }
-  } else if (cat === 2) {
-    if (v === 0) {
-      g2.lineWidth = 7.5; g2.strokeStyle = '#FF3333';
-      g2.beginPath(); g2.moveTo(-5, 13); g2.lineTo(-5, -3);
-      g2.quadraticCurveTo(-5, -13, 4, -13); g2.quadraticCurveTo(12, -13, 8, -4); g2.stroke();
-      g2.strokeStyle = '#FFF'; g2.setLineDash([3.5, 6.5]); g2.stroke(); g2.setLineDash([]);
-    } else {
-      g2.fillStyle = '#FFE14D'; g2.strokeStyle = '#FFF'; g2.lineWidth = 1.8;
-      g2.beginPath();
-      g2.moveTo(-10, 2); g2.lineTo(10, 2); g2.lineTo(7.5, 12.5); g2.lineTo(-7.5, 12.5);
-      g2.closePath(); g2.fill(); g2.stroke();
-      g2.strokeStyle = '#D97706'; g2.lineWidth = 1.3;
-      g2.beginPath(); g2.moveTo(-3.5, 3.5); g2.lineTo(-2.5, 11); g2.stroke();
-      g2.beginPath(); g2.moveTo(3.5, 3.5); g2.lineTo(2.5, 11); g2.stroke();
-      g2.fillStyle = '#FFFFFF'; g2.strokeStyle = '#FF3333'; g2.lineWidth = 2;
-      g2.beginPath();
-      g2.moveTo(-11, 2.5);
-      g2.arc(-6.5, -1, 4.8, Math.PI * 0.9, Math.PI * 1.85);
-      g2.arc(0, -3.5, 5.5, Math.PI * 1.1, Math.PI * 1.9);
-      g2.arc(6.5, -1, 4.8, Math.PI * 1.15, Math.PI * 0.1);
-      g2.closePath(); g2.fill(); g2.stroke();
-      g2.fillStyle = '#FF3333'; g2.strokeStyle = '#FFF'; g2.lineWidth = 1.5;
-      g2.beginPath(); g2.arc(0, -10.5, 3.5, 0, 7); g2.fill(); g2.stroke();
-    }
-  } else if (cat === 3) {
-    if (v === 0) {
-      g2.fillStyle = '#4802B8'; g2.strokeStyle = '#FFF';
-      g2.beginPath(); g2.rect(-14, 0, 28, 9); g2.fill(); g2.stroke();
-      g2.fillStyle = '#6F00FF';
-      g2.beginPath(); g2.rect(-11, -9, 24, 9); g2.fill(); g2.stroke();
-      g2.strokeStyle = '#3399FF'; g2.lineWidth = 1.6;
-      g2.beginPath(); g2.moveTo(-7, -4.5); g2.lineTo(7, -4.5); g2.stroke();
-      g2.beginPath(); g2.moveTo(-9, 4.5); g2.lineTo(9, 4.5); g2.stroke();
-    } else {
-      g2.fillStyle = '#6F00FF'; g2.strokeStyle = '#FFF'; g2.lineWidth = 2;
-      g2.beginPath();
-      g2.moveTo(0, -7.5);
-      g2.quadraticCurveTo(-7, -11.5, -14.5, -9);
-      g2.lineTo(-14.5, 8.5);
-      g2.quadraticCurveTo(-7, 6.5, 0, 10.5);
-      g2.quadraticCurveTo(7, 6.5, 14.5, 8.5);
-      g2.lineTo(14.5, -9);
-      g2.quadraticCurveTo(7, -11.5, 0, -7.5);
-      g2.closePath(); g2.fill(); g2.stroke();
-      g2.strokeStyle = '#FFFFFF'; g2.lineWidth = 2;
-      g2.beginPath(); g2.moveTo(0, -7.5); g2.lineTo(0, 10); g2.stroke();
-      g2.strokeStyle = '#3399FF'; g2.lineWidth = 1.6;
-      for (const py of [-3, 1.5]) {
-        g2.beginPath(); g2.moveTo(-10.5, py - 1); g2.lineTo(-3.5, py); g2.stroke();
-        g2.beginPath(); g2.moveTo(3.5, py); g2.lineTo(10.5, py - 1); g2.stroke();
-      }
-    }
-  } else {
-    if (v === 0) {
-      g2.fillStyle = '#17A167'; g2.strokeStyle = '#FFF';
-      for (const ex of [-9, 9]) { g2.beginPath(); g2.arc(ex, -9, 5.2, 0, 7); g2.fill(); }
-      g2.fillStyle = '#32A658'; g2.beginPath(); g2.arc(0, 1, 12.5, 0, 7); g2.fill();
-      g2.fillStyle = '#1D1D1D';
-      for (const ex of [-4.5, 4.5]) { g2.beginPath(); g2.arc(ex, -2, 1.8, 0, 7); g2.fill(); }
-      g2.fillStyle = '#FFF'; g2.beginPath(); g2.ellipse(0, 6, 5.2, 4, 0, 0, 7); g2.fill();
-      g2.fillStyle = '#1D1D1D'; g2.beginPath(); g2.arc(0, 4.5, 1.8, 0, 7); g2.fill();
-    } else {
-      g2.fillStyle = '#17A167'; g2.strokeStyle = '#FFF'; g2.lineWidth = 1.8;
-      g2.beginPath(); g2.moveTo(-10.5, -2); g2.lineTo(-12, -14); g2.lineTo(-3, -4); g2.closePath(); g2.fill(); g2.stroke();
-      g2.beginPath(); g2.moveTo(10.5, -2); g2.lineTo(12, -14); g2.lineTo(3, -4); g2.closePath(); g2.fill(); g2.stroke();
-      g2.fillStyle = '#32A658'; g2.strokeStyle = '#FFF'; g2.lineWidth = 1.8;
-      g2.beginPath(); g2.roundRect(-11.5, -5.5, 23, 17.5, 6); g2.fill(); g2.stroke();
-      g2.fillStyle = '#1D1D1D';
-      for (const ex of [-5.2, 5.2]) { g2.beginPath(); g2.arc(ex, 0.5, 1.9, 0, 7); g2.fill(); }
-      g2.fillStyle = '#FFFFFF';
-      g2.beginPath(); g2.arc(-2.6, 6.2, 3.8, 0, 7); g2.arc(2.6, 6.2, 3.8, 0, 7); g2.fill();
-      g2.fillStyle = '#1D1D1D';
-      g2.beginPath(); g2.arc(0, 3.8, 2.0, 0, 7); g2.fill();
-    }
-  }
+  if (!spec || !im || !im.complete || !im.naturalWidth) return;
+  const maxDim = spec.size || 32;
+  const fitK = maxDim / Math.max(spec.w, spec.h);
+  const dw = spec.w * fitK;
+  const dh = spec.h * fitK;
+  g2.save();
+  g2.translate(x, y);
+  g2.scale(s, s);
+  g2.drawImage(im, -dw / 2, -dh / 2, dw, dh);
   g2.restore();
 }
 
@@ -557,10 +372,363 @@ function drawGift(g2, g) {
   g2.restore();
 }
 
+// While slowed by a snowball the elf becomes a snowman: front view standing still, side view walking.
+// Stick arms hold the carried toys out beside or in front of the middle snowball (toys are drawn after this).
+// Drawn at the snowman's feet (0, 0); flip is -1 when it faces left in the side view.
+function drawSnowmanLocal(g2, pics, elfChoice, moving, facing, toys, flip, armAlpha = 1) {
+  const im = moving ? pics.side : pics.front;
+  if (!im.complete || !im.naturalWidth) return false;
+  const h = snowmanHeight(elfChoice);
+  const w = h * SNOWMAN_BOX.w / SNOWMAN_BOX.h;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, -w / 2, -h, w, h);
+  g2.restore();
+  // Stick arms: one arm picture, turned to each arm's direction and stretched along its length only
+  if (armAlpha > 0.01 && SNOWMAN_ARM_IMG.complete && SNOWMAN_ARM_IMG.naturalWidth) {
+    const u = h / SNOWMAN_BOX.h;  // game px per snowman art unit
+    const A = SNOWMAN_ARM_BOX;
+    g2.save();
+    g2.globalAlpha *= armAlpha;
+    for (const a of snowmanArms(h, moving, facing, toys)) {
+      const dx = a.hx - a.sx, dy = a.hy - a.sy;
+      g2.save();
+      g2.translate(a.sx, a.sy);
+      g2.rotate(Math.atan2(dy, dx));
+      g2.scale(Math.hypot(dx, dy) / A.len, u);
+      g2.drawImage(SNOWMAN_ARM_IMG, A.x, A.y, A.w, A.h);
+      g2.restore();
+    }
+    g2.restore();
+  }
+  return true;
+}
+
+const smoothStep = (v) => { v = Math.max(0, Math.min(1, v)); return v * v * (3 - 2 * v); };
+const lerpN = (a, b, u) => a + (b - a) * u;
+const elfHop = (e, moving) => (e.climbing ? -Math.abs(Math.sin(e.bob)) * 2 : (moving ? -Math.abs(Math.sin(e.bob)) * 3 : 0));
+
+// The elf's art box at its feet (0, 0)
+function elfArt(elfChoice, moving) {
+  const d = ELVES[elfChoice] || ELVES[0];
+  const v = moving ? d.side : d.front;
+  const k = ELF_SCALE;
+  return { k, w: v.w * k, h: v.h * k, pad: (v.pad || 0) * k };
+}
+
+// Where the elf's own hat sits on the elf, and on the snowman's head (a little bigger), at the feet (0, 0)
+function hatAtElf(elfChoice, moving) {
+  const A = elfArt(elfChoice, moving);
+  const b = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'].box;
+  return { x: -A.w / 2 + b[0] * A.k, y: -A.h + A.pad + b[1] * A.k, w: b[2] * A.k, h: b[3] * A.k };
+}
+function hatAtSnowman(elfChoice, moving) {
+  // Every snowman wears its hat the same way: the white trim is as wide as the snowman's head and sits on top
+  // of it (its bottom a little below the top of the head); the cone stands up out of it
+  const A = elfArt(elfChoice, moving);
+  const art = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'];
+  const b = art.box, t = art.trimBox;
+  const u = snowmanHeight(elfChoice) / SNOWMAN_BOX.h;
+  const headW = 24.4 * u, headH = 23.4 * u, headTop = -(SNOWMAN_BOX.h - 19.3) * u;
+  const front = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0]).front.trimBox;
+  const s = (headW * 0.95) / (front[2] * ELF_SCALE);  // hat scale, the same for the front and side views
+  const trimCx = 0, trimBottom = headTop + headH * 0.3;
+  const w = b[2] * A.k * s, h = b[3] * A.k * s;
+  return { x: trimCx - (t[0] + t[2] / 2) * A.k * s, y: trimBottom - (t[1] + t[3]) * A.k * s, w, h };
+}
+// The hat's white trim on its own, drawn over the snowman's head, with a soft light grey underside (the same
+// grey as the snowballs' shading) so the white trim shows against the white snow
+const TRIM_SHADE = {};
+function drawHatTrimLocal(g2, elfChoice, moving, box, flip, shade) {
+  const view = moving ? 'side' : 'front';
+  const im = (HAT_TRIM_IMG[elfChoice] || HAT_TRIM_IMG[0])[view];
+  if (!im.complete || !im.naturalWidth) return;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  if (shade > 0.01) {
+    const key = elfChoice + view;
+    let c = TRIM_SHADE[key];
+    if (!c) {
+      c = TRIM_SHADE[key] = document.createElement('canvas');
+      c.width = im.naturalWidth * 2; c.height = im.naturalHeight * 2;
+      const x = c.getContext('2d');
+      x.drawImage(im, 0, 0, c.width, c.height);
+      x.globalCompositeOperation = 'source-in';
+      x.fillStyle = '#D6DCE4';
+      x.fillRect(0, 0, c.width, c.height);
+    }
+    g2.save();
+    g2.globalAlpha *= shade;
+    g2.drawImage(c, box.x, box.y + box.h * 0.06, box.w, box.h);
+    g2.restore();
+  }
+  g2.drawImage(im, box.x, box.y, box.w, box.h);
+  g2.restore();
+}
+function drawHatLocal(g2, elfChoice, moving, box, flip) {
+  const im = (HAT_IMG[elfChoice] || HAT_IMG[0])[moving ? 'side' : 'front'];
+  if (!im.complete || !im.naturalWidth) return;
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, box.x, box.y, box.w, box.h);
+  g2.restore();
+}
+
+// The elf without its hat (the hat is drawn on its own so it can stay on top while the snow forms)
+const HATLESS = {};
+function hatlessElf(elfChoice, moving) {
+  const key = elfChoice + (moving ? 's' : 'f');
+  if (HATLESS[key]) return HATLESS[key];
+  const view = moving ? 'side' : 'front';
+  const im = (ELF_IMG[elfChoice] || ELF_IMG[0])[view];
+  const hat = (HAT_IMG[elfChoice] || HAT_IMG[0])[view];
+  if (!im.complete || !im.naturalWidth || !hat.complete || !hat.naturalWidth) return null;
+  const d = ELVES[elfChoice] || ELVES[0];
+  const v = d[view];
+  const sc = 4 * ELF_SCALE;  // canvas px per elf art unit
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(v.w * sc);
+  c.height = Math.ceil(v.h * sc);
+  const x = c.getContext('2d');
+  x.drawImage(im, 0, 0, c.width, c.height);
+  x.globalCompositeOperation = 'destination-out';
+  const b = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[view].box;
+  for (const [ox, oy] of [[0, 0], [-0.8, 0], [0.8, 0], [0, -0.8], [0, 0.8]]) {
+    x.drawImage(hat, b[0] * sc + ox, b[1] * sc + oy, b[2] * sc, b[3] * sc);
+  }
+  HATLESS[key] = c;
+  return c;
+}
+// The elf's own art (with its hat), at its feet (0, 0)
+function drawElfArtLocal(g2, elfChoice, moving, flip) {
+  const im = (ELF_IMG[elfChoice] || ELF_IMG[0])[moving ? 'side' : 'front'];
+  if (!im.complete || !im.naturalWidth) return;
+  const A = elfArt(elfChoice, moving);
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(im, -A.w / 2, -A.h + A.pad, A.w, A.h);
+  g2.restore();
+}
+function drawElfLocal(g2, elfChoice, moving, flip) {
+  const c = hatlessElf(elfChoice, moving);
+  if (!c) return;
+  const A = elfArt(elfChoice, moving);
+  g2.save();
+  if (flip < 0) g2.scale(-1, 1);
+  g2.drawImage(c, -A.w / 2, -A.h + A.pad, A.w, A.h);
+  g2.restore();
+}
+
+// Soft wavy edge of the snow as it climbs up the elf
+function snowLinePath(g2, y, phase, below) {
+  g2.beginPath();
+  const pts = [];
+  for (let x = -70; x <= 70; x += 4) pts.push([x, y + 2.6 * Math.sin(x * 0.42 + phase) + 1.6 * Math.sin(x * 0.17 - phase * 0.7)]);
+  if (below) {
+    g2.moveTo(-70, 12);
+    for (const [px, py] of pts) g2.lineTo(px, py);
+    g2.lineTo(70, 12);
+  } else {
+    g2.moveTo(-70, -240);
+    g2.lineTo(70, -240);
+    for (let i = pts.length - 1; i >= 0; i--) g2.lineTo(pts[i][0], pts[i][1]);
+  }
+  g2.closePath();
+}
+
+// The snowball that rolls off the belt onto the elf, wherever the elf is on the belt side of the floor: it is
+// aimed at the elf every frame (so it lands where the elf is, even while walking). Right under the belt edge
+// it is a short drop; further away it rolls off in a low arc, turning as it goes and picking up a little snow.
+// When it lands it squashes into the snow at the feet.
+function drawLandingBall(g2, S, e, elfChoice, hop) {
+  const hit = S.snowHit;
+  const im = PROPS.snowball && PROPS.snowball.img;
+  if (!hit || !im || !im.complete || !im.naturalWidth || reduceMotion) return;
+  const bt = (S.uiT || 0) - hit.t0;
+  const T = hit.land || 0.17;
+  const r0 = TUNE.snowballRadius || 31.5;
+  const endT = T + 0.1;
+  if (bt < 0 || bt >= endT) return;
+  const r1 = r0 * 1.08;
+  const lx = e.x;
+  const ly = hit.again ? e.y + hop - snowmanHeight(elfChoice) * 0.45 : e.y + hop - r1;
+  const far = Math.min(1, Math.abs(lx - hit.x) / 80);  // 0 right under the belt edge, 1 from 80 px away
+  const spinAt = (x, u) => (x - hit.x) / r1 + u * 1.2 * (1 - far);
+  g2.save();
+  if (bt < T) {
+    const u = bt / T;
+    // Sideways: eases out for a short drop, steady (like a ball thrown off the edge) when it has far to go
+    const ux = far * u + (1 - far) * (1 - (1 - u) * (1 - u));
+    const x = hit.x + (lx - hit.x) * ux;
+    // Down: speeds up as it falls, with a little lift off the belt edge when it has far to go
+    const lift = 12 * far;
+    const y = hit.y + (ly - hit.y) * u * u - lift * 4 * u * (1 - u);
+    const r = r0 + (r1 - r0) * u;
+    g2.translate(x, y);
+    g2.rotate(spinAt(x, u));
+    g2.drawImage(im, -r, -r, r * 2, r * 2);
+  } else {
+    // Landed: it turns plain white as it joins the snow (no see-through ball), then melts into it
+    const v = (bt - T) / (endT - T);
+    const spin = spinAt(lx, 1);
+    const white = SNOWBALL_PLAIN_IMG.complete && SNOWBALL_PLAIN_IMG.naturalWidth ? SNOWBALL_PLAIN_IMG : null;
+    const toWhite = smoothStep(v / 0.45);
+    const fade = 1 - smoothStep((v - 0.35) / 0.5);
+    const drawBall = (rr) => {
+      g2.globalAlpha = fade;
+      g2.drawImage(im, -rr, -rr, rr * 2, rr * 2);
+      if (white) {
+        g2.globalAlpha = fade * toWhite;
+        g2.drawImage(white, -rr, -rr, rr * 2, rr * 2);
+      }
+    };
+    if (hit.again) {
+      g2.translate(lx, ly);
+      g2.rotate(spin);
+      drawBall(r1 * (1 - 0.08 * v));
+    } else {
+      const ground = ly + r1;
+      const sy = 1 - 0.75 * v * v, sx = 1 + 0.12 * v;
+      g2.translate(lx, ground);
+      g2.scale(sx, sy);
+      g2.translate(0, -r1);
+      g2.rotate(spin);
+      drawBall(r1);
+    }
+  }
+  g2.restore();
+}
+
+// The snowball rolls onto the elf and the snow wraps it from the feet up into the snowman, which wears the
+// elf's own hat; at the end of the slowdown the snow falls off. All of it happens
+// inside the slowdown while the player keeps moving, and the snow moves with the elf.
+function drawSnowmanAnim(g2, S, e, elfChoice, moving, sn) {
+  const pics = SNOWMAN_IMG[elfChoice] || SNOWMAN_IMG[0];
+  const sh = snowmanHeight(elfChoice);
+  const u = sh / SNOWMAN_BOX.h;
+  const flip = moving && e.facing < 0 ? -1 : 1;
+  const toys = (e.bag || []).length;
+  const snowHop = moving ? -Math.abs(Math.sin(e.bob)) * 2 : 0;
+  const hop = lerpN(elfHop(e, moving), snowHop, sn.amount);
+  const hatE = hatAtElf(elfChoice, moving), hatS = hatAtSnowman(elfChoice, moving);
+  const hatBox = (p) => ({ x: lerpN(hatE.x, hatS.x, p), y: lerpN(hatE.y, hatS.y, p), w: lerpN(hatE.w, hatS.w, p), h: lerpN(hatE.h, hatS.h, p) });
+  g2.save();
+  g2.translate(e.x, e.y + hop);
+  if (sn.phase === 'roll') {
+    const t = sn.t;
+    const phase = t * 9;
+    let hatP;
+    // Snow height: it fills up under the landing ball (hidden by it), so as the ball squashes the snow is
+    // already there, then keeps climbing smoothly to the top of the head
+    // (all timed from when the snowball actually lands, which is a little later when the elf is further away)
+    const land = (S.snowHit && S.snowHit.land) || 0.17;
+    const end = snowRollEnd(S.snowHit);
+    const ballTop = 2 * (TUNE.snowballRadius || 31.5) * 1.08;
+    const hFill = smoothStep((t - (land - 0.01)) / 0.06) * Math.min(ballTop * 0.92, sh * 0.62);
+    const hRise = lerpN(sh * 0.62, sh + 8, smoothStep((t - (land + 0.05)) / (end - land - 0.05)));
+    const p = t < land - 0.01 ? 0 : 1;
+    const y = 4 - (t < land + 0.05 ? hFill : Math.max(hFill, hRise));
+    // Until the snow reaches the hat's trim this is the elf exactly as drawn (its own art, hat and all); then
+    // the hat comes off the elf art and goes on the snowman: it is drawn before the snow, so the snowman's
+    // head covers the bottom of the hat the way the elf's face does, and it settles onto the head
+    const hatSwapY = hatE.y + hatE.h * 0.45;
+    const top = -(sh + 8);
+    const onSnowman = y <= hatSwapY;
+    hatP = onSnowman ? smoothStep((hatSwapY - y) / (hatSwapY - top)) : 0;
+    g2.save(); snowLinePath(g2, y, phase, false); g2.clip();
+    if (onSnowman) drawElfLocal(g2, elfChoice, moving, flip); else drawElfArtLocal(g2, elfChoice, moving, flip);
+    g2.restore();
+    // The rising snow pushes the hat up: it rides on top of the snow until it reaches its place on the head
+    let hb = null;
+    if (onSnowman) {
+      const art = (ELF_HAT_ART[elfChoice] || ELF_HAT_ART[0])[moving ? 'side' : 'front'];
+      const tb = (art.trimBox[1] + art.trimBox[3]) / art.box[3];  // trim bottom, as a fraction of the hat height
+      const rideOff = hatE.y + tb * hatE.h - hatSwapY;
+      hb = hatBox(hatP);
+      hb.y = Math.max(hatS.y, Math.min(hb.y, y + rideOff - tb * hb.h));
+      drawHatLocal(g2, elfChoice, moving, hb, flip);
+    }
+    if (p > 0) {
+      g2.save(); snowLinePath(g2, y, phase, true); g2.clip();
+      drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 0);
+      g2.restore();
+    }
+    if (onSnowman) drawHatTrimLocal(g2, elfChoice, moving, hb, flip, hatP);
+    // Stick arms come out as the snow finishes forming
+    const armA = smoothStep((t - (end - 0.13)) / 0.13);
+    if (armA > 0) {
+      g2.save(); g2.globalAlpha = armA;
+      drawSnowmanArmsOnly(g2, elfChoice, moving, e.facing, toys);
+      g2.restore();
+    }
+  } else if (sn.phase === 'snow') {
+    drawHatLocal(g2, elfChoice, moving, hatS, flip);
+    drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 1);
+    drawHatTrimLocal(g2, elfChoice, moving, hatS, flip, 1);
+  } else {
+    // The snow falls off: it slides down into a heap that melts away
+    const q = sn.q;
+    // The hat goes back onto the elf first; once the snow has slid below the hat's trim it is the elf's own art
+    // The hat rides back down on the sliding snow onto the elf's head
+    const slide = sh * 0.95 * q * q;
+    const hatP = 1 - Math.min(1, slide / Math.max(2, hatE.y - hatS.y));
+    const bodyTop = -sh + slide;
+    const elfArtBack = hatP <= 0 && bodyTop > hatE.y + hatE.h * 0.45;
+    if (elfArtBack) {
+      drawElfArtLocal(g2, elfChoice, moving, flip);
+    } else {
+      drawElfLocal(g2, elfChoice, moving, flip);
+      drawHatLocal(g2, elfChoice, moving, hatBox(hatP), flip);
+    }
+    g2.save();
+    g2.beginPath(); g2.rect(-90, -260, 180, 262); g2.clip();
+    const s = q * q;
+    g2.globalAlpha = 1 - smoothStep((q - 0.6) / 0.4);
+    g2.translate(0, sh * 0.95 * s);
+    g2.scale(1 + 0.25 * q, 1);
+    drawSnowmanLocal(g2, pics, elfChoice, moving, e.facing, toys, flip, 0);
+    g2.restore();
+    if (!elfArtBack) drawHatTrimLocal(g2, elfChoice, moving, hatBox(hatP), flip, hatP);
+    const armA = 1 - smoothStep(q / 0.4);
+    if (armA > 0) {
+      g2.save(); g2.globalAlpha = armA;
+      drawSnowmanArmsOnly(g2, elfChoice, moving, e.facing, toys);
+      g2.restore();
+    }
+  }
+  g2.restore();
+  drawLandingBall(g2, S, e, elfChoice, hop);
+}
+function drawSnowmanArmsOnly(g2, elfChoice, moving, facing, toys) {
+  if (!SNOWMAN_ARM_IMG.complete || !SNOWMAN_ARM_IMG.naturalWidth) return;
+  const h = snowmanHeight(elfChoice);
+  const u = h / SNOWMAN_BOX.h;
+  const A = SNOWMAN_ARM_BOX;
+  for (const a of snowmanArms(h, moving, facing, toys)) {
+    const dx = a.hx - a.sx, dy = a.hy - a.sy;
+    g2.save();
+    g2.translate(a.sx, a.sy);
+    g2.rotate(Math.atan2(dy, dx));
+    g2.scale(Math.hypot(dx, dy) / A.len, u);
+    g2.drawImage(SNOWMAN_ARM_IMG, A.x, A.y, A.w, A.h);
+    g2.restore();
+  }
+}
+
+// Draws the elf, or while slowed by a snowball, the snowball rolling onto it and the snowman
 function drawElf(g2, S, e, elfChoice) {
+  const moving = e.bob !== 0 || e.climbing;
+  const sn = snowState(S, reduceMotion);
+  if (!sn || !hatlessElf(elfChoice, moving)) {
+    drawElfBody(g2, S, e, elfChoice, moving);
+    return;
+  }
+  drawSnowmanAnim(g2, S, e, elfChoice, moving, sn);
+}
+
+function drawElfBody(g2, S, e, elfChoice, moving) {
   const d = ELVES[elfChoice] || ELVES[0];
   const pics = ELF_IMG[elfChoice] || ELF_IMG[0];
-  const moving = e.bob !== 0 || e.climbing;
   const im = moving ? pics.side : pics.front;
   if (!im.complete || !im.naturalWidth) return;
   const v = moving ? d.side : d.front;
@@ -581,44 +749,6 @@ function drawElf(g2, S, e, elfChoice) {
   if (moving && e.facing < 0) g2.scale(-1, 1);
   g2.drawImage(im, -w / 2, -h + footPad, w, h);
   g2.restore();
-
-  // Snow-covered elf when catching a snowball: big snowball with head, arms, and legs sticking out
-  if (S && S.snowballHitT > 0) {
-    const dur = TUNE.snowballSlowTime || 2.5;
-    const frac = Math.min(1, Math.max(0, S.snowballHitT / dur));
-    const snowR = 14 + 7.5 * (0.45 + 0.55 * frac);
-    const cySnow = e.y + hop - h * 0.41;
-    const sbImg = PROPS.snowball && PROPS.snowball.img;
-    g2.save();
-    g2.translate(e.x, cySnow);
-
-    // Arms & mittens sticking out on both sides of the snowball
-    g2.strokeStyle = '#16A34A';
-    g2.lineWidth = 5.5;
-    g2.lineCap = 'round';
-    g2.beginPath();
-    g2.moveTo(-snowR + 3, -2);
-    g2.lineTo(-snowR - 8, 3);
-    g2.moveTo(snowR - 3, -2);
-    g2.lineTo(snowR + 8, 3);
-    g2.stroke();
-    g2.fillStyle = '#DC2626';
-    g2.beginPath();
-    g2.arc(-snowR - 8, 3, 4.2, 0, Math.PI * 2);
-    g2.arc(snowR + 8, 3, 4.2, 0, Math.PI * 2);
-    g2.fill();
-
-    // Big snowball covering torso (head above and legs below remain visible)
-    if (sbImg && sbImg.complete && sbImg.naturalWidth) {
-      g2.drawImage(sbImg, -snowR, -snowR, snowR * 2, snowR * 2);
-    } else {
-      g2.fillStyle = '#FFFFFF';
-      g2.beginPath();
-      g2.arc(0, 0, snowR, 0, Math.PI * 2);
-      g2.fill();
-    }
-    g2.restore();
-  }
 
   // Small frosty breath puff on each breath out during the break
   if (resting) {
@@ -650,11 +780,12 @@ function drawElf(g2, S, e, elfChoice) {
 }
 
 function drawPadlock(g2, x, y, s) {
-  g2.save(); g2.translate(x, y); g2.scale(s, s);
-  g2.strokeStyle = '#74797E'; g2.lineWidth = 2.6; g2.lineCap = 'round';
-  g2.beginPath(); g2.arc(0, -4, 5.5, Math.PI, 0); g2.stroke();
-  g2.fillStyle = '#B9BDC3'; g2.strokeStyle = '#74797E'; g2.lineWidth = 1.6;
-  g2.beginPath(); g2.roundRect(-8, -4, 16, 13, 2.5); g2.fill(); g2.stroke();
+  const p = PROPS.padlock;
+  if (!p || !p.img || !p.img.complete || !p.img.naturalWidth) return;
+  g2.save();
+  g2.translate(x, y);
+  g2.scale(s, s);
+  g2.drawImage(p.img, -p.w / 2, -p.h / 2, p.w, p.h);
   g2.restore();
 }
 
@@ -817,9 +948,7 @@ function getGuideTargets(S) {
   return { beltFloor, beltFloors, chuteFloor, chuteFloors, beltGift, beltGifts };
 }
 
-const CHUTE_FUNNEL_DARK = ['#028899', '#D9B826', '#CC2222', '#5200BF', '#237A3F'];
-
-function drawChuteFunnel(g2, cyy, mainColor, darkColor, highlightColor, highlightAlpha = 1) {
+function drawChuteFunnel(g2, cyy, im, highlightColor, highlightAlpha = 1) {
   const topY = cyy - CHUTE_BH / 2;
   const botY = cyy + CHUTE_BH / 2;
   const leftX = CHUTE_BX;
@@ -843,51 +972,9 @@ function drawChuteFunnel(g2, cyy, mainColor, darkColor, highlightColor, highligh
     g2.restore();
   }
 
-  // 1. Horizontal pipe neck leading into the wrapping machine
-  g2.fillStyle = '#565D63';
-  g2.fillRect(coneR - 10, cyy - 12, 30, 24);
-  g2.fillStyle = '#74797E';
-  g2.fillRect(coneR - 10, cyy - 12, 30, 17);
-  g2.fillStyle = '#41474C';
-  g2.fillRect(coneR + 8, cyy - 15, 7, 30);
-
-  // 2. Top & left flared funnel hopper opening (dark interior where toys drop in)
-  g2.fillStyle = darkColor;
-  g2.beginPath();
-  g2.moveTo(leftX - 6, topY - 5);
-  g2.lineTo(plateR + 2, topY - 5);
-  g2.lineTo(plateR, topY + 4);
-  g2.lineTo(leftX, botY);
-  g2.lineTo(leftX - 6, botY - 4);
-  g2.closePath();
-  g2.fill();
-
-  g2.fillStyle = '#1E293B';
-  g2.beginPath();
-  g2.moveTo(leftX - 2, topY - 2);
-  g2.lineTo(plateR - 4, topY - 2);
-  g2.lineTo(plateR - 10, topY + 5);
-  g2.lineTo(leftX + 6, topY + 5);
-  g2.lineTo(leftX + 6, botY - 6);
-  g2.lineTo(leftX - 2, botY - 9);
-  g2.closePath();
-  g2.fill();
-
-  // 3. Funnel cone on the right tapering into the pipe to the wrapping machine
-  g2.fillStyle = darkColor;
-  g2.beginPath();
-  g2.moveTo(plateR - 2, topY + 3);
-  g2.lineTo(coneR, cyy - 11);
-  g2.lineTo(coneR, cyy + 11);
-  g2.lineTo(plateR - 2, botY);
-  g2.closePath();
-  g2.fill();
-
-  // 4. Flat label plate on the front of the funnel (flat colors, no outlines)
-  g2.fillStyle = mainColor;
-  g2.beginPath();
-  g2.roundRect(leftX + 4, topY + 3, plateR - leftX - 4, CHUTE_BH - 3, 6);
-  g2.fill();
+  if (im && im.complete && im.naturalWidth) {
+    g2.drawImage(im, CHUTE_BX + CHUTE_BOX.x, cyy + CHUTE_BOX.y, CHUTE_BOX.w, CHUTE_BOX.h);
+  }
 }
 
 function drawWorkshop(g2, S, floors) {
@@ -915,7 +1002,7 @@ function drawWorkshop(g2, S, floors) {
       g2.fillRect(BUILD_X0 + 2, y - FLOOR_H + 2, BUILD_X1 - BUILD_X0 - 4, FLOOR_H - 4);
       const cyy = chuteY(f);
       const lby = cyy - CHUTE_BH / 2;
-      drawChuteFunnel(g2, cyy, '#ECEFF1', '#90A4AE', null, 1);
+      drawChuteFunnel(g2, cyy, CHUTE_LOCKED_IMG, null, 1);
       drawPadlock(g2, CHUTE_BX + 90, lby + CHUTE_BH / 2, 1.25);
       continue;
     }
@@ -982,7 +1069,7 @@ function drawWorkshop(g2, S, floors) {
       hiColor = '#FFFFFF';
     }
 
-    drawChuteFunnel(g2, cyy, cat.color, CHUTE_FUNNEL_DARK[f], hiColor, hiAlpha);
+    drawChuteFunnel(g2, cyy, CHUTE_IMG[f], hiColor, hiAlpha);
 
     if (hi || pulse > 0 || popT > 0) {
       g2.fillStyle = (popT > 0 || tutChuteGlow)
@@ -1328,16 +1415,6 @@ function pxs(g2, x, y, w, h, c) {
   g2.fillRect(Math.round(x) * PXS, Math.round(y) * PXS, Math.round(w) * PXS, Math.round(h) * PXS);
 }
 
-function sprite(g2, grid, ox, oy, z) {
-  for (let j = 0; j < grid.length; j++) {
-    const row = grid[j];
-    for (let i = 0; i < row.length; i++) {
-      const ch = row[i];
-      if (ch !== '.') pxs(g2, ox + i * z, oy + j * z, z, z, PXC[ch]);
-    }
-  }
-}
-
 function drawTakeoff(g2, S, t) {
   const tx0 = viewX0 - 40, ty0 = viewY0 - 40, tw = (viewX1 - viewX0) + 80, th = (viewY1 - viewY0) + 80;
   g2.fillStyle = '#3A068D'; g2.fillRect(tx0, ty0, tw, th);
@@ -1353,13 +1430,14 @@ function drawTakeoff(g2, S, t) {
     } else pxs(g2, x, y, 1, 1, i % 4 ? '#FFFFFF' : '#9FCEFF');
   }
 
-  for (let dy = -MOON_R; dy <= MOON_R; dy++) {
-    const w = Math.floor(Math.sqrt(MOON_R * MOON_R - dy * dy));
-    pxs(g2, MOON_X - w, MOON_Y + dy, 2 * w, 1, '#FFF8BD');
+  g2.fillStyle = '#FFFFFF'; g2.fillRect(tx0, GYS * PXS, tw, Math.max((CHS - GYS) * PXS, viewY1 + 40 - GYS * PXS));
+  g2.fillStyle = '#C1E8ED'; g2.fillRect(tx0, GYS * PXS, tw, PXS);
+
+  const bg = PROPS.takeoffBg;
+  if (bg && bg.img && bg.img.complete && bg.img.naturalWidth) {
+    g2.drawImage(bg.img, 0, 0, bg.w, bg.h);
   }
-  pxs(g2, MOON_X - 6, MOON_Y - 5, 4, 3, '#F9D231');
-  pxs(g2, MOON_X + 3, MOON_Y + 4, 3, 2, '#F9D231');
-  pxs(g2, MOON_X + 1, MOON_Y - 8, 2, 2, '#F9D231');
+
   const SPK = [[-19,-11],[17,-14],[21,7],[-16,10],[2,-20],[-6,19]];
   for (let i = 0; i < SPK.length; i++) {
     const ph = Math.sin(t * 2.4 + i * 1.7);
@@ -1369,40 +1447,6 @@ function drawTakeoff(g2, S, t) {
     const c = i % 2 ? '#FFFFFF' : '#FFF8BD';
     pxs(g2, sx - arm, sy, arm * 2 + 1, 1, c);
     pxs(g2, sx, sy - arm, 1, arm * 2 + 1, c);
-  }
-
-  for (let i = 0; i < CITY_FAR.length; i++) {
-    const b = CITY_FAR[i];
-    pxs(g2, b[0], GYS - b[2], b[1], b[2], '#4802B8');
-    pxs(g2, b[0], GYS - b[2], b[1], 1, '#7A037E');
-  }
-  for (let i = 0; i < CITY.length; i++) {
-    const x = CITY[i][0], w = CITY[i][1], h = CITY[i][2], col = CITY[i][3];
-    const y = GYS - h;
-    pxs(g2, x, y, w, h, col);
-    pxs(g2, x, y, w, 2, '#FFFFFF');
-    for (let ry = y + 5; ry < GYS - 4; ry += 7) {
-      for (let rx = x + 3; rx < x + w - 3; rx += 6) {
-        const lit = ((rx * 7 + ry * 13 + i) % 5) !== 0;
-        pxs(g2, rx, ry, 2, 2, lit ? '#FFE14D' : '#4802B8');
-      }
-    }
-  }
-  pxs(g2, 48, GYS - 72, 4, 10, '#B71C1C'); pxs(g2, 49, GYS - 76, 2, 4, '#FFE14D');
-  pxs(g2, 130, GYS - 74, 6, 8, '#048490'); pxs(g2, 132, GYS - 78, 2, 4, '#FF3333');
-
-  g2.fillStyle = '#FFFFFF'; g2.fillRect(tx0, GYS * PXS, tw, Math.max((CHS - GYS) * PXS, viewY1 + 40 - GYS * PXS));
-  g2.fillStyle = '#C1E8ED'; g2.fillRect(tx0, GYS * PXS, tw, PXS);
-  const PINES = [[10,9],[40,6],[74,10],[112,7],[150,11],[188,6],[222,9],[258,7],[288,10]];
-  for (let i = 0; i < PINES.length; i++) {
-    const tx = PINES[i][0], th = PINES[i][1];
-    for (let r = 0; r < th; r++) pxs(g2, tx - r, GYS + 4 + r, 1 + r * 2, 1, '#0A7749');
-    pxs(g2, tx, GYS + 4 + th, 1, 3, '#584539');
-  }
-  for (let i = 0; i < 7; i++) {
-    const mx = 4 + i * 44;
-    pxs(g2, mx, CHS - 10, 30, 10, '#FFFFFF');
-    pxs(g2, mx + 4, CHS - 12, 22, 2, '#FFFFFF');
   }
 
   if (!reduceMotion) {
@@ -1516,30 +1560,11 @@ function drawGustWarning(g2, S) {
   g2.restore();
 }
 
-function drawBounceArrow(g2, x, y, pulse, color = '#FDE047') {
+function drawBounceArrow(g2, x, y, pulse) {
+  const a = PROPS.guideArrow;
+  if (!a || !a.img || !a.img.complete || !a.img.naturalWidth) return;
   const bob = reduceMotion ? 0 : Math.sin(pulse * Math.PI * 2) * 7;
-  const tipY = y + bob;
-  g2.save();
-  g2.fillStyle = color;
-  g2.strokeStyle = '#1D1D1D';
-  g2.lineWidth = 3.2;
-  g2.lineJoin = 'round';
-  g2.beginPath();
-  g2.moveTo(x - 7, tipY - 30);
-  g2.lineTo(x + 7, tipY - 30);
-  g2.lineTo(x + 7, tipY - 15);
-  g2.lineTo(x + 16, tipY - 15);
-  g2.lineTo(x, tipY);
-  g2.lineTo(x - 16, tipY - 15);
-  g2.lineTo(x - 7, tipY - 15);
-  g2.closePath();
-  g2.fill();
-  g2.stroke();
-  g2.restore();
-}
-
-function drawHandSlots() {
-  // Tray removed: held gifts are drawn directly at the elf's hands on each side.
+  g2.drawImage(a.img, x + a.x, y + bob + a.y, a.w, a.h);
 }
 
 function drawGuideArrows(g2, S) {
@@ -1550,14 +1575,14 @@ function drawGuideArrows(g2, S) {
     const cx0 = CHUTE_BX + CHUTE_BW / 2;
     for (const cf of guide.chuteFloors) {
       const cy0 = chuteY(cf) - CHUTE_BH / 2 - 6;
-      drawBounceArrow(g2, cx0, cy0, pulse, '#FDE047');
+      drawBounceArrow(g2, cx0, cy0, pulse);
     }
   }
   if (guide.beltGifts && guide.beltGifts.length) {
     for (const bg of guide.beltGifts) {
       const gx = Math.max(BUILD_X0 + 36, Math.min(TEETER_X, bg.x));
       const gy = beltY(bg.belt) - 34;
-      drawBounceArrow(g2, gx, gy, pulse, '#FDE047');
+      drawBounceArrow(g2, gx, gy, pulse);
     }
   } else if (guide.beltGift || guide.beltFloor >= 0) {
     const gx = guide.beltGift
@@ -1565,11 +1590,11 @@ function drawGuideArrows(g2, S) {
       : (BUILD_X0 + TEETER_X) / 2;
     const bf = guide.beltGift ? guide.beltGift.belt : guide.beltFloor;
     const gy = beltY(bf) - 34;
-    drawBounceArrow(g2, gx, gy, pulse, '#FDE047');
+    drawBounceArrow(g2, gx, gy, pulse);
   } else if (guide.chuteFloor >= 0 && !(guide.chuteFloors && guide.chuteFloors.length)) {
     const cx0 = CHUTE_BX + CHUTE_BW / 2;
     const cy0 = chuteY(guide.chuteFloor) - CHUTE_BH / 2 - 6;
-    drawBounceArrow(g2, cx0, cy0, pulse, '#FDE047');
+    drawBounceArrow(g2, cx0, cy0, pulse);
   }
 }
 
@@ -1761,7 +1786,6 @@ export function renderScene(S, elfChoice, floors, sleighTargetVal, canCatch) {
     drawGift(cx, g);
   }
   drawElf(cx, S, S.elf, elfChoice);
-  drawHandSlots(cx, S, S.elf);
   const bag = S.elf.bag || (S.elf.carrying ? [S.elf.carrying] : []);
   for (const g of bag) drawGift(cx, g);
   drawBreatheCue(cx, S, elfChoice);

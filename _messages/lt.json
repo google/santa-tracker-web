@@ -665,6 +665,87 @@
 	"elf_choose_body": {
 		"message": "Pasirinkite elfo kūną"
 	},
+	"elfexpress_cat_books": {
+		"message": "Knygos"
+	},
+	"elfexpress_cat_plush": {
+		"message": "Pliušiniai"
+	},
+	"elfexpress_cat_sports": {
+		"message": "Sportas"
+	},
+	"elfexpress_cat_treats": {
+		"message": "Skanėstai"
+	},
+	"elfexpress_cat_vehicles": {
+		"message": "Transportas"
+	},
+	"elfexpress_elf_blue": {
+		"message": "Elfas mėlynais drabužiais"
+	},
+	"elfexpress_elf_green": {
+		"message": "Elfas žaliais drabužiais"
+	},
+	"elfexpress_elf_orange": {
+		"message": "Elfas oranžiniais drabužiais"
+	},
+	"elfexpress_elf_purple": {
+		"message": "Elfas violetiniais drabužiais"
+	},
+	"elfexpress_elf_red": {
+		"message": "Elfas raudonais drabužiais"
+	},
+	"elfexpress_elf_yellow": {
+		"message": "Elfas geltonais drabužiais"
+	},
+	"elfexpress_phew": {
+		"message": "Viskas!"
+	},
+	"elfexpress_pick_elf": {
+		"message": "Pasirinkite elfą"
+	},
+	"elfexpress_skip_tut": {
+		"message": "Praleisti nurodymus"
+	},
+	"elfexpress_sleigh_counter": {
+		"message": "{current} rogės iš {total}"
+	},
+	"elfexpress_sr_gust": {
+		"message": "Oho, koks vėjas lauke!"
+	},
+	"elfexpress_sr_last_sleigh": {
+		"message": "Paskutinės rogės. Lauke stipriai sninga."
+	},
+	"elfexpress_sr_sleigh_away": {
+		"message": "Rogės išvyko. {done} iš {total}."
+	},
+	"elfexpress_sr_win": {
+		"message": "Sveikiname! Padėjote supakuoti visas dovanas!"
+	},
+	"elfexpress_start": {
+		"message": "Pradėti pamainą"
+	},
+	"elfexpress_tut_catch": {
+		"message": "Sugaukite žaislus, tada palieskite atitinkamą nuleidimo vamzdį, kad nusiųstumėte juos supakuoti.\nVienu metu galima paimti du žaislus!"
+	},
+	"elfexpress_tut_footer_tap": {
+		"message": "Norėdami tęsti palieskite bet kur"
+	},
+	"elfexpress_tut_miss": {
+		"message": "Gali nutikti taip, kad nespėsite arba žaislą įmesite į netinkamą nuleidimo vamzdį. Tokie žaislai patenka į perdirbimo dėžę."
+	},
+	"elfexpress_tut_snowball": {
+		"message": "Saugokitės sniego gniūžčių! Jei pataikys, tapsite lėtesni."
+	},
+	"elfexpress_tut_welcome": {
+		"message": "Dėkojame, kad padedate elfams pakuoti dovanas!"
+	},
+	"elfexpress_win_big": {
+		"message": "LINKSMŲ ŠVENČIŲ"
+	},
+	"elfexpress_win_small": {
+		"message": "Visos dovanos paruoštos!"
+	},
 	"elves": {
 		"message": "Elfai"
 	},
@@ -1613,8 +1694,8 @@
 	"santasearch_character_penguin": {
 		"message": "Pingvinas"
 	},
-	"santasearch_character_rudolph": {
-		"message": "Rudolfas"
+	"santasearch_character_reindeer": {
+		"message": "Šiaurės elnias"
 	},
 	"santasearch_character_santa": {
 		"message": "Kalėdų Senelis"
@@ -1706,6 +1787,9 @@
 	"scene_dash": {
 		"message": "Pingvinas ant ledkalnių"
 	},
+	"scene_elfexpress": {
+		"message": "Elfų dirbtuvės"
+	},
 	"scene_elfmaker": {
 		"message": "Elfo kūrimas"
 	},
@@ -1748,6 +1832,9 @@
 	"scene_jetpack": {
 		"message": "Elfų skraidyklė"
 	},
+	"scene_jollyobby": {
+		"message": "Smagus kliūčių ruožas"
+	},
 	"scene_latlong": {
 		"message": "Dovanų pristatymas"
 	},
@@ -1779,7 +1866,7 @@
 		"message": "Greitasis piešimas"
 	},
 	"scene_racer": {
-		"message": "Rudolfas lenktynininkas"
+		"message": "Šiaurės elnių lenktynės"
 	},
 	"scene_railroad": {
 		"message": "Pasivažinėjimas geležinkeliu"

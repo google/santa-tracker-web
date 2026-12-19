@@ -42,6 +42,14 @@ const PRESENTS_IN_CITY = 0.7;
 export const northpoleLocation = {lat: 84.6, lng: 168};
 
 
+function resolveRouteUrl(url) {
+  if (!url) {
+    return '';
+  }
+  return url.replace('|LANG|', document.documentElement.lang || 'en');
+}
+
+
 async function destinationsFor(url) {
   const r = await fetch(url);
   const data = await r.json();
@@ -49,38 +57,20 @@ async function destinationsFor(url) {
 }
 
 
-export async function fetchRoute(url, year = (new Date().getFullYear())) {
-  // Skews route data over the passed year, suitable for future years if nothing else changes.
-  const from = +Date.UTC(year, 11, 24, 10, 0, 0);  // 24th Dec at 10:00 UTC
-  const to = (function() {
-    const t = new Date(+from);
-    t.setHours(t.getHours() + routeHourDuration);
-    return +t;
-  })();
-
-  const langUrl = url.replace('|LANG|', document.documentElement.lang || 'en');
-  const fallbackUrl = url.replace('|LANG|', 'en');
-
-  let destinations;
-  try {
-    destinations = await destinationsFor(langUrl);
-  } catch (e) {
-    console.warn('failed to fetch route', langUrl, e);
-    try {
-      // If this is "en" twice, at least we tried twice.
-      destinations = await destinations(fallbackUrl);
-    } catch (e) {
-      console.warn('failed to fetch fallback', fallbackUrl, e);
-      window.gtag('event', 'tracker', {action: 'failure', label: 'destinations'});
-    }
-  }
-
+export function skewDestinations(destinations, year = (new Date().getFullYear())) {
   if (!destinations || !destinations.length) {
     return destinations || [];
   }
 
+  // Skews route data over the passed year, suitable for future years if nothing else changes.
+  const from = +Date.UTC(year, 11, 24, 10, 0, 0);  // 24th Dec at 10:00 UTC
+  const to = from + routeHourDuration * 60 * 60 * 1000;
+
   const actualFrom = destinations[0].departure;
   const actualTo = destinations[destinations.length - 1].arrival;
+  if (actualFrom === actualTo || (actualFrom === from && actualTo === to)) {
+    return destinations;
+  }
 
   console.info('range', from, to, 'vs actual', actualFrom, actualTo);
 
@@ -102,23 +92,54 @@ export async function fetchRoute(url, year = (new Date().getFullYear())) {
 }
 
 
+export async function fetchRoute(url, year = (new Date().getFullYear())) {
+  const langUrl = resolveRouteUrl(url);
+  const fallbackUrl = url.replace('|LANG|', 'en');
+
+  let destinations;
+  try {
+    destinations = await destinationsFor(langUrl);
+  } catch (e) {
+    console.warn('failed to fetch route', langUrl, e);
+    try {
+      // If this is "en" twice, at least we tried twice.
+      destinations = await destinationsFor(fallbackUrl);
+    } catch (e) {
+      console.warn('failed to fetch fallback', fallbackUrl, e);
+      window.gtag('event', 'tracker', {action: 'failure', label: 'destinations'});
+    }
+  }
+
+  return skewDestinations(destinations, year);
+}
+
+
 export class DestinationsCache {
   constructor(listener) {
+    this._routeUrl = localStorage['routeUrl'] || '';
+
     if (localStorage['destinations']) {
       try {
         this._destinations = JSON.parse(localStorage['destinations']);
-        if (!this._destinations.length) {
+        if (!Array.isArray(this._destinations) || !this._destinations.length) {
           // For some reason, we cached an empty destinations array. Force us to be refreshed, this
           // is basically like we had bad/invalid JSON stored.
           throw new Error('trigger exception block');
         }
+        const previousDeparture = this._destinations[0].departure;
+        skewDestinations(this._destinations);
+        if (this._destinations[0].departure !== previousDeparture) {
+          localStorage['destinations'] = JSON.stringify(this._destinations);
+        }
       } catch (e) {
         this._destinations = null;
+        this._routeUrl = '';
         localStorage['routeUrl'] = '';
       }
     }
 
     this._task = null;
+    this._pendingRouteUrl = '';
     this._listener = listener;
 
     if (this._destinations) {
@@ -135,26 +156,40 @@ export class DestinationsCache {
   }
 
   set routeUrl(routeUrl) {
-    if (localStorage['routeUrl'] === routeUrl) {
+    if (!routeUrl) {
       return;
     }
-    localStorage['routeUrl'] = routeUrl;
+    const resolvedUrl = resolveRouteUrl(routeUrl);
+    if (this._routeUrl === resolvedUrl && this._destinations) {
+      this._task = null;
+      this._pendingRouteUrl = '';
+      return;
+    }
+    if (this._task && this._pendingRouteUrl === resolvedUrl) {
+      return;
+    }
+    this._pendingRouteUrl = resolvedUrl;
 
     const p = fetchRoute(routeUrl).then((destinations) => {
       if (this._task === p) {
-        this._destinations = destinations;
-        localStorage['destinations'] = JSON.stringify(destinations);
-        this._listener(destinations);
         this._task = null;
+        this._pendingRouteUrl = '';
+        if (destinations.length) {
+          this._routeUrl = resolvedUrl;
+          this._destinations = destinations;
+          localStorage['routeUrl'] = resolvedUrl;
+          localStorage['destinations'] = JSON.stringify(destinations);
+          this._listener(destinations);
+        }
         window.gtag('event', 'tracker', {action: 'fetch', label: 'destinations'});
       }
-      return destinations;
+      return this._destinations || destinations;
     });
     this._task = p;
   }
 
   get routeUrl() {
-    return routeUrl;
+    return this._routeUrl;
   }
 }
 
@@ -352,7 +387,8 @@ export class DataManager {
         location: northpoleLocation,
         presents: 0,
         distance: 0,
-        heading: 0,
+        heading: this._destinations.length > 1 ?
+            spherical.computeHeading(northpoleLocation, this._destinations[1].location) : 180,
         stop: true,
         home: true,
         next: Math.max(0, this._destinations[0].departure - this._time),

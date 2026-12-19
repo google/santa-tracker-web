@@ -46,7 +46,7 @@ const appConfig = {
 };
 
 api.preload.images(
-  'img/svg/rudolph-dancing2_2.svg',
+  'img/svg/reindeer-dancing2_2.svg',
   'img/svg/elf_silhouette.svg',
   'img/svg/mirror.svg',
   'img/facehat.png',

@@ -37,7 +37,7 @@ goog.require('SB.Object.TreeRock');
 SB.Object.GridType;
 
 /**
- * Grid system representing the scenery through which Santa and Rudolf are
+ * Grid system representing the scenery through which Santa and Reindeer are
  * racing.
  * @constructor
  * @struct
@@ -125,7 +125,7 @@ SB.Object.Scenery = function() {
   this.grid_ = [];
 
   /**
-   * The first index of the grid cell matching Santa's or Rudolf's Y position.
+   * The first index of the grid cell matching Santa's or Reindeer's Y position.
    * @private
    * @type {number}
    */
@@ -347,7 +347,7 @@ SB.Object.Scenery.prototype.reset = function() {
 };
 
 /**
- * Tests an object (Santa, Rudolf) against the scenery for collisions. Handles
+ * Tests an object (Santa, Reindeer) against the scenery for collisions. Handles
  * the collision response directly.
  * Scenery collisions are handled internally and not returned.
  * @param {!SB.Object.Renderable} target The target to test.

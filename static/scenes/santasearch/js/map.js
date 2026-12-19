@@ -40,7 +40,7 @@ app.Map = function(elem, mapElem, componentDir, controls) {
     santa: null,
     penguin: null,
     'gingerbread-man': null,
-    rudolph: null,
+    reindeer: null,
     pegman: null,
     'mrs-claus': null,
   };
@@ -73,6 +73,7 @@ app.Map.prototype.setMap = function(mapName, mapDimensions) {
 
   this.loadMap_(mapName, mapDimensions);
 
+  this.drawerElem.off('click.santasearch', '.hint', this.setHintTarget_);
   this.drawerElem.on('click.santasearch', '.hint', this.setHintTarget_);
   this.mapName = mapName;
 };

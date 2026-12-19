@@ -294,6 +294,7 @@ global.subscribe((state) => {
   // Configure whether the menubar opens nav, or goes home. Display if we're on the top-level route
   // and the control channel is available (scene ready).
   chromeElement.showHome = (state.route !== '' || !state.control);
+  chromeElement.trackerOffset = state.trackerOffset;
 
   // Only if we have an explicit orientation, the scene has one, and they're different.
   const orientationChangeNeeded =
@@ -400,6 +401,53 @@ chromeElement.addEventListener('action', (ev) => {
 
 
 /**
+ * Tracks and forwards host-document fullscreen state to the active scene.
+ *
+ * Intentionally ignores `matchMedia('(display-mode: fullscreen)')` (macOS
+ * native fullscreen / F11) because JS cannot exit OS/browser-level fullscreen,
+ * whereas `requestFullscreen()` can still enter DOM fullscreen (hiding browser
+ * chrome) from a macOS fullscreen window.
+ */
+const getFullscreenElement = () =>
+  document.fullscreenElement || document.webkitFullscreenElement || null;
+let manualFullscreen = false;
+let fullscreenFallbackTimer = 0;
+const clearFullscreenFallbackTimer = () => {
+  if (fullscreenFallbackTimer) {
+    window.clearTimeout(fullscreenFallbackTimer);
+    fullscreenFallbackTimer = 0;
+  }
+};
+const isDocumentFullscreen = () =>
+  Boolean(getFullscreenElement() || manualFullscreen);
+
+let lastFullscreen = isDocumentFullscreen();
+const syncFullscreen = () => {
+  if (getFullscreenElement()) {
+    clearFullscreenFallbackTimer();
+    manualFullscreen = false;
+  }
+  const fullscreen = isDocumentFullscreen();
+  if (fullscreen === lastFullscreen) {
+    return;
+  }
+  lastFullscreen = fullscreen;
+  const {control} = global.getState();
+  if (control) {
+    control.send({type: 'fullscreen', payload: fullscreen});
+  }
+};
+document.addEventListener('fullscreenchange', syncFullscreen);
+document.addEventListener('webkitfullscreenchange', syncFullscreen);
+window.addEventListener('keydown', (ev) => {
+  if (ev.key === 'Escape' && manualFullscreen && !getFullscreenElement()) {
+    manualFullscreen = false;
+    syncFullscreen();
+  }
+});
+
+
+/**
  * Handle preload events from the contained scene. Should not effect global state.
  *
  * @param {!PortControl} control
@@ -469,6 +517,7 @@ async function prepare(control, data) {
             trackerFlags: firebaseConfig.trackerFlags(),
             trackerOffset,
             loudCard: firebaseConfig.loudCard(),
+            fullscreen: isDocumentFullscreen(),
             data,
           };
           control.send({type: 'data', payload});
@@ -616,6 +665,53 @@ async function runner(control, route) {
         // into the santa-chrome element. But for the moment this works and is a
         // quick fix for an accessibility issue.
         document.querySelector('santa-chrome').shadowRoot.querySelector('.menu-button').focus();
+        continue;
+
+      case 'toggle-fullscreen': {
+        const exitOnly = payload === false;
+        clearFullscreenFallbackTimer();
+        if (getFullscreenElement()) {
+          manualFullscreen = false;
+          const exit = document.exitFullscreen || document.webkitExitFullscreen;
+          if (exit) {
+            try {
+              Promise.resolve(exit.call(document)).catch(() => {
+                syncFullscreen();
+              });
+            } catch (err) {
+              syncFullscreen();
+            }
+          }
+        } else if (manualFullscreen) {
+          manualFullscreen = false;
+          syncFullscreen();
+        } else if (!exitOnly) {
+          const enterFallback = () => {
+            fullscreenFallbackTimer = 0;
+            if (!getFullscreenElement()) {
+              manualFullscreen = true;
+              syncFullscreen();
+            }
+          };
+          const el = document.documentElement;
+          const request = el.requestFullscreen || el.webkitRequestFullscreen;
+          if (request) {
+            try {
+              const result = request.call(el);
+              if (result && typeof result.catch === 'function') {
+                result.catch(enterFallback);
+              } else if (!getFullscreenElement()) {
+                fullscreenFallbackTimer = window.setTimeout(enterFallback, 150);
+              }
+            } catch (err) {
+              enterFallback();
+            }
+          } else {
+            enterFallback();
+          }
+        }
+        continue;
+      }
     }
 
     console.debug('running scene unhandled', op);
@@ -638,6 +734,9 @@ loaderElement.addEventListener(gameloader.events.load, async (ev) => {
   interludeElement.show();
   tutorialOverlayElement.reset();
   chromeElement.navOpen = false;
+  clearFullscreenFallbackTimer();
+  manualFullscreen = false;
+  lastFullscreen = isDocumentFullscreen();
 
   global.setState({
     control: null,
@@ -694,6 +793,7 @@ loaderElement.addEventListener(gameloader.events.prepare, (ev) => {
     }
     document.body.classList.remove('loading');  // hide dots
     control.send({type: 'ready'});
+    control.send({type: 'fullscreen', payload: isDocumentFullscreen()});
     window.dispatchEvent(new CustomEvent('entrypoint-route', {detail: route}));
 
     // Go into fullscreen mode on Android, and control orientation lock.
@@ -773,7 +873,8 @@ configureCustomKeys(loaderElement);
 (function() {
 
   /**
-   * Adjust Santa's location between 0-1 along his total route.
+   * Adjust Santa's location between 0-1 along his total route. Negative values
+   * place the clock before launch (as a fraction of the 25h flight).
    */
   window.santaApp.adjustSanta = (ratio, offset = 0) => {
     const year = new Date().getFullYear();
@@ -793,8 +894,9 @@ configureCustomKeys(loaderElement);
     try {
       const params = new URLSearchParams(window.location.search);
       // Adjusting Santa's location using the 'adjustSanta' query parameter.
+      // Negative values are accepted so pre-launch countdown states can be tested.
       const testLocation = Number.parseFloat(params.get('adjustSanta'));
-      if (testLocation >= 0 && testLocation <= 1) {
+      if (Number.isFinite(testLocation) && testLocation <= 1) {
         window.santaApp.adjustSanta(testLocation);
       }
       // Start with the tracker closed and open it in N seconds using the 'testOpenTracker' parameter.

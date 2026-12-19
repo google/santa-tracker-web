@@ -28,6 +28,7 @@ import {
 import {
   cv, fit, toGame, reduceMotion, viewX0, viewY0, viewX1, viewY1, renderScene,
 } from './renderer.js';
+import { snowmanHeight, snowmanToySpots, SNOW_SHAKE_TIME, snowState, snowLandTime } from './snowman.js';
 
 api.preload.sounds('pd_load_sounds', 'qd_load_sounds');
 
@@ -745,7 +746,7 @@ function verifyOneHandMisses(q, teeter, startFloor = 0, startX = DROP_CX, timeMu
   return misses;
 }
 
-const BELT_CAP_BY_WAVE = [4, 5, 5, 6, 6, 7, 7, 8];
+const BELT_CAP_BY_WAVE = [4, 5, 5, 6, 6, 5, 5, 5];
 const BUILD_UP_DUR = 8.0;
 const BREATHER_DUR = 2.0;
 
@@ -1361,6 +1362,7 @@ function startWave(waveIdx) {
   S.gifts = [];
   S.snowballSchedule = [];
   S.beltLastWasSnowball = [false, false, false, false, false];
+  S.snowHit = null;  // a new sleigh always starts as the elf
   S.snowballHitT = 0;
   S.snowballShedAcc = 0;
   S.spawnTimer = S.waveQueue.length ? effEventDelay(S.waveQueue[0]) : 0.04;
@@ -1444,12 +1446,13 @@ function pickupSnowball(sb) {
     S.cmd = S.queue || null;
     S.queue = null;
   }
+  const wasSnowman = S.snowballHitT > 0;
   S.snowballHitT = TUNE.snowballSlowTime || 2.5;
   S.snowballShedAcc = 0;
   S.actionBuf = 0;
   S.actionHeld = false;
-  puff(e.x, carryY(e.floor, elfChoice), '#FFFFFF', 14);
-  puff(e.x, carryY(e.floor, elfChoice), '#BAE6FD', 8);
+  // The snowball rolls off the belt onto the elf, wherever it is, and becomes the snowman (drawn by the renderer)
+  S.snowHit = { t0: S.uiT || 0, x: sb.x, y: sb.y - 6.5, again: wasSnowman, land: snowLandTime(Math.abs(e.x - sb.x)) };
   api.play('pd_item_miss');
   syncTunePanel();
   return true;
@@ -1851,6 +1854,17 @@ function updateGifts(dt) {
         const side = idx === 1 ? -e.facing : e.facing;
         g.x = e.x + side * 18;
         g.y = e.y - elfCarryOff(elfChoice) + Math.sin(e.bob) * 2;
+        const sn = snowState(S, reduceMotion);
+        if (sn && sn.amount > 0) {
+          // As a snowman: held out in its stick hands so the face, hat and scarf stay visible; the toys
+          // glide there from the elf's hands while the snow forms, and back when it falls off
+          const moving = e.bob !== 0 || e.climbing;
+          const hop = moving ? -Math.abs(Math.sin(e.bob)) * 2 : 0;
+          const spots = snowmanToySpots(snowmanHeight(elfChoice), moving, e.facing, e.bag.length);
+          const spot = spots[Math.min(idx, spots.length - 1)] || { x: 0, y: -elfCarryOff(elfChoice) };
+          g.x += (e.x + spot.x - g.x) * sn.amount;
+          g.y += (e.y + hop + spot.y - g.y) * sn.amount;
+        }
         break;
       }
       case 'landed': {
@@ -2310,7 +2324,11 @@ function updateElf(dt) {
         if (S.snowballShedAcc >= 16) {
           S.snowballShedAcc -= 16;
           puff(e.x + (Math.random() - 0.5) * 24, e.y - 38 + (Math.random() - 0.5) * 20, '#FFFFFF', 2);
-          puff(e.x + (Math.random() - 0.5) * 22, e.y - 38 + (Math.random() - 0.5) * 18, '#BAE6FD', 1);
+        }
+        if (prevHit >= SNOW_SHAKE_TIME && S.snowballHitT < SNOW_SHAKE_TIME) {
+          // The snow starts to fall off: a few clumps drop from the snowman
+          puff(e.x - 10, e.y - 40, '#FFFFFF', 4);
+          puff(e.x + 10, e.y - 60, '#FFFFFF', 4);
         }
         if (S.snowballHitT === 0 || Math.floor(prevHit * 10) !== Math.floor(S.snowballHitT * 10)) {
           syncTunePanel();
@@ -2918,23 +2936,25 @@ window.addEventListener('blur', () => {
 
 function resolveTapFloor(p) {
   const maxF = activeFloors() - 1;
+  // A tap right on a toy (or snowball) on the belt side goes to that toy's belt, including the top
+  // half that sticks up above the beam into the floor above
   if (p.x < TAP_SPLIT && S && S.gifts) {
     let bestF = -1;
-    let bestDist = 42;
+    let bestDist = Infinity;
     for (const g of S.gifts) {
       if (g.tutWatch || g.state === 'done' || g.state === 'carried' || g.belt > maxF) continue;
       if (g.state === 'belt' || g.state === 'teeter' || (g.state === 'fading' && !g.missCounted) || g.state === 'falling' || g.state === 'landed') {
+        const r = g.isSnowball ? (TUNE.snowballRadius || GIFT_R + 7) : GIFT_R + 7;
         const d = Math.hypot(p.x - g.x, p.y - g.y);
-        if (d < bestDist) {
+        if (d <= r && d < bestDist) {
           bestDist = d;
           bestF = g.belt;
         }
       }
     }
     if (bestF >= 0) return bestF;
-    const bf = Math.floor((GROUND_Y - (p.y + 24)) / FLOOR_H);
-    return Math.max(0, Math.min(4, bf));
   }
+  // Otherwise the floor whose area was tapped (from its beam up to the beam above), on both sides
   return Math.max(0, Math.min(4, Math.floor((GROUND_Y - p.y) / FLOOR_H)));
 }
 

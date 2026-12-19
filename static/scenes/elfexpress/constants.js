@@ -306,8 +306,26 @@ export const ELVES = [
 
 export const PROPS = {
   sleigh: { w: 125.9, h: 103, file: 'img/sleigh-empty.svg' },
-  rudolph: { w: 260.65, h: 365.5, file: 'img/rudolph.svg' },
+  reindeer: { w: 260.65, h: 365.5, file: 'img/reindeer.svg' },
   snowball: { w: 128, h: 128, file: 'img/snowball.svg' },
+  padlock: { w: 24, h: 24, file: 'img/padlock.svg' },
+  guideArrow: { x: -18, y: -32, w: 36, h: 34, file: 'img/guide-arrow.svg' },
+  takeoffBg: { w: 912, h: 700, file: 'img/takeoff-bg.svg' },
+};
+
+// Chute funnel SVG viewBox relative to (CHUTE_BX, chuteY(f)).
+export const CHUTE_BOX = { x: -6, y: -34, w: 230, h: 63 };
+export const CHUTE_ART = ['sports', 'vehicles', 'treats', 'books', 'plush'].map(c => `img/chute-${c}.svg`);
+export const CHUTE_LOCKED_ART = 'img/chute-locked.svg';
+
+// Static Reindeer gear overlays in Reindeer's art coordinate space (260.65 x 365.5).
+export const REINDEER_GEAR_ART = {
+  hooves: { src: 'img/reindeer-hooves.svg', y: 0, h: 372 },
+  sneakers: { src: 'img/reindeer-sneakers.svg', y: 0, h: 372 },
+  blanket: { src: 'img/reindeer-blanket.svg', y: 0, h: 365.5 },
+  goggles: { src: 'img/reindeer-goggles.svg', y: 0, h: 365.5 },
+  lights: { src: 'img/reindeer-lights.svg', y: -30, h: 395.5 },
+  hat: { src: 'img/reindeer-hat.svg', y: 0, h: 365.5 },
 };
 
 export const PRESENTS = ['img/present-a.svg', 'img/present-b.svg'];
@@ -360,6 +378,46 @@ export const ELF_LABELS = [
   _msg`elfexpress_elf_yellow`,
 ];
 
+// Snowman the elf turns into while slowed by a snowball: front and side art for each elf (same order as
+// ELVES), with the hat band and scarf in that elf's color, plus one stick arm the game places for each arm
+export const SNOWMAN_ART = ['orange', 'purple', 'red', 'green', 'blue', 'yellow'].map(c => ({
+  front: `img/snowman-front-${c}.svg`,
+  side: `img/snowman-side-${c}.svg`,
+}));
+export const SNOWMAN_ARM_ART = 'img/snowman-arm.svg';
+
+// The snowman wears the elf's own hat, taken whole from its elf art (src), with its white trim on its own as
+// well (trim) so it can go over the snowman's head. box is where the hat sits in that elf's art (x, y, w, h in
+// elf art units from the art's top-left corner); trimBox is where the trim sits inside the hat.
+export const ELF_HAT_ART = [
+  {
+    front: { src: 'img/elf-hat-front-orange.svg', trim: 'img/elf-hat-trim-front-orange.svg', box: [79.7, 13.74, 108.44, 97.76], trimBox: [1.0, 41.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-orange.svg', trim: 'img/elf-hat-trim-side-orange.svg', box: [13.86, 13.52, 90.58, 80.88], trimBox: [9.14, 11.69, 80.44, 68.18] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-purple.svg', trim: 'img/elf-hat-trim-front-purple.svg', box: [64.32, 13.53, 108.44, 97.76], trimBox: [1.0, 41.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-purple.svg', trim: 'img/elf-hat-trim-side-purple.svg', box: [8.86, 13.6, 90.63, 83.08], trimBox: [1.0, 26.53, 88.63, 55.56] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-red.svg', trim: 'img/elf-hat-trim-front-red.svg', box: [63.32, 14.17, 108.44, 107.76], trimBox: [1.0, 51.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-red.svg', trim: 'img/elf-hat-trim-side-red.svg', box: [14.07, 14.73, 88.18, 82.66], trimBox: [1.0, 21.74, 86.18, 59.92] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-green.svg', trim: 'img/elf-hat-trim-front-green.svg', box: [79.17, 13.49, 108.43, 97.76], trimBox: [1.0, 41.85, 106.43, 54.91] },
+    side: { src: 'img/elf-hat-side-green.svg', trim: 'img/elf-hat-trim-side-green.svg', box: [14.67, 14.65, 87.82, 82.57], trimBox: [1.0, 21.05, 85.82, 60.52] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-blue.svg', trim: 'img/elf-hat-trim-front-blue.svg', box: [81.22, 13.24, 108.44, 107.76], trimBox: [1.0, 51.85, 106.44, 54.91] },
+    side: { src: 'img/elf-hat-side-blue.svg', trim: 'img/elf-hat-trim-side-blue.svg', box: [14.18, 13.51, 92.78, 78.69], trimBox: [19.25, 1.0, 72.53, 76.69] },
+  },
+  {
+    front: { src: 'img/elf-hat-front-yellow.svg', trim: 'img/elf-hat-trim-front-yellow.svg', box: [80.83, 13.22, 108.44, 102.77], trimBox: [1.0, 46.85, 106.44, 54.92] },
+    side: { src: 'img/elf-hat-side-yellow.svg', trim: 'img/elf-hat-trim-side-yellow.svg', box: [14.64, 14.16, 92.13, 78.95], trimBox: [15.32, 4.47, 75.81, 73.47] },
+  },
+];
+// The snowball turns plain white as it lands on the elf and becomes snow
+export const SNOWBALL_PLAIN_ART = 'img/snowball-plain.svg';
+
 export const msgSleighAway = (done, total) => _msg`elfexpress_sr_sleigh_away`.replace('{done}', done).replace('{total}', total);
 export const msgSleighCounter = (current, total) => _msg`elfexpress_sleigh_counter`.replace('{current}', current).replace('{total}', total);
 
@@ -392,7 +450,6 @@ export const GEAR = {
   blanket: 4,
   lights: 5,
   hat: 6,
-  nose: 7,
 };
 
 export const ELF_MIN_X = 72, ELF_MAX_X = 598;
@@ -424,80 +481,7 @@ export const HILLS_BG = [
 ];
 
 export const PXS = 3, CWS = 300, CHS = 233, GYS = 206;
-export const PXC = {
-  R: '#FF3333', r: '#D92626', q: '#9C0F0A', W: '#FFFFFF', S: '#FADCBC',
-  G: '#FFE14D', K: '#1D1D1D', P: '#FF7373', T: '#03B4C9', N: '#32A658',
-  D: '#E0BB95', d: '#BF8F68', A: '#74797E',
-};
-
-export const SPR_SLEIGH = [
-  '........................',
-  '........................',
-  '........................',
-  '........................',
-  '........................',
-  '.......................G',
-  '......................GG',
-  '.....................GG.',
-  '......TTTT..GGGG....RR..',
-  '......TTTT.GGGGGG..RR...',
-  '..NNNNTTTT.GGGGGG.RR....',
-  'T.NNNNTTTT.GGGGG..RR....',
-  'TTNNNNTTTTRRRRRRRRR.....',
-  'TTNN.RRRRRRRRRRRRRR.....',
-  'RRRRRRRRRRRRRRRRRRR.....',
-  'RRRRRRRRRRRRRRRRRRR.....',
-  'rRRRRRRRRRRRRRRRRr......',
-  '.rrrrrrrrrrrrrrrr.......',
-  'GGGGGGGGGGGGGGGGGG......',
-  '.G...............G......',
-];
-
-export const SPR_DEER_A = [
-  '.........A..A...',
-  '.........A.AA...',
-  '..........AAA...',
-  '..........DDD...',
-  '.........DKDDD..',
-  '..DDDDDDDDDDDR..',
-  '.DDDDDDDDDDDW...',
-  '.DDDDDDDDDDD....',
-  '.DDDDDDDDDDD....',
-  '.dD.....DD.d....',
-  '.d......dD.d....',
-  '.d......d..d....',
-  '.d......d..d....',
-];
-
-export const SPR_DEER_B = [
-  '.........A..A...',
-  '.........A.AA...',
-  '..........AAA...',
-  '..........DDD...',
-  '.........DKDDD..',
-  '..DDDDDDDDDDDR..',
-  '.DDDDDDDDDDDW...',
-  '.DDDDDDDDDDD....',
-  '.DDDDDDDDDDD....',
-  '..dD....DDd.d...',
-  'd.......d.D..d..',
-  'd.......d....d..',
-  'd.......d....d..',
-];
-
-export const CITY_FAR = [
-  [0,20,26],[24,16,18],[44,24,34],[72,18,22],[96,22,30],[122,16,20],
-  [142,26,38],[172,18,24],[194,22,28],[220,16,18],[240,24,32],
-  [268,20,24],[292,12,20],
-];
-export const CITY = [
-  [2,18,44,'#046C76'],[22,14,30,'#7A037E'],[38,24,62,'#B71C1C'],
-  [64,16,34,'#1B69C1'],[82,20,48,'#148B59'],[104,14,28,'#4802B8'],
-  [120,26,66,'#048490'],[148,16,36,'#9C0F0A'],[166,18,46,'#7A037E'],
-  [186,14,30,'#1B69C1'],[202,22,54,'#148B59'],[226,16,34,'#B71C1C'],
-  [244,20,46,'#046C76'],[266,16,32,'#4802B8'],[284,16,42,'#048490'],
-];
-export const MOON_X = 206, MOON_Y = 58, MOON_R = 13;
+export const MOON_X = 206, MOON_Y = 58;
 
 export function takeoffPath(k) {
   const e = 1 - Math.pow(1 - Math.min(Math.max(k, 0), 1), 2.2);

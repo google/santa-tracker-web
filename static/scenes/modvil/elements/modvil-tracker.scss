@@ -75,9 +75,24 @@
   align-items: flex-end;
   gap: 12px;
 
+  &.countdown-shown {
+    top: 88px;  // clear the top-right countdown banner while the mailbox is hidden
+  }
+
   santa-button {
     display: inline-block;
     transition: opacity 0.25s ease-in-out;
+
+    &.fullscreen-btn {
+      @media (max-width: 600px) {
+        display: none;
+      }
+
+      svg {
+        width: 28px;
+        height: 28px;
+      }
+    }
 
     &.gone {
       pointer-events: none;

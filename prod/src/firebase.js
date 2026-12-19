@@ -18,8 +18,8 @@
  * @fileoverview Initialize function to prepare Firebase and Remote Config.
  */
 
-import firebase from 'firebase/app';
-import 'firebase/remote-config';
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/remote-config';
 import defaults from './remote-config-defaults.js';
 import isAndroidTWA from './android-twa.js';
 

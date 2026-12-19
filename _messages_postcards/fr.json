@@ -1,0 +1,977 @@
+{
+  "postcard_mailbox_label": {
+    "message": "Cartes postales du père Noël"
+  },
+  "postcard_flip": {
+    "message": "Retourner"
+  },
+  "postcard_flip_to_back": {
+    "message": "Retourner pour lire le mot"
+  },
+  "postcard_flip_to_front": {
+    "message": "Retourner côté recto"
+  },
+  "postcard_download": {
+    "message": "Télécharger la carte postale"
+  },
+  "postcard_share": {
+    "message": "Partager la carte postale"
+  },
+  "postcard_recipient_name": {
+    "message": "Mère Noël"
+  },
+  "postcard_recipient_street": {
+    "message": "123 rue des Lutins"
+  },
+  "postcard_santa_signature": {
+    "message": "Père Noël"
+  },
+  "postcard_mailbox_empty": {
+    "message": "Pas encore de carte postale ! Revenez au fil des étapes du père Noël dans le monde."
+  },
+  "postcard_note_provideniya": {
+    "message": "Notre tout premier arrêt de la nuit dans la ville enneigée de Provideniya ! Les rennes ont traversé la baie d'Emma, tandis que les lumières du port scintillaient sur la glace."
+  },
+  "postcard_note_anadyr": {
+    "message": "Même par une nuit d'hiver glaciale, les maisons aux couleurs vives d'Anadyr sont illuminées par la magie des fêtes ! Tornade et Danseuse avancent déjà à toute allure."
+  },
+  "postcard_note_petropavlovsk-kamchatsky": {
+    "message": "Quelle vue majestueuse sur la baie d'Avatcha ! Nous avons survolé les volcans enneigés du Kamtchatka sous un ciel étoilé."
+  },
+  "postcard_note_majuro": {
+    "message": "\"Yokwe !\", comme on dit à Majuro. Nous avons suivi le ruban de lumières le long de l'atoll de corail étroit entre le lagon calme et le vaste océan Pacifique."
+  },
+  "postcard_note_tarawa": {
+    "message": "\"Mauri !\", comme on dit à Tarawa. Les palmes bruissent dans la brise équatoriale chaude tandis que les rennes mènent le traîneau au-dessus des récifs coralliens."
+  },
+  "postcard_note_funafuti": {
+    "message": "\"Talofa !\", comme on dit dans le petit atoll de Funafuti. Le lagon est si calme ce soir que les étoiles semblent flotter à la surface de l'eau."
+  },
+  "postcard_note_atafu": {
+    "message": "\"Mālō ni !\", comme on dit sur le minuscule atoll d'Atafu. Cet anneau de corail parsemé de cocotiers entoure le lagon le plus calme de Tokelau. Les rennes ont fait le tour du village en un seul passage."
+  },
+  "postcard_note_apia": {
+    "message": "\"Talofa !\", comme on dit à Apia. L'air chaud tropical et les chants festifs de l'île nous ont accueillis alors que nous survolions le mont Vaea et le port."
+  },
+  "postcard_note_suva": {
+    "message": "\"Bula !\", comme on dit à Suva. Les collines verdoyantes des Fidji et les lumières du port étaient féeriques pendant que nous distribuions les cadeaux sur toute l'île."
+  },
+  "postcard_previous": {
+    "message": "Carte postale précédente"
+  },
+  "postcard_next": {
+    "message": "Carte postale suivante"
+  },
+  "postcard_view_all": {
+    "message": "Voir toutes les cartes"
+  },
+  "postcard_back_to_carousel": {
+    "message": "Retour à la carte postale"
+  },
+  "postcard_close_mailbox": {
+    "message": "Fermer la boîte aux lettres"
+  },
+  "postcard_recipient_city": {
+    "message": "88888 Pôle Nord"
+  },
+  "postcard_journal_title": {
+    "message": "Carnet de voyage du père Noël"
+  },
+  "postcard_made_with_gemini": {
+    "message": "Créé avec Gemini"
+  },
+  "postcard_next_stop": {
+    "message": "Prochaine étape : {city} !"
+  },
+  "postcard_fallback_note_1": {
+    "message": "{city}, quelle douce escale ! J'ai distribué tous les cadeaux, puis les délicieuses gourmandises m'ont tellement distrait que j'ai oublié la photo. L'an prochain, je la prends avant de croquer un biscuit !"
+  },
+  "postcard_fallback_note_2": {
+    "message": "{city}, quel calme ce soir ! J'ai déposé chaque cadeau sur la pointe des pieds sans oser déclencher l'appareil photo. Ne t'inquiète pas, c'est en tête de ma liste de cartes postales pour l'an prochain !"
+  },
+  "postcard_fallback_note_3": {
+    "message": "{city}, c'était génial ! On a adoré survoler les toits pour distribuer les cadeaux, mais l'un des rennes était si excité qu'il s'est incrusté sur la photo ! On aura plus de chance pour le cliché l'an prochain !"
+  },
+  "postcard_fallback_note_4": {
+    "message": "{city} a défilé en un tourbillon joyeux ! Les rennes volaient à toute allure pour distribuer chaque cadeau à temps, sans une seconde pour poster une carte. Je garde un timbre spécial pour l'an prochain !"
+  },
+  "postcard_fallback_note_5": {
+    "message": "Tant de cadeaux sur ma liste pour {city} que mon appareil photo a fini tout au fond du traîneau ! Chaque cadeau est arrivé à bon port, et l'an prochain, je garderai mon appareil dans la poche de mon manteau !"
+  },
+  "postcard_note_brisbane": {
+    "message": "\"G'day !\", comme on dit à Brisbane sous les étoiles. La charpente d'acier du pont Story brillait d'un rouge et d'un vert festifs au-dessus du fleuve quand nous avons survolé Kangaroo Point."
+  },
+  "postcard_note_sydney": {
+    "message": "\"G'day !\", comme on dit à Sydney sous le soleil… enfin, sous les étoiles ! Les rennes ont voulu faire la course avec un ferry sous le grand Harbour Bridge tandis que ces célèbres toits en voiles blanches illuminaient la baie. Ça change des congères !"
+  },
+  "postcard_note_wollongong": {
+    "message": "En route pour Wollongong, le long de la côte d'Illawarra ! Rien ne vaut la courbe majestueuse du Sea Cliff Bridge, qui épouse l'escarpement abrupt juste au-dessus des vagues de l'océan."
+  },
+  "postcard_note_hobart": {
+    "message": "Direction la chaleureuse Hobart, en Tasmanie ! Les entrepôts en grès de Salamanca Place et les voiliers du port brillaient d'un éclat chaleureux sous les falaises du mont Wellington."
+  },
+  "postcard_note_darwin": {
+    "message": "La brise chaude du Top End souffle sur le port de Darwin ! Les bateaux de croisière du port se balançaient à côté des hangars illuminés de Stokes Hill Wharf, par cette douce nuit dans le Territoire du Nord."
+  },
+  "postcard_note_singapore": {
+    "message": "Quelle douce escale tropicale à Singapour ! Les rennes n'arrivaient pas à quitter des yeux les tours géantes coiffées d'un navire et les tours lumineuses en forme d'arbres au bord de la baie. On oublierait presque que c'est l'hiver chez nous !"
+  },
+  "postcard_note_kuala_lumpur": {
+    "message": "Joyeuses fêtes de Kuala Lumpur ! Quel panorama : les célèbres tours jumelles, la tour d'observation perchée sur sa colline et l'élégante flèche vertigineuse dominaient les parcs verdoyants de la ville."
+  },
+  "postcard_note_astana": {
+    "message": "\"Salem !\", comme on dit à Astana. La sphère dorée au sommet de la tour blanche de Bayterek et la tente Khan Shatyr étincellent ce soir au-dessus de la rivière Ichim gelée !"
+  },
+  "postcard_note_mumbai": {
+    "message": "\"Namaskar !\", comme on dit à Mumbai. Nous avons filé devant la grande arche de pierre de la Porte de l'Inde pendant que des barques en bois glissaient sur la baie. J'ai failli troquer mon gros manteau rouge contre une chemise d'été !"
+  },
+  "postcard_note_taj_mahal": {
+    "message": "Quelle vue à couper le souffle à Agra ! Les dômes en marbre blanc ivoire du Taj Mahal brillent doucement sous les étoiles et se reflètent dans le bassin calme bordé de cyprès en contrebas."
+  },
+  "postcard_note_tbilisi": {
+    "message": "\"Gamarjoba !\", comme on dit à Tbilissi. Les balcons en bois sculpté sur les falaises, les dômes en briques chaudes des bains de soufre et le pont de la Paix illuminé sont magiques le long de la rivière Mtkvari !"
+  },
+  "postcard_note_tehran": {
+    "message": "\"Salam !\", comme on dit à Téhéran. En contrebas des monts Elbourz enneigés, la grande arche blanche de la tour Azadi, la haute tour Milad et le pont du parc Tabiat, au sommet d'une colline, illuminent le paysage hivernal."
+  },
+  "postcard_note_moscow": {
+    "message": "\"Privet !\", comme on dit dans la ville enneigée de Moscou. Les arches lumineuses dorées encadraient les colonnes étincelantes du théâtre Bolchoï. On pouvait presque entendre le ballet Casse-Noisette résonner dans la nuit d'hiver."
+  },
+  "postcard_note_st_petersburg": {
+    "message": "\"Privet !\", comme on dit dans la ville enneigée de Saint-Pétersbourg. Au-dessus du canal Griboïedov gelé, les quatre griffons aux ailes dorées du pont de la Banque montaient la garde à côté de la Banque d'assignation jaune. Même les rennes admiraient leurs ailes !"
+  },
+  "postcard_note_thessaloniki": {
+    "message": "\"Kalispera !\", comme on dit à Thessalonique. Nous avons longé la promenade côtière devant la vieille tour Blanche en pierre et aperçu un bateau en bois tout illuminé pour les fêtes sur la baie. J'adore cette tradition grecque !"
+  },
+  "postcard_note_istanbul": {
+    "message": "\"Merhaba !\", comme on dit à Istanbul, où deux continents se rencontrent. Nous avons survolé le Bosphore, en passant devant le sommet conique en pierre de la tour de Galata, la tour de Léandre sur son île, un ferry classique vert et blanc, et le pont illuminé."
+  },
+  "postcard_note_johannesburg": {
+    "message": "\"Sawubona !\", comme on dit à Johannesburg. Les arbres verts et feuillus de l'été bordaient les rues du centre-ville tandis que notre traîneau glissait au-dessus des deux pylônes à haubans du pont Nelson Mandela et de la ligne d'horizon lumineuse de la ville."
+  },
+  "postcard_note_cape_town": {
+    "message": "\"Howzit !\", comme on dit au Cap. Le sommet plat de la montagne de la Table se dressait fièrement sous les étoiles d'été, derrière la tour de l'horloge victorienne rouge, la grande roue illuminée et les bateaux du port animé."
+  },
+  "postcard_note_palermo": {
+    "message": "Ciao depuis Palerme ! Nous avons contourné les hautes falaises du Monte Pellegrino et salué les bateaux de pêche le long du port bordé de palmiers—les rennes ont adoré la douce brise sicilienne !"
+  },
+  "postcard_note_split": {
+    "message": "Le long de la promenade Riva de Split, bordée de palmiers, les anciennes arcades en calcaire blanc du palais de Dioclétien et les bateaux en bois du port se reflètent comme de l'or dans la mer Adriatique calme."
+  },
+  "postcard_note_szekesfehervar": {
+    "message": "Les rennes ont adoré survoler le château de Bory à Székesfehérvár ! Ses arcades romantiques en pierre et ses tourelles au toit de terre cuite scintillaient parmi les arbres enneigés en cette nuit hongroise glaciale."
+  },
+  "postcard_note_bratislava": {
+    "message": "Survol du Danube à Bratislava ! Les quatre tourelles d'angle du château de Bratislava, blanchi à la chaux, brillent sur la colline enneigée, juste à côté du pylône futuriste en forme de soucoupe volante du pont UFO."
+  },
+  "postcard_note_prague": {
+    "message": "Prague, la ville aux cent clochers, était parée de ses plus belles lumières festives ! Des lampadaires dorés vintage éclairaient les arches en grès du pont Charles et la tour gothique du pont de la Vieille Ville, au-dessus de la Vltava glacée."
+  },
+  "postcard_note_katowice": {
+    "message": "Regardez, une autre soucoupe volante dans le ciel nocturne ! Le centre Spodek de Katowice, avec son inclinaison emblématique, brillait de mille feux dans des tons d'or, de bleu canard et de violet, à côté des places enneigées de la Zone de la culture."
+  },
+  "postcard_note_berlin": {
+    "message": "\"Frohe Weihnachten !\", comme on dit à Berlin. Sur la Pariser Platz enneigée, des projecteurs chaleureux éclairent les six colonnes de grès et le quadrige vert de la porte de Brandebourg, à côté de tilleuls illuminés pour les fêtes."
+  },
+  "postcard_note_hamburg": {
+    "message": "\"Moin !\", comme on dit à Hambourg, sur l'Elbe. La couronne de verre en forme de vague de la Philharmonie de l'Elbe et les canaux bordés d'entrepôts en briques rouges de la Speicherstadt illuminent la nuit hivernale."
+  },
+  "postcard_note_copenhagen": {
+    "message": "\"Glaedelig Jul !\", comme on dit à Copenhague, quand la ville est plongée dans une ambiance hygge hivernale. Des maisons de ville colorées à pignon du XVIIe siècle et des bateaux en bois classiques bordaient le canal de Nyhavn, illuminé par des lumières de fête chaleureuses."
+  },
+  "postcard_note_netherlands": {
+    "message": "\"Vrolijk Kerstfeest !\", comme on dit à Amsterdam. Des vélos étaient alignés sur le pont en briques du canal, éclairé par des guirlandes lumineuses, tandis que des maisons étroites à pignon à redents et des bateaux de canal étincelants scintillaient sous notre traîneau."
+  },
+  "postcard_note_paris": {
+    "message": "Bonsoir de Paris ! Nous avons rasé les ponts de pierre de la Seine, contourné la grande tour Eiffel sombre et senti le parfum des viennoiseries chaudes monter des toits. Ne dis pas aux lutins que j'ai jeté un coup d'œil !"
+  },
+  "postcard_note_mont_saint_michel": {
+    "message": "Tel un château qui s'élève au milieu des étoiles ! Les remparts médiévaux en pierre du Mont-Saint-Michel et ses toits d'ardoises se reflètent dans la baie normande, qui ressemble à un miroir sous notre traîneau."
+  },
+  "postcard_note_london": {
+    "message": "Joyeuses fêtes de Londres ! Même Tornade a ralenti pour admirer le Tower Bridge illuminé en bleu et or au-dessus de la Tamise, juste à côté des anciens remparts de pierre de la tour de Londres."
+  },
+  "postcard_note_belfast": {
+    "message": "Joyeuses fêtes de Belfast ! Sur les cales historiques au bord du Belfast Lough, les proues argentées aux lignes anguleuses du front de mer brillaient d'or chaleureux et de bleu hivernal."
+  },
+  "postcard_note_sao_paulo": {
+    "message": "São Paulo sait comment illuminer une nuit d'été ! Le célèbre pylône en forme de X et les tabliers du pont Estaiada ont brillé aux couleurs des fêtes au-dessus du fleuve Pinheiros."
+  },
+  "postcard_note_rio_de_janeiro": {
+    "message": "Survol de la Cidade Maravilhosa à Rio de Janeiro ! Des téléphériques illuminés montaient vers le mont du Pain de Sucre, tandis que des voiliers blancs et la baie de Botafogo, bordée de palmiers, scintillaient sous les étoiles."
+  },
+  "postcard_note_manaus": {
+    "message": "En plein cœur de l'Amazonie, à Manaus ! Le Teatro Amazonas, de couleur rose corail, et son dôme recouvert de tuiles vertes et dorées se dressent au-dessus d'une place pavée de mosaïques en forme de vagues et de nénuphars géants."
+  },
+  "postcard_note_machu_picchu": {
+    "message": "Dans les Andes péruviennes, au-dessus du Machu Picchu ! Les anciennes terrasses incas en pierre et le sommet verdoyant et escarpé du Huayna Picchu semblaient magiques sous le ciel étoilé de la montagne."
+  },
+  "postcard_note_washington": {
+    "message": "Chut, qu'il fait calme ce soir au-dessus du Tidal Basin à Washington ! J'ai ralenti le traîneau devant le Jefferson Memorial pour laisser les rennes admirer leur reflet près des cerisiers illuminés."
+  },
+  "postcard_note_asbury_park": {
+    "message": "Une petite brise sur la côte enneigée du New Jersey à Asbury Park ! Des lampadaires vintage en forme de globe éclairent la promenade en bois qui mène à l'arcade du Convention Hall, au toit en cuivre, au-dessus des vagues de l'Atlantique."
+  },
+  "postcard_note_new_york": {
+    "message": "Salut de New York ! J'ai salué de mon bonnet la torche lumineuse de la statue de la Liberté dans la baie tandis que tous les gratte-ciel de Manhattan s'illuminaient de rouge et de vert devant nous. Quelle nuit animée dans la Grosse Pomme !"
+  },
+  "postcard_note_newport": {
+    "message": "Les vagues s'écrasent sur le Cliff Walk enneigé de Newport dans le Rhode Island ! Perchées sur la falaise face à l'océan, les grandes arches en calcaire du manoir The Breakers brillaient d'une lumière dorée et chaleureuse."
+  },
+  "postcard_note_boston": {
+    "message": "Quelle douce nuit enneigée à Boston ! J'ai repéré le dôme doré étincelant de la State House à des kilomètres, et ce grand sapin de Noël sur le parvis a réservé au traîneau le plus chaleureux des accueils sur Beacon Hill."
+  },
+  "postcard_note_burlington": {
+    "message": "La magie de l'hiver dans le Vermont, près de Burlington ! Un pont couvert en bois rouge classique, éclairé par la lueur chaleureuse d'une lanterne, enjambe un ruisseau gelé au pied des Montagnes vertes enneigées."
+  },
+  "postcard_note_maine": {
+    "message": "Ohé depuis le Old Port enneigé de Portland, dans le Maine ! Sur le quai pavé, ils ont empilé de vrais casiers à homards ornés de bouées colorées et de guirlandes scintillantes pour former un sapin des fêtes géant, couronné d'un homard rouge lumineux !"
+  },
+  "postcard_note_quebec_city": {
+    "message": "Joyeuses fêtes de Québec sous la neige ! Les grandes tourelles en cuivre vert dominant le Vieux-Québec et la piste de luge en bois illuminée de la terrasse Dufferin brillaient au-dessus du fleuve Saint-Laurent glacé."
+  },
+  "postcard_note_montreal": {
+    "message": "Joyeux Noël de Montréal ! Au parc Jean-Drapeau, la Biosphère, une sphère géante en treillis d'acier, brillait de mille feux, émeraude et or, à côté d'un étang gelé et du pont Jacques-Cartier."
+  },
+  "postcard_note_iqaluit": {
+    "message": "De retour dans le Grand Nord, au-dessus d'Iqaluit ! Un inukshuk de pierre se dresse sur une crête enneigée, sous les rubans verts d'une aurore boréale, au-dessus de maisons colorées et de la banquise de la baie de Frobisher."
+  },
+  "postcard_note_kingston": {
+    "message": "Une nuit glaciale à Kingston, là où le lac Ontario rencontre le fleuve Saint-Laurent ! Les murs ronds en calcaire de la tour historique de Murney brillent sur son monticule enneigé au bord du lac glacé."
+  },
+  "postcard_note_roswell": {
+    "message": "Sommes-nous les seuls à survoler Roswell ce soir ? Nous avons tiré notre chapeau aux lampadaires verts à tête d'extraterrestre et aux vitrines aux planètes néon de Main Street—même les rennes leur ont fait un clin d'œil !"
+  },
+  "postcard_note_seattle": {
+    "message": "Nuit blanche et étincelante à Seattle ! La tour lumineuse coiffée d'une soucoupe, les élégantes arches blanches et un ferry vert et blanc brillaient sur la baie d'Elliott."
+  },
+  "postcard_note_auckland": {
+    "message": "\"Kia ora !\", comme on dit à Tāmaki Makaurau. Nous avons guidé le traîneau près de la haute flèche illuminée de rouge et de vert, des tours étincelantes et du port animé de Waitematā, avec des voiliers au mouillage dans la baie."
+  },
+  "postcard_note_vladivostok": {
+    "message": "Mmmh… Le bon air marin de Vladivostok ! Le petit phare blanc de Tokarevsky brillait à l'extrémité de sa langue de terre enneigée, tandis que les tours lointaines du pont de l'île Rousski scintillaient de l'autre côté du détroit."
+  },
+  "postcard_note_chichi-jima_island": {
+    "message": "\"Konbanwa !\", comme on dit sur l'île subtropicale de Chichi-jima. Comète a repéré un couple de baleines à bosse qui faisaient des sauts dans la baie de Futami, en contrebas du belvédère en bois situé au sommet de la colline."
+  },
+  "postcard_note_melbourne": {
+    "message": "Survol du fleuve Yarra à Melbourne ! Un tramway vert historique traversait le pont Princes Bridge en direction de la flèche lumineuse de l'Arts Centre, depuis la gare de Flinders Street."
+  },
+  "postcard_note_ambon": {
+    "message": "\"Selamat malam !\", comme on dit sur l'île aux épices d'Ambon. Les tours rouge vif du pont Merah Putih brillaient au-dessus de la baie d'Ambon, juste au-dessus des pirogues à balancier en bois."
+  },
+  "postcard_note_fuji": {
+    "message": "Quelle nuit d'hiver époustouflante au-dessus du mont Fuji ! Son sommet enneigé se reflétait parfaitement dans les eaux calmes du lac Kawaguchiko, à côté des auberges chaleureuses bordant le lac."
+  },
+  "postcard_note_yokohama": {
+    "message": "Envol au-dessus du front de mer de Minato Mirai à Yokohama ! La grande roue, le Red Brick Warehouse et l'hôtel en forme de voile illuminaient la baie en hiver."
+  },
+  "postcard_note_pyongyang": {
+    "message": "Une nuit claire et glaciale au-dessus de Pyongyang ! Le long du fleuve Taedong gelé, les toits incurvés de la porte historique de Taedong et les lampes du pont Okryu se dressaient silencieusement dans la neige hivernale."
+  },
+  "postcard_note_yakutsk": {
+    "message": "Brrr ! Même les rennes ont senti le froid sibérien de -40 °C à Iakoutsk ! Les arbres givrés, les tours en bois de la vieille ville et la tour de télévision illuminée scintillaient dans les rues enneigées."
+  },
+  "postcard_note_irkutsk": {
+    "message": "Quelle agréable nuit d'hiver à Irkoutsk ! Les volets en bois blanc ouvragés des maisons historiques en rondins du 130e quartier brillaient d'une lueur chaleureuse le long de la ruelle enneigée éclairée par des lanternes."
+  },
+  "postcard_note_chongqing": {
+    "message": "Chongqing, une ville de montagne éblouissante ! Construites à même la falaise abrupte le long de la rivière Jialing, les maisons en bois sur pilotis de la grotte de Hongya brillaient à côté du pont rouge de Qiansimen lorsque nous sommes passés devant."
+  },
+  "postcard_note_shanghai": {
+    "message": "Survol du fleuve Huangpu à Shanghai ! Les façades historiques en pierre du Bund et les tours futuristes de Pudong scintillaient sur l'eau."
+  },
+  "postcard_note_changsha": {
+    "message": "Survol de la rivière Xiang à Changsha par une fraîche nuit d'hiver ! En bas, le pavillon Du Fu et le pavillon Wangjiang de l'île Orange brillaient sous les feux d'artifice et le mont Yuelu."
+  },
+  "postcard_note_kowloon": {
+    "message": "\"Sing Daan Faai Lok !\", comme on dit à Kowloon. Une jonque traditionnelle aux voiles rouges glissait sur Victoria Harbour, juste devant la tour de l'horloge historique en briques sur le front de mer."
+  },
+  "postcard_note_taipei": {
+    "message": "Meilleurs vœux de Taipei ! En grimpant au-dessus des fougères arborescentes et luxuriantes du mont Éléphant, nous avons admiré les huit étages de bambou lumineux de Taipei 101 qui s'élevaient au-dessus de la ville."
+  },
+  "postcard_note_denpasar": {
+    "message": "\"Selamat Hari Natal !\", comme on dit à Bali. Des lanternes en pierre à la lumière chaleureuse éclairaient une porte Candi Bentar sculptée, qui encadre le sommet paisible du mont Agung sous le ciel étoilé de l'île."
+  },
+  "postcard_note_broome": {
+    "message": "Quel spectacle magique au-dessus de Roebuck Bay à Broome ! L'escalier vers la lune scintillait comme une échelle dorée sur l'eau, à côté des falaises rouges et des bateaux de pêcheurs de perles."
+  },
+  "postcard_note_the_settlement": {
+    "message": "Nous ne pouvions pas passer à côté de l'île Christmas ! Des crabes rouge vif se précipitaient sur le chemin éclairé par des lanternes au-dessus de Flying Fish Cove."
+  },
+  "postcard_note_lhasa": {
+    "message": "Dans le ciel étoilé de l'Himalaya, au-dessus de Lhassa ! Les murs blancs et rouges inclinés du palais du Potala s'élevaient au-dessus de la place du Potala, saupoudrée de neige, et des sommets montagneux au loin."
+  },
+  "postcard_note_dushanbe": {
+    "message": "\"Salom !\", comme on dit à Douchanbé. Nous avons survolé la grande rotonde à colonnes du palais de Navruz et son large dôme turquoise nervuré, qui brille à côté de ses kiosques au bord du lac et des collines enneigées de Hissar !"
+  },
+  "postcard_note_mount_everest": {
+    "message": "Namasté depuis le toit du monde ! Même Furie a dû voler très haut pour survoler le mont Everest enneigé et les petites tentes jaunes du camp de base."
+  },
+  "postcard_note_chiang_mai": {
+    "message": "\"Sawasdee !\", comme on dit à Chiang Mai. Des lanternes célestes en papier s'élevaient vers les collines du nord, tandis que de petites bougies en forme de lotus flottent devant la porte Tha Phae en briques rouges."
+  },
+  "postcard_note_karachi": {
+    "message": "\"Adaab !\", comme on dit à Karachi. De chaleureuses lanternes de jardin éclairaient les dômes en pierre rose et jaune du palais Mohatta, au milieu d'allées bordées de palmiers et de pelouses paisibles à Clifton."
+  },
+  "postcard_note_islamabad": {
+    "message": "\"Adaab !\", comme on dit à Islamabad. Niché au pied des collines verdoyantes de Margalla, le monument du Pakistan, avec ses pétales de granit en fleurs, surplombait le lac Rawal, aux eaux calmes."
+  },
+  "postcard_note_samarkand": {
+    "message": "\"Salom !\", comme on dit à Samarcande. Les coupoles en mosaïque turquoise et les arches élancées en céramique de la place du Régistan scintillaient comme des joyaux le long de l'ancienne route de la soie. Même les rennes se sont arrêtés un instant pour admirer le spectacle !"
+  },
+  "postcard_note_saint-denis": {
+    "message": "\"Comen i lé !\", comme on dit à Saint-Denis, sur l'île de la Réunion. Les vérandas créoles aux couleurs pastel du front de mer bordé de palmiers du Barachois brillaient d'une lueur chaleureuse sous les falaises volcaniques abruptes de la Montagne, au bord de l'océan Indien !"
+  },
+  "postcard_note_prince_edward_islands": {
+    "message": "Bonjour de l'archipel subantarctique du Prince-Édouard ! Des cabanes de recherche orange vif, reliées par des passerelles en bois, se dressaient au pied du pic Mascarin enneigé."
+  },
+  "postcard_note_taolagnaro": {
+    "message": "\"Salama !\", comme on dit à Taolagnaro. Des arbres du voyageur en forme d'éventail et un phare blanc sur un promontoire encadraient des pirogues en bois au pied du pic Saint-Louis verdoyant."
+  },
+  "postcard_note_antananarivo": {
+    "message": "\"Manahoana !\", comme on dit à Antananarivo. Au sommet de la colline, le palais de pierre du Rova, avec ses quatre tours, surplombait les maisons en briques à flanc de colline et les jacarandas au bord du lac Anosy."
+  },
+  "postcard_note_nairobi": {
+    "message": "\"Jambo !\", comme on dit à Nairobi. Dans la savane du parc national de Nairobi, deux girafes étaient arrêtées sous les acacias, avec la tour KICC couleur terracotta et la ligne d'horizon juste derrière elles."
+  },
+  "postcard_note_rovaniemi": {
+    "message": "Qu'on est bien dans le cercle polaire ! Des aurores boréales vertes brillaient au-dessus de la forêt enneigée de Laponie tandis que Tornade nous guidait devant les toits coniques en bois, les cabanes en rondins chaleureuses et les lanternes de la place du village de Rovaniemi."
+  },
+  "postcard_note_helsinki": {
+    "message": "Le port Sud d'Helsinki scintillait dans la joie des fêtes ! Les stands lumineux et l'épicéa festif de la place du Marché brillaient près de la grande roue illuminée et du brise-glace finlandais jaune amarré dans la baie glacée."
+  },
+  "postcard_note_tartu": {
+    "message": "Quelle douce nuit d'hiver sur la place Raekoja enneigée de Tartu ! L'hôtel de ville rose saumon et sa tour de l'horloge baignaient d'une lueur chaleureuse les chalets de bois festifs du marché et l'épicéa illuminé de la vieille ville."
+  },
+  "postcard_note_riga": {
+    "message": "Joyeux \"Ziemassvētku\" de Riga ! La place de l'Hôtel de Ville ressemblait à un livre de contes de Noël, avec les pignons couleur terracotta de la Maison des Têtes noires illuminés à côté d'un sapin de Noël enneigé."
+  },
+  "postcard_note_kaunas": {
+    "message": "Au confluent du Niémen et de la Néris, le donjon rond en briques rouges du château de Kaunas et les pignons enneigés de la vieille ville brillaient comme des braises dans la nuit hivernale lituanienne."
+  },
+  "postcard_note_gomel": {
+    "message": "Perchés au-dessus de la rivière Soj gelée, le palais néoclassique doré de Roumiantsev-Paskevitch et sa tour de l'horloge brillaient au-dessus des terrasses du parc enneigé et du pont arqué de Gomel."
+  },
+  "postcard_note_odessa": {
+    "message": "Salutations hivernales d'Odessa ! Nous avons survolé silencieusement la place Teatralna, tandis que la neige fraîche recouvrait les arches et le dôme en cuivre vert de l'opéra."
+  },
+  "postcard_note_beirut": {
+    "message": "La magie de l'hiver à deux pas de Beyrouth ! Après avoir traversé les sommets enneigés du Liban, nous avons survolé Baalbek, où six imposantes colonnes romaines et le temple de Bacchus s'élevaient au-dessus des toits enneigés."
+  },
+  "postcard_note_damascus": {
+    "message": "\"Marhaba !\", comme on dit à Damas. Le parfum des oranges s'échappait d'une cour traditionnelle en pierre ablaq rayée et de sa fontaine octogonale, avec des milliers de lumières chaudes des maisons parsemant le mont Qasioun derrière elle."
+  },
+  "postcard_note_jerusalem": {
+    "message": "Depuis le moulin de Montefiore en pierre blanche et les maisons aux toits rouges de Mishkenot Sha'ananim, on pouvait voir les anciens remparts en calcaire doré et les tours carrées de la citadelle briller dans la nuit, de l'autre côté de la vallée."
+  },
+  "postcard_note_alexandria": {
+    "message": "Quel spectacle le long du port Est d'Alexandrie ! Les remparts de pierre dorée de la citadelle de Qaitbay brillaient sur la pointe, au-delà des barques de pêche en bois qui se balançaient."
+  },
+  "postcard_note_lagos": {
+    "message": "\"Ẹ kú ọdún !\", comme on dit à Lagos. L'esprit des fêtes était palpable tandis que notre traîneau glissait sur les câbles dorés du pont Lekki-Ikoyi, qui relie Ikoyi et Lekki, en direction de la ligne d'horizon lumineuse de l'île Victoria."
+  },
+  "postcard_note_abuja": {
+    "message": "L'imposant dôme de granit d'Aso Rock se dressait sous les étoiles tandis que nous survolions l'élégante porte blanche en forme de H de la ville d'Abuja et les fontaines lumineuses du Millennium Park."
+  },
+  "postcard_note_tirana": {
+    "message": "\"Gezuar Krishtlindjet !\", comme on dit à Tirana. Des lumières festives illuminaient les escaliers de la pyramide de Tirana, à côté des boulevards éclairés par des lanternes et du mont Dajti enneigé."
+  },
+  "postcard_note_belgrade": {
+    "message": "Salutations enneigées de Belgrade ! Nous avons survolé la tour de l'horloge baroque illuminée et les remparts en briques de la forteresse de Kalemegdan, qui surplombe la Save et la flèche lumineuse du pont d'Ada."
+  },
+  "postcard_note_salzburg": {
+    "message": "Douce nuit à Salzbourg ! Surplombant les façades pastel qui bordent la Salzach, les murs blanchis à la chaux de la forteresse de Hohensalzburg se détachaient sur les sommets alpins."
+  },
+  "postcard_note_stockholm": {
+    "message": "Survol des eaux glacées de Stockholm ! Les trois couronnes dorées au sommet de la tour en briques rouges de l'hôtel de ville de Stockholm brillaient au-delà du pont de pierre, en direction des pignons chaleureux de Gamla Stan."
+  },
+  "postcard_note_luxembourg": {
+    "message": "Une vallée digne d'un conte de fées à Luxembourg ! Les arches en pierre des casemates du Bock brillaient sur la falaise enneigée, au-dessus des maisons aux toits d'ardoises du Grund, le long de l'Alzette."
+  },
+  "postcard_note_monte_carlo": {
+    "message": "Bonsoir de Monte-Carlo ! Nous avons plané juste au-dessus du vieux palais perché sur son grand rocher et compté des dizaines de bateaux blancs se balançant dans le port Hercule. Pas un seul glaçon en vue !"
+  },
+  "postcard_note_essaouira": {
+    "message": "Essaouira n'a pas volé son surnom de \"ville du vent\" ce soir. Les rafales de l'Atlantique ont rendu l'atterrissage plutôt mouvementé ! Sous notre traîneau, la Sqala du Port dorée brillait à côté de rangées de bateaux de pêche en bois bleu vif."
+  },
+  "postcard_note_koudougou": {
+    "message": "Une douce nuit sahélienne à Koudougou ! Des maisons en terre aux cours décorées de motifs géométriques burkinabés et de vieux baobabs aux troncs larges brillaient tranquillement le long des avenues d'argile rouge éclairées par des lanternes."
+  },
+  "postcard_note_accra": {
+    "message": "\"Afehyia Pa !\", comme on dit à Accra. Sur la place Black Star, l'arc blanc de l'Independence Arch se dressait fièrement sous des projecteurs dorés, à côté d'avenues bordées de palmiers et de pirogues de pêche peintes."
+  },
+  "postcard_note_dakar": {
+    "message": "Quelle douce nuit atlantique à Dakar ! Les maisons aux teintes ocre pastel et terracotta qui bordent le port en forme de croissant de l'île de Gorée se détachaient sur la mer calme, aux côtés de pirogues sénégalaises en bois coloré."
+  },
+  "postcard_note_lisbon": {
+    "message": "\"Boa noite !\", comme on dit à Lisbonne. Les balcons et les tourelles en calcaire sculpté de la tour de Belém brillaient d'une lumière dorée et chaleureuse sur la rive du Tage, avec le pont du 25 Avril qui scintillait au loin."
+  },
+  "postcard_note_bilbao": {
+    "message": "Joyeuses fêtes depuis Bilbao ! Le long du fleuve Nervión, nous avons glissé devant les grandes arches illuminées du théâtre Arriaga et les lumières de Noël scintillantes de la vieille ville."
+  },
+  "postcard_note_swansea": {
+    "message": "\"Nadolig Llawen !\", comme on dit au pays de Galles. À l'extrémité de la baie de Swansea, le phare octogonal blanchi à la chaux de Mumbles et la jetée victorienne ont guidé notre traîneau le long de la promenade sinueuse."
+  },
+  "postcard_note_liverpool": {
+    "message": "Le front de mer de Liverpool brillait sur la Mersey ! Les colonnades en briques rouges du Royal Albert Dock et les grandes façades en pierre du Pier Head dessinaient des reflets chauds dans le bassin."
+  },
+  "postcard_note_edinburgh": {
+    "message": "Une nuit écossaise glaciale à Édimbourg ! Du haut du Castle Rock volcanique, les remparts de pierre illuminés du château d'Édimbourg veillaient sur les arbres éclairés des Princes Street Gardens."
+  },
+  "postcard_note_dublin": {
+    "message": "Joyeuses fêtes de Dublin ! Trois lanternes d'époque couronnaient l'arche en fonte blanche du Ha'penny Bridge, reliant directement les rues historiques de Temple Bar de l'autre côté de la Liffey."
+  },
+  "postcard_note_grytviken": {
+    "message": "En Géorgie du Sud, dans la région subantarctique, la station polaire au toit rouge de Grytviken et un navire de recherche dans la baie de King Edward Cove brillaient sous les sommets montagneux aux pics dentelés et recouverts de glaciers."
+  },
+  "postcard_note_punta_arenas": {
+    "message": "À Punta Arenas, aux portes de la Patagonie ! Les maisons colorées aux toits de tôle à flanc de colline et les pilotis en bois usés de l'ancienne jetée de Loreto brillaient le long du détroit de Magellan étoilé."
+  },
+  "postcard_note_buenos_aires": {
+    "message": "¡Feliz Navidad depuis Buenos Aires ! Nous avons survolé le dôme turquoise illuminé du Congrès national tandis que les feux d'artifice d'été et les jacarandas violets illuminaient la Plaza del Congreso !"
+  },
+  "postcard_note_cordoba": {
+    "message": "Le Parque Sarmiento de Córdoba brillait de mille feux ce soir ! Le Faro del Bicentenario se dressait tel un sapin festif géant et étincelant près des jacarandas, du pont en arche blanc et de la lagune paisible."
+  },
+  "postcard_note_bogota": {
+    "message": "Tout là-haut dans les Andes, au-dessus de Bogota ! Nous avons survolé les balcons colorés et les alumbrados scintillants de La Candelaria tandis que le téléphérique de Monserrate montait vers le sommet illuminé."
+  },
+  "postcard_note_coco_solo": {
+    "message": "Le spectacle des bateaux traversant le canal de Panama à Coco Solo ! Des lumières dorées et vives bordent les immenses chambres de l'écluse, avec l'élégant pont de l'Atlantique qui enjambe le canal en arrière-plan."
+  },
+  "postcard_note_charleston": {
+    "message": "Une douce soirée dans le Lowcountry à Charleston ! Les maisons de ville géorgiennes aux couleurs pastel de Rainbow Row se détachaient derrière les palmiers et les lampadaires vintage le long de la rue pavée historique."
+  },
+  "postcard_note_ottawa": {
+    "message": "Joyeuses fêtes depuis la capitale du Canada ! La tour de la Paix et les toits en cuivre vert de la colline du Parlement brillaient au-dessus de la rivière des Outaouais gelée. C'est l'heure d'une pâtisserie d'hiver bien chaude avant de repartir !"
+  },
+  "postcard_note_toronto": {
+    "message": "Nuit fraîche au-dessus de Toronto ! Nous avons suivi la grande tour effilée et le dôme bleu lumineux du stade au bord du lac Ontario. Chaque toit est saupoudré de neige : exactement le temps que j'aime !"
+  },
+  "postcard_note_sault_ste_marie": {
+    "message": "Là où le lac Supérieur rencontre le lac Huron, à Sault-Sainte-Marie ! Le bâtiment historique du canal en grès rouge et les arches en acier éclairées du pont international se reflétaient sur la rivière glacée."
+  },
+  "postcard_note_nashville": {
+    "message": "Une nuit harmonieuse au Centennial Park de Nashville ! Les colonnes classiques du Parthénon, éclairées d'une lumière dorée, se reflétaient dans les eaux calmes du lac Watauga, à côté des arbres du parc illuminés par des guirlandes."
+  },
+  "postcard_note_new_orleans": {
+    "message": "Un air de jazz et de fête flottait sur le Quartier français de La Nouvelle-Orléans ! Des balcons en fer forgé ornés de fougères et des lampes à gaz brillaient alors que passait un tramway d'époque."
+  },
+  "postcard_note_chicago": {
+    "message": "Brrr, la « ville des vents » porte bien son surnom ! Nous avons rasé les ponts de la rivière Chicago glacée tandis que je tenais mon bonnet à deux mains. Heureusement que les rennes ne craignent pas la brise !"
+  },
+  "postcard_note_monterrey": {
+    "message": "\"Feliz Navidad\" de Monterrey ! Les lampadaires de la promenade éclairaient d'une lumière chaleureuse le canal sinueux du Paseo Santa Lucia, qui passe devant le haut-fourneau historique en briques du Parque Fundidora, au pied du Cerro de la Silla."
+  },
+  "postcard_note_guadalajara": {
+    "message": "Les mélodies chaleureuses des mariachis s'élevaient de Guadalajara ! Les arches ocre de l'Hospicio Cabañas et un kiosque en fer forgé richement décoré se détachaient à côté de rangées d'agaves bleus."
+  },
+  "postcard_note_mexico_city": {
+    "message": "\"Feliz Navidad\" de Mexico ! Le palais des Beaux-Arts en marbre blanc et son dôme recouvert de tuiles orange et vert émeraude brillaient à côté des poinsettias et de l'Alameda Central éclairé par des lanternes."
+  },
+  "postcard_note_cabo_san_lucas": {
+    "message": "\"Buenas noches !\", comme on dit là où le Pacifique rencontre la mer de Cortez. À Cabo San Lucas, la plage de sable doré de Playa del Amor s'étend jusqu'à El Arco, et des cactus cardons poussent sur les falaises."
+  },
+  "postcard_note_el_paso": {
+    "message": "Regardez l'étoile sur la montagne qui brille au-dessus d'El Paso ! Des luminaires en papier diffusaient une lumière chaleureuse le long des murs en adobe du désert, sous la crête accidentée des monts Franklin."
+  },
+  "postcard_note_colorado_springs": {
+    "message": "Une nuit fraîche dans les montagnes Rocheuses, au-dessus de Colorado Springs ! Les formations de grès rouge saupoudrées de neige du Garden of the Gods se détachaient sur le majestueux Pikes Peak."
+  },
+  "postcard_note_boulder": {
+    "message": "Joyeuses fêtes depuis Boulder sous la neige ! Depuis Chautauqua Park, nous avons aperçu cette immense étoile lumineuse sur Flagstaff Mountain juste à côté des Flatirons—quel beau phare pour le traîneau !"
+  },
+  "postcard_note_phoenix": {
+    "message": "Chaleureuses salutations du désert depuis Phoenix ! Il n'y a qu'en Arizona qu'on empile mille virevoltants blancs scintillants pour former un sapin géant sous les palmiers—même les rennes n'arrêtaient pas de rire !"
+  },
+  "postcard_note_tucson": {
+    "message": "Observation des étoiles au-dessus du désert de Sonora à Tucson ! De gigantesques cactus saguaro à plusieurs bras se dressaient sur les pentes rocheuses, en contrebas des dômes blancs et brillants des télescopes sur la crête."
+  },
+  "postcard_note_los_angeles": {
+    "message": "Salut de Los Angeles ! J'ai fait coucou au grand observatoire au dôme vert dans les collines couvertes de palmiers : j'espère que personne n'a repéré notre traîneau au télescope ! En bas, les lumières de la ville s'étendent à perte de vue."
+  },
+  "postcard_note_las_vegas": {
+    "message": "Quel accueil éblouissant à Las Vegas ! Le célèbre panneau néon rétro scintillait sous les étoiles du désert et les palmiers illuminés — même les rennes voulaient prendre une photo !"
+  },
+  "postcard_note_yosemite": {
+    "message": "Quelle vue à couper le souffle sur la vallée de Yosemite ! El Capitan éclairé par la lune, le Half Dome enneigé et la cascade argentée de Bridalveil Fall surplombaient le lodge illuminé et la rivière Merced."
+  },
+  "postcard_note_san_francisco": {
+    "message": "Pas de brouillard ce soir à San Francisco, quelle chance ! Les rennes ont adoré piquer juste au-dessus du Golden Gate Bridge, et le phare lumineux d'Alcatraz nous a merveilleusement guidés vers la Coit Tower !"
+  },
+  "postcard_note_redding": {
+    "message": "Joyeuses fêtes depuis Redding ! Les rennes ont failli s'arrêter en plein vol pour regarder un petit train festif serpenter parmi les lumières scintillantes au bord de la rivière sous le mont Shasta enneigé !"
+  },
+  "postcard_note_portland": {
+    "message": "Joyeuses fêtes depuis Portland, Oregon ! Chaque charmant cottage Tudor de Peacock Lane brillait sur la chaussée mouillée par la pluie sous les grands sapins—on aurait dit une piste d'atterrissage en sucre d'orge !"
+  },
+  "postcard_note_lihue": {
+    "message": "Aloha de Lihue, sur l'île de Kauai ! Les rennes ont ralenti pour regarder les cascades jumelles de Wailua plonger dans un bassin au cœur de la jungle, bordé de palmiers. Une petite sieste sur la plage s'imposera peut-être après cette tournée !"
+  },
+  "postcard_note_wellington": {
+    "message": "Pas un souffle de vent ce soir à Wellington ! Les rennes ont fait la course avec le petit funiculaire rouge sur les collines vertes au-dessus du port. On a gagné d'un museau !"
+  },
+  "postcard_note_mcmurdo_station": {
+    "message": "Ici en Antarctique, on se croirait à la maison ! Nous avons déposé des friandises de Noël à la station McMurdo pendant que les rennes admiraient les icebergs géants."
+  },
+  "postcard_note_noumea": {
+    "message": "Bonsoir depuis Nouméa ! La place des Cocotiers scintillait sous les cocotiers, avec des guirlandes lumineuses autour de l'ancien kiosque à musique et un sapin de Noël géant sur la place !"
+  },
+  "postcard_note_yuzhno-sakhalinsk": {
+    "message": "Nous voilà au-dessus de l'île enneigée de Sakhaline ! Aux portes de Ioujno-Sakhalinsk, les télécabines grimpaient vers la montagne au-dessus des immeubles. Un coin idéal pour la luge !"
+  },
+  "postcard_note_port_moresby": {
+    "message": "J'ai fait coucou à Port Moresby ! Entouré de grands palmiers à Waigani, le toit élancé du Parlement avait fière allure sous le ciel étoilé."
+  },
+  "postcard_note_busan": {
+    "message": "Annyeonghaseyo de Busan ! L'immense pont Gwangan à deux étages illuminait toute la baie, de la plage de Gwangalli jusqu'aux tours de Marine City."
+  },
+  "postcard_note_tokyo": {
+    "message": "\"Konbanwa !\", comme on dit à Tokyo. Cette grande tour rouge orangé illuminait tout l'horizon telle une bougie festive géante au-dessus des arbres du parc. Il y a des millions de toits ici : heureusement que les rennes sont rapides !"
+  },
+  "postcard_note_seoul": {
+    "message": "\"Annyeonghaseyo !\", comme on dit à Séoul sous la neige. Nous avons frôlé la tour d'observation lumineuse au sommet de la colline et suivi l'ancienne forteresse de pierre qui serpente sur le mont Namsan couvert de pins."
+  },
+  "postcard_note_hohhot": {
+    "message": "Un vent glacial du nord souffle à Hohhot ! Nous avons longé des yourtes rondes et blanches et le musée de Mongolie-Intérieure en forme d'aile sous les pics enneigés, en rêvant de thé au lait chaud et de shaomai."
+  },
+  "postcard_note_xian": {
+    "message": "Des lanternes en papier rouge partout dans l'ancienne Xi'an ! Nous avons suivi l'immense muraille de pierre jusqu'à la tour de la Cloche. Impossible de la manquer depuis le ciel !"
+  },
+  "postcard_note_baguio": {
+    "message": "Quel bon air frais de montagne à Baguio ! Les pins autour du lagon de Burnham Park scintillent de guirlandes de Noël, et les rennes n'ont pas quitté des yeux les petits bateaux-cygnes !"
+  },
+  "postcard_note_manila": {
+    "message": "Maligayang Pasko de Manille ! De grandes lanternes parol en forme d'étoiles éclairaient notre vol au-dessus d'Intramuros, tandis qu'un jeepney coloré roulait sur les pavés en bas."
+  },
+  "postcard_note_cebu": {
+    "message": "Maayong Pasko de Cebu ! Nous avons aperçu des lanternes parol en étoile accrochées aux immenses acacias de la Plaza Independencia, juste devant le vieux fort San Pedro."
+  },
+  "postcard_note_muara": {
+    "message": "Il fait bon et doux ce soir près de Muara, au Brunei ! Nous avons filé le long de l'immense pont Sultan Haji Omar 'Ali Saifuddien sur la baie de Brunei. Les rennes ont adoré voler près de toutes ses lumières !"
+  },
+  "postcard_note_perth": {
+    "message": "Douce soirée d'été à Perth ! Nous avons décrit une boucle près des arches blanches incurvées du pont Elizabeth Quay, face aux gratte-ciel illuminés du centre-ville."
+  },
+  "postcard_note_siem_reap": {
+    "message": "Chaude nuit tropicale à Siem Reap ! Nous avons glissé au-dessus des cinq tours en pierre d'Angkor Vat et admiré leur reflet dans les douves paisibles en bas. Quel spectacle !"
+  },
+  "postcard_note_kunming": {
+    "message": "Salutations de Kunming, la ville du printemps éternel ! Même en décembre, l'air est doux alors que nous passons au-dessus des arches sculptées du Cheval d'or et du Coq de jade."
+  },
+  "postcard_note_kolkata": {
+    "message": "Nomoshkar de Calcutta ! L'immense pont d'acier Howrah brillait sous notre traîneau alors que nous franchissions le fleuve Hooghly devant le Prinsep Ghat et les barques en bois."
+  },
+  "postcard_note_yangon": {
+    "message": "Mingalaba de Rangoun ! J'ai repéré la barge royale dorée du Karaweik Hall sur le lac Kandawgyi, pendant que des lanternes chaleureuses bordaient la promenade en bois en bas."
+  },
+  "postcard_note_galle": {
+    "message": "Ayubowan de Galle ! Le phare blanc perché sur les vieux remparts du fort de Galle a guidé notre traîneau le long des toits chaleureux en terre cuite de la côte."
+  },
+  "postcard_note_mussoorie": {
+    "message": "Direction les collines fraîches de Mussoorie ! Des cottages douillets à flanc de colline et un téléphérique se nichent au pied de l'Himalaya du Garhwal enneigé. Ça me rappelle notre village du Nord !"
+  },
+  "postcard_note_ashgabat": {
+    "message": "Cap sur Achgabat, passé d'anciennes traces de dinosaures et un pays de chevaux légendaires ! Nous avons survolé boulevards de marbre blanc, fontaines dorées et grande roue encadrée d'une étoile près des monts Kopet-Dag."
+  },
+  "postcard_note_baghdad": {
+    "message": "Ciel dégagé du désert au-dessus de Bagdad ! Nous avons survolé les arches en briques illuminées et la tour de l'horloge d'Al-Qishla, avec des palmeraies et un pont scintillant sur le Tigre."
+  },
+  "postcard_note_rostov_on_don": {
+    "message": "Nuit neigeuse le long du Don à Rostov-sur-le-Don ! Les rennes se sont retournés deux fois en voyant la gare fluviale blanche en forme de navire à côté du grand pont Vorochilovski !"
+  },
+  "postcard_note_cluj_napoca": {
+    "message": "Salut de Cluj-Napoca sous la neige ! J'ai bien resserré mon écharpe au-dessus de la colline de Cetățuia. En bas, place de l'Union, la haute flèche de l'église Saint-Michel pointait droit vers notre traîneau !"
+  },
+  "postcard_note_sorrento": {
+    "message": "L'odeur des citrons frais montait jusqu'à moi depuis les falaises de Sorrente ! Dans la petite crique de Marina Grande, des maisons pastel et des barques de pêche nous ont accueillis."
+  },
+  "postcard_note_rome": {
+    "message": "Buon Natale depuis Rome ! Nous avons glissé juste au-dessus des guirlandes d'étoiles et des ruelles pavées, et les délicieuses odeurs des trattorias ont failli distraire tout le traîneau !"
+  },
+  "postcard_note_ljubljana": {
+    "message": "Vesele praznike depuis Ljubljana ! La neige poudrait les célèbres dragons verts perchés sur le pont des Dragons, juste à côté des lampadaires chaleureux et d'un sapin de Noël étincelant dans la vieille ville."
+  },
+  "postcard_note_lucerne": {
+    "message": "Air vif et pur de Suisse à Lucerne ! Avec le mont Pilate enneigé derrière nous, nous avons franchi le pont de la Chapelle illuminé et sa tour de l'Eau octogonale sur la Reuss."
+  },
+  "postcard_note_nuremberg": {
+    "message": "Mmm, un parfum de pain d'épices embaumait l'air neigeux de Nuremberg ! Nous avons filé devant le château impérial vers les chalets rouges et blancs du Christkindlesmarkt. J'ai failli m'arrêter goûter !"
+  },
+  "postcard_note_trondheim": {
+    "message": "Nuit enneigée à Trondheim ! Nous avons piqué au-dessus de l'arche en bois rouge du pont de la Vieille Ville et admiré les quais colorés sur pilotis de Bryggene le long de la Nidelva."
+  },
+  "postcard_note_antwerp": {
+    "message": "Quel chaleureux marché à Anvers ! Sur la Grand-Place, chalets en bois et sapin géant brillaient sous les maisons des corporations et la flèche de la cathédrale. J'ai failli craquer pour des gaufres !"
+  },
+  "postcard_note_madrid": {
+    "message": "Magie nocturne au parc du Retiro à Madrid ! Le grand Palacio de Cristal en verre ressemblait à une lanterne dorée géante qui se reflétait dans l'étang sous notre traîneau."
+  },
+  "postcard_note_shannon": {
+    "message": "Près de l'estuaire du Shannon en Irlande ! Nous avons fait le tour des quatre tours en pierre du château de Bunratty et des cottages blanchis à la chaux au toit de chaume près du pont en arc."
+  },
+  "postcard_note_sao_filipe": {
+    "message": "Au-dessus de São Filipe, sur l'île de Fogo ! De chaleureuses lumières brillaient sur les maisons pastel perchées sur la falaise face aux vagues, avec le grand volcan Pico do Fogo derrière la ville."
+  },
+  "postcard_note_montevideo": {
+    "message": "Douce brise d'été venue du Río de la Plata à Montevideo ! Nous avons suivi les pelouses vertes de la Rambla jusqu'au phare de Punta Brava, sur la pointe rocheuse."
+  },
+  "postcard_note_castries": {
+    "message": "Joyeuses fêtes de Sainte-Lucie ! Nous avons longé des cottages colorés à véranda au bord de la baie bordée de palmiers, avec les deux sommets géants des Pitons surgissant de la mer."
+  },
+  "postcard_note_san_juan": {
+    "message": "Feliz Navidad du Vieux San Juan ! J'adore cette brise chaude. Nous avons remonté la Calle de la Fortaleza devant tous les balcons colorés et un sapin de Noël géant."
+  },
+  "postcard_note_charlottetown": {
+    "message": "Je viens de descendre Victoria Row sous la neige à Charlottetown ! Les façades de briques, l'arche illuminée et un sapin étincelant rendaient cette petite ruelle de l'île si accueillante."
+  },
+  "postcard_note_dartmouth": {
+    "message": "Ohé et joyeux Noël depuis Dartmouth ! Les cabanes de pêcheurs colorées de Fisherman's Cove illuminaient le port glacé tandis qu'un petit bateau de pêche guirlandé tanguait près du quai !"
+  },
+  "postcard_note_st_john": {
+    "message": "De la musique flotte dans l'air neigeux de King's Square à Saint-Jean ! Nous avons tourné autour du kiosque à deux niveaux coiffé d'un cornet en laiton, entre arbres d'hiver et lampadaires en sapins verts."
+  },
+  "postcard_note_cuiaba": {
+    "message": "Boas Festas du Mato Grosso, près de Cuiabá ! Des falaises de grès rouge encadraient le haut ruban blanc de la cascade Véu de Noiva, et même les rennes se sont penchés pour admirer la vue !"
+  },
+  "postcard_note_lima": {
+    "message": "Brise marine le long des hautes falaises verdoyantes de Miraflores à Lima ! Nous avons longé les murs en mosaïque vive du Parque del Amor et passé le phare rayé au-dessus des vagues."
+  },
+  "postcard_note_montego_bay": {
+    "message": "Escale tropicale rafraîchissante près de Montego Bay ! Nous avons piqué au-dessus des marches de calcaire des chutes de la Dunn, qui dévalent dans une baie calme sous la lune."
+  },
+  "postcard_note_orlando": {
+    "message": "Grands sourires au-dessus du lac Eola à Orlando ! Nous avons filé devant la fontaine colorée, un sapin géant au bord de l'eau et des bateaux-cygnes blancs coiffés de petits bonnets rouges comme le mien !"
+  },
+  "postcard_note_atlanta": {
+    "message": "Je comprends maintenant pourquoi on surnomme Atlanta la « ville dans la forêt » ! Heureusement que mes rennes savent slalomer entre les cimes : nous avons filé au-dessus de Piedmont Park et failli faire une pause chocolat chaud sous le joli kiosque du pont !"
+  },
+  "postcard_note_raleigh": {
+    "message": "Oh, les rennes ont adoré le parc Pullen à Raleigh ! Il y a un petit train de Noël là-bas, et ils voulaient s'arrêter pour faire un tour de manège. Peut-être l'année prochaine !"
+  },
+  "postcard_note_charleston_wv": {
+    "message": "Par-delà les collines, nous voilà à Charleston, en Virginie-Occidentale ! Le dôme doré du Capitole brille si fort que je l'ai repéré à des kilomètres. Toutes les chaussettes sont remplies !"
+  },
+  "postcard_note_newport_news": {
+    "message": "Salutations de Newport News ! Quelqu'un a mis de grandes couronnes de Noël à nœuds rouges aux lions de pierre du pont des Lions. Ça m'a bien fait rire. J'aimerais tant que tu les voies !"
+  },
+  "postcard_note_baltimore": {
+    "message": "Ohé depuis l'Inner Harbor de Baltimore ! Nous avons frôlé un grand vieux voilier paré de lumières festives et l'aquarium lumineux en pyramide de verre au bord de l'eau. J'ai mis les grelots en sourdine pour laisser dormir les crabes bleus !"
+  },
+  "postcard_note_wilmington": {
+    "message": "Quel spectacle grandiose à Wilmington ! Six grands sapins festifs illuminés s'alignaient entre les colonnes de marbre de la colonnade historique du jardin. Les lutins adoreraient décorer notre porche ainsi !"
+  },
+  "postcard_note_hershey": {
+    "message": "On sent vraiment l'odeur du chocolat dans l'air ici à Hershey ! Nous avons croisé un petit train de Noël serpentant dans les bois, et j'ai maintenant très envie d'un verre de lait et de biscuits."
+  },
+  "postcard_note_new_haven": {
+    "message": "La neige tombe doucement sur Hartford ! J'ai salué l'ancienne maison de Mark Twain en passant. Savais-tu qu'il avait écrit une lettre de Noël en se faisant passer pour moi ? Il s'en est très bien sorti !"
+  },
+  "postcard_note_detroit": {
+    "message": "Coucou de Détroit ! Le sapin du parc Campus Martius est gigantesque, et la patinoire avait l'air si chouette que j'ai failli troquer mes bottes contre des patins. Allez, retour aux livraisons !"
+  },
+  "postcard_note_columbus": {
+    "message": "Quel accueil lumineux à Columbus ! La tour Art déco LeVeque et les arches du pont de Broad Street brillaient en rouge et vert au-dessus de la rivière Scioto, tandis que les arbres illuminés scintillaient sur la Scioto Mile enneigée !"
+  },
+  "postcard_note_indianapolis": {
+    "message": "Ho ho ho depuis Indianapolis sous la neige ! Ils ont drapé tout le monument du centre-ville de guirlandes géantes pour en faire un immense sapin de Noël—nous avons repéré Monument Circle à des kilomètres !"
+  },
+  "postcard_note_santa_claus": {
+    "message": "Ho ho ho depuis ma propre ville, Santa Claus, dans l'Indiana ! Les rennes insistent toujours pour faire un tour de plus au-dessus du château féerique des fêtes. Difficile de leur en vouloir !"
+  },
+  "postcard_note_louisville": {
+    "message": "Tchou-tchou depuis Louisville ! J'ai fait un grand signe au bateau à aubes Belle of Louisville qui voguait sous nos patins, et les rennes ont presque dansé quand le pont Big Four s'est illuminé en rouge et vert !"
+  },
+  "postcard_note_st_louis": {
+    "message": "Nous voilà arrivés à Saint-Louis ! Les rennes m'ont supplié de passer sous la Gateway Arch, alors on a fait une petite boucle autour. Ne t'inquiète pas, ma chérie, j'ai bien tenu mon chapeau !"
+  },
+  "postcard_note_montgomery": {
+    "message": "Bonsoir de Montgomery ! Nous avons suivi la rivière Alabama devant le bateau à aubes illuminé, l'amphithéâtre blanc et Union Station. Ça fait du bien de dégeler un peu ma barbe !"
+  },
+  "postcard_note_jackson": {
+    "message": "Douce nuit de décembre à Jackson, dans le Mississippi ! L'aigle doré du dôme vert et or du Capitole brillait près de la tour d'horloge de Noël rougeoyante du centre-ville. Toutes les chaussettes sont remplies !"
+  },
+  "postcard_note_milwaukee": {
+    "message": "Ho ho ho depuis Milwaukee sous la neige ! Le grand clocher de l'hôtel de ville historique a sonné pile au moment où nous filions au-dessus des toits enneigés—heureusement que je suis pile à l'heure ce soir !"
+  },
+  "postcard_note_minneapolis": {
+    "message": "Couvre-toi bien, il gèle à pierre fendre ici à Minneapolis ! Nous avons traversé le Mississippi glacé au-dessus du Stone Arch Bridge. Mon nez est presque aussi rouge que mon manteau ce soir !"
+  },
+  "postcard_note_winnipeg": {
+    "message": "Brrr, ça pique à Winnipeg ! Des lanternes dorées bordaient la piste de patinage sur la rivière gelée à The Forks, sous la flèche blanche d'Esplanade Riel. Heureusement que j'ai pris mes moufles les plus chaudes !"
+  },
+  "postcard_note_lincoln": {
+    "message": "Nos arrêts à Lincoln, dans le Nebraska, sont terminés ! Nous avons salué le dôme doré du Capitole et jeté un œil au vieux train à vapeur et au wagon rouge tout illuminés dans le quartier de Haymarket."
+  },
+  "postcard_note_lawrence": {
+    "message": "Ho ho ho depuis Lawrence sous la neige ! Le beffroi du centre-ville brillait comme un château d'hiver juste en face du tunnel doré scintillant et des arbres festifs colorés de South Park !"
+  },
+  "postcard_note_tulsa": {
+    "message": "Petit coucou du centre-ville de Tulsa ! Les hautes tours Art déco scintillent en vert et or ce soir, avec un grand sapin de Noël sur la place juste en dessous."
+  },
+  "postcard_note_dallas": {
+    "message": "Salutations de Dallas ! Tout est vraiment grand au Texas—la sphère lumineuse de Reunion Tower et les gratte-ciel illuminés au néon brillaient juste au-dessus des cimes dorées des arbres pendant notre passage !"
+  },
+  "postcard_note_easter_island": {
+    "message": "Tout au bout du Pacifique Sud, à Rapa Nui ! J'ai tiré mon chapeau à cinq anciens moaï sculptés dans la pierre, dressés en silence sur leur plateforme côtière sous les étoiles."
+  },
+  "postcard_note_calgary": {
+    "message": "Nuit d'hiver bien fraîche au-dessus de Calgary ! Nous avons suivi la rivière Bow devant l'arche rouge du pont de la Paix, tandis que le centre-ville illuminait les berges enneigées."
+  },
+  "postcard_note_edmonton": {
+    "message": "Vallée fluviale enneigée ce soir à Edmonton ! Nous avons filé devant les quatre pyramides de verre du Muttart Conservatory, éclairées en or, vert et rouge face aux tours du centre-ville."
+  },
+  "postcard_note_saskatoon": {
+    "message": "Bonjour givré de Saskatoon, la ville des ponts ! Nous avons fait le tour de l'hôtel aux airs de château et à la flèche de cuivre vert sur la rive, avant de franchir les arches du pont Broadway au-dessus de la rivière glacée."
+  },
+  "postcard_note_boise": {
+    "message": "Halte à Boise ce soir ! L'ancienne gare de 1925 est superbe au-dessus de l'étang gelé de Platt Gardens, avec les collines enneigées derrière. Chaque cheminée ici a reçu sa visite !"
+  },
+  "postcard_note_salt_lake_city": {
+    "message": "Neige fraîche partout sur les montagnes de Salt Lake City ! Nous avons survolé les pistes et un télésiège tranquille, et les rennes ont failli troquer leurs sabots contre des skis !"
+  },
+  "postcard_note_san_diego": {
+    "message": "Pas besoin de bottes de neige à San Diego ! J'ai desserré mon écharpe au-dessus du parc Balboa. Toutes les lumières rouges, vertes et or du pavillon botanique se reflétaient dans le bassin aux nénuphars."
+  },
+  "postcard_note_tacoma": {
+    "message": "J'ai dû ralentir le traîneau au-dessus de Tacoma ! Depuis le ciel au-dessus de Foss Waterway, le pont Murray Morgan encadre parfaitement le mont Rainier au loin. Quelle vue !"
+  },
+  "postcard_note_vancouver": {
+    "message": "Joyeuses fêtes depuis le front de mer de Vancouver ! Sur la baie Burrard, nous avons applaudi les cinq voiles lumineuses parées de rouge et de vert festifs sous les sommets enneigés."
+  },
+  "postcard_note_anchorage": {
+    "message": "Feux d'artifice au-dessus du golfe de Cook gelé à Anchorage ! Nous avons évité les gerbes lumineuses du centre-ville et salué la grande étoile qui brille sur les monts enneigés de Chugach !"
+  },
+  "postcard_note_waipahu": {
+    "message": "Aloha de Waipahu ! La douce brise d'Oahu fait un bien fou après l'Alaska. À Hawaii's Plantation Village, les guirlandes de Noël parent le grand pavillon rouge, les vieux cottages et les palmiers."
+  },
+  "postcard_note_maui": {
+    "message": "Spectacle aquatique à Maui ! Des baleines à bosse ont bondi hors de la baie juste sous notre traîneau ! Sur la côte, palmiers illuminés et sapin de Noël se dressaient au pied des monts West Maui. Presque fini !"
+  },
+  "postcard_note_christchurch": {
+    "message": "L'été est arrivé à Christchurch ! Sous le traîneau, un vieux tramway traversait le pont sur la rivière Avon tandis que les saules se balançaient le long des berges."
+  },
+  "postcard_note_queenstown": {
+    "message": "Oh, quelle vue à Queenstown ! Les sommets dentelés des Remarkables se reflétaient sur tout le lac Wakatipu. J'ai failli arrêter le traîneau rien que pour admirer le paysage."
+  },
+  "postcard_note_gizo": {
+    "message": "Paisible escale tropicale à Gizo ! Nous avons survolé les petites maisons sur pilotis du lagon, avec le grand cône volcanique de Kolombangara qui se dressait à l'arrière-plan."
+  },
+  "postcard_note_hagatna": {
+    "message": "\"Håfa Adai !\", comme on dit à Hagåtña. Il fait si chaud ici à Guam que j'ai failli retirer mes moufles. Près des palmiers, nous avons aperçu les anciennes pierres de latte chamorro illuminées pour la nuit."
+  },
+  "postcard_note_cairns": {
+    "message": "\"G'day !\", comme on dit à Cairns sous les tropiques. Même à minuit, la douce brise marine soufflait dans les cocotiers le long de la promenade du bord de mer tandis que les étoiles scintillaient sur la baie paisible. Pas besoin de moufles ici !"
+  },
+  "postcard_note_townsville": {
+    "message": "Douces brises d'été à Townsville ! Nous avons frôlé les grandes pentes roses de Castle Hill au-dessus de The Strand, avec Magnetic Island au large de la baie."
+  },
+  "postcard_note_canberra": {
+    "message": "Canberra brille de mille feux ce soir ! Nous avons filé au ras du lac Burley Griffin tandis que les lumières chaleureuses des berges et la fontaine illuminée miroitaient sur les eaux calmes de l'été !"
+  },
+  "postcard_note_adelaide": {
+    "message": "Quel décor festif à Adélaïde ! Sur Victoria Square, le sapin géant décoré étincelait juste à côté de la tour de l'horloge historique de la poste."
+  },
+  "postcard_note_alice_springs": {
+    "message": "Sous le grand ciel étoilé de l'Outback à Alice Springs ! Nous avons suivi le lit sec et sablonneux de la rivière Todd entre les parois de roche rouge de Heavitree Gap. Pas un nuage à l'horizon !"
+  },
+  "postcard_note_naha": {
+    "message": "\"めんそーれ !\", comme on dit à Naha, à Okinawa. Perché sur ses remparts de pierre incurvés, le château rouge de Shuri surplombait les palmiers tropicaux et les eaux limpides de l'île. Il fait nettement plus doux qu'au pôle Nord !"
+  },
+  "postcard_note_fukuoka": {
+    "message": "Quelle nuit animée à Fukuoka ! Les néons éclatants illuminaient les immeubles de Nakasu juste derrière les rangées d'échoppes de nouilles yatai au bord de la rivière Naka. Ça sentait divinement bon jusque là-haut !"
+  },
+  "postcard_note_kyoto": {
+    "message": "Quelle vision paisible à Kyoto sous la neige ! Des lanternes chaleureuses et la neige fraîche habillaient les toits de bois tranquilles et les jardins aux bassins illuminés : j'ai presque eu envie de m'arrêter pour un thé chaud !"
+  },
+  "postcard_note_sendai": {
+    "message": "Nuit étincelante au-dessus de Sendai, la ville des arbres ! Les centaines de zelkovas illuminés le long de l'avenue enneigée Jozenji-dori illuminaient tout le ciel d'hiver juste sous notre traîneau !"
+  },
+  "postcard_note_hakodate": {
+    "message": "Attends de voir Hakodate d'ici ! Sous notre traîneau, le fort enneigé de Goryokaku brille telle une immense étoile dorée au pied du mont Hakodate. L'étape la plus facile à repérer sur ma carte !"
+  },
+  "postcard_note_beijing": {
+    "message": "\"Ni hao !\", comme on dit à Pékin. Nous avons tourné autour du toit bleu circulaire du temple du Ciel, perché sur ses terrasses de marbre blanc enneigées. Quel spectacle grandiose dans la nuit d'hiver !"
+  },
+  "postcard_note_jakarta": {
+    "message": "Soirée animée à Jakarta ! Au-dessus des fontaines lumineuses de la place Merdeka, tous les gratte-ciel scintillaient chaleureusement dans l'air de la nuit tropicale. Heureusement que les rennes adorent la brise !"
+  },
+  "postcard_note_pelambang": {
+    "message": "Meilleurs vœux au fil du large fleuve Musi à Palembang ! Des lanternes étincelantes éclairaient les barques traditionnelles en bois et les vieux remparts blancs du fort au bord de l'eau. Les rennes n'arrêtaient pas d'observer les ondulations de l'eau !"
+  },
+  "postcard_note_bangkok": {
+    "message": "\"Sawasdee !\", comme on dit à Bangkok. Nous avons filé au-dessus du fleuve Chao Phraya illuminé, juste devant le vieux fort blanc de Phra Sumen, tandis que des bateaux parés de lanternes glissaient en contrebas !"
+  },
+  "postcard_note_hanoi": {
+    "message": "Des lanternes partout au cœur de Hanoï ! Nous avons survolé le pont The Huc en bois rouge sur le lac Hoan Kiem avant de filer au-dessus des maisons-boutiques jaunes et des toits de tuiles du vieux quartier."
+  },
+  "postcard_note_urumqi": {
+    "message": "Nuit d'hiver vivifiante à Ürümqi ! Depuis l'éperon enneigé de la colline Rouge, la vieille pagode en brique brillait d'une douce lueur au-dessus des lumières étincelantes de la ville, avec les sommets blancs des monts Tianshan derrière nous !"
+  },
+  "postcard_note_dhaka": {
+    "message": "\"Nomoshkar et salam !\", comme on dit à Dacca. Nous avons salué un bateau à aubes illuminé sur la rivière Buriganga, juste devant le dôme rose d'Ahsan Manzil."
+  },
+  "postcard_note_maldives": {
+    "message": "Douces brises marines aux Maldives ! Nous avons glissé au-dessus des villas sur pilotis au toit de chaume le long d'une jetée en bois pendant qu'un dhoni voguait plus bas. On oublierait presque qu'on est en décembre !"
+  },
+  "postcard_note_new_delhi": {
+    "message": "Belle soirée depuis New Delhi ! Nous avons suivi tout droit l'avenue arborée de Kartavya Path, de l'arche de pierre de la Porte de l'Inde jusqu'au grand dôme de Rashtrapati Bhavan."
+  },
+  "postcard_note_baku": {
+    "message": "Nuit venteuse au bord de la mer Caspienne à Bakou ! Nous avons filé le long du boulevard illuminé de lanternes, devant la vieille tour de la Vierge en pierre et les tours de la Flamme rougeoyantes au-dessus de la baie. Tiens bien ton chapeau !"
+  },
+  "postcard_note_yerevan": {
+    "message": "\"Barev !\", comme on dit à Erevan. De chaleureuses lumières festives éclairaient les célèbres terrasses et arches en pierre rose de la ville, sous le regard du mont Ararat enneigé dans la nuit fraîche !"
+  },
+  "postcard_note_kuwait_city": {
+    "message": "\"Marhaba !\", comme on dit à Koweït. Nous avons frôlé les sphères aux carreaux bleus chatoyants des tours de Koweït et salué un boutre traditionnel en bois qui glissait le long du front de mer bordé de palmiers !"
+  },
+  "postcard_note_doha": {
+    "message": "Douce brise nocturne au-dessus de Doha ! Des boutres traditionnels en bois glissaient devant les murs de calcaire en gradins du musée du front de mer tandis que les tours lumineuses de West Bay éclairaient la baie. Pas un flocon en vue !"
+  },
+  "postcard_note_zanzibar": {
+    "message": "\"Jambo !\", comme on dit à Zanzibar. Nous avons survolé les voiles des boutres en bois juste devant les larges vérandas de la Maison des Merveilles et le vieux fort en pierre de corail de Stone Town."
+  },
+  "postcard_note_bucharest": {
+    "message": "Quelle belle nuit d'hiver à Bucarest ! Nous avons fait le tour du dôme et des hautes colonnes de l'Athénée roumain dans son jardin enneigé avant de filer le long de Calea Victoriei."
+  },
+  "postcard_note_sofia": {
+    "message": "Bonjour enneigé de Sofia ! Avec le grand mont Vitocha qui domine la ville, nous sommes passés juste devant le théâtre national Ivan Vazov et la fontaine du jardin de la Ville."
+  },
+  "postcard_note_myra": {
+    "message": "Une escale toute particulière pour moi à Demre, l'antique Myre ! C'est ici que saint Nicolas a fait naître la légende des cadeaux secrets. J'ai tiré mon bonnet devant le vieux théâtre de pierre et les tombes rupestres !"
+  },
+  "postcard_note_victoria_falls": {
+    "message": "Nous avons entendu le grondement des chutes Victoria depuis les nuages ! Un arc-en-ciel lunaire lumineux se dessinait dans la brume de Mosi-oa-Tunya juste à côté du pont illuminé des chutes Victoria."
+  },
+  "postcard_note_luanda": {
+    "message": "Doux air marin à Luanda ! Au-dessus des murs blancs de la forteresse de São Miguel, nous avons observé l'avenue Marginal bordée de palmiers épouser toute la baie de Luanda."
+  },
+  "postcard_note_tunis": {
+    "message": "\"Asslema !\", comme on dit à Tunis. Sur les hauteurs de Sidi Bou Saïd, les maisons d'un blanc éclatant aux balcons bleu vif surplombaient le golfe de Tunis. J'adore ces portes bleues !"
+  },
+  "postcard_note_gozo": {
+    "message": "\"Merħba !\", comme on dit à Gozo. Nous avons survolé les remparts dorés couleur miel de la Citadelle perchée sur sa colline et admiré les champs en terrasses descendant vers la Méditerranée."
+  },
+  "postcard_note_encamp": {
+    "message": "Tout là-haut dans les Pyrénées enneigées, à Encamp ! Les rennes ont adoré cet air vif de montagne en passant près des chalets de pierre et d'ardoise et d'un vieux pont en arche sur la rivière."
+  },
+  "postcard_note_barcelona": {
+    "message": "\"Bones Festes !\", comme on dit à Barcelone. Depuis la terrasse en mosaïque colorée du parc Güell, nous avons aperçu les hautes flèches dorées de la Sagrada Família qui brillaient en direction de la mer. Quelle vue !"
+  },
+  "postcard_note_seville": {
+    "message": "\"Buenas noches !\", comme on dit dans la douce Séville. Nous avons survolé les grandes arcades de brique et les passerelles en céramique de la Plaza de España. Pas un flocon de neige par ici !"
+  },
+  "postcard_note_kiffa": {
+    "message": "Sous une voûte d'étoiles du Sahara à Kiffa ! Nous avons survolé des cours en grès peint et des palmiers dattiers serrés autour d'un bassin d'oasis paisible au pied des dunes."
+  },
+  "postcard_note_divo": {
+    "message": "Un doux parfum de cacao dans la brise chaude au-dessus de Divo ! Nous avons survolé des vérandas couleur terre cuite, des cacaoyers et de grands palmiers parés de guirlandes festives sur les collines."
+  },
+  "postcard_note_gbarnga": {
+    "message": "Au-dessus des monts verdoyants de Bong jusqu'à Gbarnga ! Nous avons repéré une case à palabres ronde au toit de chaume, de chaleureuses vérandas en brique et un pont en arche sur la rivière Jor."
+  },
+  "postcard_note_bo": {
+    "message": "Douce soirée tropicale à Bo, en Sierra Leone ! La tour de l'horloge pastel et les vérandas illuminées des boutiques le long du boulevard bordé de palmiers nous ont réservé un accueil joyeux."
+  },
+  "postcard_note_labe": {
+    "message": "Sur les hauts plateaux du Fouta-Djalon, à Labé en Guinée ! Nous sommes descendus près des cases rondes au toit de chaume éclairées par des lanternes, au pied des falaises de grès et d'une cascade impétueuse."
+  },
+  "postcard_note_santa_cruz_de_tenerife": {
+    "message": "\"Buenas noches !\", comme on dit à Santa Cruz de Tenerife. Nous avons frôlé la grande salle de concert blanche en forme de vague et le vieux fort en pierre volcanique, avec d'imposantes montagnes derrière les palmiers !"
+  },
+  "postcard_note_toulouse": {
+    "message": "Bonsoir de Toulouse, la Ville rose ! Les façades chaleureuses en brique rosée et les vieilles arches de pierre du Pont-Neuf ont illuminé les rives de la Garonne pour nous."
+  },
+  "postcard_note_douglas": {
+    "message": "Embruns salés au-dessus de la baie de Douglas, sur l'île de Man ! Nous avons filé devant la vieille tour du Refuge en pierre sur Conister Rock vers la promenade lumineuse et colorée du bord de mer."
+  },
+  "postcard_note_akureyri": {
+    "message": "Gleðileg jól depuis Akureyri enneigée ! Des aurores boréales vertes dansaient au-dessus du fjord pendant que les célèbres feux rouges en forme de cœur nous invitaient à ralentir pour admirer la vue !"
+  },
+  "postcard_note_georgetown": {
+    "message": "Ohé sur la côte de Georgetown ! Le phare rayé rouge et blanc et les vérandas aux volets blancs le long de la digue atlantique nous ont aidés à trouver notre chemin."
+  },
+  "postcard_note_kingstown": {
+    "message": "Virage devant les arches de pierre de Kingstown ! Nous avons salué le vieux fort Charlotte tandis que les voiliers reposaient paisiblement dans la baie calme de Saint-Vincent."
+  },
+  "postcard_note_nuuk": {
+    "message": "Retour dans la vraie neige arctique au-dessus de Nuuk ! Des aurores boréales vertes dansaient dans le ciel tandis que nous survolions les maisons colorées du port colonial, les icebergs à la dérive et le Sermitsiaq enneigé."
+  },
+  "postcard_note_grand_falls-windsor": {
+    "message": "Accueil givré à Terre-Neuve, à Grand Falls-Windsor ! Nous avons filé au-dessus des bois d'épicéas enneigés et du pont illuminé surplombant les cascades glacées et impétueuses de la rivière des Exploits."
+  },
+  "postcard_note_labrador_city": {
+    "message": "Couvre-toi bien au-dessus de Labrador City ! Nous avons suivi les pistes de ski éclairées aux lanternes près du lac Little Wabush gelé, sous des aurores boréales vertes et des épicéas chargés de neige."
+  },
+  "postcard_note_caracas": {
+    "message": "¡Feliz Navidad depuis Caracas ! Au pied du Cerro El Ávila, la promenade illuminée de la Plaza Altamira est prête pour le patin à roulettes de Noël—les rennes ont failli essayer les patins posés près des bancs !"
+  },
+  "postcard_note_guayaquil": {
+    "message": "Chaleureuse ambiance festive à Guayaquil ! Le long du Malecón animé au bord du fleuve, la grande roue géante illuminée étincelait juste à côté des maisons colorées escaladant le Cerro Santa Ana !"
+  },
+  "postcard_note_santo_domingo": {
+    "message": "Survol de la Zona Colonial à Saint-Domingue ! Nous avons longé les vieilles arches en calcaire de l'Alcázar de Colón au-dessus de la place aux palmiers et du pont illuminé sur le fleuve Ozama."
+  },
+  "postcard_note_manchester": {
+    "message": "Bonjour enneigé de Manchester, dans le New Hampshire ! Notre traîneau a glissé le long de la rivière Merrimack glacée, devant les façades en brique rouge illuminées d'Amoskeag Millyard, les arbres scintillants et les tours aux toits verts du centre-ville."
+  },
+  "postcard_note_sandusky": {
+    "message": "Quel accueil hivernal festif à Sandusky, dans l'Ohio ! Un gigantesque sapin étincelant et de chaleureux chalets de marché aux toits rouges illuminaient la place enneigée du centre-ville, juste à côté de la jetée du lac Érié !"
+  },
+  "postcard_note_san_jose": {
+    "message": "\"Pura vida !\", comme on dit à San José, au Costa Rica. De douces lumières éclairaient le damier de dalles et la fontaine en pierre de la Plaza de la Cultura devant le théâtre national illuminé."
+  },
+  "postcard_note_fernandina": {
+    "message": "Paisible escale insulaire à Fernandina, aux Galápagos ! Tortues géantes et iguanes marins se reposaient sur les roches de lave au pied du volcan La Cumbre. J'ai fait tinter les grelots du traîneau tout en douceur !"
+  },
+  "postcard_note_fayetteville": {
+    "message": "Nous avons repéré Fayetteville à des kilomètres ! Les illuminations des Ozarks recouvrent toute la place centrale. C'est si lumineux en bas que j'ai à peine eu besoin de regarder ma carte !"
+  },
+  "postcard_note_cedar_rapids": {
+    "message": "Une île en plein cœur de Cedar Rapids ! Nous avons franchi les deux ponts sur la rivière glacée pour rejoindre Mays Island. Les grelots du traîneau tintaient joliment dans l'air froid."
+  },
+  "postcard_note_fargo": {
+    "message": "Brrr, ça gèle à Fargo ce soir ! Nous avons plané juste au-dessus de la tourelle rouge d'Old Main et de tous les conifères enneigés en contrebas. Heureusement que les rennes adorent le froid !"
+  },
+  "postcard_note_sioux_falls": {
+    "message": "Brrr, les embruns de Falls Park à Sioux Falls ont failli me geler la moustache ! Les cascades glacées s'illuminent de vert et d'or près du vieux moulin en pierre. Heureusement qu'on vole !"
+  },
+  "postcard_note_laramie": {
+    "message": "Bien haut dans la nuit fraîche du Wyoming, au-dessus de Laramie ! Des guirlandes festives scintillaient le long de la gare historique en brique et du vieux train des neiges, tandis que les rochers de granit saupoudrés de neige de Vedauwoo se dressaient dans les plaines."
+  },
+  "postcard_note_echo_bay": {
+    "message": "Tout au nord, à Echo Bay sur le Grand lac de l'Ours ! Falaises enneigées escarpées, îles couvertes d'épicéas et vaste étendue de glace bleue défilaient sous le traîneau tandis que les aurores boréales dansaient dans le ciel."
+  },
+  "postcard_note_forty_mile": {
+    "message": "Nuit paisible au Yukon, au-dessus du site historique de Forty Mile ! Nous avons doucement longé les cabanes en rondins enneigées du Klondike, là où la rivière Fortymile et le fleuve Yukon gelés se rejoignent sous les étoiles."
+  },
+  "postcard_note_missoula": {
+    "message": "Holà, les rennes ont failli arrêter le traîneau à Missoula ! Ils ont repéré le manège illuminé au bord de la rivière Clark Fork et voulaient faire un tour. Je leur ai promis des carottes en plus à la place."
+  },
+  "postcard_note_elko": {
+    "message": "\"Howdy !\", comme on dit à Elko, dans le Nevada. Ici, au pied des monts Ruby enneigés, le ciel déborde d'étoiles. Le grand palais de justice en pierre et le sapin illuminé brillaient dans la nuit d'hiver !"
+  },
+  "postcard_note_eugene": {
+    "message": "Pile à l'heure au-dessus d'Eugene, dans l'Oregon ! La vieille gare en brique rouge brillait le long des rails luisants de pluie, avec des couronnes aux portes et un sapin scintillant sur la place."
+  },
+  "postcard_note_prince_george": {
+    "message": "Là où la Nechako rejoint le fleuve Fraser à Prince George ! Nous avons franchi le pont ferroviaire illuminé de Fort George au-dessus des épicéas enneigés, sous des aurores boréales vertes."
+  },
+  "postcard_note_sitka": {
+    "message": "En remontant la côte vers Sitka, en Alaska ! J'ai salué les bateaux de pêche illuminés serrés dans le port, tandis que les sommets enneigés des Three Sisters veillaient derrière les grands épicéas de Sitka."
+  },
+  "postcard_note_mcgrath": {
+    "message": "Je me suis fait un ami à McGrath, en Alaska ! Un petit avion de brousse rouge monté sur skis était garé près d'un chalet en rondins sur la rivière Kuskokwim gelée. Ça fait plaisir de croiser un autre pilote d'hiver !"
+  },
+  "postcard_note_nome_alaska": {
+    "message": "En avant, les gars, en avant ! Nous venons de survoler la célèbre arche d'arrivée en bois d'épicéa à Nome, en Alaska, tandis que des aurores boréales vertes dansaient dans le ciel et que la banquise dérivait sur l'eau."
+  },
+  "postcard_note_molokai": {
+    "message": "Aloha de Molokaʻi ! Nous avons salué de la main le grand phare blanc de la péninsule de Kalaupapa pendant que nous planions devant les falaises côtières verdoyantes."
+  },
+  "postcard_note_hilo": {
+    "message": "Aloha de Hilo, notre toute dernière étape ! Même le Mauna Kea a de la neige au sommet ce soir, juste derrière le pont rouge et les palmiers. Fais chauffer la bouilloire, ma chérie, je rentre à la maison !"
+  }
+}

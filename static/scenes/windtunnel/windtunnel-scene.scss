@@ -67,17 +67,17 @@ body {
 
       background: url('img/machine-base.png') no-repeat;
 
-      .rudolf-wrap {
+      .reindeer-wrap {
         position: absolute;
         z-index: 11;
 
         animation: 1.5s #{$name}-hover infinite alternate ease-in-out;
 
-        .rudolf {
+        .reindeer {
 
           cursor: pointer;
 
-          .rudolf-light {
+          .reindeer-light {
             position: absolute;
 
             width: 30px;
@@ -86,7 +86,7 @@ body {
             opacity: 0;
             transition: opacity 0.5s $easeInQuad;
 
-            background: url('img/rudolf-nose-light.png') no-repeat;
+            background: url('img/reindeer-nose-light.png') no-repeat;
 
             &.litup {
               opacity: 0.6;
@@ -101,15 +101,15 @@ body {
           width: 112px + 50px;
           height: 144px + 60px;
 
-          background: right bottom url('img/rudolf-shadow.png') no-repeat;
+          background: right bottom url('img/reindeer-shadow.png') no-repeat;
 
-          .rudolf {
+          .reindeer {
             width: 112px;
             height: 144px;
 
-            background: 0 0 url('img/rudolf.png') no-repeat;
+            background: 0 0 url('img/reindeer.png') no-repeat;
 
-            .rudolf-light {
+            .reindeer-light {
               top: 33px;
               right: 38px;
             }
@@ -123,9 +123,9 @@ body {
           width: 124px + 50px;
           height: 126px + 78px;
 
-          background: right bottom url('img/rudolf-serious-shadow.png') no-repeat;
+          background: right bottom url('img/reindeer-serious-shadow.png') no-repeat;
 
-          .rudolf {
+          .reindeer {
             position: absolute;
 
             top: 19px;
@@ -133,9 +133,9 @@ body {
             width: 124px;
             height: 126px;
 
-            background: 0 0 url('img/rudolf-serious.png') no-repeat;
+            background: 0 0 url('img/reindeer-serious.png') no-repeat;
 
-            .rudolf-light {
+            .reindeer-light {
               top: 24px;
               right: -13px;
             }

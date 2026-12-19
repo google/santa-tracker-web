@@ -354,7 +354,8 @@ async function release() {
       fallbackEntrypoints['static/fallback.js'] = undefined;
     }
 
-    // This isn't guarded by a transpile check, because we want always want to transpile it anyway.
+    // Keep loader.js bundled as a standalone script (no shared static/ chunks), even when
+    // --transpile=false; it is no longer Babel-transpiled for IE11 below.
     fallbackEntrypoints['prod/loader.js'] = undefined;
   }
 
@@ -407,7 +408,11 @@ async function release() {
     const presets = [];
     const plugins = [magic.plugin];
 
-    const transpile = (bundle.facadeModuleId in fallbackEntrypoints);
+    // Skip IE11 Babel transpilation for prod/loader.js: firebase 11 ships ES2017 async/await, and
+    // stripping regenerator-runtime into support.js crashes loader.js before support.js loads (or
+    // unconditionally in modern browsers that never load support.js).
+    const isLoader = (bundle.facadeModuleId === 'prod/loader.js');
+    const transpile = (bundle.facadeModuleId in fallbackEntrypoints) && !isLoader;
     if (transpile) {
       log(`Early transpiling ${chalk.yellow(bundle.fileName)}...`);
       presets.push(
@@ -535,7 +540,7 @@ async function release() {
       b.visit(fileName, buildAstVisitor(lang));
 
       let {code} = generator.default(b.ast, {comments: false});
-      if (b.transpile) {
+      if (b.transpile || fileName === 'prod/loader.js') {
         code = `;(function(){${code}\n/**/})();`;  // gross
       }
       code = await optionalMinify(code);
