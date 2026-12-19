@@ -28,8 +28,6 @@ goog.require('app.Constants');
 app.Reindeer = function(context) {
   this.context_ = $(context);
 
-  this.light_ = this.context_.find('.reindeer-light');
-  this.reindeer_ = this.context_.find('.reindeer');
   this.parachuteContainer_ = this.context_.find('.parachute-wrap');
   this.parachuteElem_ = this.parachuteContainer_.find('.parachute');
   this.parachuteShadowElem_ = this.parachuteContainer_.find('.parachute-shadow');
@@ -41,15 +39,12 @@ app.Reindeer = function(context) {
   this.parachuteAnimation_ = new SequenceEffect([]);
   this.parachuteShadowAnimation_ = new SequenceEffect([]);
   this.animationPlayer_ = document.timeline.play(this.parachuteAnimation_);
-
-  this.onReindeerClicked_ = this.onReindeerClicked_.bind(this);
 };
 
 /**
  * Initializes Reindeer.
  */
 app.Reindeer.prototype.init = function() {
-  this.addEventListeners_();
   this.updateAnimations_();
 };
 
@@ -57,7 +52,6 @@ app.Reindeer.prototype.init = function() {
  * Removes event listeners and other cleanup.
  */
 app.Reindeer.prototype.destroy = function() {
-  this.removeEventListeners_();
   this.stopAnimations_();
 };
 
@@ -77,33 +71,6 @@ app.Reindeer.prototype.onFanStateChanged = function(state) {
   }
 
   this.updateAnimations_();
-};
-
-/**
- * Binds event listeners to some elements.
- *
- * @private
- */
-app.Reindeer.prototype.addEventListeners_ = function() {
-  this.reindeer_.on('click', this.onReindeerClicked_);
-};
-
-/**
- * Un-binds event listeners.
- *
- * @private
- */
-app.Reindeer.prototype.removeEventListeners_ = function() {
-  this.reindeer_.off('click', this.onReindeerClicked_);
-};
-
-/**
- * Toggles Reindeer's nose.
- *
- * @private
- */
-app.Reindeer.prototype.onReindeerClicked_ = function() {
-  this.light_.toggleClass('litup');
 };
 
 /**

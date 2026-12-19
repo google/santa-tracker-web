@@ -73,27 +73,6 @@ body {
 
         animation: 1.5s #{$name}-hover infinite alternate ease-in-out;
 
-        .reindeer {
-
-          cursor: pointer;
-
-          .reindeer-light {
-            position: absolute;
-
-            width: 30px;
-            height: 30px;
-
-            opacity: 0;
-            transition: opacity 0.5s $easeInQuad;
-
-            background: url('img/reindeer-nose-light.png') no-repeat;
-
-            &.litup {
-              opacity: 0.6;
-            }
-          }
-        }
-
         &--normal {
           top: 110px;
           left: 460px;
@@ -108,11 +87,6 @@ body {
             height: 144px;
 
             background: 0 0 url('img/reindeer.png') no-repeat;
-
-            .reindeer-light {
-              top: 33px;
-              right: 38px;
-            }
           }
         }
 
@@ -134,11 +108,6 @@ body {
             height: 126px;
 
             background: 0 0 url('img/reindeer-serious.png') no-repeat;
-
-            .reindeer-light {
-              top: 24px;
-              right: -13px;
-            }
           }
         }
 
