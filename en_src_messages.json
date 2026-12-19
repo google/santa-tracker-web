@@ -4847,12 +4847,12 @@
     "message": "Next stop"
   },
   "tracker_santa_is_at": {
-    "description": "Describes Santa's current location when he is at a stop. {{location}} is the city and region name.",
-    "message": "Santa Claus is at {{location}}"
+    "description": "Screen reader label for the Santa map marker button when Santa is stopped at a location.",
+    "raw": "Santa Claus is at <ph name=\"LOCATION\"><ex>Paris, France</ex>{{location}}</ph>"
   },
   "tracker_santa_is_heading_to": {
-    "description": "Describes Santa's destination when he is traveling. {{location}} is the city and region name.",
-    "message": "Santa Claus is heading to {{location}}"
+    "description": "Screen reader label for the Santa map marker button when Santa is flying toward a location.",
+    "raw": "Santa Claus is heading to <ph name=\"LOCATION\"><ex>Paris, France</ex>{{location}}</ph>"
   },
   "tracker_santa_update": {
     "message": "SANTA UPDATE"
