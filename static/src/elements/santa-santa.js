@@ -57,6 +57,7 @@ class SantaSantaElement extends LitElement {
   static get properties() {
     return {
       heading: {type: Number},
+      label: {type: String},
       stop: {type: Boolean},
     };
   }
@@ -66,7 +67,7 @@ class SantaSantaElement extends LitElement {
     const mode = Math.floor(Math.abs(this.heading) % 2);  // could be decimal
     return html`
 <div id="outer">
-  <button>${_msg`santasearch_character_santa`}</button>
+  <button>${this.label || _msg`santasearch_character_santa`}</button>
   <div class="presents mode${mode}" ?hidden=${!this.stop}></div>
   <div class="sleigh" data-dir=${dir} ?hidden=${this.stop}>
     <div class="back"></div>

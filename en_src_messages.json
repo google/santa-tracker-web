@@ -4846,6 +4846,14 @@
     "description": "Heading above the next stop for Santa",
     "message": "Next stop"
   },
+  "tracker_santa_is_at": {
+    "description": "Screen reader label for the Santa map marker button when Santa is stopped at a location.",
+    "raw": "Santa Claus is at <ph name=\"LOCATION\"><ex>Paris, France</ex>{{location}}</ph>"
+  },
+  "tracker_santa_is_heading_to": {
+    "description": "Screen reader label for the Santa map marker button when Santa is flying toward a location.",
+    "raw": "Santa Claus is heading to <ph name=\"LOCATION\"><ex>Paris, France</ex>{{location}}</ph>"
+  },
   "tracker_santa_update": {
     "message": "SANTA UPDATE"
   },
