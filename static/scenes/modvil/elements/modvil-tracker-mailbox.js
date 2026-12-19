@@ -42,7 +42,7 @@ export class ModvilTrackerMailbox extends LitElement {
       open: {type: Boolean, reflect: true},
       fullscreen: {type: Boolean, reflect: true},
       originProvider: {type: Object},
-      _selectedIndex: {type: Number},
+      _selectedStopId: {type: String},
       _flyInPostcard: {type: Object},
       _receiving: {type: Boolean},
       _flipped: {type: Boolean},
@@ -59,7 +59,7 @@ export class ModvilTrackerMailbox extends LitElement {
     this.open = false;
     this.fullscreen = false;
     this.originProvider = null;
-    this._selectedIndex = 0;
+    this._selectedStopId = null;
     this._flyInPostcard = null;
     this._receiving = false;
     this._arrivalDelayTimer = 0;
@@ -118,6 +118,15 @@ export class ModvilTrackerMailbox extends LitElement {
         }
       }
       this._lastSeenStopId = latestStopId;
+    }
+
+    // If the user opened an empty mailbox and the first postcard just arrived, pin it so
+    // subsequent arrivals don't shift selection away from it.
+    if (this.open && !this._fallbackNote && !this._selectedStopId) {
+      const first = this.collectedPostcards[0];
+      if (first) {
+        this._selectedStopId = first.id;
+      }
     }
 
     // Cancel any pending arrival delay or tuck the showcase into the mailbox once Santa takes off.
@@ -382,18 +391,33 @@ export class ModvilTrackerMailbox extends LitElement {
     }
   }
 
+  _getSelectedIndex(cards) {
+    if (!cards.length) {
+      return 0;
+    }
+    if (this._selectedStopId) {
+      const idx = cards.findIndex((card) => card.id === this._selectedStopId);
+      if (idx !== -1) {
+        return idx;
+      }
+    }
+    return 0;
+  }
+
   _toggleOpen() {
     this.open = !this.open;
     this._fallbackNote = null;
     this._fallbackDestIndex = -1;
     if (this.open) {
       this._clearFlyIn();
-      this._selectedIndex = 0;
+      const first = this.collectedPostcards[0] || null;
+      this._selectedStopId = first ? first.id : null;
       this._flipped = false;
-      this._announceCard(this.collectedPostcards[0] || null);
+      this._announceCard(first);
       window.addEventListener('keydown', this._onKeyDown);
       this._focusDialog();
     } else {
+      this._selectedStopId = null;
       window.removeEventListener('keydown', this._onKeyDown);
       this._restoreFocus();
     }
@@ -415,7 +439,7 @@ export class ModvilTrackerMailbox extends LitElement {
       this._clearFlyIn();
       this._fallbackNote = null;
       this._fallbackDestIndex = -1;
-      this._selectedIndex = idx;
+      this._selectedStopId = cards[idx].id;
       this._flipped = false;
       this._announceCard(cards[idx]);
       if (!this.open) {
@@ -518,7 +542,7 @@ export class ModvilTrackerMailbox extends LitElement {
       }
       this._fallbackNote = null;
       this._fallbackDestIndex = -1;
-      this._selectedIndex = targetIdx;
+      this._selectedStopId = cards[targetIdx].id;
       this._flipped = false;
       this._announceCard(cards[targetIdx]);
       if (count === 1) {
@@ -529,9 +553,10 @@ export class ModvilTrackerMailbox extends LitElement {
     if (count < 2) {
       return;
     }
-    this._selectedIndex = (this._selectedIndex + delta + count) % count;
+    const nextIndex = (this._getSelectedIndex(cards) + delta + count) % count;
+    this._selectedStopId = cards[nextIndex].id;
     this._flipped = false;
-    this._announceCard(cards[this._selectedIndex]);
+    this._announceCard(cards[nextIndex]);
   }
 
   _toggleFlip() {
@@ -540,7 +565,7 @@ export class ModvilTrackerMailbox extends LitElement {
     }
     this._flipped = !this._flipped;
     const cards = this.collectedPostcards;
-    const activeCard = cards[Math.min(this._selectedIndex, cards.length - 1)];
+    const activeCard = cards[this._getSelectedIndex(cards)];
     this._announceCard(activeCard, this._flipped);
   }
 
@@ -551,7 +576,7 @@ export class ModvilTrackerMailbox extends LitElement {
     if (this._flipped !== ev.detail.flipped) {
       this._flipped = ev.detail.flipped;
       const cards = this.collectedPostcards;
-      const activeCard = cards[Math.min(this._selectedIndex, cards.length - 1)];
+      const activeCard = cards[this._getSelectedIndex(cards)];
       this._announceCard(activeCard, this._flipped);
     }
   }
@@ -588,7 +613,7 @@ export class ModvilTrackerMailbox extends LitElement {
 
   _renderCarousel(cards) {
     const isNoteOnly = Boolean(this._fallbackNote);
-    const index = Math.min(this._selectedIndex, Math.max(0, cards.length - 1));
+    const index = this._getSelectedIndex(cards);
     const activeCard = isNoteOnly ? this._fallbackNote : cards[index];
     const showNav = isNoteOnly ? cards.length > 0 : cards.length > 1;
     const flipLabel = this._flipped

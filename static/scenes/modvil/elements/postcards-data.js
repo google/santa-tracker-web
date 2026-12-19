@@ -243,6 +243,13 @@ export const POSTCARDS_BY_STOP_ID = {
     postmarkDay: 24,
     getMessage: () => _msg`postcard_note_townsville`,
   },
+  mackay: {
+    id: 'mackay',
+    frontUrl: _static`img/postcards/mackay.webp`,
+    frontSmallUrl: _static`img/postcards/mackay_1200.webp`,
+    postmarkDay: 24,
+    getMessage: () => _msg`postcard_note_mackay`,
+  },
   brisbane: {
     id: 'brisbane',
     frontUrl: _static`img/postcards/brisbane.webp`,
