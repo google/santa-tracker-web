@@ -36,6 +36,7 @@ var defaults = {
   refreshEvery: 60,  // this is low, _because_ we're offline
   useGeoIP: true,
   showTracker: false,
+  showPostcards: true,
   routeJitter: 10,
 };
 

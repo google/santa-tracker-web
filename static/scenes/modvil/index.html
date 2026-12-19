@@ -188,6 +188,7 @@ api.addEventListener('data', (ev) => {
     trackerElement.remove();
   }
   trackerElement.routeJitter = trackerFlags.routeJitter;
+  trackerElement.showPostcards = trackerFlags.showPostcards !== false;
   trackerElement.trackerOffset = trackerOffset || 0;
   if (typeof payload.fullscreen === 'boolean') {
     hostFullscreen = payload.fullscreen;

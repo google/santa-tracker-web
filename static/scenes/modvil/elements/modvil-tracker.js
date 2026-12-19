@@ -65,6 +65,7 @@ class ModvilTrackerElement extends LitElement {
       fullscreen: {type: Boolean, reflect: true},
       trackerOffset: {type: Number, attribute: 'tracker-offset'},
       routeJitter: {type: Number},
+      showPostcards: {type: Boolean},
       // nb. _details isn't here as it changes only based on now/destinations
     };
   }
@@ -74,6 +75,7 @@ class ModvilTrackerElement extends LitElement {
 
     this.trackerOffset = 0;
     this.routeJitter = 0;  // in seconds
+    this.showPostcards = true;
 
     this._map = null;
     this._dataManager = null;
@@ -93,7 +95,6 @@ class ModvilTrackerElement extends LitElement {
     this._santaNode = document.createElement('santa-santa');
     this._infoNode = document.createElement('div');  // until replaced later
     this._photosNode = document.createElement('div');  // until replaced later
-    this._mailboxNode = null;
 
     this._preparePromise = this.prepareMaps().then(() => {
       this._ready = true;
@@ -359,7 +360,7 @@ class ModvilTrackerElement extends LitElement {
 
   _onMarkerClick(id) {
     gtag('event', 'tracker', {action: 'click', label: 'marker'});
-    if (this._mailboxNode && !this._countdownShown) {
+    if (this.showPostcards && this._mailboxNode && !this._countdownShown) {
       this._mailboxNode.openForStop(id);
     }
     if (this._width <= 600) {
@@ -378,6 +379,10 @@ class ModvilTrackerElement extends LitElement {
     this._focusOnSanta = false;
     this._temporaryDestination = cand;
     this._setLocation(this._temporaryDestination.location, 2);
+  }
+
+  get _mailboxNode() {
+    return this.renderRoot ? this.renderRoot.querySelector('modvil-tracker-mailbox') : null;
   }
 
   get _countdownShown() {
@@ -485,7 +490,7 @@ class ModvilTrackerElement extends LitElement {
     </div>
   </div>
   <div class="buttons ${countdownShown ? 'countdown-shown' : ''}">
-    <modvil-tracker-mailbox ?hidden=${countdownShown} .destinations=${this.destinations} .stops=${this._stops} .atStop=${!countdownShown && Boolean(this._details && this._details.stop && !this._details.home)} .fullscreen=${this.fullscreen} .originProvider=${this._getSantaScreenPoint}></modvil-tracker-mailbox>
+    ${this.showPostcards ? html`<modvil-tracker-mailbox ?hidden=${countdownShown} .destinations=${this.destinations} .stops=${this._stops} .atStop=${!countdownShown && Boolean(this._details && this._details.stop && !this._details.home)} .fullscreen=${this.fullscreen} .originProvider=${this._getSantaScreenPoint}></modvil-tracker-mailbox>` : ''}
     <santa-button
       class="fullscreen-btn"
       color="green"
@@ -510,7 +515,6 @@ class ModvilTrackerElement extends LitElement {
   firstUpdated() {
     this._infoNode = this.renderRoot.querySelector('.info') || this._infoOffsetNode;
     this._photosNode = this.renderRoot.querySelector('modvil-tracker-photos') || this._photosNode;
-    this._mailboxNode = this.renderRoot.querySelector('modvil-tracker-mailbox');
   }
 
   updated(changedProperties) {

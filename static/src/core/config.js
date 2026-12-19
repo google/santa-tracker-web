@@ -249,6 +249,7 @@ export function trackerFlags() {
   return {
     routeUrl: remoteConfig.getString('routeUrl'),
     showTracker: remoteConfig.getBoolean('showTracker'),
+    showPostcards: remoteConfig.getBoolean('showPostcards'),
     useGeoIP: remoteConfig.getBoolean('useGeoIP'),
     routeJitter: remoteConfig.getNumber('routeJitter'),
   };
