@@ -154,8 +154,10 @@ function runner(port) {
         go('');
         return;
 
-      case 'ga':
-        ga.apply(null, payload);
+      case 'gtag':
+        if (typeof window.gtag === 'function') {
+          window.gtag(...payload);
+        }
         return;
 
       case 'go':

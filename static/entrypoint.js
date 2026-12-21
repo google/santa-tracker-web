@@ -617,8 +617,10 @@ async function runner(control, route) {
         sc.play(...payload);
         continue;
 
-      case 'ga':
-        ga.apply(null, payload);
+      case 'gtag':
+        if (typeof window.gtag === 'function') {
+          window.gtag(...payload);
+        }
         continue;
 
       case 'go':
