@@ -305,8 +305,13 @@ class ModvilTrackerElement extends LitElement {
 
     const details = this._dataManager.details;
     const waitingAtNorthPole = this._isWaitingAtNorthPole(details, launched);
+    const locationLabel = details.raw ?
+        [details.raw.city, details.raw.region].filter(Boolean).join(', ') : '';
+    const rawSantaLabel = details.stop ?
+        _msg`tracker_santa_is_at` : _msg`tracker_santa_is_heading_to`;
     this._santaOverlay.position = new google.maps.LatLng(details.location.lat, details.location.lng);
     this._santaNode.heading = details.heading;
+    this._santaNode.label = locationLabel ? rawSantaLabel.replace('{{location}}', locationLabel) : '';
     this._santaNode.stop = waitingAtNorthPole ? false : details.stop;
     this._santaNode.hidden = !launched || (details.home && !waitingAtNorthPole);
     this._details = details;
