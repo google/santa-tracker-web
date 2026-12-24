@@ -682,7 +682,7 @@ app.Start.prototype.gameover_ = function() {
   window.santaApp.fire('sound-trigger', 'pnd_game_over');
   window.santaApp.fire('analytics-track-game-over', {
     gameid: 'penguindash',
-    score: this.scoreboard.score,
+    score: this.game.st_parent.scoreboard.score,
     level: this.level,
     timePlayed: new Date - this.gameStartTime
   });
