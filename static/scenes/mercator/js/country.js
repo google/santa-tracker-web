@@ -166,7 +166,10 @@ app.Country.prototype.onDragEnd_ = function() {
     return;
   }
 
+  // Trying to drag a placed country stops Google Maps from dragging any other country until the page
+  // is reloaded, so make sure it doesn't receive mouse events at all.
   this.polygon.setOptions({
+    clickable: false,
     draggable: false,
     fillOpacity: 0.75,
     zIndex: 2,
